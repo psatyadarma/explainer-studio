@@ -1,0 +1,129 @@
+{
+  "area": "business",
+  "run_date": "2026-11-29",
+  "checked": ["detikInet front page + terpopuler", "CNBC Indonesia Tech (27-28 Nov headlines)", "Watch list found: Komdigi rules, data leaks, AI/data centres/chips, telco, government digital services", "Storyline searches: ai-data-centres/Nvidia block, anthropic-ipo, online-scams, chip-ram-prices (phone prices), Coretax/SATUSEHAT", "GoTo/Grab/Shopee/TikTok Shop search", "Known TECH events 14-day window"],
+  "events": [
+    {
+      "date": "2026-11-27",
+      "category": "TECH",
+      "event": "Komdigi Minister Meutya Hafid said the Rp100,000 per month, up to 100 Mbps internet offer on the 1.4 GHz band (5G fixed wireless access) has reached about 614,780 customers, and that the auction winners Surge and MyRepublic must expand coverage nationwide.",
+      "key_numbers": "614,780 customers (article body also gives 614,870) · Rp100,000-150,000/month for up to 100 Mbps, unlimited data, free installation · Surge (Internet Rakyat): about 3,100 FWA points, 94 cities/regencies, about 900,000 connections per Surge · MyRepublic parent: 12.7 million homepasses, 2.6 million retail customers",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261127170523-37-789174/internet-murah-100-mbps-sudah-tembus-614780-pelanggan"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261127203540-37-789234/lelang-frekuensi-14-ghz-bikin-internet-makin-murah"},
+        {"label": "Telset", "url": "https://telset.id/kajian/komdigi-chip-ai-nvidia-penataan-isp-internet-rakyat"}
+      ],
+      "why_it_matters": "A Rp100 ribu home internet plan with 100 Mbps and no quota is now real, and rivals may have to cut prices.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet terpopuler #5 (28 Nov); CNBC Indonesia Tech 27 Nov, two articles",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "TECH",
+      "event": "Researchers reported two unsecured databases holding more than 3.6 billion records, including about 2 billion login credentials, and detikInet's most-read article of the day carried the story for Indonesian readers.",
+      "key_numbers": "3.6 billion records in total · about 2 billion credentials + 400,000 malware documents (Jeremiah Fowler) · 1.6 billion documents in the China-focused database, including 840 million national ID numbers (Greg Pollock, UpGuard) · est. 114 million Google, 88 million Facebook, 33 million X, 36.6 million Amazon accounts (may overlap)",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Engadget (citing Wired)", "url": "https://www.engadget.com/2326647/researchers-find-3-6-billion-usernames-passwords-and-documents-in-unsecured-database/"},
+        {"label": "detikInet", "url": "https://inet.detik.com/"}
+      ],
+      "why_it_matters": "Reused passwords on Google, Facebook or Amazon may already be exposed, so people should change them now.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet terpopuler #1 (28 Nov)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "TECH",
+      "event": "Komdigi Minister Meutya Hafid said new data-centre rules may be drafted covering design and location, while PLN said the power queue from data-centre investors has reached 30 GW.",
+      "key_numbers": "30 GW (30,000 MW) data-centre power queue (PLN CEO Suroso Isnandar, 26 Nov) · electricity subsidy for data-centre projects up to Rp8 trillion this year (PLN estimate)",
+      "storyline": "ai-data-centres",
+      "update_of": "E1084",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261127194131-37-789214/komdigi-buka-peluang-bikin-regulasi-data-center-ini-bocorannya"}
+      ],
+      "why_it_matters": "Data centres could draw a Rp8 triliun power subsidy while ordinary users share the same grid.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "TECH",
+      "event": "Komdigi Minister Meutya Hafid responded to the reported Nvidia server shipment halt, saying licences for Indonesia will be assessed case by case and the government will coordinate across ministries, enforce Know Your Customer rules for data-centre operators and talk to the US.",
+      "key_numbers": "US BIS interim final rule issued 16 Nov 2026, effective 19 Nov · affects Indonesia, Malaysia, Singapore, Thailand (and Brazil under the rule) · Komdigi: no official notice yet from manufacturing partners (Dell, Supermicro)",
+      "storyline": "ai-data-centres",
+      "update_of": "E1200",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261127160845-192-1432432/menkomdigi-respons-nvidia-setop-impor-server-ai-ke-indonesia"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261127172058-37-789169/nvidia-blokir-server-ai-masuk-ri-menkomdigi-respons-begini"}
+      ],
+      "why_it_matters": "Indonesia's AI data-centre plans depend on US licences for Nvidia servers.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "TECH",
+      "event": "Anthropic (ANT) shares closed at US$91.88 on 27 November, up about 11% in one day and back above the US$83 IPO price after closing below it on 24 and 25 November.",
+      "key_numbers": "US$91.88 close, +10.98% on 27 Nov · IPO price US$83 (about 10.7% above) · closes: $97.17 (19 Nov), $81.905 (24 Nov), $82.79 (25 Nov) · intraday high $115.10, low $73.85 · gross proceeds about $119.5 billion",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1164",
+      "status": "partial",
+      "sources": [
+        {"label": "Unite.AI", "url": "https://unite.ai/id/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it"}
+      ],
+      "why_it_matters": "The most-watched AI IPO is swinging 10% a day, which shows how risky AI stocks still are.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "TECH",
+      "event": "1Password disclosed that an attacker used a compromised employee GitHub account to reach its internal code and CI/CD system and download customer admin data, while saying vaults, passwords and Secret Keys were not accessed.",
+      "key_numbers": "Investigation began 19 Nov 2026 · exposed: names, emails, account IDs, login times, invite/recovery tokens · invitation and recovery codes lengthened from 6 digits to 10 alphanumeric characters · number of affected users not disclosed",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261127131359-37-789040/platform-1password-diretas-cek-data-pengguna-yang-bocor"}
+      ],
+      "why_it_matters": "Even the app people trust to store passwords can leak data, so phishing emails posing as 1Password are the next risk.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "TECH",
+      "event": "Komdigi said it is preparing three steps to restructure Indonesian internet providers and is considering new submarine cable and data-centre rules, after launching a reseller-regulation programme (SALAM T3) on 24 November.",
+      "key_numbers": "About 235 million internet users (81.7%, APJII 2026) · only about 21% of households have fixed internet (Komdigi) · target 50% fixed broadband penetration · SURGE target 5,500 FWA points by end-2026",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Telset", "url": "https://telset.id/kajian/komdigi-chip-ai-nvidia-penataan-isp-internet-rakyat"}
+      ],
+      "why_it_matters": "Only one in five homes has fixed internet, and new rules could change who sells it and at what price.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "detikInet editor's pick headline 'Komdigi Bakal Rombak Peta Industri Internet'",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "bisnis, katadata, dailysocial and cnnindonesia section pages were blocked (permission not answered); detikInet and CNBC Tech were read.",
+    "No fresh GoTo/Grab/Shopee/TikTok Shop, Coretax/SATUSEHAT or phone/data-plan price news found for 27-29 Nov; CNBC Tech page had no items dated 29 Nov.",
+    "Internet murah customer count is inconsistent in CNBC (614,780 vs 614,870).",
+    "Mekari payday outage (known E1161) had a follow-up OTP warning on 27 Nov, not verified."
+  ]
+}

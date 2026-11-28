@@ -1,0 +1,115 @@
+{
+  "area": "national",
+  "run_date": "2026-11-29",
+  "checked": ["detik terpopuler (cached page dated 28 Nov 09:07 WIB)", "CNN Indonesia nasional (via search + article)", "Antara cek fakta (via search)", "BNPB bulletin 28 Nov", "karhutla storyline search", "disasters/BMKG/BNPB", "crime", "public services (KRL/KAI)", "hoaxes", "haji/umrah (not in headlines)", "education (Malang school case)"],
+  "events": [
+    {
+      "date": "2026-11-27",
+      "category": "ENV",
+      "event": "A landslide after heavy rain hit Gumelem Kulon, Gumelem Wetan and Panerusan Wetan villages in Susukan, Banjarnegara (Central Java) at about 22:08 WIB, leaving residents buried and a joint SAR team searching.",
+      "key_numbers": "Missing 6-7 (6 Gumelem Kulon, 1 Panerusan Wetan, per Antara; CNBC says 6 buried) · 4 people in Gumelem Wetan hit and rescued safe · 55 households / 170 people displaced · no deaths reported as of 28 Nov 15:30 WIB",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5884967/tim-sar-gabungan-cari-7-orang-hilang-akibat-longsor-di-banjarnegara"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/20261128205000-4-789380/longsor-terjang-banjarnegara-6-warga-tertimbun-masih-dicari-petugas"}
+      ],
+      "why_it_matters": "The rainy season is only starting and slopes are already giving way; the toll may still rise.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Covered by ANTARA, CNBC Indonesia, BNPB bulletin",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "ENV",
+      "event": "BNPB warned that heavy rain, floods and landslides could affect 113.8 million people across Indonesia as the rainy season begins in December 2026.",
+      "key_numbers": "113.8 juta people potentially affected · 253 regencies/cities flood-prone · 202 landslide-prone · Sumatra 87 flood / 48 landslide · Java 50 / 75 · flood peak Sumatra Dec-Jan, Java Jan-Feb 2027 · other regions Jan-Jun 2027",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "JawaPos", "url": "https://www.jawapos.com/nasional/2611280458/bnpb-imbau-masyarakat-siaga-113-juta-orang-berpotensi-terdampak-hujan-lebat-banjir-dan-longsor"},
+        {"label": "RRI", "url": "https://rri.co.id/nasional/2933811/potensi-hujan-lebat-hingga-maret-bnpb-ingatkan-ancaman-banjir"}
+      ],
+      "why_it_matters": "Roughly 4 in 10 Indonesians live in areas BNPB flags for flood or landslide risk this season.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Reported by JawaPos, RRI, Harian Jogja",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "ENV",
+      "event": "BNPB's 28 November 07:00 WIB report listed tidal floods and river floods in Subang, Labuhanbatu Utara, Cilacap and Bima after rain and high tides.",
+      "key_numbers": "Subang 103 families (412 people), 83 houses · Labuhanbatu Utara 37 families, 37 houses, water 10-35 cm · Bima tidal flood 20-80 cm, 2 ha milkfish ponds lost · Cilacap embankment breach in Jeruklegi · no deaths reported",
+      "storyline": "",
+      "update_of": "E1211",
+      "status": "verified",
+      "sources": [
+        {"label": "BNPB", "url": "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-28-november-2026"}
+      ],
+      "why_it_matters": "Routine but widening flood footprint just before the peak season.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-26",
+      "category": "NEWS",
+      "event": "Danantara COO Dony Oskaria told a DPR Commission VI hearing that President Prabowo does not want used trains for the public, so the Japan second-hand KRL import is dropped in favour of new PT INKA trainsets.",
+      "key_numbers": "23 new trainsets (TS 17-TS 39) from INKA, contract to be signed December 2026, deliveries from early 2028 · 16 INKA trainsets ordered 2023: 7 running, 9 more through mid-2027 · up to 480 people per carriage (about 8 per sqm) · KAI-INKA merger targeted before end-2026 · no price disclosed",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8773352/terungkap-ini-alasan-prabowo-batalkan-impor-krl-bekas"},
+        {"label": "detikFinance (Danantara)", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8772429/bos-danantara-ungkap-prabowo-tolak-impor-krl-bekas-ini-alasannya"}
+      ],
+      "why_it_matters": "Jabodetabek commuters keep crowded old trains until 2028 deliveries; the choice is quality and local industry over a quick fix.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik terpopuler #7 (28 Nov); related KRL stories #4 and #8 on same list",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "NEWS",
+      "event": "Polresta Malang Kota named four teenage girls suspects in the fatal beating of SMAN 7 Malang student Silva, citing 'sakit hati' as motive, while the victim's mother demands justice.",
+      "key_numbers": "Victim 17 years old · 4 suspects (minors, juvenile justice system) · 8 witnesses examined · suspects to be allowed to sit exam on Monday (30 Nov) per police",
+      "storyline": "",
+      "update_of": "E1213",
+      "status": "verified",
+      "sources": [
+        {"label": "detik Jatim", "url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8773039/terungkap-motif-4-siswi-sma-di-malang-keroyok-silva-hingga-tewas"},
+        {"label": "Kumparan", "url": "https://kumparan.com/kumparannews/4-remaja-yang-keroyok-siswi-sma-hingga-tewas-di-malang-jadi-tersangka-28efQ00KmK6"}
+      ],
+      "why_it_matters": "School bullying turned fatal, and the plan to let suspects sit exams has drawn public anger.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "detik terpopuler #2 (28 Nov); multiple detik/Kumparan stories",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "NEWS",
+      "event": "ANTARA rated as hoax a Facebook photo claiming former Kapolri Listyo Sigit was hospitalized with amnesia in detention; an AI detector scored it 99.9 percent AI-generated.",
+      "key_numbers": "Hive Moderation: 99.9% AI-generated · ANTARA fact-check published 27 Nov 20:37 WIB · same cluster: fake videos of Jokowi arrested, bunker raid in Solo, KDM refusing VP post",
+      "storyline": "hoax-tracker",
+      "update_of": "E1212",
+      "status": "verified",
+      "sources": [
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5883471/hoaks-foto-mantan-kapolri-listyo-sigit-di-rumah-sakit"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5883403/hoaks-video-polisi-geledah-bunker-jokowi-dan-lsp-di-solo"}
+      ],
+      "why_it_matters": "AI fakes are piggybacking on the Listyo and VP-selection stories, so viewers can't trust viral clips.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Antara cek fakta cluster, several hoaxes same day",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": [
+    "CNN Indonesia nasional, Antara terkini/cek-fakta and CNBC index pages: WebFetch blocked; used search-returned article links only",
+    "detik terpopuler page was a 28 Nov 09:07 WIB cache, not 29 Nov",
+    "Seen in detik most-read but not opened: KCI response to KRL passengers wearing backpacks in front (with Komisi V comment), Jaksel teen murdered in lodging, Jakbar gold-seller near-murder",
+    "KRL cancellation: article explains position but does not itself confirm formal cancellation or cost; status partial",
+    "No fresh karhutla development found in search (latest results ~9-12 Nov)"
+  ]
+}

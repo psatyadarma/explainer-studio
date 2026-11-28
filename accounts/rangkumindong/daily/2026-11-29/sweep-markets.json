@@ -1,0 +1,210 @@
+{
+  "area": "markets",
+  "run_date": "2026-11-29",
+  "checked": [
+    "CNBC Indonesia market page (snapshot ~28 Nov 06:00 WIB)",
+    "detikFinance front page + Terpopuler",
+    "ANTARA ekonomi page",
+    "Bisnis market (fetch failed; search results only)",
+    "Kontan rupiah close 27 Nov",
+    "Investor.id IHSG outlook",
+    "watch list found: IHSG weekly close and Monday outlook, rupiah close, OJK actions (bank withdrawal rumours, MSCI meetings), BI/GWM policy, fuel prices, subsidies, tariffs (already known), UMP, Danantara/BUMN restructuring and insurer merger, CPTPP, Nataru stimulus",
+    "watch list not seen in headlines: PHK/layoffs, BPS releases, IPO/suspensions, ratings",
+    "storylines searched: msci-reclassification, rupiah, survival-mode, us-tariff-301, ump-2027, nvidia-huang-probe, anthropic-ipo, chip-ram-prices, crypto-hacks"
+  ],
+  "events": [
+    {
+      "date": "2026-11-27",
+      "category": "MKT",
+      "event": "OJK banking supervision chief Dian Ediana Rae said customer withdrawal difficulties reported at MNC Bank and Amar Bank stem from public perception and loss of confidence, not insolvency, and that national banking liquidity is not a concern.",
+      "key_numbers": "Oct 2026 LDR 88.22% · AL/DPK 23.22% · DPK growth 8.13% y/y (Oct 2025: 11.48%) · credit growth 13.21% y/y (Oct 2025: 7.36%) · OJK would coordinate with KSSK, BI and LPS if a small bank runs into trouble",
+      "storyline": "bank-withdrawal-rumors",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261127223208-17-789252/ramai-isu-gagal-tarik-dana-ojk-masalah-persepsi-bukan-solvabilitas"},
+        {"label": "ANTARA", "url": "https://antaranews.com/berita/5884319/ojk-tidak-ada-kekhawatiran-terhadap-kondisi-likuiditas-perbankan"}
+      ],
+      "why_it_matters": "Rumours that small banks block withdrawals can scare ordinary savers; OJK says deposits are not at solvency risk, while deposit growth now lags credit growth.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "OJK response is on CNBC Indonesia market page and ANTARA ekonomi top feed; CNBC links related Amar Bank (24 Nov) and MNC Bank (8 Nov) withdrawal stories",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "MKT",
+      "event": "OJK capital market supervision head Hasan Fawzi said OJK has met MSCI about 20 times (at least 17 before and 3 after MSCI's 15 October announcement) and widened the high-shareholding-concentration (HSC) list to cover all listed stocks, reaching 383 stocks.",
+      "key_numbers": "~20 OJK-MSCI meetings (>=17 before + >=3 after 15 Oct) · HSC list 383 stocks · structured-warrant case: 4 suspects detained · DSSA case: 3 suspects detained by Bareskrim · at least 2 other case groups fined administratively since 15 Oct",
+      "storyline": "msci-reclassification",
+      "update_of": "E1094",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261128000155-17-789260/demi-selamatkan-status-bursa-ri-ojk-sudah-20-kali-temui-msci"}
+      ],
+      "why_it_matters": "Shows how hard regulators are working to keep Indonesia from being downgraded to Standalone status, which could trigger passive-fund outflows.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Top item on CNBC Indonesia market page (28 Nov 00:01 WIB)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "MKT",
+      "event": "The rupiah closed stronger at Rp18,330 per US dollar on 27 November, recovering from the previous session's record-weak close of Rp18,364.",
+      "key_numbers": "Rp18,330 close on 27 Nov (spot, Kontan) · +0.18% vs Rp18,364 on 26 Nov · 26 Nov intraday peak above Rp18,400 · BI-Rate 6% since 18 Nov · most Asian currencies rose that day (won +0.58%)",
+      "storyline": "rupiah",
+      "update_of": "E1183",
+      "status": "verified",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-ke-rp-18330-per-dolar-as-hari-ini-2711-asia-kompak-naik"},
+        {"label": "Investor.id", "url": "https://investor.id/market/463593/arah-ihsg-pekan-depan-uji-level-krusial"}
+      ],
+      "why_it_matters": "The rupiah is still near its weakest ever, which raises prices of imports, fuel and overseas tuition.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Rupiah stories ('Biang Kerok Dolar AS Sempat Tembus Rp 18.400', 'Jurus BI Jaga Rupiah') on detikFinance front page",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "GLB",
+      "event": "The CPTPP commission approved Indonesia moving forward in the accession process through an Accession Working Group led by Australia, with Coordinating Minister Airlangga Hartarto targeting full membership around 2028.",
+      "key_numbers": "12 current CPTPP members · target membership ~2028 (about two years) · Airlangga: most imported goods could face tariffs up to 0% · Indonesian car exports to Mexico currently under quota",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/20261128141310-4-789319/apa-untungnya-ri-ikut-kanada-jepang-cs-masuk-geng-dagang-bebas-cptpp"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5883259/menko-airlangga-sebut-ri-diterima-masuk-proses-aksesi-cptpp"},
+        {"label": "Bisnis", "url": "https://ekonomi.bisnis.com/read/20261127/9/2025064/ri-masuk-proses-aksesi-kemitraan-dagang-trans-pacific-bidik-akses-pasar-12-negara"}
+      ],
+      "why_it_matters": "A trade bloc with Japan, UK, Canada and Mexico could cut tariffs on Indonesian exports just as the US sets an 18% tariff on Indonesian goods.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Covered by ANTARA, detikFinance, Bisnis, CNBC Indonesia explainer (28 Nov)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "ECO",
+      "event": "The government announced Nataru 2026/2027 transport incentives: 100% of VAT on economy-class domestic flights covered, 30% off economy train tickets and 30% off port fees for economy sea voyages, with ferry port fees waived.",
+      "key_numbers": "Budget Rp883.37 billion · target 6.62 million passengers · Airlangga: Nataru mobility could involve 127.78 million people · PPN on economy air tickets 100% borne by government · train and sea discount 30%",
+      "storyline": "survival-mode",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Okezone", "url": "https://economy.okezone.com/read/2026/11/27/320/3256627/ada-diskon-tiket-pesawat-hingga-kereta-berikut-rincian-insentif-libur-nataru-nbsp"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/video/5884131/pemerintah-bebaskan-ppn-hingga-beri-diskon-transportasi-saat-nataru"}
+      ],
+      "why_it_matters": "Directly lowers ticket prices for people travelling home over Christmas and New Year.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "ANTARA video list 9 hours old; multiple outlets (Okezone, RRI, Sindonews, Republika) carried it 27 Nov",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "ECO",
+      "event": "Central Papua's 2027 provincial minimum wage is expected to stay unchanged from last year, and Manpower Minister Yassierli said the ministry will monitor it and hold a UMP/UMK coordination meeting next week.",
+      "key_numbers": "Papua Tengah UMP 2027 Rp4,285,848 (unchanged) · Papua Tengah economic growth -16.68% (linked to lower Freeport output) · coordination meeting planned week of 30 Nov",
+      "storyline": "ump-2027",
+      "update_of": "E1090",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8773110/menaker-buka-suara-soal-daerah-yang-tak-naikkan-ump-2027"}
+      ],
+      "why_it_matters": "Shows that not every worker gets a raise in 2027, and why: one region's economy shrank 16.68%.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detikFinance news feed 27 Nov; UMP Jakarta rejection is on detik most-commented list",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "BIZ",
+      "event": "Danantara announced a draft merger of insurers BRI Asuransi Indonesia (BRINS) and Asuransi Jasaraharja Putera into Asuransi Jasindo, projected to take effect 1 January 2027.",
+      "key_numbers": "3 state-linked general insurers into 1 (Jasindo survives) · effective 1 Jan 2027 · transferred staff keep years of service, no severance triggered in principle",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261127192010-17-789203/tiga-asuransi-bumn-merger-bagaimana-nasib-pegawai"},
+        {"label": "Katadata", "url": "https://katadata.co.id/finansial/korporasi/6b096eef4399c/merger-bumn-asuransi-danantara-siapkan-3-entitas-dengan-fokus-bisnis-berbeda"}
+      ],
+      "why_it_matters": "Policyholders and staff of three state insurers will move into one company in five weeks.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Two CNBC Indonesia market-page items (27 Nov); Katadata and others covered",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-26",
+      "category": "BIZ",
+      "event": "Danantara COO Dony Oskaria told DPR Komisi VI that Danantara Asset Management will restructure PTPN, Pos Indonesia, INKA, KCIC and the BUMN Karya group under the 2027 work plan, including an INKA merger into KAI.",
+      "key_numbers": "Pos Indonesia asset impairment ~Rp9.5 trillion (H1 2027) · PTPN split into 3 groups, debt consolidation Q1 2027 · INKA into KAI early 2027 · Nindya Karya + Brantas Abipraya merger in 2026 · Waskita and Wika postponed to early 2027",
+      "storyline": "",
+      "update_of": "E1154",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8771902/rencana-besar-beres-beres-bumn"}
+      ],
+      "why_it_matters": "Details which state companies are being merged or written down, with large losses at Pos Indonesia and the construction firms.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "detikFinance top stories list",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "ECO",
+      "event": "Pertamina and BP kept fuel prices unchanged on 28 November, with Pertalite at Rp10,000 and Pertamax at Rp15,950 per litre, while the Finance Ministry's economic price for Pertalite was Rp18,102 as of October.",
+      "key_numbers": "Pertalite Rp10,000/l · Solar subsidi Rp6,800/l · Pertamax Rp15,950/l · Pertamax Turbo Rp19,600/l · Dexlite Rp23,700/l · BP 92 Rp16,130/l · Pertalite economic price Rp18,102 (Oct) · subsidy and compensation Rp415.8 trillion realised (detik, date of figure not confirmed)",
+      "storyline": "survival-mode",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://cnbcindonesia.com/news/20261127232406-4-789259/resmi-harga-bbm-di-spbu-pertamina-shell-bp-berlaku-28-november-2026"},
+        {"label": "detikFinance", "url": "https://finance.detik.com/energi/d-8751199/harga-asli-pertalite-tanpa-subsidi-sentuh-rp-18-000"}
+      ],
+      "why_it_matters": "Pump prices are flat, but the state is paying about Rp8,100 per litre of Pertalite, and an OECD review urges phasing out broad fuel subsidies from 2027.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "OECD/BBM subsidy stories on detikFinance Terpopuler (27 Nov)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "GLB",
+      "event": "Anthropic shares jumped about 11% to close at $91.88, back above the $83 IPO price, as US tech stocks rallied after a selloff.",
+      "key_numbers": "ANT close $91.88 (+10.98%, +$9.09) · IPO price $83 · 52-week range $73.85-$115.10 · S&P 500 7,297.49 (+1.60%) · Nasdaq 24,129.50 (+2.31%) · volume ~143.7M vs 353.1M average",
+      "storyline": "anthropic-ipo",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"}
+      ],
+      "why_it_matters": "The biggest IPO ever is trading above its offer price again after a volatile first week, a sign of how AI stocks are driving global markets.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "MKT",
+      "event": "From 1 December 2026 Bank Indonesia cuts the banks' statutory reserve requirement (GWM) by 1 percentage point and adjusts the macroprudential liquidity incentive (KLM) from 6% to 5% of deposits, as BI projects 2027 credit growth of 9-13%.",
+      "key_numbers": "GWM -1 percentage point from 1 Dec 2026 · KLM 6.0% to 5% of DPK · BI 2027 credit growth forecast 9-13% (2026: 8-12%) · bank foreign funding ratio limit raised to 40% of capital",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "ANTARA", "url": "https://antaranews.com/berita/5884319/ojk-tidak-ada-kekhawatiran-terhadap-kondisi-likuiditas-perbankan"}
+      ],
+      "why_it_matters": "Frees up bank cash to lend, which could affect loan rates and credit availability.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Bisnis market page fetch failed; CNBC market page snapshot was from about 28 Nov 06:00 WIB, so 28-29 Nov headlines are thin (Saturday/Sunday, markets closed).",
+    "ANTARA article on OJK saying banks stay cautious after the BI-Rate hike was blocked; BI-Rate 6% since 18 Nov RDG is confirmed by CNBC/Bisnis search titles, which settles yesterday's Liputan6 doubt.",
+    "US 18% Section 301 tariff: Bareksa 26 Nov headline says 'diusulkan maksimal 18%' while others say 'ditetapkan'; effective date still unclear, worth checking before any video claim.",
+    "GWM cut and KLM change: single ANTARA source, date of BI announcement not identified.",
+    "BPS November inflation, trade balance and PMI release dates (expected around 1 Dec) not verified.",
+    "Detik 'Rp415.8 trillion realised subsidy and compensation' article date not confirmed.",
+    "LPS Rp1.46 trillion Jakarta office budget (detik most-commented) not opened.",
+    "No new verified developments found for nvidia-huang-probe, chip-ram-prices or crypto-hacks beyond already-known events."
+  ]
+}
