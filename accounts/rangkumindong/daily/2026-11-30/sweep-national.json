@@ -1,0 +1,121 @@
+{
+  "area": "national",
+  "run_date": "2026-11-30",
+  "checked": ["detik news terpopuler (page captured ~29 Nov)", "CNBC Indonesia latest", "Antara terkini", "Antara cek fakta (via search)", "watch list: most-read lists", "watch list: disasters (BNPB/BMKG, floods, landslides)", "watch list: crime (Malang)", "watch list: hoaxes", "storyline karhutla", "storyline listyo-sigit-penyadapan", "Pongkor illegal mine", "Banjarnegara landslide"],
+  "events": [
+    {
+      "date": "2026-11-28",
+      "category": "NEWS",
+      "event": "Polresta Malang Kota said the four teenage suspects in the fatal beating of SMAN 7 Malang student Silva Nur Intania Putri (17) keep the right to sit school exams, triggering public outcry and a rumor that a suspect's parent is an official or security officer.",
+      "key_numbers": "Victim 17 · 4 suspects aged 16-17, all minors (ABH) · assault on 25 Nov evening · juvenile case processing limit 15 days · police handling under Law 11/2012 (SPPA)",
+      "storyline": "",
+      "update_of": "E1240",
+      "status": "verified",
+      "sources": [
+        {"label": "Detik Jatim", "url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8773346/4-remaja-pengeroyok-siswi-sma-hingga-tewas-di-malang-tetap-ikut-ujian"},
+        {"label": "Detik", "url": "https://news.detik.com/berita/d-8774811/kecaman-bertubi-tubi-ke-pengeroyok-siswi-sma-hingga-tewas-di-malang"},
+        {"label": "Detik Jatim (rumor)", "url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8773907/beredar-kabar-pengeroyok-maut-siswi-sma-di-malang-anak-pejabat-aparat"}
+      ],
+      "why_it_matters": "A school bullying death with minors as suspects raises how Indonesia handles juvenile offenders and whether connections buy leniency.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Detik terpopuler #1 (Kecaman Bertubi-tubi...)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "NEWS",
+      "event": "West Java Police named two suspects in the Pongkor illegal gold mine flooding: UL, the pit owner who processes gold-bearing material, and DE, the pit commander; the victim count reached 27 (13 dead, 14 missing).",
+      "key_numbers": "13 dead · 14 missing · 27 victims total · flooding after heavy rain on 23 Nov · pit about 100 m deep · 351 personnel from 47 agencies on day 3 · Law 3/2020 penalty 1-5 years and Rp100 juta-Rp100 miliar fine",
+      "storyline": "",
+      "update_of": "E1168",
+      "status": "verified",
+      "sources": [
+        {"label": "Kumparan", "url": "https://kumparan.com/kumparannews/polda-jabar-tetapkan-2-tersangka-kasus-tambang-ilegal-pongkor-yang-tewaskan-13-orang-28eha29ulvh"},
+        {"label": "InvestorTrust", "url": "https://investortrust.id/national/123882/korban-tambang-ilegal-pongkor-bertambah-jadi-27-orang-14-penambang-masih-dicari"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261126100513-20-1431682/korban-tewas-di-tambang-emas-ilegal-bogor-bertambah-jadi-13-orang"}
+      ],
+      "why_it_matters": "Shows the human cost of illegal mining inside a state miner's permit area and who is held accountable.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "Detik terpopuler #5 (Maut di Tambang Ilegal Pongkor)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "ENV",
+      "event": "Landslide in Banjarnegara after heavy rain killed five people with two still missing, burying homes in Gumelem Wetan, Gumelem Kulon and Panerusan Wetan.",
+      "key_numbers": "5 dead · 2 missing · 4 injured · 55 households (170 people) displaced · landslide Fri 27 Nov ~22:08 WIB",
+      "storyline": "",
+      "update_of": "E1236",
+      "status": "partial",
+      "sources": [
+        {"label": "Viva", "url": "https://viva.co.id/berita/nasional/1947221-5-orang-tewas-akibat-longsor-di-banjarnegara-2-warga-masih-hilang"},
+        {"label": "CNBC Indonesia", "url": "https://cnbcindonesia.com/news/20261129144247-7-789472/longsor-terjang-banjarnegara-6-warga-tertimbun"},
+        {"label": "RRI", "url": "https://rri.co.id/regional/2938640/longsor-banjarnegara-lima-korban-meninggal-dunia-dan-dua-warga-masih-dicari"}
+      ],
+      "why_it_matters": "Rainy-season landslides are rising, and BNPB says 113.8 million people live in potentially affected areas.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "NEWS",
+      "event": "ANTARA fact-checks rated false or misleading a new batch of viral claims, including an old 2024 video presented as Prabowo asking Dedi Mulyadi to be vice president, and posts that Indonesia is boycotting SEA Games 2027.",
+      "key_numbers": "KDM video first posted 18 Jan 2024 · VP seat vacant since Gibran resigned 12 Nov 2026 · SEA Games 2027 in Malaysia",
+      "storyline": "",
+      "update_of": "E1212",
+      "status": "verified",
+      "sources": [
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5886303/cek-fakta-video-presiden-prabowo-telepon-dedi-mulyadi-untuk-jadi-wakil-presiden"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5886271/hoaks-indonesia-mundur-dan-boikot-sea-games-2027-di-malaysia"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5886287/hoaks-artikel-presiden-prabowo-masuk-daftar-diktator-paling-kejam-ke-16-dunia"}
+      ],
+      "why_it_matters": "Hoaxes ride the vacant vice-presidency story, so viewers need to know which clips are old or fake.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Antara cek fakta cluster on 29 Nov (same pattern as most-read hoax lists 26-27 Nov)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "ECO",
+      "event": "Bulog said it distributed 1 million tons of SPHP subsidised rice to strengthen public purchasing power.",
+      "key_numbers": "1 juta ton beras SPHP",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "ANTARA terkini", "url": "https://www.antaranews.com/terkini"}
+      ],
+      "why_it_matters": "SPHP rice is the government's tool to hold down rice prices for ordinary households.",
+      "signals": {"spreading": 0, "wallet": 2, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "POL",
+      "event": "Polri scheduled the second KKEP ethics-hearing summons for ex-Kapolri Listyo Sigit on 30 November, after he refused to attend the first on grounds reported on 26 Nov.",
+      "key_numbers": "Second summons Mon 30 Nov 09:00 WIB",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1149",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Radar Jember (Jawapos)", "url": "https://radarjember.jawapos.com/hukum-dan-kriminal/2611290046/absen-dari-sidang-etik-listyo-sigit-dipanggil-ulang-senin-30-novembe"},
+        {"label": "Kaltim Post", "url": "https://kaltimpost.jawapos.com/wisata/2611260084/listyo-sigit-tolak-hadiri-sidang-etik-polri-pemanggilan-kedua-dijadwalkan-30-november"}
+      ],
+      "why_it_matters": "A former police chief defying his own institution's ethics tribunal is unprecedented.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": [
+    "CNN Indonesia nasional page: WebFetch permission not answered, not read",
+    "detik and CNBC pages were captured around 29 Nov; CNBC most-popular list did not load",
+    "CNBC headline claiming a mall collapse with 502 deaths looks like an unverified or old item, not checked",
+    "Detik #2 most-read: Panitia Ad Hoc says VP resignation must be set in a Tap MPR (POL, left to the politics sweeper)",
+    "Bulog SPHP 1 million ton figure comes from an Antara headline only; article not opened",
+    "Listyo Sigit 30 Nov outcome not yet known",
+    "Malang: kompas.id blocked; exact charges not stated in sources read"
+  ]
+}

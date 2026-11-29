@@ -1,0 +1,92 @@
+{
+  "area": "business",
+  "run_date": "2026-11-30",
+  "checked": ["detik inet /news", "cnbcindonesia /tech", "known-events window 14d", "watch-list found: Mekari outage/cyberattack, Komdigi rules, data centres, Nvidia/Huang, scams, affordable internet", "katadata/bisnis/cnnindonesia/dailysocial not scanned", "per-storyline searches not run"],
+  "events": [
+    {
+      "date": "2026-11-28",
+      "category": "TECH",
+      "event": "Bloomberg, citing unnamed sources, reported that German software company SAP may lay off at least 10,000 employees; detikINET and CNBC Indonesia relayed it.",
+      "key_numbers": "at least 10,000 jobs · SAP workforce above 110,000 (about 9%, own calculation) · reported 28 Nov 2026",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "detikInet", "url": "https://inet.detik.com/business/d-8774344/raksasa-software-sap-dikabarkan-bakal-phk-10-000-karyawan"}, {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261128195757-37-789374/raksasa-teknologi-jerman-mau-phk-10000-orang-manajemen-mulai-bergerak"}],
+      "why_it_matters": "Another sign that AI is reshaping white-collar software jobs, which matters for Indonesian IT workers.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "TECH",
+      "event": "detikInet, reviewing US Office of Government Ethics disclosures, reported Trump's investment portfolio made at least 44 Nvidia share transactions between January and September 2026, after Jensen Huang's return as CEO.",
+      "key_numbers": "44 transactions · purchases US$5.2M-17M · sales US$4.4M-12M · holdings end-2025 US$12.5M-58M (disclosure ranges) · White House says portfolio is managed by a third party",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1163",
+      "status": "partial",
+      "sources": [{"label": "detikInet", "url": "https://inet.detik.com/business/d-8773989/trump-tercatat-44-kali-transaksi-saham-nvidia-disorot-usai-jensen-huang-i-comeback-i"}],
+      "why_it_matters": "Links the US president's personal finances to the world's most valuable chip company.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detikInet headline list #6",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "TECH",
+      "event": "Mekari, an Indonesian HR/payroll software provider, issued a statement on its latest condition after a cyberattack, following its payday outage on 25 November (headline only; article not opened).",
+      "key_numbers": "details not verified",
+      "storyline": "",
+      "update_of": "E1161",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261128195045-37-789372/mekari-buka-suara-usai-serangan-siber-begini-kondisi-terbarunya"}],
+      "why_it_matters": "Payroll software downtime hits salary processing for many companies and employees.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported a new government rule requiring certain mobile numbers to be blocked within 24 hours (headline only; article not opened, issuing body and scope unverified).",
+      "key_numbers": "24-hour block deadline",
+      "storyline": "online-scams",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261129114637-37-789455/aturan-baru-pemerintah-nomor-hp-ini-wajib-diblokir-dalam-24-jam"}],
+      "why_it_matters": "Could change how fast scam numbers are cut off for ordinary phone users.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported Malaysia is suing Google for about Rp2.6 trillion, with Prime Minister Anwar Ibrahim saying investment is not disrupted (headline only; claim basis unverified).",
+      "key_numbers": "about Rp2.6 trillion claim · Google's earlier Malaysia investment announcements, e.g. US$2B (2024)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261129154257-37-789486/malaysia-gugat-google-rp26-t-anwar-ibrahim-investasi-tak-terganggu"}],
+      "why_it_matters": "A neighbour taking on Big Tech is a reference point for how Indonesia treats platforms.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "CNBC Indonesia tech list #1",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "TECH",
+      "event": "Komdigi data relayed by detikInet and CNBC Indonesia showed the Rp100,000-class affordable internet offer reached 614,780 subscribers, 41.49 million mobile subscribers completed biometric registration and social-aid digitisation reached 16.94 million households.",
+      "key_numbers": "614,780 subscribers · 41.49 million biometric registrations · 16.94 million households",
+      "storyline": "",
+      "update_of": "E1230",
+      "status": "verified",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261127170523-37-789174/internet-murah-100-mbps-sudah-tembus-614780-pelanggan"}, {"label": "detikInet", "url": "https://inet.detik.com/law-and-policy/d-8773150/41-49-juta-pelanggan-seluler-sudah-registrasi-biometrik"}],
+      "why_it_matters": "Shows how fast the cheap-internet and SIM biometric programmes are actually being taken up.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": ["WebFetch permission timed out on Mekari, Malaysia-Google and 24-hour number-block articles, so those events rest on headlines only", "katadata, bisnis, cnnindonesia, dailysocial pages not scanned", "per-storyline searches not run; BNI Mobile closure (E0842, today) and Harbolnas (E0843) already known"]
+}

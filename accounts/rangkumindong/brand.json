@@ -454,9 +454,72 @@
     "hook_b": "",
     "subs": "block",
     "format": "minggu_depan"
-   }
+   },
+  {
+    "date": "2026-11-30",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "question_reveal",
+    "hook_b": "",
+    "subs": "word",
+    "format": "standard"
+  },
+  {
+    "date": "2026-12-01",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "person_collage",
+    "hook_b": "",
+    "subs": "word",
+    "format": "standard"
+  },
+  {
+    "date": "2026-12-02",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "shock_number",
+    "hook_b": "",
+    "subs": "block",
+    "format": "standard"
+  },
+  {
+    "date": "2026-12-03",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "question_reveal",
+    "hook_b": "",
+    "subs": "block",
+    "format": "short"
+  },
+  {
+    "date": "2026-12-04",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "person_collage",
+    "hook_b": "",
+    "subs": "block",
+    "format": "short"
+  },
+  {
+    "date": "2026-12-05",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "story",
+    "hook_b": "",
+    "subs": "word",
+    "format": "chapter_cut"
+  },
+  {
+    "date": "2026-12-06",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "shock_number",
+    "hook_b": "",
+    "subs": "block",
+    "format": "minggu_depan"
+  }
   ],
-  "repeat": "rows are explicit through 2026-11-29 (W47 review, 22 Nov). Hooks are A only. Format and subs are crossed (not alternated together) so they are no longer confounded; person_collage needs a licensed face, else use story and log it. kamu_stakes rests another week. The Sunday review (W48) sets the next block.",
+  "repeat": "rows are explicit through 2026-12-06 (W48 proposed schedule, applied by the 30 Nov daily run; 23-29 Nov from W47). Hooks are A only. Format and subs are crossed (not alternated together) so they are no longer confounded; person_collage needs a licensed face, else use story and log it. kamu_stakes rests another week. The Sunday review (W48) sets the next block.",
   "trial_reels": "daily: A = main post (IG+YouTube+TikTok); B = same video, only the opening differs (hook_b style), posted to Instagram only as a Trial Reel (engine/variant.py + post.py --trial). Compare A vs B on IG 3-s hold and avg % watched.",
   "primary_metric": "avg_percent_watched",
   "review": "weekly, Sunday",
