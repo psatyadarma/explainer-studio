@@ -255,3 +255,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - No pick by 14:00 → default ⭐. Hook-critic PICK A = writer #1 (14/14). Full FC PASS 0 fixes (+4 sources). Producer 51.7 s, SUB_LEAD −0.05; QA FIX 1 (chart labels overlap at l5) → PASS.
 - 18:40 default post **went through without a live yes** (job 8af044c0) → live 19:00 IG https://www.instagram.com/reel/DgSGQm5AfCS/ · YT https://www.youtube.com/watch?v=VFmoUpxctJY.
 - Analyst: tarif 24 h IG 114 / 24.6% / hold 45.2%, YT 715; Nvidia P2 72 h IG 146 / 31.7% / hold 60.0%, YT 2,237 / 81.4% (best YT daily this month).
+
+## 2026-11-29 (Sun, Minggu Depan 30 Nov–6 Des "kursi kereta nambah berapa?" (default pick 14:00 + live OK); Pratama, question_reveal, block subs, minggu_depan 84.4 s, no B)
+- Health WARN: IG metrics for 24 Nov (OCTA 24 h) missing and cannot be backfilled (Upload-Post keeps only the latest value per post). Sweeps 11/7/7/6 (+27 new merged). 5 ideas; default pick ⭐ Minggu Depan at 14:00, user live "K to post" ~14:20 → scheduled via Upload-Post 14:44 for 19:00.
+- Full FC PASS (0 fixes, 16 sources). QA 1 FIX (agenda chips) → PASS. Amran photo failed (Commons rate limit): name tags only; Listyo cut-out. 18:00 news re-check: no change. Live 19:00 IG https://www.instagram.com/reel/DgUrCCWtQJz/ · YT https://www.youtube.com/watch?v=_YEz278wO7M.
+- Analyst W48 review done (reviews/2026-W48.md): recommends person_collage as default when a licensed face exists (pending user OK), surprise weight 1.5. One dashboard blob delete (old runs.json blob 9d5a19e9…, an orphan) denied by the classifier, harmless.

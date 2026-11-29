@@ -1,6 +1,6 @@
 # Handoff: Rangkumin Dong (read this first in every session)
 
-Updated: Sat 28 Nov 2026, ~19:35 WITA. Each daily run is a fresh session with no memory of earlier chats. **This file plus the playbook are the memory.** Whenever something here changes, update it, mirror it to the Video project (`claude/rangkumindong-handoff.md`), commit and push.
+Updated: Sun 29 Nov 2026, ~19:25 WITA. Each daily run is a fresh session with no memory of earlier chats. **This file plus the playbook are the memory.** Whenever something here changes, update it, mirror it to the Video project (`claude/rangkumindong-handoff.md`), commit and push.
 
 ## Standing rules from the user
 - **Decision 8 Nov (user: "I follow your decisions", on the W44/W45 recs):** voice locked to **Pratama**; **no B version from 9 Nov** (brand.json schedule hook_b = ""; skip hook-critic PICK B, variant.py, B QA and `post.py --trial`); hook styles keep rotating on A only (schedule `hook`). This overrides the daily task prompt's B steps until Trial Reels work again.
@@ -66,6 +66,7 @@ Updated: Sat 28 Nov 2026, ~19:35 WITA. Each daily run is a fresh session with no
 - #39 Listyo PART 4 tolak hadir sidang etik, ditunda 30 Nov (default pick 14:00; user live "OK post" 18:02; question_reveal, word subs, 88.2 s, QA PASS) live 26 Nov 19:00 (IG https://www.instagram.com/reel/DgM8uB2h4uy/ · YT https://www.youtube.com/watch?v=rStC_mQqMMg). Next: KKEP 2nd summons Mon 30 Nov 09:00 WIB (in absentia if absent).
 - #40 USTR tarif tambahan sampai 18% (default pick; shock_number, word subs, short 43.3 s, FC PASS, QA PASS; user live "Ok to post both") live 27 Nov 19:00 (IG https://www.instagram.com/reel/DgPhdxkxv5n/ · YT https://www.youtube.com/watch?v=X9D_ZwAiVaY). Weekly #6 (21–27 Nov, 7:44) live Sat 28 Nov 08:00 (IG https://www.instagram.com/reel/DgQ6u2IIfyX/ · YT https://www.youtube.com/watch?v=OIde7km3U9U). `weekly.py assemble` now limits true peak.
 - #41 Rupiah rekor terlemah "Rp1 juta jadi berapa dolar?" (chapter cut weekly #6 BAB 3; default pick; story, word subs, 51.7 s; FC PASS, QA PASS) **default-posted at 18:40 without a live yes (worked this time)** → live 28 Nov 19:00 (IG https://www.instagram.com/reel/DgSGQm5AfCS/ · YT https://www.youtube.com/watch?v=VFmoUpxctJY). Weekly #6 live 28 Nov 08:00 (IG DgQ6u2IIfyX, YT OIde7km3U9U). Note BI Rate is 6% since 18 Nov.
+- #42 Minggu Depan 30 Nov–6 Des "kursi kereta nambah berapa?" (default pick 14:00; user live "K to post" ~14:20, scheduled 14:44; question_reveal, block subs, 84.4 s; FC PASS, QA PASS after 1 FIX) live 29 Nov 19:00 (IG https://www.instagram.com/reel/DgUrCCWtQJz/ · YT https://www.youtube.com/watch?v=_YEz278wO7M). W48 review: reviews/2026-W48.md. Next: KKEP 30 Nov 09.00 WIB, health test 1 Des, MPR 9 Des.
 - **IG 3-s hold via API (27 Nov evening):** Upload-Post post-analytics now returns `reels_skip_rate` in platforms.instagram.post_metrics → hold_3s_pct = 100 − reels_skip_rate; no browser needed. Listyo P4 24 h: 1,585 views, 64.6% watched, 63.0% hold (best IG yet).
 - Setup: `pip install soundfile` was missing on 13 Nov (weekly voice failed once) — install it at session start.
 - **Git:** run `git status` first; if HEAD is detached, `git checkout -B main origin/main` before committing (7 Nov morning commits had to be rebased).
@@ -85,6 +86,7 @@ Updated: Sat 28 Nov 2026, ~19:35 WITA. Each daily run is a fresh session with no
 - Sat 24 Oct 09:00 WITA (in the original chat): TikTok warm-up done. The user connects TikTok to Upload-Post profile "Rangkumindong"; then add "tiktok" to `brand.json` posting.platforms and stop the manual TikTok sends.
 
 ## Open items
+- **Pending user decisions from the W48 review (29 Nov):** (1) make person_collage the default hook when a licensed face exists (mean IG 41.8% vs 21-32% for other styles; surprise weight 1.5); (2) weekly cross-post to IG (weekly YT-only vs IG cut). IG 24 h metrics for 24 Nov are missing and cannot be backfilled.
 - 21 + 22 Nov: the 18:40 default post was denied again (22 Nov: held, no reply by 18:45) by the platform safety check without a live yes (same rule as 29-30 Oct); posted after the user's "Ok to post" ~18:44.
 - The 14:00 default-pick `send_later` can't be deleted by the session (auto-mode classifier denies `delete_trigger`): harmless, ignore it when it fires.
 - **Posting needs a live yes each day (found 29–30 Oct):** the daily task already has permission_mode "auto"; the block is the platform's safety check, which needs the user's yes in that day's chat (saved standing rules don't count; neither of us can switch it off). Ask in the morning message for "OK post hari ini" — an early yes works (30 Oct). If no yes by 18:40, try once; if denied, hold and tell the user.

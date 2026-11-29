@@ -44,3 +44,4 @@ Status: **ACTIVE** · Category: politics/law · Sensitivity: **HIGH** (sitting V
 - Panitia Ad Hoc meets Mon 23 Nov: watch whether it adopts the hari-kerja reading or keeps the schedule.
 - Prabowo's 2 names expected Wed 25 Nov (MPR deadline); sitting 9 Des (unchanged as of 21 Nov).
 - Possible PART 6: outcome of the 23 Nov meeting / the 25 Nov names. Keep neutral (kata Mahfud vs kata MPR), no ruling on who is right.
+- 2026-11-29 · Minggu Depan 30 Nov–6 Des (#42) flags health test of Sugiono & Amran on 1 Des and the MPR vice-presidential vote on 9 Des (teaser). Still watch: Prabowo's 2 names, MPR sitting 9 Des.
