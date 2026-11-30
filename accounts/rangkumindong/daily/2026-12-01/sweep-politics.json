@@ -1,0 +1,225 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-01",
+  "checked": [
+    "detik news front page (snapshot dated 30 Nov)",
+    "CNN Indonesia nasional (newest item 29 Nov 22:39)",
+    "ANTARA politik (newest ~29 Nov)",
+    "Tempo politik (search only, page not fetched)",
+    "Presiden/Istana",
+    "Wapres/MPR VP election",
+    "DPR (Silva case, child protection revision, Prolegnas)",
+    "KPK/Kejagung/Polri big cases (Yaqut hajj quota trial, Listyo Sigit KKEP)",
+    "Demonstrations / UMP 2027",
+    "Party moves (Golkar HUT, PKS, PKB)",
+    "storyline gibran-ijazah-mk",
+    "storyline listyo-sigit-penyadapan",
+    "storyline corruption-cases",
+    "storyline pengadaan-480t"
+  ],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "category": "POL",
+      "event": "Polri's KKEP ethics panel, led by Komjen Hendro Pandowo, dismissed ex-Kapolri Listyo Sigit Prabowo dishonourably (PTDH) in absentia after he skipped two summonses, finding he abused his authority and ordered illegal access activity.",
+      "key_numbers": "PTDH ruling Mon 30 Nov 2026 (reported 18:25 WIB) · 2 summonses ignored (26 Nov, 30 Nov) · no appeal right because he did not attend, ruling final and binding per Polri · 4 other police generals in the makar case already given PTDH and reportedly appealing · 1 suspect (Irjen Slamet Uliandi) not yet tried, reportedly ill",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1267",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "JawaPos",
+          "url": "https://www.jawapos.com/nasional/2611300402/listyo-sigit-prabowo-diberhentikan-dengan-tidak-hormat-dari-polri-pelanggaran-etik-terbukti"
+        },
+        {
+          "label": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20261130174203-12-1433380/dipecat-tidak-hormat-listyo-sigit-tak-punya-hak-banding"
+        },
+        {
+          "label": "detik",
+          "url": "https://news.detik.com/berita/d-8776075/listyo-sigit-2-kali-mangkir-sidang-etik-tetap-digelar-hari-ini"
+        }
+      ],
+      "why_it_matters": "The former national police chief has lost his police status, but the ethics ruling is separate from the criminal case, which is still ongoing.",
+      "signals": {
+        "spreading": 2,
+        "wallet": 0,
+        "surprise": 2,
+        "visual": 1,
+        "fresh": 2,
+        "rivals": 1
+      },
+      "spreading_evidence": "detik front page cluster of 5 Listyo headlines on 30 Nov; multiple outlets",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "POL",
+      "event": "At Golkar's 62nd anniversary in Sentul, President Prabowo alleged that Listyo Sigit wanted to kill him and topple his government, citing a 3 Oct 2024 meeting; no evidence was presented in the reports and no response from Listyo or his lawyer was found.",
+      "key_numbers": "Golkar HUT ke-62, Sun 29 Nov 2026 · alleged meeting 3 Oct 2024 (before 20 Oct 2024 inauguration) · allegations also cover protection of illegal mining, online gambling, smuggling and narcotics, and planned riots · Prabowo also asked whether MBG food-poisoning cases dropped after the case was exposed (no evidence given)",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1250",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20261129223953-32-1433011/prabowo-bongkar-listyo-sigit-ingin-bunuh-dirinya-jatuhkan-pemerintah"
+        },
+        {
+          "label": "ANTARA",
+          "url": "https://www.antaranews.com/video/5887091/prabowo-singgung-upaya-pembunuhan-terhadap-dirinya-oleh-listyo-sigit"
+        }
+      ],
+      "why_it_matters": "The President himself is publicly making grave claims about a suspect whose case is still being investigated, a major escalation of the wiretapping story.",
+      "signals": {
+        "spreading": 2,
+        "wallet": 0,
+        "surprise": 2,
+        "visual": 1,
+        "fresh": 2,
+        "rivals": 1
+      },
+      "spreading_evidence": "CNN Indonesia nasional top 3 items, ANTARA politik multiple items, detik",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "POL",
+      "event": "KPK prosecutors demanded 7 years 6 months in prison and a Rp300 million fine for ex-Religious Affairs Minister Yaqut Cholil Qoumas in the hajj quota corruption trial; Yaqut denies receiving money and will answer in his pleidoi.",
+      "key_numbers": "Demand read Mon 30 Nov 2026 · 7 yrs 6 months · fine Rp300 juta (100 days subsidiary) · state loss Rp622.09 miliar per indictment (Rp438.22 bn + Rp39.95 bn + Rp143.92 bn) · Pasal 603 jo. 20(c) KUHP · pleidoi next Monday (7 Dec) per Yaqut",
+      "storyline": "corruption-cases",
+      "update_of": "E0928",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "Liputan6",
+          "url": "https://www.liputan6.com/news/read/8345648/dituntut-7-tahun-6-bulan-yaqut-bantah-perkaya-diri-dari-kuota-haji"
+        },
+        {
+          "label": "VIVA",
+          "url": "https://purwasuka.viva.co.id/news/22526-yaqut-dituntut-75-tahun-penjara-jaksa-ungkap-kerugian-kuota-haji-rp622-miliar"
+        },
+        {
+          "label": "detik",
+          "url": "https://news.detik.com/berita/d-8776094/eks-menag-yaqut-jalani-sidang-tuntutan-kuota-haji-hari-ini"
+        }
+      ],
+      "why_it_matters": "The hajj quota case touches millions of waiting pilgrims, and a prosecutor's demand is the last big step before a verdict.",
+      "signals": {
+        "spreading": 1,
+        "wallet": 1,
+        "surprise": 1,
+        "visual": 2,
+        "fresh": 2,
+        "rivals": 1
+      },
+      "spreading_evidence": "detik front page; several outlets",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "POL",
+      "event": "MPR's plenary session to elect and inaugurate the VP replacing Gibran is now set for Friday 11 Dec 2026 (moved on 23 Nov), while MPR factions still debate musyawarah mufakat versus voting and Gerindra insists on consensus.",
+      "key_numbers": "Plenary 11 Dec 2026 (earlier 2 Dec, then 9 Dec) · 2 candidates: Sugiono, Amran Sulaiman · health results to be announced at the verification team plenary 1 Dec · incomplete documents can be fixed within 4 days before the plenary · PKS to decide via DPTP Majelis Syuro",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1227",
+      "status": "upcoming",
+      "sources": [
+        {
+          "label": "Kompas",
+          "url": "https://nasional.kompas.com/read/2026/11/23/12510181/mpr-ubah-jadwal-sidang-pemilihan-pelantikan-wapres-pengganti-gibran-jadi-11"
+        },
+        {
+          "label": "Disway",
+          "url": "https://inforadar.disway.id/news/read/688540/pemilihan-wapres-11-desember-gerindra-kukuh-musyawarah-mufakat"
+        },
+        {
+          "label": "Liputan6",
+          "url": "https://liputan6.com/news/read/8343348/mpr-terima-hasil-tes-kesehatan-sugiono-dan-amran-pengumuman-1-desember"
+        }
+      ],
+      "why_it_matters": "Indonesia gets a new vice president within two weeks, and how they are chosen (consensus or a vote) will show how united the coalition really is.",
+      "signals": {
+        "spreading": 2,
+        "wallet": 0,
+        "surprise": 2,
+        "visual": 1,
+        "fresh": 1,
+        "rivals": 1
+      },
+      "spreading_evidence": "detik front page: 3 cawapres items; ANTARA politik 'Sugiono' items",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "POL",
+      "event": "After the fatal beating of SMAN 7 Malang student Silva, DPR Komisi III and Komisi VIII pushed to speed up revisions of the Child Protection Law and the juvenile justice law (SPPA), and Komisi III planned a visit to Malang on 1 Dec.",
+      "key_numbers": "Victim aged 17, beaten 25 Nov 2026 · 4 girl students named suspects (ABH) · revisions of UU 23/2002 and UU 11/2012 already in 2027 Prolegnas Priority · KPAI says revision requested about 5 years ago · 172 people arrested after unrest at Polresta Malang on 29 Nov, 63 of them minors (CNN Indonesia)",
+      "storyline": "",
+      "update_of": "E1240",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "detik",
+          "url": "https://news.detik.com/berita/d-8775892/ancang-ancang-senayan-revisi-uu-perlindungan-anak-terpicu-kasus-malang"
+        },
+        {
+          "label": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/nasional/20261129195842-12-1432998/polisi-tangkap-172-orang-buntut-ricuh-di-polresta-malang-63-anak-anak"
+        },
+        {
+          "label": "Suara.com",
+          "url": "https://www.suara.com/news/2026/11/30/133437/buntut-kasus-silva-di-malang-dpr-kebut-revisi-uu-perlindungan-anak-dan-sppa"
+        }
+      ],
+      "why_it_matters": "A school-bullying death is turning into a law change that could affect how minors are prosecuted and protected nationwide.",
+      "signals": {
+        "spreading": 2,
+        "wallet": 1,
+        "surprise": 1,
+        "visual": 1,
+        "fresh": 2,
+        "rivals": 1
+      },
+      "spreading_evidence": "detik front page: 3 DPR items on Silva case; CNN Indonesia nasional cluster",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "POL",
+      "event": "At the Golkar anniversary Prabowo told the two vice-presidential candidates not to fight each other or use money, and told the Kapolri and TNI Commander to discipline unruly subordinates.",
+      "key_numbers": "Golkar HUT ke-62 · 2 candidates (Sugiono, Amran) · Kapolri Suyudi called possible 'Hoegeng jilid dua' by Prabowo (ANTARA headline)",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1254",
+      "status": "partial",
+      "sources": [
+        {
+          "label": "detik",
+          "url": "https://20.detik.com/detikupdate/20261130-261130001/video-prabowo-ingatkan-2-cawapres-jangan-gontok-gontokan-dan-main-uang"
+        },
+        {
+          "label": "ANTARA",
+          "url": "https://www.antaranews.com/berita/5887071/prabowo-minta-kapolri-hingga-panglima-tegas-tertibkan-anak-buah-nakal"
+        }
+      ],
+      "why_it_matters": "The President is warning against money politics in a vice-presidential vote decided by MPR members, not the public.",
+      "signals": {
+        "spreading": 1,
+        "wallet": 0,
+        "surprise": 1,
+        "visual": 0,
+        "fresh": 2,
+        "rivals": 1
+      },
+      "spreading_evidence": "ANTARA politik multiple items; detik video",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Section pages were stale (newest 29-30 Nov); nothing dated 1 Dec found, so PKS 1 Dec decision and MPR verification team health result announcement (1 Dec) are unverified (known E1178, E1253)",
+    "Detik snapshot lists a 'Prabowo wants new agency for procurement' thread from earlier; pengadaan-480t search found no new Perpres/Keppres development (CNBC 18 Nov headline on LKPP Keppres not opened)",
+    "UMP 2027: DKI set Rp6,136,941 (+7.1%) and labour protests continue in several provinces (Jatim, Sulsel, Babel revising SK); not scored here, left for the economy sweep",
+    "Listyo Sigit or lawyer response to Prabowo's allegations and the PTDH not found; Mako Brimob detention detail seen only in a headline",
+    "Tempo and Kompas not fetched"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+ "area": "business",
+ "run_date": "2026-12-01",
+ "checked": [
+  "detikInet (headlines + Most Popular)",
+  "CNBC Indonesia Tech",
+  "Katadata Digital (+ Artikel Terpopuler)",
+  "CNN Indonesia telekomunikasi",
+  "DailySocial news",
+  "Bisnis startup (fetch failed)",
+  "watch list found: WhatsApp iPhone cutoff, data leaks (passport claim, Mekari, 2B logins), ojol rule, AI/chips (Nvidia, OpenAI-Apple), Grab AI, crypto exchange, Komdigi scam rule",
+  "storyline searches: anthropic-ipo, nvidia-huang-probe, google-youtube-channels, chip-ram-prices, telco-ai-tokens, crypto-hacks, online-scams (no new development found for google-youtube-channels, chip-ram-prices, telco-ai-tokens, crypto-hacks)"
+ ],
+ "events": [
+  {
+   "date": "2026-11-30",
+   "category": "TECH",
+   "event": "WhatsApp's support cutoff for older iPhones took effect on 30 November 2026: only iPhones on iOS 15.5 or newer can still use WhatsApp messaging and calls.",
+   "key_numbers": "Cutoff 30 Nov 2026 · iOS 15.1 and older lose access · minimum iOS 15.5 · earlier October wave covered iPhone 5s, 6, 6 Plus",
+   "storyline": "",
+   "update_of": "E1048",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261008102430-206-1412981/daftar-iphone-tak-bisa-pakai-whatsapp-mulai-oktober-2026"
+    },
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/"
+    }
+   ],
+   "why_it_matters": "Anyone still using an old iPhone can lose WhatsApp unless they update iOS or replace the phone.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet most-read #1 (1 Dec 2026)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-11-28",
+   "category": "TECH",
+   "event": "Hacker group HYFLOCK claimed it stole more than 90 million Indonesian passport records from the Directorate General of Immigration, and Immigration Director General Hendarsam Marantoko denied any hack and reported the claim to Polda Metro Jaya.",
+   "key_numbers": "Claimed 90 million passport records incl. fingerprints/biometrics · claim first seen 26 Nov · denial 28 Nov · Vaksincom: at least 77 employee PCs infected with infostealer, 87% weak passwords, about 13,650 public-user passwords stolen, paspor-cms accessed at least 23 times (infection dated 2 Oct)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b09868d45a74/peretas-klaim-curi-90-juta-data-paspor-ada-temuan-infeksi-di-sistem-imigrasi"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/news/read/8344376/isu-90-juta-data-paspor-bocor-dirjen-imigrasi-buka-suara"
+    },
+    {
+     "label": "Kompas TV",
+     "url": "https://www.kompas.tv/internasional/704071/kelompok-hacker-klaim-retas-ditjen-imigrasi-curi-90-juta-data-paspor-indonesia"
+    }
+   ],
+   "why_it_matters": "Passport and biometric data are permanent identifiers; a claimed leak versus an official denial leaves citizens unsure what is true.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Katadata digital page featured; widely covered by several outlets",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-11-27",
+   "category": "TECH",
+   "event": "OpenAI filed a countersuit against Apple in a California federal court, accusing it of stealing trade secrets and trapping employees, responding to Apple's July lawsuit against OpenAI.",
+   "key_numbers": "About 400 Apple employees allegedly moved to OpenAI (per OpenAI) · Apple sued in July naming ex-employees Tang Tan (24 years at Apple) and Chang Liu · Apple denies all claims",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261129202121-37-789518/openai-tuntut-balik-apple-tuding-curi-rahasia-dagang"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/tekno/read/8344243/openai-gugat-balik-apple-tuduh-curi-rahasia"
+    }
+   ],
+   "why_it_matters": "Two giants behind the iPhone and ChatGPT are fighting in court over who owns the next AI device.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Listed on CNBC Indonesia Tech 29 Nov; several outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-11-30",
+   "category": "TECH",
+   "event": "Bloomberg, relayed by CNBC Indonesia, CNN Indonesia, Kompas and detikInet, reported that Nvidia Blackwell GB300/GB200 racks were found at a Shanghai data centre in loan documents linked to Megaspeed, the Singapore firm where Alice Huang was an executive.",
+   "key_numbers": "Nvidia GB300 and GB200 racks · Shanghai 'Yangtze River Delta Project' · loan documents filed in Nov by Shanghai Shuoyao and Shanghai Kezhan · US filing on 23 Nov to add Megaspeed to the trade blacklist (per Gizmodo) · no statements from Nvidia or Megaspeed",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1136",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261130153213-192-1433280/chip-nvidia-ditemukan-di-pusat-data-di-china-terkait-alice-huang"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261130112116-37-789651/chip-jensen-huang-ditemukan-di-data-center-selingkuhannya-di-china"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://tekno.kompas.com/read/2026/11/30/08050077/chip-ai-canggih-nvidia-diduga-terpasang-di-server-perusahaan-china-terkait?page=all"
+    }
+   ],
+   "why_it_matters": "Links the Nvidia leadership saga to US chip export controls and to Indonesia's stalled Nvidia server shipments.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Four outlets on 30 Nov incl. CNBC Indonesia Tech list",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-11-30",
+   "category": "TECH",
+   "event": "Government said the derivative ministerial rule on ojol driver-platform partnership under Perpres Ojol will be put to public consultation next week, with three ministries preparing it.",
+   "key_numbers": "Public test in the week of 7 Dec (per 'minggu depan' headlines) · Komdigi aims to issue the delivery-tariff rule before 31 Dec 2026 · details of commission or tariff numbers not read",
+   "storyline": "ojol-green-sm",
+   "update_of": "E1117",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261130/266/2025652/aturan-kemitraan-turunan-perpres-ojol-bakal-diuji-publik-minggu-depan"
+    },
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/tekno/2026/11/30/204408/aturan-ojol-2026-segera-diuji-publik-tiga-kementerian-siapkan-regulasi-driver-dan-aplikator"
+    }
+   ],
+   "why_it_matters": "Decides how much ojol drivers and delivery customers may pay and earn.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet most-read #5",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-11-25",
+   "category": "TECH",
+   "event": "INDODAX moved its exchange membership from PT Central Finansial X (CFX) to Indonesia Crypto Exchange (ICEx), effective 25 November 2026.",
+   "key_numbers": "Effective 25 Nov 2026 · ICEx operated by PT Fortuna Integritas Mandiri, OJK-licensed · new initiatives planned for 2027 · no user numbers disclosed",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/fintech/d-8770780/indodax-tinggalkan-cfx-resmi-pindah-ke-bursa-kripto-icex"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://money.kompas.com/read/2026/11/28/001110026/indodax-pindah-bursa-bidik-likuiditas-pasar-kripto-lebih-dalam"
+    }
+   ],
+   "why_it_matters": "Changes which licensed exchange sits behind one of Indonesia's biggest crypto apps.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-11-30",
+   "category": "TECH",
+   "event": "Anthropic (ANT) shares rose about 10-11% on 30 November to roughly US$101-102, back above the US$83 IPO price, as AI stocks rebounded and CEO Dario Amodei announced a delay of at least six weeks in early training of the next model.",
+   "key_numbers": "About US$101.11 (+10.05%) per Pluang header, US$101.98 (+10.99%) per article body; sources conflict · IPO price US$83 · 27 Nov close US$91.88",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1234",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Pluang",
+     "url": "https://pluang.com/news-feed/mengapa-saham-anthropic-naik-hari-ini-pemulihan-ai-dan-penundaan-pretraining"
+    },
+    {
+     "label": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/65208"
+    }
+   ],
+   "why_it_matters": "Shows how the stock behind a US$1,1 T valuation swings, relevant to Indonesian investors watching AI shares.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Multiple finance outlets; exact close unverified",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-11-24",
+   "category": "TECH",
+   "event": "Komdigi Minister Meutya Hafid explained Permen No. 7 Tahun 2026 on mobile customer registration, under which operators must block scam numbers within 24 hours of a Komdigi request and new subscribers must register biometrically.",
+   "key_numbers": "Block within 1x24 hours of request · Komdigi handled 67,578 scam contents (Oct 2024 to 4 Nov 2026) · 103,940 fraud reports (20 Oct 2024 to 19 Nov 2026) incl. 15,292 scam, 17,631 impersonation, 19,422 extortion/threat cases · effective date not stated",
+   "storyline": "online-scams",
+   "update_of": "E1259",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261129114637-37-789455/aturan-baru-pemerintah-nomor-hp-ini-wajib-diblokir-dalam-24-jam"
+    }
+   ],
+   "why_it_matters": "Faster blocking of scam numbers affects anyone who receives fraud calls or SMS.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia Tech list 29 Nov",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Mekari cyberattack details (CNBC article blocked; E1258 headline only)",
+  "Grab/OpenAI merchant AI training: sources conflict on scale (30,000 vs 50 UMKM), not reported",
+  "Two billion login records open database (Katadata 27 Nov) not checked against E1231",
+  "Exact ANT close on 30 Nov (Pluang figures disagree)",
+  "Exact date and numbers of ojol public consultation (Bisnis blocked)",
+  "Bisnis startup page failed; Katadata/DailySocial dates only through 27 Nov"
+ ]
+}

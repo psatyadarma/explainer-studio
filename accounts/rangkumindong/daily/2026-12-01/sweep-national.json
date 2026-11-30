@@ -1,0 +1,178 @@
+{
+  "area": "national",
+  "run_date": "2026-12-01",
+  "checked": [
+    "detik news indeks (snapshot partly stale: mixed 30 Nov items and old Pongkor items)",
+    "CNN Indonesia nasional (newest item 29 Nov 22:39)",
+    "ANTARA terkini (newest 29 Nov; Terpopuler and Anti Hoax blocks)",
+    "CNBC Indonesia front page (newest 30 Nov ~20:25; Terpopuler block did not load)",
+    "ANTARA Anti Hoax index (stale, Aug 2026 only)",
+    "watch: Silva case Malang / riot / child protection (found, dug in)",
+    "watch: disasters BMKG/BNPB (found: Banjarnegara, Marapi, Karangetang, Sukabumi, Tangsel wind)",
+    "watch: hoaxes (found: Jokowi ijazah forensic hoax)",
+    "watch: public services (BPJS, schools, transport: nothing new in headlines)",
+    "watch: haji/umrah, education (education violence JPPI found)",
+    "storyline karhutla (search returned only Aug-Oct items; nothing new)",
+    "storyline listyo-sigit-penyadapan (left to politics sweep, which already has the PTDH dismissal)"
+  ],
+  "events": [
+    {
+      "date": "2026-11-29",
+      "category": "NEWS",
+      "event": "Police detained 172 people (63 children, 109 adults) after a night of riots around the Malang City Police HQ and the home of a suspect in the Silva killing, and Polda Jatim replaced the Malang City police chief.",
+      "key_numbers": "172 detained: 63 children + 109 adults (101 men, 8 women) · crowd of 200-300 at Mapolresta, 28-29 Nov, calmed ~03:00 WIB · 27 Nov: suspect's home in Pakis wrecked, 2 cars burned, 38 detained · Kombes Danang Setiyo Pambudi Sukarno replaced by Kombes Lukman Cahyono · Polda Jatim calls the transfer routine, not a sanction",
+      "storyline": "",
+      "update_of": "E1262",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261130061628-12-1433026/fakta-fakta-kasus-pengeroyokan-maut-silva-kapolresta-malang-diganti"},
+        {"label": "KilasJatim", "url": "https://kilasjatim.com/2026/11/30/kasus-silva-dari-pengeroyokan-amuk-massa-hingga-kapolresta-diganti/"},
+        {"label": "Suara.com", "url": "https://suara.com/news/2026/11/29/174610/rusuh-malang-buntut-kasus-silva-172-orang-diamankan-polisi-keluarga-cemas-cari-anak"}
+      ],
+      "why_it_matters": "A school-violence case turned into a riot in Malang with 63 children arrested, and now police credibility is on trial.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional: 6 of the top 21 items on 29 Nov; ANTARA Terpopuler #2 (Kapolres Malang mutasi); detik feed",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "NEWS",
+      "event": "East Java Education Office said the four minor suspects in Silva's killing are no longer enrolled at their schools and were 'returned to parents', while the Polda Jatim chief rejected the earlier police position that they could sit school exams.",
+      "key_numbers": "4 suspects aged 16-17 (CAN 16, SP 16, IDH 17, WRLI 16) · victim Silva Nur Intania Putri, 17, SMAN 7 Malang · assault 25 Nov ~19:30-20:00 WIB · declared dead at RS Lavalette · suspects named 27 Nov",
+      "storyline": "",
+      "update_of": "E1262",
+      "status": "partial",
+      "sources": [
+        {"label": "KilasJatim", "url": "https://kilasjatim.com/2026/11/30/kasus-silva-dari-pengeroyokan-amuk-massa-hingga-kapolresta-diganti/"},
+        {"label": "Reqnews", "url": "https://www.reqnews.com/read/news/100850/buntut-kasus-penganiayaan-silva-empat-tersangka-dikeluarkan-dari-sekolah-kapolres-ikut-dimutasi"}
+      ],
+      "why_it_matters": "It reverses the exam-right decision that sparked the public anger and shows how minors are handled under the juvenile justice law.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik feed 'Silva' items; CNN Indonesia nasional; ANTARA hukum recap",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "NEWS",
+      "event": "CNN Indonesia reported a resident died after being hit by a police vehicle during the Malang unrest, which Polda Jatim denied is linked to the riot; the victim's name and cause remain unconfirmed.",
+      "key_numbers": "1 reported death (name circulating: Sugiarto, unconfirmed) · only confirmed death in the case is Silva · police deny link to the riot",
+      "storyline": "",
+      "update_of": "E1262",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261129180500-12-1432964/satu-warga-tewas-ditabrak-polisi-saat-ricuh-di-rumah-penganiaya-silva"},
+        {"label": "CNN Indonesia (facts)", "url": "https://www.cnnindonesia.com/nasional/20261130061628-12-1433026/fakta-fakta-kasus-pengeroyokan-maut-silva-kapolresta-malang-diganti"}
+      ],
+      "why_it_matters": "A disputed death involving police could become the next flashpoint and a source of rumours.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional #8 and #7 (police denial) on 29 Nov",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "NEWS",
+      "event": "JPPI reported that 121 people died from violence in the education sector across Indonesia in 2026.",
+      "key_numbers": "121 deaths from education-sector violence in 2026 (JPPI, as of 29 Nov) · breakdown not read",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261129171121-20-1432954/jppi-121-tewas-akibat-kekerasan-di-sektor-pendidikan-sepanjang-2026"}
+      ],
+      "why_it_matters": "It gives the Silva case a national scale that parents and students can relate to.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "CNN Indonesia nasional #11, 29 Nov 17:11; headline only, article not opened (fetch blocked)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "NEWS",
+      "event": "DPR members, including Komisi X, called for revising the child protection law and said Silva's death should not be treated as ordinary teenage misbehaviour.",
+      "key_numbers": "headline-level only: DPR considering revision of the child protection law after the Malang case · details not read",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detik news indeks", "url": "https://news.detik.com/indeks"}
+      ],
+      "why_it_matters": "It may lead to a legal change on how minors who commit violence are treated.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik feed, several items (child protection alarm, DPR on Silva)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "ENV",
+      "event": "Gunung Marapi in West Sumatra erupted, and the Karangetang observation post recorded four eruptions by midnight.",
+      "key_numbers": "Marapi: eruption reported 29 Nov ~15:16 WIB, ash height and alert level not read · Karangetang: 4 eruptions until 24.00 Wita (Pos PGA)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia (list)", "url": "https://www.cnnindonesia.com/nasional/20261129151630-20-1432927/gunung-marapi-di-sumbar-erupsi"},
+        {"label": "ANTARA terkini", "url": "https://www.antaranews.com/terkini"}
+      ],
+      "why_it_matters": "People near the volcanoes and climbers need to know the restricted radius.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "CNN Indonesia nasional #15; ANTARA terkini 'Karangetang empat kali erupsi'; details not read",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "ENV",
+      "event": "BMKG said the rainy-season peak runs from December 2026 to February 2027, as floods, landslides and strong winds hit Sukabumi, Banjarnegara and Tangsel.",
+      "key_numbers": "rainy-season peak Dec 2026-Feb 2027 (BMKG head to Prabowo) · BNPB: 2,390 disasters in 2026 so far (infopublik, date not read) · Sukabumi flood/landslide: no deaths · Banjarnegara: 5 dead (E1264)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "RCTI+ / iNews", "url": "https://www.rctiplus.com/news/detail/inews/5513097/lapor-prabowo--kepala-bmkg--puncak-musim-hujan-desember-2026-hingga-februari-2027"},
+        {"label": "InfoPublik", "url": "https://infopublik.id/kategori/bencana/997972/bnpb-catat-2390-kejadian-bencana-sepanjang-2026"},
+        {"label": "CNN Indonesia (list)", "url": "https://www.cnnindonesia.com/nasional/20261129153605-20-1432929/banjir-dan-longsor-di-sukabumi-tak-ada-korban-jiwa"}
+      ],
+      "why_it_matters": "December to February is when most floods and landslides hit, so households in prone areas need to prepare now.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional #13, #16, #17; ANTARA BMKG items",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "NEWS",
+      "event": "ANTARA's Anti Hoax desk rated false a claim that Kapolri Suyudi ordered Bareskrim to run a new forensic test on Jokowi's diploma.",
+      "key_numbers": "rated false (hoaks) by ANTARA, 29 Nov · headline only",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "ANTARA terkini (Anti Hoax block)", "url": "https://www.antaranews.com/terkini"}
+      ],
+      "why_it_matters": "Fake claims about the diploma case keep circulating while the VP seat and police leadership are in flux.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "ANTARA Anti Hoax, ~16 hours before page snapshot; no trending data seen",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "NEWS",
+      "event": "Police are expected to continue questioning the Malang riot detainees, including checks for narcotics use and for those who organised the unrest through social media.",
+      "key_numbers": "109 adults moved to Mapolda Jatim Surabaya · parents of 63 children summoned to Mapolresta Malang Kota · some detainees show signs of narcotics use",
+      "storyline": "",
+      "update_of": "E1262",
+      "status": "upcoming",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261130061628-12-1433026/fakta-fakta-kasus-pengeroyokan-maut-silva-kapolresta-malang-diganti"}
+      ],
+      "why_it_matters": "Whether the riot is treated as crime, organised provocation or a legitimate protest decides what happens to 63 children.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": [
+    "CNN Indonesia article pages for JPPI 121, Banjarnegara, Marapi and the 'warga tewas ditabrak polisi' item were blocked (PROVENANCE_REQUIRED); those events rest on headlines or secondary pages.",
+    "CNBC Indonesia Terpopuler and detik terpopuler lists did not load, so spreading scores rely on CNN/ANTARA lists.",
+    "detik indeks snapshot was mixed with old Pongkor items; no new Pongkor development beyond E1263.",
+    "Silva: social media claims of another person forcing the victim to drink alcohol and a suspect being a police officer's child are unverified; the victim's family gave police a new video.",
+    "No data on 30 Nov-1 Dec national headlines beyond CNBC (30 Nov evening); a late check of 1 Dec most-read lists is worth a second look."
+  ]
+}

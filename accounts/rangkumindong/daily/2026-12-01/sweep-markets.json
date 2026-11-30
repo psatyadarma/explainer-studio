@@ -1,0 +1,190 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-01",
+  "checked": [
+    "CNBC Indonesia market (search results + article fetches)",
+    "Bisnis market (search result titles; two article fetches failed)",
+    "detik finance (search only, section page not fetched)",
+    "Antara ekonomi (search only)",
+    "Watch list found: IHSG close and foreign flow, rupiah, BPS inflation/trade preview, MSCI review effective, OJK actions, fuel prices, global shock (OPEC+/Fed/oil), Danantara/BUMN (KAI-INKA), PHK",
+    "Storylines searched: msci-reclassification, rupiah, survival-mode (fuel price), bank-withdrawal-rumors (OJK 18 banks, already E1244), fuel-oil"
+  ],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "category": "MKT",
+      "event": "The IHSG closed up 1.05% at 5,394.49 on 30 November, with foreign investors posting a net sell in the regular market led by BRMS and BRPT, the two stocks cut from MSCI's Standard index that day.",
+      "key_numbers": "IHSG close 5,394.49 (+56.04 pts, +1.05%) · open 5,354.06, high 5,408.88, low 5,349.26 · value Rp11.03 T, 264.69 juta lot · 388 up / 264 down / 293 flat · foreign net sell Rp151.91 miliar (BRMS Rp501.61 M, BRPT Rp402.59 M, BBRI Rp137.66 M sold; BMRI Rp372.84 M bought)",
+      "storyline": "msci-reclassification",
+      "update_of": "E1242",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261130160447-17-789797/ihsg-ditutup-mengguat-105-ke-level-5394"},
+        {"label": "Investortrust", "url": "https://investortrust.id/market/124113/pemodal-asing-berbalik-net-sell-saham-rp-151-91-miliar-saham-brms-dan-brpt-mendominasi"}
+      ],
+      "why_it_matters": "IHSG is still about 41% below its January peak near 9,134 and investors are watching whether the MSCI shock has bottomed.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Daily close covered by CNBC, Bisnis, Investortrust, Kontan",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "MKT",
+      "event": "MSCI's November index review took effect at the close of 30 November, removing Barito Pacific (BRPT) and moving Bumi Resources Minerals (BRMS) from Standard to Small Cap, and dropping seven Indonesian stocks from the Small Cap index.",
+      "key_numbers": "Removed from Standard: BRPT; BRMS moved to Small Cap · removed from Small Cap: AVIA, CTRA, MTEL, EMTK, JSMR, RAJA, WIFI · headlines count '8 saham RI didepak' · effective close 30 Nov, in force 1 Dec 2026",
+      "storyline": "msci-reclassification",
+      "update_of": "E1243",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261130082419-17-789571/tak-cuma-ri-msci-juga-rombak-indeks-saham-as-brasil-efektif-besok"},
+        {"label": "Republika", "url": "https://ekonomi.republika.co.id/berita/tod586490/msci-umumkan-hasil-review-indeks-november-8-saham-indonesia-harus-keluar"},
+        {"label": "Infobank", "url": "https://infobanknews.com/hasil-review-msci-november-2026-8-saham-ri-didepak-ini-daftarnya"}
+      ],
+      "why_it_matters": "Passive funds tracking MSCI must sell these stocks, which explains the heavy foreign selling in BRMS and BRPT.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Multiple outlets (CNBC, Republika, Infobank, Bareksa)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "MKT",
+      "event": "The rupiah closed at Rp18,394 per US dollar on 30 November, weaker than the Rp18,364 close of 26 November that our storyline recorded as the record low, ahead of the November inflation release.",
+      "key_numbers": "Close Rp18,394/USD (-64 pts, -0.35% from Rp18,330) · JISDOR Rp18,392 (from Rp18,375) · open Rp18,361 · DXY 104.1 · China PMI manufacturing 49.3, non-manufacturing 49.4 · analyst range for 1 Dec Rp18,320-18,370 (Bank Woori Saudara)",
+      "storyline": "rupiah",
+      "update_of": "E1183",
+      "status": "verified",
+      "sources": [
+        {"label": "Metro TV", "url": "https://www.metrotvnews.com/read/Ky6CqlqQ-rupiah-turun-ke-rp18-394-per-usd-jelang-rilis-inflasi"},
+        {"label": "Bisnis (headline only; page fetch failed)", "url": "https://market.bisnis.com/read/20261130/93/2025534/rupiah-ditutup-melemah-ke-rp18394-per-dolar-as-hari-ini-3011"}
+      ],
+      "why_it_matters": "A weaker rupiah raises prices of imported goods, fuel and dollar debt for ordinary Indonesians.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Headlines on Bisnis, Metro TV, Sindonews; one outlet calls it weakest in Asia in November",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "ECO",
+      "event": "BPS is due to release November inflation at 11:00 WIB on 1 December, with economists forecasting a slowdown from October's 3.23% year on year on lower food prices.",
+      "key_numbers": "October inflation 3.23% y/y, 0.22% m/m, core 2.56%, food 4.82% · forecasts for Nov: PermataBank 3.08% y/y / 0.02% m/m (core 2.49%), BSI 3.13%, Bank Woori Saudara 3.28% · BI target 2.5% +/-1% · also due 1 Dec: October trade balance (Sept surplus US$3.36 miliar vs US$1.9 miliar forecast), Indonesia PMI Nov 07:30 (Oct 54.0 from 52.4)",
+      "storyline": "",
+      "update_of": "E1247",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Kontan", "url": "https://nasional.kontan.co.id/news/inflasi-november-diramal-melandai-jadi-308-tertahan-penurunan-harga-pangan"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/research/20261129221649-128-789531/pekan-tak-biasa-13-agenda-besar-menguji-nyali-investor-ri-minggu-ini"},
+        {"label": "Metro TV", "url": "https://www.metrotvnews.com/read/Ky6CqlqQ-rupiah-turun-ke-rp18-394-per-usd-jelang-rilis-inflasi"}
+      ],
+      "why_it_matters": "Inflation sets the tone for BI's rate path and for what rice, chili and airfares cost before Nataru.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Previews on Kontan, Investor.id, Bloomberg Technoz, CNBC agenda",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "GLB",
+      "event": "OPEC+ failed to agree on 2027 output policy on 29 November, leaving production targets unchanged through Q1 2027, while Brent was on track for roughly a 20% monthly fall.",
+      "key_numbers": "Brent Jan contract US$94.94 (-0.52%) on 30 Nov morning · Feb contract US$90.46 · WTI US$82.96 · Nov decline about 20%, first monthly fall since Jun 2026 · October peak above US$110 · Iraq disputes its 4.9 juta bpd capacity assessment",
+      "storyline": "fuel-oil",
+      "update_of": "E1036",
+      "status": "verified",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/harga-minyak-turun-di-pagi-ini-3011-opec-gagal-capai-kemajuan"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/research/20261129221649-128-789531/pekan-tak-biasa-13-agenda-besar-menguji-nyali-investor-ri-minggu-ini"}
+      ],
+      "why_it_matters": "A 20% drop in oil eases pressure on the subsidy budget, but OPEC+ uncertainty keeps 2027 fuel price decisions open.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Covered by Kontan, CNBC Indonesia, Invezz",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "GLB",
+      "event": "US jobs data on 4 December and the Fed meeting on 8-9 December are the next global tests for the dollar and the rupiah, with markets pricing a possible December rate hike.",
+      "key_numbers": "US NFP and unemployment 4 Dec 20:30 WIB (Oct payrolls +165,000 vs 65,000 forecast; unemployment 4.1%) · US ISM manufacturing 1 Dec 22:00 (Oct 55.5) · JOLTS 1 Dec (Sep 7.52 juta) · ISM services 3 Dec (Oct 54.5) · Eurozone flash inflation 1 Dec (Oct 4.0%) · Fed meeting 8-9 Dec · DXY 104.1",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/research/20261129221649-128-789531/pekan-tak-biasa-13-agenda-besar-menguji-nyali-investor-ri-minggu-ini"},
+        {"label": "Metro TV", "url": "https://www.metrotvnews.com/read/Ky6CqlqQ-rupiah-turun-ke-rp18-394-per-usd-jelang-rilis-inflasi"}
+      ],
+      "why_it_matters": "A Fed hike would push the dollar higher and add pressure on a rupiah already above Rp18,300.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "MKT",
+      "event": "President Prabowo said about 60 people suspected of capital-market violations have been handed to law enforcement, and warned that the government will not tolerate stock manipulation ('goreng saham').",
+      "key_numbers": "About 60 people referred for examination · OJK SP 237/DKPU/OJK/XI/2026 (21 Nov) sanctioned 10 issuers · 15 securities accounts at 15 brokerages tied to HOMI, SAMF, SMDM cases · names of the 60 not disclosed",
+      "storyline": "msci-reclassification",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/research/20261130133213-128-789734/prabowo-sebut-60-orang-diperiksa-ini-daftar-pelaku-manipulasi-saham"}
+      ],
+      "why_it_matters": "Coordinated trading is one of the reasons MSCI cited, so enforcement is part of the road back to Emerging status.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia research piece 30 Nov",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "MKT",
+      "event": "OJK, BEI, KPEI and KSEI launched the transparency.idx.co.id portal on shareholder structure and free float, a day after five issuers were suspended for failing to correct free float data.",
+      "key_numbers": "Suspended 27 Nov: AKKU, BAJA, FIRE, KING, KPIG (deadline 26 Nov) · minimum free float 15%; issuers with market cap >= Rp5 T and free float < 12.5% need 12.5% by 31 Mar 2027 and 15% by 31 Mar 2028; market cap < Rp5 T need 15% by 31 Mar 2029 · portal supported by ADB",
+      "storyline": "msci-reclassification",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Bareksa", "url": "https://www.bareksa.com/berita/saham/2026-11-30/ojk-luncurkan-portal-transparansi-data-free-float-emiten-terbuka"}
+      ],
+      "why_it_matters": "Shareholding opacity is MSCI's main complaint, and these are the concrete reforms Indonesia can show.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "ECO",
+      "event": "Pertamina and private retailers were reported to keep fuel prices unchanged on 1 December, with no adjustment since September 2026.",
+      "key_numbers": "Pertalite Rp10,000/l · Solar subsidi Rp6,800 · Pertamax Rp16,300 · Pertamax Turbo Rp20,000 · Pertamina Dex Rp25,750 (Sulawesi prices per detik; Industry.co.id headline quotes Pertamax Rp15,950 for 30 Nov, a different region or date)",
+      "storyline": "survival-mode",
+      "update_of": "E1223",
+      "status": "partial",
+      "sources": [
+        {"label": "detik Sulsel", "url": "https://www.detik.com/sulsel/berita/d-8775365/daftar-harga-bbm-pertamina-per-1-desember-2026-cek-di-sini"},
+        {"label": "Liputan6 (headline only)", "url": "https://www.liputan6.com/bisnis/read/8345687/cek-harga-bbm-pertamina-berlaku-mulai-1-desember-2026"}
+      ],
+      "why_it_matters": "Pertalite stays at Rp10,000 for now, but the 2027 subsidy debate keeps a rise possible.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Monthly fuel price lists on detik, Liputan6, Okezone, Kompas TV",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "BIZ",
+      "event": "Bisnis reported that state railway KAI is preparing to acquire train maker INKA and will look for a strategic partner.",
+      "key_numbers": "Details not verified (page could not be fetched)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Bisnis (headline only)", "url": "https://ekonomi.bisnis.com/read/20261130/98/2025598/kai-bersiap-akuisisi-inka-bakal-cari-mitra-strategis"}
+      ],
+      "why_it_matters": "It is another BUMN consolidation move under Danantara.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "BPS November inflation and October trade results are not out yet (release 1 Dec 11:00 WIB); rerun the check after release.",
+    "Bisnis article pages (rupiah close, MSCI/rupiah outlook, KAI-INKA) could not be fetched; the KAI-INKA numbers and who made the statement are unverified.",
+    "Foreign flow for 30 Nov conflicts: Investortrust says net sell Rp151.91 miliar, a Mediakompeten aggregator says net buy Rp243.17 miliar; only Investortrust was read.",
+    "Prabowo's '60 people' remark: CNBC article is inconsistent on whether it was said at PTBI on 27 Nov or Golkar's anniversary on 29 Nov.",
+    "PHK: Kemnaker 72,336 workers through October 2026 and union estimates up to 90,000 seen only in search titles; articles not fetched. detik finance and Antara section pages were not fetched directly."
+  ]
+}
