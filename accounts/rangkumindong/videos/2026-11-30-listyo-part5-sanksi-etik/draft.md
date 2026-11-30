@@ -1,22 +1,19 @@
 # Draft: Listyo Sigit PART 5, sidang etik panggilan kedua: sanksinya bisa apa? (30 Nov 2026)
 Arm: male:Pratama · 19:00 WITA · hook question_reveal · no hook_b (B off since 9 Nov) · subs word · format standard · storyline listyo-sigit-penyadapan PART 5 · **sensitivity HIGH**
 
-## Today's outcome: NOT KNOWN at writing time
-Searched ~10:00 WITA (09:00 WIB hearing start): no report yet of attendance, verdict or postponement. So the script is **"true either way"**: it explains the mechanics (what KKEP can and cannot decide, what happened to the two co-suspects, what absence means) and only says the hearing is *scheduled* ("dijadwalkan"). It never predicts the result. The colleagues' PTDH is framed as their own separate verdicts (l14).
-**Before voicing/render (coordinator):** re-check. If the outcome is reported, swap one line and keep the rest:
-- He attended → l13: "Kalau dia hadir, dia bisa membela diri, dan tetap punya hak banding." (if confirmed he attended, say "Hari ini, kata Polri, dia hadir.")
-- Verdict read → replace l13 with "Hasil hari ini, kata Polri: [sanksi persis]. [Banding / tidak]." and change l1 "dijadwalkan" to "digelar"; h1 stays.
-- Postponed again → l13: "Hari ini, kata Polri, sidang [ditunda ke …]."
-Each swap needs 2 sources and a quick fact-check.
+## Today's outcome: PARTLY KNOWN (updated 13:00 WITA, coordinator-approved swap)
+Reported: Listyo **did not attend** the second summons; per Karopenmas Polri Brigjen Trunoyudo Wisnu Andiko the KKEP panel (ketua Komjen Hendro Pandowo) went ahead **in absentia**, with 8 witnesses incl. Ahrie Sonta, Eko Hadi Santoso and Slamet Uliandi (CNN 10:04 WIB, Liputan6 11:10, JawaPos 11:23). **No verdict reported** as of 13:00 WITA. Swapped l1 and l13 (and l12 wording to scope "2 dari 2" to the two wiretapping co-suspects, trimmed to stay ≤215 words). The rest stays mechanics, true whatever the verdict.
+**18:00 WITA re-check (coordinator):** if a verdict is out, swap l13 to "Hasilnya, kata Polri: [sanksi persis]. Final, tanpa banding." (2 sources) and update caption bullet 1 + pinned line.
+Scope note: CNN also lists Tedjo Kusumo, Chairul Anam and Guntur Yayus Putra as PTDH "in related cases"; "2 dari 2" refers only to the two co-suspects in the wiretapping case (l10 "di kasus ini", l11 names, l12 "dua tersangka penyadapan itu").
 
 ## Angle
-PART 4 (26 Nov, our best video of W48: 63% hold, 64% watched) already listed the sanctions, so PART 5 does not repeat it as the payoff. New: **the two co-suspects already went through the same process** (Ahrie Sonta 10 Nov, Eko Hadi Santoso 17 Nov): 2 of 2 got PTDH per Polri, 2 of 2 appealed. The contrast with Listyo is the appeal right he loses if absent again. Hook question "Sanksinya bisa apa?" is answered by the sanction "two baskets" (quick, l5-l9); the held-back number is **"2 dari 2"** (l12, ~70% in). Storytelling: scene (Senin 09.00, the empty chair last Thursday), then the reveal.
+PART 4 (26 Nov, our best video of W48: 63% hold, 64% watched) already listed the sanctions, so PART 5 does not repeat it as the payoff. New: **the two co-suspects already went through the same process** (Ahrie Sonta 10 Nov, Eko Hadi Santoso 17 Nov): 2 of 2 got PTDH per Polri, 2 of 2 appealed. The contrast with Listyo is the appeal right he has now lost by being absent twice (per Polri). Hook question "Sanksinya bisa apa?" is answered by the sanction "two baskets" (quick, l5-l9); the held-back number is **"2 dari 2"** (l12, ~70% in). Storytelling: scene (Senin 09.00, the empty chair last Thursday), then the reveal.
 
-## Script (subtitle text) · 212 spoken words · est. ~85 s (Pratama ~150 wpm)
+## Script (subtitle text) · 214 spoken words · est. ~86 s (Pratama ~150 wpm)
 - **h1** Listyo Sigit disidang etik lagi hari ini. Sanksinya bisa apa?
 - **h2** Dua tersangka lain sudah duluan. Hasilnya di akhir.
 - **rd** Rangkumin dong!
-- **l1** Senin, jam 9 pagi WIB. Sidang etik dijadwalkan lagi. Ini panggilan kedua.
+- **l1** Senin pagi ini, sidang etik panggilan kedua digelar. Kata Polri, Listyo tidak hadir lagi.
 - **l2** Kamis lalu, kursinya kosong. Kata Polri, Listyo menolak hadir.
 - **l3** Dia tersangka dugaan penyadapan ilegal, dan sejak 23 November, dugaan makar, menurut Bareskrim.
 - **l4** Tapi hari ini bukan soal pidana. Yang diuji: kode etik profesi Polri.
@@ -27,8 +24,8 @@ PART 4 (26 Nov, our best video of W48: 63% hold, 64% watched) already listed the
 - **l9** Penjara? Tidak ada di daftar itu. Itu jalur pidana, lewat pengadilan.
 - **l10** Tapi ini yang sering terlewat: dia bukan yang pertama disidang di kasus ini.
 - **l11** 10 November: Irjen Ahrie Sonta. 17 November: Irjen Eko Hadi Santoso.
-- **l12** Hasilnya: 2 dari 2. Dua-duanya PTDH, kata Polri. Dua-duanya mengajukan banding.
-- **l13** Bedanya: kata Polri, kalau Listyo absen lagi, putusan diambil tanpa dia, dan hak bandingnya hilang.
+- **l12** Dua tersangka penyadapan itu? 2 dari 2: PTDH, kata Polri. Dua-duanya banding.
+- **l13** Bedanya: kata Polri, karena dua kali tidak hadir, sidang jalan tanpa dia, dan hak bandingnya hilang.
 - **l14** Dan putusan rekannya bukan putusan dia. Sidangnya terpisah.
 - **l15** Ingat: sidang etik bukan pidana. Tersangka bukan berarti bersalah.
 - **cta** Menurutmu, sidang etik sebaiknya menunggu putusan pidana dulu, atau tidak? Kenapa? Komen!
@@ -39,7 +36,7 @@ Turn at l10 (~58%), payoff l12 (~68%), open question cta (neutral: ethics vs cri
 ## Visual plan (Sticker Explainer, PART 5 badge, same visual language as PART 4)
 - **h1-h2 (0-4 s), cover frame:** big 2-line card "SIDANG ETIK / LISTYO SIGIT", chip "menurut Polri", PART 5 badge. Today is question_reveal, not person_collage, so no collage; a small Listyo cut-out can pop in at the card's corner by 1.5 s (same licensed photo as PART 1-4). h2: two grey "?" name cards slide in ("2 tersangka lain"), hidden faces → the held-back answer. Disclaimer strip from frame 1: "Sidang etik bukan sidang pidana. Status tersangka bukan putusan bersalah."
 - **rd:** fixed tagline.
-- **l1:** clock sticker 09.00 WIB + calendar "Senin 30 Nov" + "Panggilan 2" stamp.
+- **l1:** calendar "Senin 30 Nov" + "Panggilan 2" stamp + "DIGELAR" label; empty chair with chip "tidak hadir lagi (kata Polri)".
 - **l2:** reuse PART 4's empty-chair scene (kursi terduga pelanggar kosong), date "Kamis 26/11", berita acara paper sticker, quote chip "kata Polri".
 - **l3:** **Listyo cut-out** (body, waist-up on paper ledge) with name tag "Listyo Sigit Prabowo · mantan Kapolri" and two status chips: "tersangka dugaan penyadapan ilegal" · "tersangka dugaan makar (sejak 23/11, menurut Bareskrim)". Credit small: "Foto: Indonesian National Police, Public domain, via Wikimedia Commons".
 - **l4:** split sign: PIDANA (greyed, "nanti, lewat pengadilan") vs ETIK (highlighted, "hari ini").
@@ -48,7 +45,7 @@ Turn at l10 (~58%), payoff l12 (~68%), open question cta (neutral: ethics vs cri
 - **l10:** camera pulls back: timeline bar 10 Nov → 17 Nov → 30 Nov.
 - **l11:** the two "?" cards flip to **name tags** (no photos): "Irjen Ahrie Sonta" (10 Nov) · "Irjen Eko Hadi Santoso" (17 Nov). Equal name-tag size; Listyo's marker on 30 Nov is a name tag at the same size on the timeline (his cut-out appears only in l3).
 - **l12:** big counter "2 / 2" + stamps "PTDH (kata Polri)" on both cards, then "BANDING" stickers on both.
-- **l13:** Listyo's 30 Nov marker: fork "hadir → bisa banding" / "absen lagi → putusan tanpa dia, banding hilang (kata Polri)".
+- **l13:** Listyo's 30 Nov marker: "absen 2x" → "in absentia" → "banding hilang" (chip "kata Polri"); no fork.
 - **l14:** three separate folders, each its own stamp; label "sidang terpisah".
 - **l15:** disclaimer card big.
 - **cta / end:** comment bubble; PART 6 teaser + end card with sources.
@@ -66,6 +63,9 @@ Turn at l10 (~58%), payoff l12 (~68%), open question cta (neutral: ethics vs cri
 9. Investortrust, 17 Nov (Eko Hadi: tercela + PTDH, banding, Trunoyudo): https://investortrust.id/national/122851/hasil-sidang-etik-irjen-eko-hadi-dipecat-sebagai-anggota-polri
 10. Justisio, 17-18 Nov (Eko Hadi PTDH + banding; both appeals, KKEP banding panel): https://justisio.com/berita/2026-11-17-irjen-eko-hadi-dipecat-tidak-hormat-dan-ajukan-banding-dalam-kasus-pen · https://justisio.com/berita/2026-11-18-ahrie-sonta-dan-eko-hadi-ajukan-banding-polri-bentuk-majelis-kkep
 11. hukumonline (Perpol 4/2026 changes): https://www.hukumonline.com/berita/a/kapolri-terbitkan-perpol-4-2026--jenderal-bintang-dua-kini-bisa-adili-jenderal-bintang-empat-lt6afe66fb76e8d/
+9. CNN Indonesia, 30 Nov 10:04 WIB (tidak hadir, in absentia): https://www.cnnindonesia.com/nasional/20261130094037-12-1433078/listyo-tidak-hadir-sidang-etik-penyadapan-makar-prabowo-dimulai
+10. Liputan6, 30 Nov 11:10 WIB (sidang jalan terus, hak banding hilang): https://liputan6.com/news/read/8345068/listyo-mangkir-sidang-etik-jalan-terus
+11. JawaPos, 30 Nov 11:23 WIB (8 saksi): https://www.jawapos.com/kasuistika/2611300149/8-saksi-sidang-etik-listyo-sigit-ahrie-sonta-slamet-uliandi-hingga-eko-hadi-santoso
 Context left out (one source / opinion): IPW chair Sugeng Teguh Santoso predicts PTDH either way (suara.com 29 Nov), opinion, not used; 4th suspect SU's hearing date unknown "karena sakit" (investortrust only).
 Storyline file note: the 10 Nov / 17 Nov co-suspect PTDH verdicts were missing from storylines/listyo-sigit-penyadapan.md; add them with this video.
 
@@ -75,11 +75,11 @@ Storyline file note: the 10 Nov / 17 Nov co-suspect PTDH verdicts were missing f
 Listyo Sigit disidang etik lagi hari ini. Sanksinya bisa apa? Dua tersangka lain sudah duluan. (PART 5)
 
 Rangkumin dong 👇
-• Senin (30/11) 09.00 WIB dijadwalkan sidang Komisi Kode Etik Polri (KKEP) panggilan kedua untuk Listyo Sigit Prabowo, tersangka dugaan penyadapan ilegal dan (sejak 23/11, menurut Bareskrim) dugaan makar. Kamis (26/11), kata Polri, dia menolak hadir.
+• Senin (30/11) sidang Komisi Kode Etik Polri (KKEP) panggilan kedua untuk Listyo Sigit Prabowo, tersangka dugaan penyadapan ilegal dan (sejak 23/11, menurut Bareskrim) dugaan makar, digelar in absentia: kata Karopenmas Polri Brigjen Trunoyudo Wisnu Andiko, Listyo kembali tidak hadir (Kamis 26/11 dia juga menolak hadir); 8 saksi diperiksa, termasuk Ahrie Sonta, Eko Hadi Santoso dan Slamet Uliandi. Putusan belum diumumkan saat video dibuat.
 • Menurut Perpol 7/2022, sanksinya ada dua jenis: etika (misalnya perbuatan dinyatakan tercela) dan administratif, 5 pilihan: demosi, tunda kenaikan pangkat, tunda pendidikan, tempat khusus maksimal 30 hari kerja, sampai PTDH. Penjara bukan bagian dari sidang etik.
-• Dua tersangka lain di kasus penyadapan sudah diputus: Irjen Ahrie Sonta (10/11) dan Irjen Eko Hadi Santoso (17/11), dua-duanya PTDH menurut Polri, dua-duanya banding. Kata Polri, kalau Listyo absen lagi, putusan diambil tanpa dia dan hak bandingnya hilang. Putusan rekannya bukan putusan dia: sidangnya terpisah.
+• Dua tersangka lain di kasus penyadapan sudah diputus: Irjen Ahrie Sonta (10/11) dan Irjen Eko Hadi Santoso (17/11), dua-duanya PTDH menurut Polri, dua-duanya banding. Karena dua kali tidak hadir, kata Polri, putusannya final dan hak bandingnya hilang. Putusan rekannya bukan putusan dia: sidangnya terpisah.
 
-Video ini menjelaskan aturannya, bukan menebak hasil sidang hari ini. Sidang etik bukan sidang pidana. Status tersangka bukan putusan bersalah.
+Video ini menjelaskan aturannya, bukan menebak putusannya. Sidang etik bukan sidang pidana. Status tersangka bukan putusan bersalah.
 
 Menurutmu, sidang etik sebaiknya menunggu putusan pidana dulu, atau tidak? Kenapa? Komen 👇
 Sumber di komentar.
@@ -95,11 +95,11 @@ Listyo Sigit disidang etik lagi: sanksinya bisa apa? Dua rekannya sudah duluan #
 Listyo Sigit disidang etik lagi hari ini. Sanksinya bisa apa? Dua tersangka lain sudah duluan. (PART 5)
 
 Rangkumin dong 👇
-• Senin (30/11) 09.00 WIB dijadwalkan sidang Komisi Kode Etik Polri (KKEP) panggilan kedua untuk Listyo Sigit Prabowo, tersangka dugaan penyadapan ilegal dan (sejak 23/11, menurut Bareskrim) dugaan makar. Kamis (26/11), kata Polri, dia menolak hadir.
+• Senin (30/11) sidang Komisi Kode Etik Polri (KKEP) panggilan kedua untuk Listyo Sigit Prabowo, tersangka dugaan penyadapan ilegal dan (sejak 23/11, menurut Bareskrim) dugaan makar, digelar in absentia: kata Karopenmas Polri Brigjen Trunoyudo Wisnu Andiko, Listyo kembali tidak hadir (Kamis 26/11 dia juga menolak hadir); 8 saksi diperiksa, termasuk Ahrie Sonta, Eko Hadi Santoso dan Slamet Uliandi. Putusan belum diumumkan saat video dibuat.
 • Menurut Perpol 7/2022, sanksinya ada dua jenis: etika (misalnya perbuatan dinyatakan tercela) dan administratif, 5 pilihan: demosi, tunda kenaikan pangkat, tunda pendidikan, tempat khusus maksimal 30 hari kerja, sampai PTDH. Penjara bukan bagian dari sidang etik.
-• Dua tersangka lain di kasus penyadapan sudah diputus: Irjen Ahrie Sonta (10/11) dan Irjen Eko Hadi Santoso (17/11), dua-duanya PTDH menurut Polri, dua-duanya banding. Kata Polri, kalau Listyo absen lagi, putusan diambil tanpa dia dan hak bandingnya hilang. Putusan rekannya bukan putusan dia: sidangnya terpisah.
+• Dua tersangka lain di kasus penyadapan sudah diputus: Irjen Ahrie Sonta (10/11) dan Irjen Eko Hadi Santoso (17/11), dua-duanya PTDH menurut Polri, dua-duanya banding. Karena dua kali tidak hadir, kata Polri, putusannya final dan hak bandingnya hilang. Putusan rekannya bukan putusan dia: sidangnya terpisah.
 
-Video ini menjelaskan aturannya, bukan menebak hasil sidang hari ini. Sidang etik bukan sidang pidana. Status tersangka bukan putusan bersalah.
+Video ini menjelaskan aturannya, bukan menebak putusannya. Sidang etik bukan sidang pidana. Status tersangka bukan putusan bersalah.
 
 Menurutmu, sidang etik sebaiknya menunggu putusan pidana dulu, atau tidak? Kenapa? Komen 👇
 Sumber:
@@ -111,6 +111,9 @@ Sumber:
 6) Bloomberg Technoz, 11 Nov 2026 (Ahrie Sonta: perbuatan tercela + PTDH, 10 Nov; banding; kata Kadiv Humas Polri): https://www.bloombergtechnoz.com/detail-news/127350/ahrie-sonta-dipecat-nasib-listyo-dkk-ditentukan-pekan-depan
 7) Investortrust, 17 Nov 2026 (Eko Hadi Santoso: perbuatan tercela + PTDH; banding; kata Karopenmas Polri): https://investortrust.id/national/122851/hasil-sidang-etik-irjen-eko-hadi-dipecat-sebagai-anggota-polri
 8) Justisio, 18 Nov 2026 (Ahrie Sonta dan Eko Hadi banding, Polri bentuk majelis KKEP banding): https://justisio.com/berita/2026-11-18-ahrie-sonta-dan-eko-hadi-ajukan-banding-polri-bentuk-majelis-kkep
+9) CNN Indonesia, 30 Nov 2026 10:04 WIB (Listyo kembali tidak hadir, sidang in absentia, kata Karopenmas Polri): https://www.cnnindonesia.com/nasional/20261130094037-12-1433078/listyo-tidak-hadir-sidang-etik-penyadapan-makar-prabowo-dimulai
+10) Liputan6, 30 Nov 2026 11:10 WIB (mangkir, sidang jalan terus, hak banding hilang): https://liputan6.com/news/read/8345068/listyo-mangkir-sidang-etik-jalan-terus
+11) JawaPos, 30 Nov 2026 11:23 WIB (8 saksi: Ahrie Sonta, Slamet Uliandi, Eko Hadi Santoso dll.): https://www.jawapos.com/kasuistika/2611300149/8-saksi-sidang-etik-listyo-sigit-ahrie-sonta-slamet-uliandi-hingga-eko-hadi-santoso
 
 PART 4: https://www.youtube.com/watch?v=rStC_mQqMMg · PART 1: https://www.youtube.com/watch?v=oK5ep48c3Wg
 
@@ -131,8 +134,11 @@ Sumber:
 6) Bloomberg Technoz, 11 Nov 2026 (Ahrie Sonta: perbuatan tercela + PTDH, 10 Nov; banding; kata Kadiv Humas Polri): https://www.bloombergtechnoz.com/detail-news/127350/ahrie-sonta-dipecat-nasib-listyo-dkk-ditentukan-pekan-depan
 7) Investortrust, 17 Nov 2026 (Eko Hadi Santoso: perbuatan tercela + PTDH; banding; kata Karopenmas Polri): https://investortrust.id/national/122851/hasil-sidang-etik-irjen-eko-hadi-dipecat-sebagai-anggota-polri
 8) Justisio, 18 Nov 2026 (Ahrie Sonta dan Eko Hadi banding, Polri bentuk majelis KKEP banding): https://justisio.com/berita/2026-11-18-ahrie-sonta-dan-eko-hadi-ajukan-banding-polri-bentuk-majelis-kkep
+9) CNN Indonesia, 30 Nov 2026 10:04 WIB (Listyo kembali tidak hadir, sidang in absentia, kata Karopenmas Polri): https://www.cnnindonesia.com/nasional/20261130094037-12-1433078/listyo-tidak-hadir-sidang-etik-penyadapan-makar-prabowo-dimulai
+10) Liputan6, 30 Nov 2026 11:10 WIB (mangkir, sidang jalan terus, hak banding hilang): https://liputan6.com/news/read/8345068/listyo-mangkir-sidang-etik-jalan-terus
+11) JawaPos, 30 Nov 2026 11:23 WIB (8 saksi: Ahrie Sonta, Slamet Uliandi, Eko Hadi Santoso dll.): https://www.jawapos.com/kasuistika/2611300149/8-saksi-sidang-etik-listyo-sigit-ahrie-sonta-slamet-uliandi-hingga-eko-hadi-santoso
 Foto: Indonesian National Police, Public domain, via Wikimedia Commons.
-Status tersangka bukan putusan bersalah. Diperbarui 30 Nov 18.00 WITA, hasil sidang hari ini belum dilaporkan saat ditulis. PART 4: https://www.youtube.com/watch?v=rStC_mQqMMg · PART 1: https://www.youtube.com/watch?v=oK5ep48c3Wg · https://www.instagram.com/reel/DgM8uB2h4uy/
+Status tersangka bukan putusan bersalah. Diperbarui 30 Nov 13.00 WITA, 30/11: Listyo tidak hadir, sidang in absentia; putusan belum diumumkan per 13.00 WITA (cek ulang). PART 4: https://www.youtube.com/watch?v=rStC_mQqMMg · PART 1: https://www.youtube.com/watch?v=oK5ep48c3Wg · https://www.instagram.com/reel/DgM8uB2h4uy/
 ```
 
 ### TikTok caption (5 hashtags)
@@ -140,17 +146,16 @@ Status tersangka bukan putusan bersalah. Diperbarui 30 Nov 18.00 WITA, hasil sid
 Listyo Sigit disidang etik lagi hari ini. Sanksinya bisa apa? Dua tersangka lain sudah duluan. (PART 5)
 
 Rangkumin dong 👇
-• Senin (30/11) 09.00 WIB dijadwalkan sidang Komisi Kode Etik Polri (KKEP) panggilan kedua untuk Listyo Sigit Prabowo, tersangka dugaan penyadapan ilegal dan (sejak 23/11, menurut Bareskrim) dugaan makar. Kamis (26/11), kata Polri, dia menolak hadir.
+• Senin (30/11) sidang Komisi Kode Etik Polri (KKEP) panggilan kedua untuk Listyo Sigit Prabowo, tersangka dugaan penyadapan ilegal dan (sejak 23/11, menurut Bareskrim) dugaan makar, digelar in absentia: kata Karopenmas Polri Brigjen Trunoyudo Wisnu Andiko, Listyo kembali tidak hadir (Kamis 26/11 dia juga menolak hadir); 8 saksi diperiksa, termasuk Ahrie Sonta, Eko Hadi Santoso dan Slamet Uliandi. Putusan belum diumumkan saat video dibuat.
 • Menurut Perpol 7/2022, sanksinya ada dua jenis: etika (misalnya perbuatan dinyatakan tercela) dan administratif, 5 pilihan: demosi, tunda kenaikan pangkat, tunda pendidikan, tempat khusus maksimal 30 hari kerja, sampai PTDH. Penjara bukan bagian dari sidang etik.
-• Dua tersangka lain di kasus penyadapan sudah diputus: Irjen Ahrie Sonta (10/11) dan Irjen Eko Hadi Santoso (17/11), dua-duanya PTDH menurut Polri, dua-duanya banding. Kata Polri, kalau Listyo absen lagi, putusan diambil tanpa dia dan hak bandingnya hilang. Putusan rekannya bukan putusan dia: sidangnya terpisah.
+• Dua tersangka lain di kasus penyadapan sudah diputus: Irjen Ahrie Sonta (10/11) dan Irjen Eko Hadi Santoso (17/11), dua-duanya PTDH menurut Polri, dua-duanya banding. Karena dua kali tidak hadir, kata Polri, putusannya final dan hak bandingnya hilang. Putusan rekannya bukan putusan dia: sidangnya terpisah.
 
-Video ini menjelaskan aturannya, bukan menebak hasil sidang hari ini. Sidang etik bukan sidang pidana. Status tersangka bukan putusan bersalah.
+Video ini menjelaskan aturannya, bukan menebak putusannya. Sidang etik bukan sidang pidana. Status tersangka bukan putusan bersalah.
 
 Menurutmu, sidang etik sebaiknya menunggu putusan pidana dulu, atau tidak? Kenapa? Komen 👇
 Sumber di komentar.
 
 #rangkumindong #listyosigit #sidangetik #polri #hukum
 ```
-
 ## Length · B version
-~85 s estimate (212 words). No Trial Reel B (B is off since 9 Nov).
+~86 s estimate (214 words). No Trial Reel B (B is off since 9 Nov).

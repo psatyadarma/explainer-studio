@@ -124,11 +124,11 @@
     <!-- zA (2480,0): l1 Senin 09.00 -->
     <div id="zA" class="zone" style="left:2480px; top:0;">
       <div id="aDy" class="abs day" style="left:540px; top:440px;">SENIN · <b>30 NOV</b></div>
-      <div id="aCl" class="abs sticker-svg" style="left:300px; top:690px;"></div>
-      <div id="aJm" class="abs chip" style="left:300px; top:880px; font-size:54px;">09.00 <span style="color:var(--accent)">WIB</span></div>
-      <div id="aSe" class="abs chip" style="left:740px; top:660px; font-size:50px;">SIDANG ETIK</div>
-      <div id="aDj" class="abs tag sticker" style="left:740px; top:790px; font-size:38px;">dijadwalkan lagi</div>
-      <div id="aPg" class="abs stampx" style="left:540px; top:1080px; font-size:80px; transform:rotate(-5deg);">PANGGILAN<small>ke-2</small></div>
+      <div id="aSe" class="abs chip" style="left:300px; top:620px; font-size:50px;">SIDANG ETIK</div>
+      <div id="aPg" class="abs stampx" style="left:730px; top:630px; font-size:62px; transform:rotate(-5deg);">PANGGILAN<small>ke-2</small></div>
+      <div id="aDj" class="abs tag accent sticker" style="left:540px; top:800px; font-size:56px;">DIGELAR</div>
+      <div id="aCh" class="abs sticker-svg" style="left:280px; top:1050px;"></div>
+      <div id="aTh" class="abs chip" style="left:690px; top:1050px; font-size:50px;"><span style="color:var(--accent)">tidak hadir</span> lagi<small>kata Polri</small></div>
     </div>
 
     <!-- zB (3720,0): l2 empty chair -->
@@ -210,8 +210,8 @@
       <div id="hhL1" class="abs ill" style="left:200px; top:505px; font-size:30px;">10 Nov</div>
       <div id="hhL2" class="abs ill" style="left:480px; top:505px; font-size:30px;">17 Nov</div>
       <div id="hhL3" class="abs ill" style="left:820px; top:505px; font-size:30px; background:var(--accent);">30 Nov</div>
-      <div id="n1" class="abs ntag" style="left:380px; top:640px;"><div class="icn ico"></div><div class="tx"><div class="nm">Irjen Ahrie Sonta</div><div class="rl">sidang etik 10 Nov</div></div></div>
-      <div id="n2" class="abs ntag" style="left:380px; top:830px;"><div class="icn ico"></div><div class="tx"><div class="nm">Irjen Eko Hadi Santoso</div><div class="rl">sidang etik 17 Nov</div></div></div>
+      <div id="n1" class="abs ntag" style="left:380px; top:640px;"><div class="icn ico"></div><div class="tx"><div class="nm">Irjen Ahrie Sonta</div><div class="rl">tersangka penyadapan · 10 Nov</div></div></div>
+      <div id="n2" class="abs ntag" style="left:380px; top:830px;"><div class="icn ico"></div><div class="tx"><div class="nm">Irjen Eko Hadi Santoso</div><div class="rl">tersangka penyadapan · 17 Nov</div></div></div>
       <div id="s1" class="abs stampx" style="left:810px; top:630px; font-size:50px; transform:rotate(-6deg);">PTDH</div>
       <div id="s2" class="abs stampx" style="left:810px; top:820px; font-size:50px; transform:rotate(-6deg);">PTDH</div>
       <div id="b1" class="abs tag sticker" style="left:810px; top:712px; font-size:28px;">banding</div>
@@ -224,9 +224,9 @@
     <div id="zI" class="zone" style="left:2480px; top:4800px;">
       <div id="iNt" class="abs ntag hl" style="left:540px; top:420px;"><div class="icn ico"></div><div class="tx"><div class="nm">Listyo Sigit Prabowo</div><div class="rl">sidang etik 30 Nov</div></div></div>
       <div id="iHd" class="abs lbar" style="left:540px; top:550px;">BEDANYA · KATA POLRI</div>
-      <div id="iIf" class="abs chip" style="left:540px; top:670px; font-size:46px;">kalau <span style="color:var(--accent)">absen lagi</span></div>
+      <div id="iIf" class="abs chip" style="left:540px; top:670px; font-size:46px;"><span style="color:var(--accent)">2x</span> tidak hadir</div>
       <div id="iCh" class="abs sticker-svg" style="left:260px; top:870px;"></div>
-      <div id="iFn" class="abs stampx" style="left:680px; top:860px; font-size:66px;">PUTUSAN<small>diambil tanpa dia</small></div>
+      <div id="iFn" class="abs stampx" style="left:680px; top:860px; font-size:58px;">IN ABSENTIA<small>sidang jalan tanpa dia</small></div>
       <div id="iBd" class="abs stampx" style="left:540px; top:1100px; font-size:76px; color:var(--slate); border-color:var(--slate);">HAK BANDING</div>
       <svg id="iX" class="abs" width="560" height="170" viewBox="0 0 560 170" style="left:540px; top:1100px; overflow:visible">
         <path d="M20 20 L540 150 M540 20 L20 150" stroke="#FF5A36" stroke-width="16" stroke-linecap="round" stroke-dasharray="34 22"/></svg>
@@ -331,7 +331,7 @@ const commentSVG = () => `<svg width="190" height="168" viewBox="0 0 260 230"><p
 
 document.querySelectorAll('.ico').forEach((e) => { e.innerHTML = personIco(1); });
 $('hGav').innerHTML = gavelSVG(170);
-$('aCl').innerHTML = clockSVG(200);
+$('aCh').innerHTML = chairSVG(200);
 $('bTbl').innerHTML = tableSVG(720); $('bChair').innerHTML = chairSVG(250);
 $('eB1').innerHTML = basketSVG(250, '#FFD23F'); $('eB2').innerHTML = basketSVG(250, '#FF8A6B');
 $('fBars').innerHTML = barsSVG(300); $('fX').innerHTML = xSVG(330);
@@ -368,7 +368,7 @@ function seek(t) {
     { t: W('h1', 'sanksinya') - 0.1, ...zc('z0', 1.04, 0, 50), dur: 0.6 },
     { t: at('h2', -0.1), ...zc('z0', 1.0, 0, 20), dur: 0.5 }];
   ZT.slice(1).forEach(([id, t0]) => keys.push({ t: t0, ...zc(id, id === 'zT' ? 1.08 : 1), dur: ['zA', 'zC', 'zE', 'zG', 'zK'].includes(id) ? 0.55 : 0.001 }));
-  keys.push({ t: W('l1', 'ini') - 0.2, ...zc('zA', 1.04, 0, 60), dur: 0.5 },
+  keys.push({ t: W('l1', 'kata') - 0.2, ...zc('zA', 1.03, 0, 60), dur: 0.5 },
     { t: W('l2', 'kata') - 0.2, ...zc('zB', 1.03, 0, 70), dur: 0.5 },
     { t: W('l3', 'makar') - 0.3, ...zc('zC', 1.03, 60, 40), dur: 0.5 },
     { t: W('l4', 'yang') - 0.2, ...zc('zD', 1.04, 0, 40), dur: 0.5 },
@@ -408,11 +408,12 @@ function seek(t) {
 
   // ---------- zA: l1 ----------
   K.pop($('aDy'), t, W('l1', 'senin') - 0.1, Infinity, -1);
-  K.pop($('aCl'), t, W('l1', 'jam') - 0.1, Infinity, -3);
-  slam($('aJm'), t, W('l1', '9') - 0.08, 2, 1.6);
   K.pop($('aSe'), t, W('l1', 'sidang') - 0.1, Infinity, 1);
-  K.pop($('aDj'), t, W('l1', 'dijadwalkan') - 0.08, Infinity, -2);
   slam($('aPg'), t, W('l1', 'panggilan') - 0.06, -5, 2.0);
+  slam($('aDj'), t, W('l1', 'digelar') - 0.08, -3, 1.8);
+  K.pop($('aTh'), t, W('l1', 'kata') - 0.1, Infinity, 1);
+  drop($('aCh'), t, W('l1', 'tidak') - 0.12, -2);
+  pulse($('aTh'), t, W('l1', 'tidak') - 0.05, 0.1);
 
   // ---------- zB: l2 ----------
   K.pop($('bDy'), t, W('l2', 'kamis') - 0.1, Infinity, -1);
@@ -494,15 +495,16 @@ function seek(t) {
   slam($('s1'), t, W('l12', 'ptdh') - 0.12, -6, 2.0);
   slam($('s2'), t, W('l12', 'ptdh') + 0.1, -6, 2.0);
   K.pop($('hhKp'), t, W('l12', 'kata') - 0.08, Infinity, 0);
-  K.pop($('b1'), t, W('l12', 'mengajukan') - 0.1, Infinity, 3);
+  pulse($('n1'), t, W('l12', 'penyadapan') - 0.1, 0.06); pulse($('n2'), t, W('l12', 'penyadapan') + 0.05, 0.06);
+  K.pop($('b1'), t, W('l12', 'duaduanya') - 0.1, Infinity, 3);
   K.pop($('b2'), t, W('l12', 'banding') - 0.1, Infinity, -3);
 
   // ---------- zI: l13 ----------
   slideIn($('iNt'), t, at('l13', -0.25), 800);
   K.pop($('iHd'), t, W('l13', 'kata') - 0.08, Infinity, -1);
-  K.pop($('iIf'), t, W('l13', 'kalau') - 0.08, Infinity, 1);
-  drop($('iCh'), t, W('l13', 'absen') - 0.1, -3);
-  slam($('iFn'), t, W('l13', 'putusan') - 0.08, -4, 1.9);
+  K.pop($('iIf'), t, W('l13', 'dua') - 0.1, Infinity, 1);
+  drop($('iCh'), t, W('l13', 'tidak') - 0.1, -3);
+  slam($('iFn'), t, W('l13', 'sidang') - 0.08, -4, 1.9);
   K.pop($('iBd'), t, W('l13', 'hak') - 0.1, Infinity, 2);
   { const tx = W('l13', 'hilang') - 0.08, k = K.easeOut(K.prog(t, tx, 0.3));
     $('iX').style.opacity = t >= tx ? 1 : 0; $('iX').style.transform = `translate(-50%,-50%) scale(${0.6 + 0.4 * k})`; }

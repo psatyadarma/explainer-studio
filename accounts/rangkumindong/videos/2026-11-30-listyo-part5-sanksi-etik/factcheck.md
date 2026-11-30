@@ -34,3 +34,29 @@ If the outcome has been reported by then: apply the draft.md swap line (l1 "dige
 - Highest sensitivity: l3 (makar suspect) and l12 (co-suspects' PTDH). Both are attributed ("menurut Bareskrim", "kata Polri") and both are framed as separate from Listyo's verdict (l14, l15). OK.
 - 4th wiretapping suspect SU (Slamet Uliandi) is also due for an ethics hearing (afu.id: first online hearing under the new Perpol). "Dua tersangka lain sudah duluan" is still accurate, because only two have been decided.
 - Storyline file: add Ahrie 10 Nov / Eko Hadi 17 Nov PTDH + appeals (as the draft says).
+
+---
+
+# Re-check (changed parts only) · 30 Nov 2026 13:03 WITA
+
+VERDICT: FIX (1 issue)
+
+**Verdict announced?** No. As of 13:03 WITA (12:03 WIB), an extended search finds only "in absentia / berlanjut" reports (aktual, jernih, bantennews, koranmanado, JawaPos ?page=all) and no sanction read out.
+
+| Item | Verdict | What the source says | Source |
+|---|---|---|---|
+| l1 "Senin pagi ini, sidang etik panggilan kedua digelar. Kata Polri, Listyo tidak hadir lagi." | OK | CNN 10:04 WIB: Trunoyudo (Karopenmas): "hari ini terduga pelanggar LSP kembali tidak hadir"; Liputan6 11:10 WIB: in absentia | https://www.cnnindonesia.com/nasional/20261130094037-12-1433078/listyo-tidak-hadir-sidang-etik-penyadapan-makar-prabowo-dimulai · https://liputan6.com/news/read/8345068/listyo-mangkir-sidang-etik-jalan-terus |
+| l12 "2 dari 2: PTDH, kata Polri. Dua-duanya banding." | OK | Unchanged facts; see the first check (BT, Investortrust, Justisio) | — |
+| l13 "karena dua kali tidak hadir, sidang jalan tanpa dia, dan hak bandingnya hilang" (kata Polri) | OK | CNN: because of his absence (also absent 26/11) the KKEP proceeds in absentia, the decision is final and binding, and there is no right to appeal, per Trunoyudo. Liputan6 says the same | CNN · Liputan6 |
+| Caption bullet 1 (in absentia, Trunoyudo, also refused 26/11, 8 saksi incl. Ahrie Sonta, Eko Hadi Santoso, Slamet Uliandi, putusan belum diumumkan) | OK | JawaPos 11:23 WIB: 8 witnesses, named Irjen Ahrie Sonta Nasution, Irjen Slamet Uliandi, Irjen Eko Hadi Santoso + 5 by initials, per Trunoyudo; no verdict. "Belum diumumkan" is true as of 13:03 WITA | https://www.jawapos.com/kasuistika/2611300149/8-saksi-sidang-etik-listyo-sigit-ahrie-sonta-slamet-uliandi-hingga-eko-hadi-santoso |
+| Caption bullet 3 ("putusannya final dan hak bandingnya hilang", kata Polri) | OK | CNN: "final dan mengikat", no appeal right | CNN |
+| Disclaimer ("bukan menebak putusannya...") | OK | Neutral; no verdict implied | — |
+| Pinned sources 9-11 (outlet, time, summary) | OK | The times and summaries match each article | as above |
+| Pinned "Diperbarui 30 Nov 18.00 WITA ... putusan belum diumumkan per 18.00 WITA" | **FIX** | It is now 13:03 WITA. The comment claims a check at 18.00 that has not happened yet | — |
+
+## FIX 1
+Replace `Diperbarui 30 Nov 18.00 WITA, 30/11: Listyo tidak hadir, sidang in absentia; putusan belum diumumkan per 18.00 WITA (cek ulang).`
+with `Diperbarui 30 Nov 13.00 WITA: Listyo tidak hadir, sidang in absentia; putusan belum diumumkan per 13.00 WITA.`
+Only put 18.00 in after an actual 18.00 re-check confirms there is still no verdict. If a verdict is out by then, swap l13 and the captions per draft.md, with 2 sources.
+
+Note: the earlier FIX (stale ~10.00 WITA timestamp) is superseded by this one.
