@@ -260,3 +260,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Health WARN: IG metrics for 24 Nov (OCTA 24 h) missing and cannot be backfilled (Upload-Post keeps only the latest value per post). Sweeps 11/7/7/6 (+27 new merged). 5 ideas; default pick ⭐ Minggu Depan at 14:00, user live "K to post" ~14:20 → scheduled via Upload-Post 14:44 for 19:00.
 - Full FC PASS (0 fixes, 16 sources). QA 1 FIX (agenda chips) → PASS. Amran photo failed (Commons rate limit): name tags only; Listyo cut-out. 18:00 news re-check: no change. Live 19:00 IG https://www.instagram.com/reel/DgUrCCWtQJz/ · YT https://www.youtube.com/watch?v=_YEz278wO7M.
 - Analyst W48 review done (reviews/2026-W48.md): recommends person_collage as default when a licensed face exists (pending user OK), surprise weight 1.5. One dashboard blob delete (old runs.json blob 9d5a19e9…, an orphan) denied by the classifier, harmless.
+
+## 2026-11-30 (Mon, Listyo P5 "sidang etik, sanksinya bisa apa?" (user picked ⭐); Pratama, question_reveal, word subs, standard 87.3 s, no B)
+- Sweeps 10/6/6/6 events (25 merged). Ideas 5 (⭐ Listyo P5 8/12); user picked ⭐ + early "K to post" + "follow your recommendations" = W48 decisions accepted. FC light 6 fixes, full 1 FIX; QA 4 FIX then PASS.
+- 13:00 outcome swap after the in-absentia hearing news (l1/l12/l13 re-voiced); job 25bd552e cancelled and rescheduled as e0af08b1. Posted 19:00 on slot: IG https://www.instagram.com/reel/DgXP2uXA5oG/ · YT https://www.youtube.com/watch?v=s7vwrDJZCHc. Verdict still pending at 18:00 WITA.
+- W48 schedule rows 30 Nov–6 Dec added to brand.json. One old dashboard blob could not be deleted (classifier), harmless.
