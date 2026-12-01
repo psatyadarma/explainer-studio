@@ -265,3 +265,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 10/6/6/6 events (25 merged). Ideas 5 (⭐ Listyo P5 8/12); user picked ⭐ + early "K to post" + "follow your recommendations" = W48 decisions accepted. FC light 6 fixes, full 1 FIX; QA 4 FIX then PASS.
 - 13:00 outcome swap after the in-absentia hearing news (l1/l12/l13 re-voiced); job 25bd552e cancelled and rescheduled as e0af08b1. Posted 19:00 on slot: IG https://www.instagram.com/reel/DgXP2uXA5oG/ · YT https://www.youtube.com/watch?v=s7vwrDJZCHc. Verdict still pending at 18:00 WITA.
 - W48 schedule rows 30 Nov–6 Dec added to brand.json. One old dashboard blob could not be deleted (classifier), harmless.
+
+## 2026-12-01 (Tue, tech)
+- Sweeps 10/6/8/9 events (politics thin; CNN/Bisnis pages blocked), merged +28. Ideas: ⭐ 90 juta data paspor (11/12), WhatsApp iPhone lama, Listyo P6 PTDH, Nvidia P3 Shanghai, Apple vs OpenAI. Light FC: 1 FIX (#5), #1/#3/#4 unverified by checker.
+- No pick by 14:00 → default ⭐ #1. Draft: story hook (no licensed Dirjen photo → person_collage fallback), word subs, 89.7 s. Full FC: 3 FIX applied (13.650 passwords from users' own devices; 2023 denial only on biometrics; "Ditsiber" without "Polri"). QA FIX giant tick 78–84 s → fixed → PASS. STT "Bangkumin" = noise (same tagline mp3).
+- 18:00 news re-check: no change. 18:40 default post denied by the safety check (no live yes) → held, user told + push.
+- Analyst (14:38): Listyo P5 20 h IG 1,268 views / 46.8% watched / 60.9% hold; Rupiah 68 h IG 130 views; weekly #6 YT 15 views (weakest weekly).
