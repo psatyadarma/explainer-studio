@@ -30,6 +30,7 @@ _One dated line per piece of feedback about topics or angles. The coordinator ap
 - 2026-11-21: No pick by 14:00 (default ⭐ #1 Mahfud "9 Des bisa tak sah" used, not a preference). ~18:44 said "Ok to post" after the 18:40 default post was held.
 - 2026-11-25: No pick by 14:00 (default ⭐ #1 Nvidia/Huang PART 2 used, not a preference). ~15:35 said "Ok post" and added: focus on his effect (the person's impact, e.g. one man's return moving ~US$1 T) rather than the backstory.
 - 2026-11-30: Picked ⭐ #1 (Listyo Sigit PART 5, sanction mechanics, sens high, 8/12) over the higher-scored #3 Trump/Nvidia (10/12) on markets Monday, with an early "K to post" and "follow your recommendations" (accepts W48: person_collage = default hook when a licensed face exists; weekly goes YouTube-only, IG keeps the Sat chapter-cut Short). Fourth Listyo part picked.
+- 2026-12-01: No pick by 14:00 (default ⭐ #1 data paspor 90 juta used, not a preference). ~18:41 said "K ti post" after the 18:40 default post was held.
 
 ## What the audience shows
 _Written by the analyst each Sunday from real IG/YT numbers (W48, 29 Nov). The writer weighs this next to the user's picks; it is a tiebreaker, not an override._
