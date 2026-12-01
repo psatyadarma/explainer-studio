@@ -1,0 +1,963 @@
+{
+ "verdict": "PASS",
+ "lead": 0.05,
+ "matched_words": 186,
+ "of_words": 193,
+ "median_offset_s": -0.068,
+ "share_in_window": 0.941,
+ "share_late_over_150ms": 0.0,
+ "worst_lines": [
+  {
+   "line": "h1",
+   "median_offset_s": -0.126
+  },
+  {
+   "line": "h2",
+   "median_offset_s": -0.121
+  },
+  {
+   "line": "l3",
+   "median_offset_s": -0.108
+  },
+  {
+   "line": "l1",
+   "median_offset_s": -0.102
+  },
+  {
+   "line": "l7",
+   "median_offset_s": -0.1
+  }
+ ],
+ "pairs": [
+  {
+   "line": "h1",
+   "word": "Misalnya",
+   "offset": 0.042
+  },
+  {
+   "line": "h1",
+   "word": "Pak",
+   "offset": -0.121
+  },
+  {
+   "line": "h1",
+   "word": "Budi,",
+   "offset": -0.121
+  },
+  {
+   "line": "h1",
+   "word": "baru",
+   "offset": -0.133
+  },
+  {
+   "line": "h1",
+   "word": "bikin",
+   "offset": -0.141
+  },
+  {
+   "line": "h1",
+   "word": "paspor.",
+   "offset": -0.121
+  },
+  {
+   "line": "h1",
+   "word": "Datanya",
+   "offset": -0.131
+  },
+  {
+   "line": "h1",
+   "word": "aman?",
+   "offset": -0.141
+  },
+  {
+   "line": "h2",
+   "word": "Peretas",
+   "offset": -0.035
+  },
+  {
+   "line": "h2",
+   "word": "klaim",
+   "offset": -0.118
+  },
+  {
+   "line": "h2",
+   "word": "curi",
+   "offset": -0.171
+  },
+  {
+   "line": "h2",
+   "word": "90",
+   "offset": -0.171
+  },
+  {
+   "line": "h2",
+   "word": "juta",
+   "offset": -0.111
+  },
+  {
+   "line": "h2",
+   "word": "data",
+   "offset": -0.143
+  },
+  {
+   "line": "h2",
+   "word": "paspor.",
+   "offset": -0.111
+  },
+  {
+   "line": "h2",
+   "word": "Imigrasi",
+   "offset": -0.238
+  },
+  {
+   "line": "h2",
+   "word": "membantah.",
+   "offset": -0.153
+  },
+  {
+   "line": "h2",
+   "word": "Siapa",
+   "offset": -0.114
+  },
+  {
+   "line": "h2",
+   "word": "benar?",
+   "offset": -0.121
+  },
+  {
+   "line": "rd",
+   "word": "dong!",
+   "offset": -0.083
+  },
+  {
+   "line": "l1",
+   "word": "Kamis,",
+   "offset": 0.078
+  },
+  {
+   "line": "l1",
+   "word": "26",
+   "offset": -0.082
+  },
+  {
+   "line": "l1",
+   "word": "November,",
+   "offset": -0.12
+  },
+  {
+   "line": "l1",
+   "word": "kelompok",
+   "offset": -0.082
+  },
+  {
+   "line": "l1",
+   "word": "peretas",
+   "offset": -0.102
+  },
+  {
+   "line": "l1",
+   "word": "bikin",
+   "offset": -0.122
+  },
+  {
+   "line": "l1",
+   "word": "klaim.",
+   "offset": -0.122
+  },
+  {
+   "line": "l2",
+   "word": "Katanya,",
+   "offset": 0.032
+  },
+  {
+   "line": "l2",
+   "word": "mereka",
+   "offset": 0.035
+  },
+  {
+   "line": "l2",
+   "word": "bobol",
+   "offset": -0.068
+  },
+  {
+   "line": "l2",
+   "word": "sistem",
+   "offset": -0.111
+  },
+  {
+   "line": "l2",
+   "word": "Ditjen",
+   "offset": -0.088
+  },
+  {
+   "line": "l2",
+   "word": "Imigrasi,",
+   "offset": 0.012
+  },
+  {
+   "line": "l2",
+   "word": "dapat",
+   "offset": -0.095
+  },
+  {
+   "line": "l2",
+   "word": "lebih",
+   "offset": -0.075
+  },
+  {
+   "line": "l2",
+   "word": "dari",
+   "offset": -0.12
+  },
+  {
+   "line": "l2",
+   "word": "90",
+   "offset": -0.148
+  },
+  {
+   "line": "l2",
+   "word": "juta",
+   "offset": -0.088
+  },
+  {
+   "line": "l2",
+   "word": "data",
+   "offset": -0.124
+  },
+  {
+   "line": "l2",
+   "word": "paspor.",
+   "offset": -0.068
+  },
+  {
+   "line": "l3",
+   "word": "Termasuk",
+   "offset": 0.071
+  },
+  {
+   "line": "l3",
+   "word": "sidik",
+   "offset": -0.108
+  },
+  {
+   "line": "l3",
+   "word": "jari.",
+   "offset": -0.108
+  },
+  {
+   "line": "l3",
+   "word": "Itu",
+   "offset": -0.214
+  },
+  {
+   "line": "l3",
+   "word": "klaim",
+   "offset": -0.095
+  },
+  {
+   "line": "l3",
+   "word": "mereka,",
+   "offset": -0.071
+  },
+  {
+   "line": "l3",
+   "word": "belum",
+   "offset": -0.201
+  },
+  {
+   "line": "l3",
+   "word": "terbukti.",
+   "offset": -0.108
+  },
+  {
+   "line": "l4",
+   "word": "Sabtu,",
+   "offset": -0.035
+  },
+  {
+   "line": "l4",
+   "word": "Dirjen",
+   "offset": -0.095
+  },
+  {
+   "line": "l4",
+   "word": "Imigrasi",
+   "offset": -0.062
+  },
+  {
+   "line": "l4",
+   "word": "Marantoko",
+   "offset": -0.015
+  },
+  {
+   "line": "l4",
+   "word": "menjawab.",
+   "offset": -0.047
+  },
+  {
+   "line": "l5",
+   "word": "Kata",
+   "offset": 0.079
+  },
+  {
+   "line": "l5",
+   "word": "dia,",
+   "offset": -0.075
+  },
+  {
+   "line": "l5",
+   "word": "hasil",
+   "offset": -0.108
+  },
+  {
+   "line": "l5",
+   "word": "cek",
+   "offset": -0.075
+  },
+  {
+   "line": "l5",
+   "word": "internal:",
+   "offset": -0.062
+  },
+  {
+   "line": "l5",
+   "word": "tidak",
+   "offset": -0.215
+  },
+  {
+   "line": "l5",
+   "word": "ada",
+   "offset": -0.135
+  },
+  {
+   "line": "l5",
+   "word": "indikasi",
+   "offset": -0.075
+  },
+  {
+   "line": "l5",
+   "word": "serangan",
+   "offset": -0.075
+  },
+  {
+   "line": "l5",
+   "word": "siber.",
+   "offset": -0.075
+  },
+  {
+   "line": "l6",
+   "word": "Imigrasi",
+   "offset": 0.009
+  },
+  {
+   "line": "l6",
+   "word": "juga",
+   "offset": -0.111
+  },
+  {
+   "line": "l6",
+   "word": "melaporkan",
+   "offset": -0.095
+  },
+  {
+   "line": "l6",
+   "word": "penyebar",
+   "offset": -0.075
+  },
+  {
+   "line": "l6",
+   "word": "isunya",
+   "offset": -0.082
+  },
+  {
+   "line": "l6",
+   "word": "ke",
+   "offset": -0.088
+  },
+  {
+   "line": "l6",
+   "word": "polisi.",
+   "offset": -0.095
+  },
+  {
+   "line": "l7",
+   "word": "2023,",
+   "offset": -0.122
+  },
+  {
+   "line": "l7",
+   "word": "ada",
+   "offset": -0.115
+  },
+  {
+   "line": "l7",
+   "word": "klaim",
+   "offset": -0.145
+  },
+  {
+   "line": "l7",
+   "word": "34",
+   "offset": -0.065
+  },
+  {
+   "line": "l7",
+   "word": "juta",
+   "offset": -0.045
+  },
+  {
+   "line": "l7",
+   "word": "data",
+   "offset": -0.097
+  },
+  {
+   "line": "l7",
+   "word": "paspor.",
+   "offset": -0.065
+  },
+  {
+   "line": "l7",
+   "word": "Imigrasi",
+   "offset": -0.204
+  },
+  {
+   "line": "l7",
+   "word": "saat",
+   "offset": -0.067
+  },
+  {
+   "line": "l7",
+   "word": "itu",
+   "offset": -0.035
+  },
+  {
+   "line": "l7",
+   "word": "bilang",
+   "offset": -0.055
+  },
+  {
+   "line": "l7",
+   "word": "data",
+   "offset": -0.179
+  },
+  {
+   "line": "l7",
+   "word": "biometrik",
+   "offset": -0.102
+  },
+  {
+   "line": "l7",
+   "word": "aman.",
+   "offset": -0.115
+  },
+  {
+   "line": "l8",
+   "word": "Tapi",
+   "offset": 0.149
+  },
+  {
+   "line": "l8",
+   "word": "ada",
+   "offset": -0.04
+  },
+  {
+   "line": "l8",
+   "word": "temuan",
+   "offset": -0.06
+  },
+  {
+   "line": "l8",
+   "word": "lain,",
+   "offset": -0.056
+  },
+  {
+   "line": "l8",
+   "word": "dari",
+   "offset": -0.136
+  },
+  {
+   "line": "l8",
+   "word": "firma",
+   "offset": -0.073
+  },
+  {
+   "line": "l8",
+   "word": "keamanan",
+   "offset": -0.067
+  },
+  {
+   "line": "l8",
+   "word": "siber",
+   "offset": -0.06
+  },
+  {
+   "line": "l9",
+   "word": "Menurutnya,",
+   "offset": 0.09
+  },
+  {
+   "line": "l9",
+   "word": "77",
+   "offset": -0.11
+  },
+  {
+   "line": "l9",
+   "word": "komputer",
+   "offset": 0.0
+  },
+  {
+   "line": "l9",
+   "word": "pegawai",
+   "offset": -0.07
+  },
+  {
+   "line": "l9",
+   "word": "Imigrasi",
+   "offset": -0.05
+  },
+  {
+   "line": "l9",
+   "word": "pernah",
+   "offset": -0.19
+  },
+  {
+   "line": "l9",
+   "word": "terinfeksi",
+   "offset": -0.09
+  },
+  {
+   "line": "l9",
+   "word": "virus",
+   "offset": -0.093
+  },
+  {
+   "line": "l9",
+   "word": "pencuri",
+   "offset": -0.112
+  },
+  {
+   "line": "l9",
+   "word": "password.",
+   "offset": -0.049
+  },
+  {
+   "line": "l10",
+   "word": "33",
+   "offset": 0.017
+  },
+  {
+   "line": "l10",
+   "word": "dari",
+   "offset": -0.03
+  },
+  {
+   "line": "l10",
+   "word": "38",
+   "offset": -0.11
+  },
+  {
+   "line": "l10",
+   "word": "password",
+   "offset": -0.168
+  },
+  {
+   "line": "l10",
+   "word": "pegawai",
+   "offset": -0.11
+  },
+  {
+   "line": "l10",
+   "word": "yang",
+   "offset": -0.094
+  },
+  {
+   "line": "l10",
+   "word": "tercuri,",
+   "offset": -0.09
+  },
+  {
+   "line": "l10",
+   "word": "tergolong",
+   "offset": -0.03
+  },
+  {
+   "line": "l10",
+   "word": "lemah.",
+   "offset": -0.057
+  },
+  {
+   "line": "l11",
+   "word": "Sekitar",
+   "offset": 0.05
+  },
+  {
+   "line": "l11",
+   "word": "13.650",
+   "offset": -0.06
+  },
+  {
+   "line": "l11",
+   "word": "password",
+   "offset": 0.111
+  },
+  {
+   "line": "l11",
+   "word": "masyarakat",
+   "offset": -0.06
+  },
+  {
+   "line": "l11",
+   "word": "pengguna",
+   "offset": -0.028
+  },
+  {
+   "line": "l11",
+   "word": "layanannya",
+   "offset": -0.06
+  },
+  {
+   "line": "l11",
+   "word": "juga",
+   "offset": -0.22
+  },
+  {
+   "line": "l11",
+   "word": "tercuri,",
+   "offset": -0.1
+  },
+  {
+   "line": "l11",
+   "word": "dari",
+   "offset": -0.194
+  },
+  {
+   "line": "l11",
+   "word": "HP",
+   "offset": 0.03
+  },
+  {
+   "line": "l11",
+   "word": "dan",
+   "offset": -0.11
+  },
+  {
+   "line": "l11",
+   "word": "komputer",
+   "offset": -0.11
+  },
+  {
+   "line": "l11",
+   "word": "mereka",
+   "offset": -0.056
+  },
+  {
+   "line": "l11",
+   "word": "sendiri.",
+   "offset": -0.082
+  },
+  {
+   "line": "l12",
+   "word": "Kata",
+   "offset": 0.057
+  },
+  {
+   "line": "l12",
+   "word": "sendiri:",
+   "offset": -0.031
+  },
+  {
+   "line": "l12",
+   "word": "ini",
+   "offset": -0.119
+  },
+  {
+   "line": "l12",
+   "word": "dugaan,",
+   "offset": -0.039
+  },
+  {
+   "line": "l12",
+   "word": "bukan",
+   "offset": -0.006
+  },
+  {
+   "line": "l12",
+   "word": "bukti",
+   "offset": -0.046
+  },
+  {
+   "line": "l12",
+   "word": "klaimnya",
+   "offset": -0.052
+  },
+  {
+   "line": "l12",
+   "word": "benar.",
+   "offset": -0.039
+  },
+  {
+   "line": "l13",
+   "word": "Jadi,",
+   "offset": -0.017
+  },
+  {
+   "line": "l13",
+   "word": "data",
+   "offset": -0.149
+  },
+  {
+   "line": "l13",
+   "word": "Pak",
+   "offset": -0.049
+  },
+  {
+   "line": "l13",
+   "word": "Budi",
+   "offset": -0.029
+  },
+  {
+   "line": "l13",
+   "word": "termasuk?",
+   "offset": -0.061
+  },
+  {
+   "line": "l13",
+   "word": "Jujurnya:",
+   "offset": -0.204
+  },
+  {
+   "line": "l13",
+   "word": "belum",
+   "offset": -0.012
+  },
+  {
+   "line": "l13",
+   "word": "ada",
+   "offset": -0.139
+  },
+  {
+   "line": "l13",
+   "word": "yang",
+   "offset": -0.043
+  },
+  {
+   "line": "l13",
+   "word": "bisa",
+   "offset": -0.047
+  },
+  {
+   "line": "l13",
+   "word": "memastikan.",
+   "offset": -0.039
+  },
+  {
+   "line": "l14",
+   "word": "Belum",
+   "offset": -0.026
+  },
+  {
+   "line": "l14",
+   "word": "ada",
+   "offset": -0.086
+  },
+  {
+   "line": "l14",
+   "word": "verifikasi",
+   "offset": -0.066
+  },
+  {
+   "line": "l14",
+   "word": "independen.",
+   "offset": -0.033
+  },
+  {
+   "line": "l15",
+   "word": "Yang",
+   "offset": 0.04
+  },
+  {
+   "line": "l15",
+   "word": "bisa",
+   "offset": -0.02
+  },
+  {
+   "line": "l15",
+   "word": "kamu",
+   "offset": -0.016
+  },
+  {
+   "line": "l15",
+   "word": "lakukan:",
+   "offset": -0.048
+  },
+  {
+   "line": "l15",
+   "word": "ganti",
+   "offset": -0.068
+  },
+  {
+   "line": "l15",
+   "word": "password",
+   "offset": -0.066
+  },
+  {
+   "line": "l15",
+   "word": "akun",
+   "offset": -0.048
+  },
+  {
+   "line": "l15",
+   "word": "imigrasi,",
+   "offset": -0.015
+  },
+  {
+   "line": "l15",
+   "word": "nyalakan",
+   "offset": -0.078
+  },
+  {
+   "line": "l15",
+   "word": "verifikasi",
+   "offset": -0.018
+  },
+  {
+   "line": "l15",
+   "word": "dua",
+   "offset": -0.038
+  },
+  {
+   "line": "l15",
+   "word": "langkah.",
+   "offset": -0.054
+  },
+  {
+   "line": "l16",
+   "word": "Kata",
+   "offset": 0.134
+  },
+  {
+   "line": "l16",
+   "word": "petugas",
+   "offset": -0.028
+  },
+  {
+   "line": "l16",
+   "word": "resmi",
+   "offset": -0.061
+  },
+  {
+   "line": "l16",
+   "word": "tidak",
+   "offset": -0.028
+  },
+  {
+   "line": "l16",
+   "word": "minta",
+   "offset": -0.044
+  },
+  {
+   "line": "l16",
+   "word": "OTP",
+   "offset": -0.048
+  },
+  {
+   "line": "l16",
+   "word": "atau",
+   "offset": -0.172
+  },
+  {
+   "line": "l16",
+   "word": "transfer",
+   "offset": -0.095
+  },
+  {
+   "line": "l16",
+   "word": "lewat",
+   "offset": -0.055
+  },
+  {
+   "line": "l16",
+   "word": "chat.",
+   "offset": -0.044
+  },
+  {
+   "line": "cta",
+   "word": "Menurutmu,",
+   "offset": 0.117
+  },
+  {
+   "line": "cta",
+   "word": "kalau",
+   "offset": -0.033
+  },
+  {
+   "line": "cta",
+   "word": "ada",
+   "offset": -0.023
+  },
+  {
+   "line": "cta",
+   "word": "klaim",
+   "offset": -0.05
+  },
+  {
+   "line": "cta",
+   "word": "begini,",
+   "offset": 0.004
+  },
+  {
+   "line": "cta",
+   "word": "apa",
+   "offset": -0.083
+  },
+  {
+   "line": "cta",
+   "word": "yang",
+   "offset": -0.051
+  },
+  {
+   "line": "cta",
+   "word": "wajib",
+   "offset": -0.003
+  },
+  {
+   "line": "cta",
+   "word": "dibuka",
+   "offset": -0.023
+  },
+  {
+   "line": "cta",
+   "word": "ke",
+   "offset": -0.03
+  },
+  {
+   "line": "cta",
+   "word": "publik?",
+   "offset": -0.006
+  },
+  {
+   "line": "cta",
+   "word": "Komen!",
+   "offset": -0.154
+  },
+  {
+   "line": "end",
+   "word": "Follow",
+   "offset": 0.038
+  },
+  {
+   "line": "end",
+   "word": "buat",
+   "offset": -0.068
+  },
+  {
+   "line": "end",
+   "word": "kabar",
+   "offset": -0.008
+  },
+  {
+   "line": "end",
+   "word": "terbarunya!",
+   "offset": -0.008
+  }
+ ]
+}
