@@ -1,0 +1,64 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-02",
+  "checked": ["Antara ekonomi section page (fetched; snapshot appears to be from the morning of 1 Dec, ~1 day stale)", "CNBC Indonesia market (fetch blocked)", "Bisnis market (fetch blocked)", "detik finance (fetch blocked)", "watch list found in Antara headlines: rupiah, PMI, gold price, trade (RI-EU), Kemenkeu growth outlook", "searches: IHSG 1 Des, BPS inflasi November 2026, rupiah 2 Des (returned only 2025 or older results)"],
+  "events": [
+    {
+      "date": "2026-12-01",
+      "category": "ECO",
+      "event": "Antara reported Indonesia's manufacturing PMI for November rose to 54.8, the highest in five years.",
+      "key_numbers": "PMI manufaktur Nov 2026: 54.8 · highest in 5 years (headline only; article not opened)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "Antara", "url": "https://www.antaranews.com/berita/5889779/pmi-manufaktur-ri-november-naik-ke-548-tertinggi-dalam-lima-tahun"}],
+      "why_it_matters": "A strong factory reading signals firmer jobs and output even as the rupiah and stock market are under pressure.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "MKT",
+      "event": "Antam gold price fell Rp22,000 at the start of December to Rp2.497 million per gram, per Antara.",
+      "key_numbers": "Antam gold: Rp2,497,000/gram · down Rp22,000 (headline only; article not opened)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "Antara", "url": "https://www.antaranews.com/berita/5889699/harga-emas-antam-awal-desember-anjlok-rp22000-jadi-rp2497-juta-gram"}],
+      "why_it_matters": "Gold is a common household savings asset, so a sharp one-day drop matters to many buyers.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "MKT",
+      "event": "The rupiah opened Tuesday 1 December slightly weaker at Rp18,396 per US dollar, per Antara.",
+      "key_numbers": "Rp18,396/USD morning · prior close Rp18,394 on 30 Nov (E1270)",
+      "storyline": "rupiah",
+      "update_of": "E1270",
+      "status": "partial",
+      "sources": [{"label": "Antara", "url": "https://www.antaranews.com/berita/5889695/rupiah-pada-selasa-pagi-melemah-tipis-jadi-rp18396-per-dolar-as"}],
+      "why_it_matters": "The rupiah stays near record lows around Rp18,400, keeping imported goods and fuel costly.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "ECO",
+      "event": "Trade Minister said he is optimistic Indonesia-EU trade can reach US$50 billion, per Antara.",
+      "key_numbers": "Target: US$50 billion RI-EU trade (headline only; article not opened)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "Antara", "url": "https://www.antaranews.com/berita/5889771/mendag-optimistis-perdagangan-ri-uni-eropa-capai-50-miliar-as"}],
+      "why_it_matters": "A bigger EU trade deal could open export markets for Indonesian goods.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": ["WebFetch was blocked (PROVENANCE_REQUIRED) for cnbcindonesia.com/market, market.bisnis.com, finance.detik.com and all Antara article URLs, so no article was opened and no outlet most-read lists were seen", "BPS November inflation and October trade data due 1 Dec (E1247/E1271): result not found, searches returned only 2025 and October 2026 items", "IHSG 1 Dec close, foreign net flow, and 2 Dec market moves not found", "No per-storyline searches were run (msci-reclassification, rupiah etc.) beyond the rupiah search, because search results were stale"]
+}
