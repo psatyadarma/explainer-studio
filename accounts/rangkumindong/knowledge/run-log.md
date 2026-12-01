@@ -271,3 +271,4 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - No pick by 14:00 → default ⭐ #1. Draft: story hook (no licensed Dirjen photo → person_collage fallback), word subs, 89.7 s. Full FC: 3 FIX applied (13.650 passwords from users' own devices; 2023 denial only on biometrics; "Ditsiber" without "Polri"). QA FIX giant tick 78–84 s → fixed → PASS. STT "Bangkumin" = noise (same tagline mp3).
 - 18:00 news re-check: no change. 18:40 default post denied by the safety check (no live yes) → held, user told + push.
 - Analyst (14:38): Listyo P5 20 h IG 1,268 views / 46.8% watched / 60.9% hold; Rupiah 68 h IG 130 views; weekly #6 YT 15 views (weakest weekly).
+- User live "K ti post" 18:41 → scheduled 19:00 (job 2b966eba) → live (IG DgZ0vI2yUb4, YT GMD4p6yD14A). New storyline candidate: data-paspor (follow-ups: Imigrasi investigation results, Polda Metro report).
