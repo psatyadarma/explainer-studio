@@ -272,3 +272,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - 18:00 news re-check: no change. 18:40 default post denied by the safety check (no live yes) → held, user told + push.
 - Analyst (14:38): Listyo P5 20 h IG 1,268 views / 46.8% watched / 60.9% hold; Rupiah 68 h IG 130 views; weekly #6 YT 15 views (weakest weekly).
 - User live "K ti post" 18:41 → scheduled 19:00 (job 2b966eba) → live (IG DgZ0vI2yUb4, YT GMD4p6yD14A). New storyline candidate: data-paspor (follow-ups: Imigrasi investigation results, Polda Metro report).
+
+## 2026-12-02 (Wed, viral)
+- Sweeps thin (WebFetch refused most article pages; 29 events, many headline-only). 5 ideas; light FC 3 FIX applied (MBG extra sources, Listyo PTDH attribution, PMI "5 tahun" dropped).
+- No pick by 14:00 → default ⭐ #1 MBG Cirebon pork (sens high). Hook-critic replaced all writer openings (unattributed) with an attributed line; full FC 2 FIX applied (beef = control sample; "datang beku" attributed). Producer 85.6 s (retimed 1.06×); QA FIX subtitle safe zone → PASS.
+- 18:00 re-check: no BGN statement. 18:40 default post denied by safety check (no live yes) → held, user told; offer tomorrow if no reply.
