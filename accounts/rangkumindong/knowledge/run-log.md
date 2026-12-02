@@ -277,3 +277,4 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps thin (WebFetch refused most article pages; 29 events, many headline-only). 5 ideas; light FC 3 FIX applied (MBG extra sources, Listyo PTDH attribution, PMI "5 tahun" dropped).
 - No pick by 14:00 → default ⭐ #1 MBG Cirebon pork (sens high). Hook-critic replaced all writer openings (unattributed) with an attributed line; full FC 2 FIX applied (beef = control sample; "datang beku" attributed). Producer 85.6 s (retimed 1.06×); QA FIX subtitle safe zone → PASS.
 - 18:00 re-check: no BGN statement. 18:40 default post denied by safety check (no live yes) → held, user told; offer tomorrow if no reply.
+- User live 'K to post' 18:41 → scheduled; live 19:00 (IG DgcZcCiJpLB, YT jGxFvcHK5S0).
