@@ -1,0 +1,190 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-03",
+  "checked": [
+    "detik news.detik.com/berita (snapshot ~2 Dec midday)",
+    "ANTARA politik (snapshot ~2 Dec)",
+    "CNN Indonesia nasional (latest item 2 Dec 06:19; Terpopuler list had no headlines)",
+    "Tempo politik (blocked: robots_disallowed)",
+    "watch list found: Istana/Prabowo remarks, MPR VP election, DPR RUU Pidana Mati, Kejagung/KPK cases, Polri ethics hearing, Papua/Kendari demonstrations, party moves (PAN, PKS, PSI)",
+    "storyline search: gibran-ijazah-mk (MPR VP election)",
+    "storyline search: listyo-sigit-penyadapan",
+    "storyline search: corruption-cases (KPK Djarum pita cukai)",
+    "storyline search: pengadaan-480t (LKPP)",
+    "storyline search: tentara-bayaran-rusia (nothing new after 13 Nov in results)",
+    "storylines definisi-korupsi, survival-mode: no matching headlines on the section pages, no separate search"
+  ],
+  "events": [
+    {
+      "date": "2026-12-11",
+      "category": "POL",
+      "event": "The MPR leadership (Ketua Ahmad Muzani, Keputusan Pimpinan MPR No. 16/2026) declared Andi Amran Sulaiman (No. 1) and Sugiono (No. 2) eligible vice-presidential candidates after verification, both signed an integrity pact not to withdraw, and set the plenary session to choose Gibran's replacement for Friday 11 December.",
+      "key_numbers": "Plenary 11 Dec 2026 (earlier dates of 2 and 9 Dec no longer apply) · verification 23 Nov-1 Dec 2026 in 3 working groups · Presidential letter R-61/Pres/11/2026 dated 23 Nov · candidate numbers Amran 1, Sugiono 2 · ad hoc committee works until 7 Dec on voting vs musyawarah mechanism",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1227",
+      "status": "upcoming",
+      "sources": [
+        {"label": "detikcom", "url": "https://news.detik.com/berita/d-8780437/mpr-tetapkan-amran-dan-sugiono-sebagai-calon-wapres-untuk-sidang-paripurna"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261201173726-12-1433779/mpr-resmi-tetapkan-amran-dan-sugiono-lolos-verifikasi-calon-wapres"},
+        {"label": "VIVA", "url": "https://www.viva.co.id/berita/nasional/1947983-lolos-verifikasi-mpr-andi-amran-dan-sugiono-dinyatakan-siap-jalani-sidang-paripurna-11-desember"}
+      ],
+      "why_it_matters": "Indonesia gets a new vice president on 11 December, and how MPR picks (vote or consensus) is still undecided.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "ANTARA video list and photo set, CNN Indonesia lead items, detik, VIVA, Suara all covered it 1-2 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "POL",
+      "event": "Prabowo joked at a garlic harvest in Sembalun, East Lombok, that farmers probably want Agriculture Minister Amran as vice president, and said the choice between Amran and Sugiono is up to the MPR; PAN backed Sugiono, DPD chair leaned toward acclamation, and a Kaltim senator asked for a vote between the two.",
+      "key_numbers": "2 candidates (Amran, Sugiono) · PAN support for Sugiono reported 1 Dec · mechanism (voting or musyawarah/aklamasi) to be settled the week after 2 Dec",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1226",
+      "status": "partial",
+      "sources": [
+        {"label": "detikcom", "url": "https://news.detik.com/berita/d-8779428/prabowo-kalau-petani-maunya-mentan-amran-jadi-wapres-saya-terserah-mpr"},
+        {"label": "CNN Indonesia (headline only)", "url": "https://www.cnnindonesia.com/nasional/20261201163030-32-1433744/pan-dukung-sugiono-jadi-wapres-pendamping-prabowo"},
+        {"label": "detikcom (headline only)", "url": "https://news.detik.com/berita/d-8779345/senator-kaltim-minta-amran-atau-sugiono-divoting-musyawarah-bukan-memilih"}
+      ],
+      "why_it_matters": "Shows the President is publicly neutral while parties line up, which shapes whether the vote is a real contest.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "POL",
+      "event": "A Papuan students' demonstration in Kendari on 1 December turned violent, a mob burned the Papuan students' dormitory around 23:00, and police and the Southeast Sulawesi governor confirmed one Papuan student died while rejecting reports that 18 students were killed.",
+      "key_numbers": "1 student dead (Kapolresta Kendari, governor) · 13 TNI-Polri injured (11 Polri, 2 TNI) per Polda Sultra · 1 intelligence officer in ICU with brain haemorrhage · detik headline: 29 injured, 72 evacuated to Polda · demo marked 65 years since the 1961 Papua declaration · rumour of 18 dead called hoax by police",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Liputan6", "url": "https://www.liputan6.com/regional/read/8346714/kronologi-demo-ricuh-hingga-asrama-mahasiswa-papua-di-kendari-dibakar"},
+        {"label": "detikcom", "url": "https://news.detik.com/berita/d-8779405/ricuh-demo-mahasiswa-papua-di-kendari-1-tewas-29-luka-72-dievakuasi-ke-polda"},
+        {"label": "Suara.com", "url": "https://sulsel.suara.com/read/2026/12/02/123611/hoaks-18-mahasiswa-papua-tewas-terbakar-di-kendari-ini-penjelasan-polisi"}
+      ],
+      "why_it_matters": "A local clash is now a national security and human-rights issue, with the flag dispute and who struck first contested by police and the students' alliance.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik and ANTARA fronted it through 2 Dec; Komisi III DPR, Wamendagri and Prabowo all commented",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "POL",
+      "event": "Police in Papua said the hoax that 18 students died in the Kendari unrest triggered a spontaneous attack in Nduga that killed four people and attacks in Jayapura that killed six, including a Polda Papua officer.",
+      "key_numbers": "Nduga 4 dead · Jayapura 6 dead (incl. AKP Freddy Nixon Julius Simatau) · 10 dead total (police) · hoax claim: 18 students dead in Kendari · Korbrimob Kelapa Dua sent 200 personnel to Sorong (ANTARA headline)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikcom", "url": "https://news.detik.com/berita/d-8779423/4-orang-tewas-dibacok-di-nduga-papua-dipicu-hoax-soal-demo-kendari"},
+        {"label": "ANTARA (headline only)", "url": "https://www.antaranews.com/berita/5894923/korbrimob-kelapa-dua-kerahkan-200-personel-ke-sorong"},
+        {"label": "Afu.id (headline only)", "url": "https://afu.id/nasional/sorong-hingga-jayapura-membara-usai-bentrokan-kendari-video-pembakaran-asrama-mahasiswa-nduga-picu-kemarahan-warga-komisi-iii-dpr-ri-kirim-tim-selidiki-siapa-bermain-di-balik-peristiwa-tersebut"}
+      ],
+      "why_it_matters": "A false number spread online and was followed within hours by deaths 3,000 km away, a clear misinformation-to-violence story.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik and ANTARA fronted it 2 Dec; ANTARA TNI-Papua item on Terpopuler",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "POL",
+      "event": "At the Jakarta Tipikor court, the judge granted prosecutors' request to forcibly bring two witnesses who twice failed to appear in the trial of former Jampidsus Febrie Adriansyah, with the hearing set for 16 December.",
+      "key_numbers": "Extortion alleged Rp55 miliar (businessman Tan Kian) · TPPU alleged Rp346,743,821,282 and USD 440,990 · 74 kg gold in one of three safes opened in the probe · cases 78, 79, 80/Pid.Sus-TPK/2026/PN Jakarta Pusat · next hearing 16 Dec 2026",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikcom", "url": "https://news.detik.com/berita/d-8779415/hakim-persilakan-jaksa-panggil-paksa-2-saksi-kasus-eks-jampidsus-febrie"},
+        {"label": "Monitor Indonesia (headline only)", "url": "https://monitorindonesia.com/hukum/read/2026/12/639737/mangkir-sidang-hakim-perintahkan-jemput-paksa-dua-saksi-febrie"},
+        {"label": "Reqnews (headline only)", "url": "https://www.reqnews.com/read/news/100914/hakim-persilakan-jaksa-panggil-paksa-2-saksi-sidang-perkara-febrie-adriansyah"}
+      ],
+      "why_it_matters": "The trial of a former top Kejagung prosecutor, with 74 kg of gold seized, tests how far the courts will go against one of their own.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "POL",
+      "event": "DPR Komisi III and the government agreed in the RUU Pidana Mati committee meeting that executions be carried out by firing squad 'or other means', with PDIP and PKS noting the 'other means' wording is too open and the government keeping it.",
+      "key_numbers": "DIM 117 (Pasal 17 ayat 1) agreed 1 Dec 2026 · Wamenkum Edward Omar Sharif Hiariej cited 3 US methods: firing squad, injection, electric chair",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikcom", "url": "https://news.detik.com/berita/d-8778598/komisi-iii-dpr-pemerintah-bahas-dim-ruu-pidana-mati-sepakat-eksekusi-tembak"},
+        {"label": "Kumparan (headline only)", "url": "https://kumparan.com/kumparannews/ruu-pidana-mati-dpr-pemerintah-sepakat-hukuman-mati-dengan-cara-ditembak-buka-opsi-metode-lain-28gVCtybIfm"},
+        {"label": "CNN Indonesia (headline only)", "url": "https://www.cnnindonesia.com/nasional/20261201215059-32-1433884/dpr-bahas-ruu-pidana-mati-metode-eksekusi-jadi-pembicaraan-sengit"}
+      ],
+      "why_it_matters": "A bill that sets how the state may execute people is moving through the DPR, and critics say 'other means' leaves too much to later regulation.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "POL",
+      "event": "KPK's investigations director Achmad Taufik Husein said summoning PT Djarum leaders in the excise-tape probe depends on witness examinations, and that no suspect has been named under the general sprindik.",
+      "key_numbers": "Sprindik umum issued Oct 2026 · searches 28 Oct (PT Djarum, KPPBC TMC Kudus) and 29 Oct (6 affiliated companies) · state loss 'hitungan awal triliunan rupiah' (KPK) · suspects named: 0",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Owrite.id", "url": "https://www.owrite.id/hukum/2026/12/01/bos-djarum-masuk-radar-kpk-penyidik-tunggu-lampu-hijau-dari-hasil-pemeriksaan/"},
+        {"label": "RRI (headline only)", "url": "https://rri.co.id/hukum/hukum/2947144/dua-direktur-anak-usaha-pt-djarum-mangkir-dari-pemeriksaan-kpk"}
+      ],
+      "why_it_matters": "The excise-tape probe still has no suspect, and the Djarum response was not included in the article opened (a RRI headline says two subsidiary directors skipped an examination, unverified).",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "POL",
+      "event": "Coordinating Minister Airlangga said the government will strengthen the existing LKPP procurement agency, after Prabowo on 27 November proposed a new institution to control government goods-and-services spending.",
+      "key_numbers": "About 30% of APBN is goods and services procurement (per detik article) · one drug can have 15 prices across regional hospitals (Prabowo) · Prabowo remarks 27 Nov at BI Annual Meeting · Airlangga 1 Dec",
+      "storyline": "pengadaan-480t",
+      "update_of": "E1228",
+      "status": "partial",
+      "sources": [
+        {"label": "detikcom", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8778204/prabowo-mau-bentuk-lembaga-belanja-pemerintah-airlangga-sebut-lkpp-diperkuat"},
+        {"label": "CNBC Indonesia (headline only)", "url": "https://www.cnbcindonesia.com/market/20261127202759-17-789231/prabowo-desak-lkpp-jadi-badan-pengadaan-ternyata-alasannya"}
+      ],
+      "why_it_matters": "It signals whether the promised new procurement body will be a new agency or an upgraded LKPP, which decides who controls Rp-trillions of spending.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "POL",
+      "event": "Polri held the ethics hearing for Irjen Slamet Uliandi, a suspect in the makar case, by Zoom on 2 December with Ahrie Sonta and Eko Hadi as witnesses.",
+      "key_numbers": "Hearing held 2 Dec 2026 (via Zoom) · witnesses: Ahrie Sonta, Eko Hadi · Listyo Sigit dismissed by KKEP on 30 Nov (known)",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1323",
+      "status": "partial",
+      "sources": [
+        {"label": "detikcom (headline only)", "url": "https://news.detik.com/berita/d-8779355/irjen-slamet-uliandi-tersangka-makar-jalani-sidang-etik-hari-ini-via-zoom"},
+        {"label": "detikcom (headline only)", "url": "https://news.detik.com/berita/d-8779414/ahrie-sonta-dan-eko-hadi-jadi-saksi-sidang-etik-irjen-slamet-uliandi"}
+      ],
+      "why_it_matters": "The ethics track against the officers in the wiretapping case continues; the outcome for Slamet Uliandi was not reported yet.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": [
+    "Tempo politik page blocked (robots_disallowed); CNN Indonesia Terpopuler had no headlines, so 'spreading' scores rely on ANTARA/detik placement",
+    "Section pages were snapshots from about 2 Dec midday; nothing dated 3 Dec was seen, so today's developments may be missing",
+    "CNN article on Listyo Sigit's letter from detention (2 Dec) and its headline 'ngaku sengaja pilih dipecat' could not be opened (fetch blocked); only E1300 already covers the letter, outcome of Slamet Uliandi's hearing unknown",
+    "CNN headline 1 Dec: government allows the Bulan Bintang flag at the GAM anniversary (Milad GAM) - headline only, unverified, worth a look",
+    "detik: Fahd Arafiq rehabilitated by BNN while detained by KPK - headline only",
+    "PSI: Muannas Alaidid and Firdaus Oiwobo resigned (detik headline 2 Dec) - not opened",
+    "Reuni Akbar 212 at Monas on 2 Dec: ANTARA headline says 3,730 security personnel - not opened",
+    "Kendari: casualty counts differ by source (Liputan6: 1 dead, 13 officers hurt; detik headline: 29 injured, 72 evacuated); PMKRI demands an independent fact-finding team",
+    "Djarum: the E-id of the earlier Djarum events was not in the 14-day window, so update_of is empty; no Djarum statement was in the article opened",
+    "tentara-bayaran-rusia: no development after 13 Nov found in search results"
+  ]
+}

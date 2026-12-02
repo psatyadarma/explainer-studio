@@ -1,0 +1,149 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-03",
+  "checked": [
+    "CNBC Indonesia market (via search results and article pages; section page fetch blocked)",
+    "Bisnis market/ekonomi (search results only)",
+    "detik finance (search only, no section page read)",
+    "Kontan (rupiah outlook)",
+    "CNN Indonesia ekonomi",
+    "BI press release (trade)",
+    "Antara (trade)",
+    "Bloomberg Technoz (IHSG close)",
+    "investor.id (MSCI/foreign flow)",
+    "storylines: msci-reclassification, rupiah, survival-mode",
+    "watch list found: IHSG close, foreign net sell, rupiah, BPS inflation, BPS trade, Danantara, Fed/US yields, LPS rate",
+    "watch list not found in headlines: OJK actions, BI RDG, fuel price change, PHK big-company news, tariffs"
+  ],
+  "events": [
+    {
+      "date": "2026-12-01",
+      "category": "ECO",
+      "event": "BPS reported November 2026 inflation at 3.01% year on year, with a 0.04% month-on-month deflation, driven by falling chicken, egg, chili and cooking-oil prices.",
+      "key_numbers": "Nov inflation 3.01% yoy · -0.04% mtm · Oct 3.23% yoy / 0.22% mtm · consensus was 3.10% yoy / 0.04% mtm · food, beverages and tobacco 4.52% yoy (1.32 pp) · transport 4.74% yoy (0.57 pp)",
+      "storyline": "survival-mode",
+      "update_of": "E1271",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/ekonomi/20261201110527-532-1433555/bps-umumkan-inflasi-ri-301-persen-per-november-2026"},
+        {"label": "Fortune Indonesia", "url": "https://www.fortuneidn.com/news/inflasi-november-2026-sebesar-3-01-persen-00-6cmtl-bcrdf9"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/research/20261201143352-128-790135/ekonomi-ri-dihujani-kabar-baik-tapi-amukan-dolar-as-bisa-bikin-kacau"}
+      ],
+      "why_it_matters": "Prices at the market actually fell month on month, easing pressure on household budgets even as the rupiah weakens.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "covered by CNN, Fortune, CNBC, Brief, regional outlets",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "ECO",
+      "event": "BPS reported Indonesia's October 2026 trade surplus shrank to US$1.65 billion from US$3.36 billion in September as imports jumped 20.03% year on year.",
+      "key_numbers": "Oct surplus US$1.65 bn · Sep US$3.36 bn · exports US$27.83 bn (+15.08% yoy) · imports US$26.18 bn (+20.03% yoy) · Jan-Oct surplus US$12.26 bn · oil and gas deficit US$4.15 bn (per BI)",
+      "storyline": "rupiah",
+      "update_of": "E1247",
+      "status": "verified",
+      "sources": [
+        {"label": "Antara Jatim", "url": "https://jatim.antaranews.com/berita/1125839/indonesia-cetak-surplus-neraca-dagang-165-miliar-dolar-as-di-oktober"},
+        {"label": "Bank Indonesia", "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/20261201120546-8-790058/video-bps-surplus-neraca-dagang-oktober-2026-capai-usd-165-miliar"}
+      ],
+      "why_it_matters": "A thinner dollar cushion from trade, with higher oil import bills, adds to the pressure on the rupiah.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "BIZ",
+      "event": "Pandu Sjahrir resigned as Chief Investment Officer of Danantara Indonesia effective 30 November, saying he had completed his mandate; CEO Rosan Roeslani will directly lead Danantara Investment Management.",
+      "key_numbers": "Appointed Feb 2025, nearly 2 years · DIM rated BBB (S&P, Fitch) / Baa2 (Moody's) · US$1.5 bn global bond June 2026, over 3x oversubscribed · Bloomberg 29 Oct: indirect 27.5% stake in Supra Sekuritas via PT Asha Artha Sehati",
+      "storyline": "msci-reclassification",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/ekonomi/20261201205845-92-1433867/fakta-fakta-pandu-sjahrir-mundur-dari-danantara-indonesia"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261201134528-17-790109/breaking-pandu-sjahrir-mundur-dari-danantara"},
+        {"label": "detik", "url": "https://news.detik.com/berita/d-8778495/pandu-sjahrir-mundur-dari-danantara-anggota-komisi-vi-momentum-perbaikan"}
+      ],
+      "why_it_matters": "The head of the state wealth fund's investment arm leaves while markets are under MSCI scrutiny and foreigners keep selling.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC 'Breaking' and CNN, detik, Kontan, Suara, regional outlets; CNBC links it to the IHSG move",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "MKT",
+      "event": "The IHSG closed down 0.76% at 5,434.58 on 2 December with foreign investors net selling Rp525 billion, as TLKM and BRPT weighed on the index.",
+      "key_numbers": "IHSG 5,434.58 (-41.60 pts, -0.76%) · range 5,401.18-5,493.83 · 378 down / 256 up / 193 flat · foreign net sell Rp525 bn · value Rp10.76 tn · 1 Dec session II was ~5,453 (+1.1%)",
+      "storyline": "msci-reclassification",
+      "update_of": "E1268",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261202154801-17-790546/ihsg-berakhir-di-zona-merah-melemah-076-ke-level-543458"},
+        {"label": "Bloomberg Technoz", "url": "https://www.bloombergtechnoz.com/detail-news/129587/saham-saham-pemberat-ihsg-hingga-ditutup-melemah-0-76"}
+      ],
+      "why_it_matters": "The rebound after the MSCI review fades on foreign selling and a strong dollar.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "MKT",
+      "event": "The rupiah closed at a new record low on 2 December, near Rp18,400 per US dollar, on a stronger dollar, higher US Treasury yields and foreign equity selling.",
+      "key_numbers": "Bloomberg spot Rp18,425 (-0.30%) per Kontan vs Rp18,399 per Technoz · JISDOR Rp18,403 (from Rp18,392) · prior record close Rp18,364 (26 Nov) · DXY 104.79 · Kontan 3 Dec range forecast Rp18,350-18,450, test of Rp18,500 possible",
+      "storyline": "rupiah",
+      "update_of": "E1298",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/rupiah-diproyeksi-melemah-pada-kamis-312-berpeluang-menguji-level-rp-18500"},
+        {"label": "Bloomberg Technoz", "url": "https://www.bloombergtechnoz.com/detail-news/129587/saham-saham-pemberat-ihsg-hingga-ditutup-melemah-0-76"}
+      ],
+      "why_it_matters": "A weaker rupiah raises prices of imported goods, fuel inputs and dollar debts.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "ECO",
+      "event": "LPS raised the deposit guarantee rate for rupiah deposits at commercial banks by 50 bps to 4.25% for 1 December 2026 to 31 January 2027.",
+      "key_numbers": "Commercial bank rupiah 4.25% (+50 bps) · BPR 6.5% (+25 bps) · FX deposits 2% unchanged · period 1 Dec 2026-31 Jan 2027",
+      "storyline": "bank-withdrawal-rumors",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261201134447-17-790108/breaking-ihsg-melesat-1-ini-penyebabnya"}
+      ],
+      "why_it_matters": "Savers get a higher guaranteed interest ceiling, amid recent bank-licence and withdrawal rumours.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "GLB",
+      "event": "The US Fed's FOMC meeting is due next week, with markets watching for a possible 25 bp hike that would add pressure on the rupiah.",
+      "key_numbers": "Possible hike of at least 25 bp in Dec 2026 / Jan 2027 (Technoz) · DXY 104.79 · exact meeting date not confirmed in sources read",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/rupiah-diproyeksi-melemah-pada-kamis-312-berpeluang-menguji-level-rp-18500"},
+        {"label": "Bloomberg Technoz", "url": "https://www.bloombergtechnoz.com/detail-news/129587/saham-saham-pemberat-ihsg-hingga-ditutup-melemah-0-76"}
+      ],
+      "why_it_matters": "A US rate hike could push the rupiah past Rp18,500 and test BI's 6% policy rate.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia section page fetch was blocked (permission not answered); bisnis, detik and antara section pages were not read, only search results and articles, so the headline scan is thinner than normal.",
+    "Rupiah 2 Dec close differs by source (Rp18,399 vs Rp18,425 spot); verify whether it is a new record versus 26 Nov intraday above Rp18,400.",
+    "Exact FOMC date (likely 8-9 Dec) and Fed hike odds not verified; JPM/Citi hike-call articles only seen as search snippets.",
+    "Foreign YTD net sell Rp128.9 tn and Rp648 bn net buy (investor.id, period unspecified) vs Bisnis 21 Nov Rp100.23 tn: unreconciled.",
+    "Whether Pandu's resignation is linked to the DSSA/Supra Sekuritas controversy or to the market drop is unstated; CNBC ties timing to the IHSG move.",
+    "Oil/Brent price and OPEC+ follow-up not found for 1-2 Dec."
+  ]
+}

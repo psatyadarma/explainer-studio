@@ -1,0 +1,172 @@
+{
+  "area": "business",
+  "run_date": "2026-12-03",
+  "checked": [
+    "detikInet section page (terpopuler: Kojima game, penyu Face ID, RTX 5090 terbakar; no hard-news item)",
+    "CNBC Indonesia Tech section page (30 Nov-2 Dec headlines; terpopuler block did not load)",
+    "CNN Indonesia Teknologi section page (1-2 Dec)",
+    "teknologi.bisnis.com (fetch failed)",
+    "katadata digital (search only, nothing useful)",
+    "DailySocial funding tag (stale, newest item 24 Sep)",
+    "watch-list found: Nvidia/data centres/chips, scams, cyber/ransomware, consumer phone launch, Big Tech outage",
+    "storyline searches: anthropic-ipo, ai-data-centres/Nvidia block, chip-ram-prices, google-youtube-channels, online-scams, crypto-hacks/data leaks",
+    "not found in headlines: GoTo/Shopee/TikTok Shop/Grab news, Komdigi platform bans, Coretax/INAPas/SATUSEHAT outage, data plan price changes, car/motorbike sales"
+  ],
+  "events": [
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "Nvidia CEO Jensen Huang appeared before the US Congress over the intelligence scandal, saying he doubts Alice Huang is a Chinese spy and denying he shared confidential information with her, while CNN Indonesia headlined that he acknowledged Nvidia chips were smuggled into China.",
+      "key_numbers": "Reinstated as CEO 23 Nov 2026 · resigned 12 Nov 2026 · affair admitted to staff 8 Nov 2026",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1286",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia (citing Reuters)", "url": "https://www.cnbcindonesia.com/tech/20261202114758-37-790424/jensen-huang-tak-percaya-selingkuhannya-mata-mata-china"},
+        {"label": "CNN Indonesia headlines (section page)", "url": "https://www.cnnindonesia.com/teknologi"},
+        {"label": "detikInet", "url": "https://inet.detik.com/law-and-policy/d-8778156/jensen-huang-belum-tenang-segera-hadapi-sidang-menyeramkan"}
+      ],
+      "why_it_matters": "The head of the world's biggest AI chip company is now being questioned by US lawmakers, and Indonesian data-centre plans depend on his chips.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Six Huang headlines on CNN Indonesia Teknologi and four on CNBC Indonesia Tech on 2 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "Reuters-reviewed internal documents show Singapore firm Megaspeed logged 110 contracts worth US$13.3 billion in 2024-2025, mostly export-restricted Nvidia chips for Alibaba unit Apex, including a US$340 million Indonesia project of 625 computing systems.",
+      "key_numbers": "110 contracts · US$13.3 billion · Indonesia project 625 systems / US$340 million (about Rp6.2 trillion) · Apex US$2.12 billion refundable deposit for 615 systems · US blacklisted Megaspeed and Apex 23 Nov 2026",
+      "storyline": "ai-data-centres",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia (citing Reuters)", "url": "https://www.cnbcindonesia.com/tech/20261202075719-37-790298/megaspeed-punya-proyek-rp62-triliun-di-ri-buat-anak-usaha-alibaba"}
+      ],
+      "why_it_matters": "Indonesia is named as a site where Chinese firms rent restricted AI chips, which feeds the Nvidia block on Indonesia.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "BKPM said Nvidia is exploring a technology investment in Batam and promised easier licensing, power supply and talent, a day after reporting that Nvidia blocked server shipments to Indonesia.",
+      "key_numbers": "Headline figure Rp81 trillion (not stated in article body) · US investors US$18.8 billion 2021-Q3 2026, 5th largest · US data-centre investment US$3.56 billion 2023-Q3 2026",
+      "storyline": "ai-data-centres",
+      "update_of": "E1200",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia TV", "url": "https://www.cnbcindonesia.com/tech/20261202092739-39-790333/video-nvidia-jajaki-investasi-rp-81-t-di-batam-bkpm-permudah-izin"}
+      ],
+      "why_it_matters": "It sends a mixed signal: Nvidia is reported to block shipments to Indonesia while the government courts a Batam investment.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "Microsoft executive Judson Althoff said at a UBS conference that the almost full-day Outlook email outage in November could cost the company nearly US$500 million, and Microsoft will pay SLA compensation.",
+      "key_numbers": "Up to US$500 million (about Rp7.7 trillion) · more than US$200 million in mildest case · 1-2 percentage points off 365 commercial cloud growth · shares -2% that day",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia (citing CNBC International)", "url": "https://www.cnbcindonesia.com/tech/20261202091640-37-790327/duit-rp-77-triliun-lenyap-gara-gara-email-tak-bisa-diakses"}
+      ],
+      "why_it_matters": "One email outage is priced at Rp7.7 trillion, showing how much business depends on a single cloud service.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "Satgas PASTI said the Indonesia Anti-Scam Centre has received 741,545 complaints since 22 Nov 2024 and blocked Rp970.3 billion in scam funds, returning Rp210.75 billion to victims.",
+      "key_numbers": "741,545 complaints to 31 Oct 2026 · 1,481,176 accounts reported · 748,284 accounts blocked · Rp970.3 billion blocked · Rp210.75 billion returned (about 22%)",
+      "storyline": "online-scams",
+      "update_of": "E1167",
+      "status": "verified",
+      "sources": [
+        {"label": "OWRITE (Satgas PASTI statement)", "url": "https://www.owrite.id/ekbis/2026/12/02/nyaris-rp1-triliun-dana-penipuan-terendus-ini-modus-yang-banyak-makan-korban/"},
+        {"label": "Suara Garut (OJK, 740,000 reports to Oct 2026)", "url": "https://suaragarut.id/ojk-laporan-penipuan-daring-2026"}
+      ],
+      "why_it_matters": "Only about one in five blocked rupiah comes back to victims, so prevention matters more than reporting.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "Cyble (CRIL) counted 56 ransomware attacks on Indonesian organisations from January to 23 November 2026, nearly double 2025, with government and law enforcement the top target.",
+      "key_numbers": "56 attacks Jan-23 Nov 2026 · 30 in 2025 · 16 in 2024 · government/law enforcement 9 · banking/finance/insurance 6 · energy/utilities 5",
+      "storyline": "cyber-threats-gov",
+      "update_of": "E1310",
+      "status": "verified",
+      "sources": [
+        {"label": "Warta Ekonomi", "url": "https://wartaekonomi.co.id/read651970/hacker-makin-canggih-berkat-ai-serangan-ransomware-di-indonesia-nyaris-naik-2-kali-lipat"},
+        {"label": "CNN Indonesia headline", "url": "https://www.cnnindonesia.com/teknologi/20261201134756-192-1433648/gara-gara-ai-serangan-ransomware-ke-indonesia-melonjak-2-kali-lipat"}
+      ],
+      "why_it_matters": "Government sites and banks holding citizens' data are the most attacked targets.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "TECH",
+      "event": "CNN Indonesia reported Anthropic is delaying its next AI model release to January 2027, citing safety risks.",
+      "key_numbers": "Release moved to January 2027",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1289",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia (headline only, article not opened)", "url": "https://www.cnnindonesia.com/teknologi/20261201200906-192-1433851/risiko-keamanan-anthropic-tunda-rilis-model-ai-baru"}
+      ],
+      "why_it_matters": "ANT shareholders and users of Claude are waiting on this model, and the delay may move the share price.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "Politico-reported plans by AWS and Google to train frontier AI models outside the US, with Australia the main target and Southeast Asia a possible site, collide with Trump's announced plan to ban US firms from building data centres abroad.",
+      "key_numbers": "41% of planned US data-centre projects are in states that froze or banned construction · 64% of US voters oppose a data centre within 10 miles, 13% support",
+      "storyline": "ai-data-centres",
+      "update_of": "E1307",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia (citing Politico)", "url": "https://www.cnbcindonesia.com/tech/20261202121155-37-790440/dilarang-presiden-google-dan-aws-ngotot-bangun-pusat-ai-di-dekat-ri"}
+      ],
+      "why_it_matters": "Whether Big Tech builds AI centres in Indonesia now depends on US politics as well as Indonesian rules.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "TECH",
+      "event": "Xiaomi confirmed its Xiaomi 18 Pro series will launch in Indonesia on 9 December 2026.",
+      "key_numbers": "Launch 9 Dec 2026 · Indonesian price not yet seen",
+      "storyline": "chip-ram-prices",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "CNN Indonesia (headline only)", "url": "https://www.cnnindonesia.com/teknologi/20261202161323-206-1434189/xiaomi-18-pro-series-dipastikan-rilis-di-indonesia-9-desember-2026"}
+      ],
+      "why_it_matters": "The Indonesian price will show how much the memory-chip squeeze has pushed up flagship phones.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Details of Huang's Congress appearance (venue, date in US time, the smuggling quote) rest on headlines; CNN Indonesia and detik article pages could not be fetched",
+    "Nvidia chip-tracking technology against smuggling (CNN Indonesia, 1 Dec) not opened",
+    "Coretax access reportedly claimed hacked (Kompas.id, robots-blocked) is unverified and worth a second look",
+    "Rp81 trillion Nvidia Batam figure appears only in the headline, not in the article body",
+    "CNBC terpopuler list did not load; teknologi.bisnis.com and DailySocial pages were stale or failed"
+  ]
+}

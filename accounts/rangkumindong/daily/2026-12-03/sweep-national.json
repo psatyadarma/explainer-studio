@@ -1,0 +1,269 @@
+{
+ "area": "national",
+ "run_date": "2026-12-03",
+ "checked": [
+  "detik indeks (news.detik.com/indeks)",
+  "ANTARA terkini",
+  "ANTARA anti-hoax slug page (stale, May 2025)",
+  "CNN Indonesia nasional (search only, no usable page)",
+  "CNBC Indonesia (search only, no usable page)",
+  "MBG storyline search (no new Dec items)",
+  "BNPB/BMKG disasters",
+  "watch-list found: crime, disasters/flood, viral incident, hoax, education/bullying"
+ ],
+ "events": [
+  {
+   "date": "2026-12-02",
+   "category": "NEWS",
+   "event": "Clashes between youth groups and Papuan students in Kendari, Southeast Sulawesi, burned a Papuan student dormitory overnight 1-2 December, leaving at least one dead and 29 injured; police evacuated 72 residents to Polda Sultra.",
+   "key_numbers": "1 dead (initial count; hospital breakdown hints at 2nd death, unreconciled) · 29 injured · 72 evacuated incl. 4 children/infant · social media claim of 18 dead rated hoax by Polri",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779601/kericuhan-maut-di-kendari-komisi-iii-dpr-serukan-seluruh-pihak-tahan-diri"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779593/ricuh-demo-di-kendari-polri-ajak-masyarakat-jaga-kondusivitas"
+    }
+   ],
+   "why_it_matters": "A deadly SARA-tinged riot with a viral death-toll hoax shows how fast rumours inflame tensions.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikNews indeks: three Kendari stories in top section within one hour; Polri publicly debunked an 18-dead rumour on social media",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "NEWS",
+   "event": "Polri spokesperson Brigjen Trunoyudo Wisnu Andiko rated a social media claim of 18 deaths in the Kendari unrest as a hoax.",
+   "key_numbers": "Claimed 18 dead vs official 1 dead, 29 injured",
+   "storyline": "hoax-tracker",
+   "update_of": "E1265",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779593/ricuh-demo-di-kendari-polri-ajak-masyarakat-jaga-kondusivitas"
+    }
+   ],
+   "why_it_matters": "Shows a hoax inflating a death toll during a live crisis.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Reported in detikNews Kendari coverage",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "ENV",
+   "event": "Heavy rain on 1 December caused Kali Krukut to overflow in Pondok Labu, South Jakarta, flooding homes up to 1.5 m; locals blame an unfinished embankment and reservoir (waduk).",
+   "key_numbers": "4 RT flooded (2 Pondok Labu, 2 Jagakarsa) · depth 100-150 cm · Krukut Hulu post Siaga 3 at 17.00 WIB · lurah hopes embankment finished within the week",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779625/banjir-di-pondok-labu-dipicu-pembangunan-tanggul-dan-waduk-belum-rampung"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5892311/bmkg-hujan-deras-guyur-mayoritas-daerah-di-ri-pada-rabu"
+    }
+   ],
+   "why_it_matters": "Flood season has begun, and a half-built flood-control project is blamed for the damage.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikNews indeks top section; BMKG says heavy rain across most regions on Wednesday",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "ENV",
+   "event": "BMKG forecast heavy rain across most Indonesian regions on Wednesday 2 December, at the start of the peak rainy season.",
+   "key_numbers": "Heavy rain in most regions · BNPB (1 Dec): 142 regencies/cities at medium-high landslide risk",
+   "storyline": "",
+   "update_of": "E1319",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5892311/bmkg-hujan-deras-guyur-mayoritas-daerah-di-ri-pada-rabu"
+    }
+   ],
+   "why_it_matters": "Warns households in flood-prone areas to prepare.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "ANTARA terkini",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "POL",
+   "event": "President Prabowo said in East Lombok that Indonesia achieved food self-sufficiency in one year and no longer imports rice, but still imports about 400,000 tons of garlic, plus sugar, meat and fuel.",
+   "key_numbers": "Garlic imports ~400,000 t · target end garlic/sugar imports in 2-3 years · end fuel imports in 3-4 years · garlic harvest 1,935 t · no rice stock/production figures given",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779672/ri-swasembada-pangan-prabowo-dunia-kaget-kita-tak-impor-beras-lagi"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5892639/presiden-tiba-di-lombok-timur-untuk-panen-raya-1935-ton-bawang-putih"
+    }
+   ],
+   "why_it_matters": "Tests the self-sufficiency claim against what Indonesians still buy from abroad.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikNews indeks; ANTARA terkini lead national story",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "POL",
+   "event": "Muhaimin Iskandar (Cak Imin) said at a DPR thanksgiving for Law No. 10/2026 on Agrarian Reform that he regrets agreeing to the Omnibus Law on Job Creation, saying he was forced to.",
+   "key_numbers": "Agrarian Reform Law No. 10 of 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779671/cak-imin-ngaku-sesali-omnibus-law-terus-terang-waktu-itu-terpaksa-setuju"
+    }
+   ],
+   "why_it_matters": "A sitting minister disowns the labour law that changed workers' rights.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikNews indeks (16 min old)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "NEWS",
+   "event": "Tangerang police arrested three people for beating an employee of the Tangerang investment and licensing office (PMPTSP) allegedly by ormas members.",
+   "key_numbers": "3 arrested",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779692/pegawai-dinas-pmptsp-tangerang-dikeroyok-anggota-ormas-3-orang-ditangkap"
+    }
+   ],
+   "why_it_matters": "Ormas pressure on business licensing is a recurring complaint.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikNews indeks",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "NEWS",
+   "event": "Police are investigating alleged extortion (pungli) of truck drivers at the Tomang toll exit in West Jakarta.",
+   "key_numbers": "",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8779658/polisi-usut-dugaan-pungli-ke-sopir-truk-di-exit-tol-tomang-jakbar"
+    }
+   ],
+   "why_it_matters": "Pungli raises logistics costs that end up in consumer prices.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikNews indeks",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "Government will allow the Aceh flag to be raised at the GAM anniversary (Milad GAM) on 4 December.",
+   "key_numbers": "",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/video/5892235/pemerintah-izinkan-bendera-aceh-berkibar-pada-milad-gam-4-desember"
+    }
+   ],
+   "why_it_matters": "A sensitive symbol decision after years of dispute over the Aceh flag.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "ANTARA terkini",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "Kendari trigger and exact death toll (1 vs 2) not stated; needs a second source",
+  "CNN Indonesia and CNBC most-read lists not reachable; spreading signals rely on detik/ANTARA",
+  "Detik and ANTARA pages showed mostly 2 Dec items; 3 Dec items not yet indexed",
+  "No rice stock/production data to check Prabowo's self-sufficiency claim (BPS/Bulog)",
+  "karhutla, MBG storylines: no new developments found"
+ ]
+}
