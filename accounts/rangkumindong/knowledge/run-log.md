@@ -278,3 +278,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - No pick by 14:00 → default ⭐ #1 MBG Cirebon pork (sens high). Hook-critic replaced all writer openings (unattributed) with an attributed line; full FC 2 FIX applied (beef = control sample; "datang beku" attributed). Producer 85.6 s (retimed 1.06×); QA FIX subtitle safe zone → PASS.
 - 18:00 re-check: no BGN statement. 18:40 default post denied by safety check (no live yes) → held, user told; offer tomorrow if no reply.
 - User live 'K to post' 18:41 → scheduled; live 19:00 (IG DgcZcCiJpLB, YT jGxFvcHK5S0).
+
+### 2026-12-03 (Thu)
+- Sweeps 34 events (31 new). Ideas: ⭐ Kendari hoax 10/12; user picked #5 rupiah (8/12) ~08:55 with "focus on the impact … traction when it's about important govt things" (logged in preferences).
+- #46 Rupiah tembus 18.400: BBM kamu aman sampai kapan? (PART 3; question_reveal, block subs, short 44.6 s; FC 2 FIX applied; QA PASS after 3 FIX: mixed spot/JISDOR chart, Destry placeholder → name tag). User live "Ok post" 11:18 → scheduled, live 19:00 (IG Dge-Rqchg3y · YT WOBfm04h9lc). 17:05 news re-check: no change.
+- Analyst: MBG 24 h IG 1,301 views / 54.6% / hold 57.6%, YT 29; Listyo P5 72 h IG 1,269 / 46.8%, YT 1,519.
+- User asked about vanishing permission prompts: repo already allows all WebFetch and the task is "auto"; prompts come from the platform's extra check and expire unanswered. Commons rate-limited Destry photo (no cut-out).
