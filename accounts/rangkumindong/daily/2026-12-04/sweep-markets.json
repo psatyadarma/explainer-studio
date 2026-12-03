@@ -1,0 +1,310 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-04",
+ "checked": [
+  "detikFinance section page (read, 39 headlines)",
+  "CNBC Indonesia market (search + IHSG close article; section page not fetched)",
+  "Bisnis, Antara section pages (not read)",
+  "watch list found: IHSG close, rupiah record, OJK/BEI IPO rule, MSCI/FTSE/S&P HSC removal, tax incentive, Danantara CIO exit, Brent/fuel prices, Fed FOMC, BI RDG",
+  "storylines searched: msci-reclassification, rupiah, survival-mode, anthropic-ipo",
+  "PHK search: nothing new at national scale"
+ ],
+ "events": [
+  {
+   "date": "2026-12-03",
+   "category": "MKT",
+   "event": "The rupiah closed at a fresh record low of Rp18,433 per US dollar on 3 December, as a firmer dollar index, higher US Treasury yields and Fed hike expectations outweighed weak domestic sentiment.",
+   "key_numbers": "Close Rp18,433/USD (Bisnis, CNN Indonesia, Metro TV) · 2 Dec close ~Rp18,399-18,425 depending on source · change reported as -8 pts/-0.04% in text (caption says 24 pts/0.14%) · peso -0.35%, ringgit -0.26% vs won +0.29%",
+   "storyline": "rupiah",
+   "update_of": "E1328",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261203161005-92-1434662/rupiah-ditutup-lunglai-ke-rp18433-per-dolar-as-sore-ini"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261203/93/2026623/rupiah-ditutup-loyo-ke-level-rp18433-per-dolar-as-hari-ini-312"
+    }
+   ],
+   "why_it_matters": "A weaker rupiah makes imports, fuel, gadgets and overseas tuition more expensive.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by Bisnis, CNN, Metro TV, many small outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "MKT",
+   "event": "The IHSG closed down 0.39% at 5,413.14 on 3 December, with financials the weakest sector.",
+   "key_numbers": "IHSG 5,413.14 (-0.39%, ~-21 pts) · open 5,438.73 · high 5,467.24 · low 5,397.35 · value Rp9.29 tn · financials -2.01% · foreign net flow not stated",
+   "storyline": "msci-reclassification",
+   "update_of": "E1327",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261203154357-17-790926/ihsg-ditutup-melemah-039-ke-level-541314"
+    },
+    {
+     "label": "RRI",
+     "url": "https://rri.co.id/keuangan/2951676/ihsg-turun-039-persen-ke-level-541314-pada-penutupan-perdagangan-3-desember-2026"
+    }
+   ],
+   "why_it_matters": "The index that investors and pension funds track is still sliding after the rally of early December.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "Daily close coverage across outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "MKT",
+   "event": "OJK capital-market supervision head Hasan Fawzi said any IPO of the Indonesia Stock Exchange (BEI) must be held domestically on BEI itself, while BEI said it is in due diligence with Danantara as a prospective shareholder.",
+   "key_numbers": "POJK 13/2026 names Danantara, Finance Ministry and Bank Indonesia as possible shareholders · RUPSLB approved demutualization 28 Oct 2026 · OJK would take over licensing/supervision if BEI lists · no stake, valuation or timetable given",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://cnnindonesia.com/ekonomi/20261203203923-92-1434778/danantara-jalani-uji-tuntas-untuk-jadi-pemegang-saham-bei"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8781359/ojk-larang-bei-melantai-di-bursa-luar-negeri"
+    }
+   ],
+   "why_it_matters": "The exchange that regulates every listed company would itself become a listed company, with the state as a possible owner.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "detikFinance and CNBC section pages 3 Dec; 9+ outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "MKT",
+   "event": "BEI president director Jeffrey Hendrik explained the high-shareholding-concentration (HSC) criteria after S&P DJI said it will remove HSC stocks from its indices, following MSCI and FTSE Russell.",
+   "key_numbers": "S&P DJI removal effective 21 Dec 2026 (last price 18 Dec), announced 30 Nov NY time · FTSE Russell removes 14 HSC stocks effective 21 Dec · HSC = top 10 holders >92.5%, exit at <=85% · BEI removed HSC from LQ45/IDX30/IDX80 from 22 Apr 2026 and from IHSG in Nov 2026 · MSCI consultation ends 30 Apr 2027, decision by 30 Jun 2027 · number of S&P stocks not disclosed",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8781823/msci-s-p-dji-coret-saham-hsc-ri-bos-bursa-buka-suara"
+    },
+    {
+     "label": "Bareksa",
+     "url": "https://www.bareksa.com/berita/saham/2026-12-01/sp-dji-coret-saham-hsc-mulai-21-desember-susul-msci-dan-ftse"
+    }
+   ],
+   "why_it_matters": "Passive funds may sell these stocks before 21 December, and a third index provider now follows MSCI.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikFinance headline #5; Suara.com headline on Rp100 tn foreign funds",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "ECO",
+   "event": "Deputy Finance Minister Nurkholisoh Ibnu Aman said only 50 of nearly 1,000 listed companies use the reduced income-tax rate for issuers, and more than 80% of its benefit goes to four companies.",
+   "key_numbers": "50 of ~1,000 issuers · 4 firms >80% of benefit · total tax facilities not collected in 2025 >Rp520 tn (~2.2% of GDP) · discount percentage not stated",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8347612/lebih-dari-80-insentif-pajak-emiten-cuma-dinikmati-4-perusahaan"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8781313/cuma-50-emiten-dapat-keringanan-pajak-4-perusahaan-kuasai-80-manfaatnya"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/03/278/3257706/insentif-pajak-perusahaan-go-public-sepi-peminat-80-manfaat-dinikmati-4-emiten"
+    }
+   ],
+   "why_it_matters": "A tax break meant to push firms onto the exchange mostly benefits four giants.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "Reported by detik, Liputan6, Okezone, IDN Times, Periskop",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "BIZ",
+   "event": "Danantara CEO Rosan Roeslani said the search for a successor to departed CIO Pandu Sjahrir is ongoing and that he will temporarily lead Danantara Investment Management.",
+   "key_numbers": "Pandu effective 30 Nov 2026, ~2 years in post · DIM rated BBB (S&P, Fitch)/Baa2 (Moody's) · US$1.5 bn bond Jun 2026 >3x oversubscribed · pro forma 2025 net profit Rp259.6 tn · total assets Rp11,607 tn · official reason given as family focus",
+   "storyline": "msci-reclassification",
+   "update_of": "E1326",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8781662/siapa-gantikan-pandu-sjahrir-di-danantara-rosan-bilang-gini"
+    }
+   ],
+   "why_it_matters": "Danantara manages state assets worth over Rp11,000 trillion, and its investment chief seat is now empty.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikFinance headline #12",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "GLB",
+   "event": "Brent crude eased to about US$93.80 a barrel on 3 December after rallying on tanker attacks in the Strait of Hormuz, while Pertamina fuel prices stayed unchanged.",
+   "key_numbers": "Brent ~US$93.80 (Wed close US$95.33; ticker showed US$90.73) · Brent -~19% in Nov · ICP Oct US$117.24 (Sep US$112.81) · Pertalite Rp10,000 · Biosolar Rp6,800 · Pertamax Rp15,950 · Dexlite Rp23,700 · Dex Rp25,200 · OPEC+ no quota change 29 Nov",
+   "storyline": "survival-mode",
+   "update_of": "E1272",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Industry.co.id",
+     "url": "https://www.industry.co.id/read/160290/harga-bbm-hari-ini-4-desember-2026-pertamax-rp15950-brent-us9380"
+    }
+   ],
+   "why_it_matters": "Fuel prices at the pump stay flat for now, but oil swings and the weak rupiah keep subsidy pressure alive.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Fuel-price roundups across outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "GLB",
+   "event": "Anthropic (ANT) shares traded at about US$119 premarket on 3 December, above the US$115.10 first-day intraday high, after rebounding from a late-November low near US$73.85.",
+   "key_numbers": "~US$119 premarket (thin volume) · IPO price US$83 · first-day close US$97.17 · low ~US$73.85 · ~US$112 by 1 Dec · analyst targets US$125-135 · debut peak briefly put market cap above US$2 tn per source",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1289",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/anthropic-shares-119-post-ipo-high/"
+    }
+   ],
+   "why_it_matters": "Indonesia's whole stock market is worth less than half what one AI IPO is now valued at.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Single crypto-news source; premarket only",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "GLB",
+   "event": "The US Fed holds its FOMC meeting on 8-9 December, with markets pricing a 25 bp rate hike.",
+   "key_numbers": "CME FedWatch 91.2% for +25 bp, 8.8% for +50 bp (2 Dec) · all 93 economists in Reuters poll expect +25 bp · implied range 4.00-4.25% from 3.75-4.00% · US inflation above 2% on energy and tariffs",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Investor.id",
+     "url": "https://investor.id/international/464341/pasar-yakin-fed-funds-rate-naik-pekan-depan"
+    }
+   ],
+   "why_it_matters": "A Fed hike strengthens the dollar and adds pressure on a rupiah already at record lows.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Investor.id; Kompas, Ajaib, journalarta coverage",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "MKT",
+   "event": "Bank Indonesia's monthly Board of Governors meeting (RDG) is scheduled for 15-16 December 2026, with some commentators expecting a further 25 bp hike.",
+   "key_numbers": "RDG 15-16 Dec 2026 (kafsekuritas schedule) · BI-Rate 5.75% per that page's Oct data, Nov result not confirmed · hike call of 25 bp from journalistindependent, unverified",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "KAF Sekuritas",
+     "url": "https://kafsekuritas.co.id/id/post/rapat-dewan-gubernur-bank-indonesia-jadwal-rdg-bi-2026-hasil-bi-rate-terbaru-dan-dampaknya-ke-sah"
+    }
+   ],
+   "why_it_matters": "BI-Rate moves change loan, mortgage and deposit rates.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Search results only",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch permission refused for detik OJK-BEI, detik tax-incentive and detik DSSA articles; Bisnis rupiah page failed; Bisnis/Antara section pages not read, so headline scan is thinner than normal.",
+  "detik headlines seen but not opened: OJK hopes DSSA share case goes beyond three suspects; OJK monitoring stock influencers; Prabowo at Bakom event (400 BUMN closed, capital-market reform order since January, Giant Sea Wall Rp1,840 tn, three state airlines, 5 suspended issuers).",
+  "Rupiah 3 Dec change conflicts within CNN (8 pts/0.04% vs caption 24 pts/0.14%); prior close differs by source.",
+  "BI-Rate level unclear: kafsekuritas shows 5.75% (Oct), heygotrade headline says it rose to 6% and journalistindependent expects another 25 bp; Nov RDG result not verified.",
+  "S&P DJI number of HSC stocks removed not disclosed; FTSE 14 stocks from Bareksa only.",
+  "IHSG 3 Dec foreign net flow not found; 4 Dec trading not yet available."
+ ]
+}

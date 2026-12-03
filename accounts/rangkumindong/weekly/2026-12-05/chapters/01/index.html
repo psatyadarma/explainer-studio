@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="../../../../../../styles/sticker/characters/budi.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  .it { position:absolute; transform:translate(-50%,-50%); opacity:0; width:max-content; max-width:1600px; box-sizing:border-box; }
+  .nw { white-space:nowrap; }
+  .big { font-weight:900; font-size:116px; letter-spacing:-4px; line-height:1.02; text-align:center; white-space:nowrap; }
+  .big .acc, .hd .acc, .card .acc { color:var(--accent); }
+  .hd { font-weight:900; font-size:66px; letter-spacing:-1.5px; text-align:center; white-space:nowrap; }
+  .stat { font-weight:900; font-size:230px; letter-spacing:-9px; color:var(--accent); line-height:1; white-space:nowrap; }
+  .stat.ink { color:var(--ink); } .stat.slate { color:var(--slate); }
+  .lab { font-weight:800; font-size:44px; color:var(--slate); text-align:center; white-space:nowrap; }
+  .card { background:#fff; border-radius:28px; padding:28px 42px; text-align:center; font-weight:900; font-size:54px; line-height:1.15;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card small { display:block; font-weight:700; font-size:32px; color:var(--slate); margin-top:10px; line-height:1.25; }
+  .card .q { font-weight:800; font-size:30px; color:var(--slate); margin-bottom:10px; text-align:left; }
+  .card.quote { text-align:left; border-left:16px solid var(--accent); }
+  .card.ink { background:var(--ink); color:#fff; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card.ink small { color:#c9d3dc; }
+  .card.dim { color:var(--slate); }
+  .chip { background:var(--ink); color:#fff; font-weight:800; font-size:48px; padding:16px 30px; border-radius:18px; white-space:nowrap;
+          box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .chip.acc { background:var(--accent); } .chip.light { background:#fff; color:var(--ink); } .chip.hi { background:var(--hi); color:var(--ink); }
+  .stamp { background:var(--accent); color:#fff; font-weight:900; font-size:84px; letter-spacing:-2px; padding:12px 34px; border-radius:18px;
+           white-space:nowrap; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .stamp.ink { background:var(--ink); }
+  .arrow { font-weight:900; font-size:120px; color:var(--accent); line-height:1; }
+  .cal { width:300px; background:#fff; border-radius:26px; overflow:hidden; text-align:center; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .cal .d { background:var(--accent); color:#fff; font-weight:900; font-size:40px; padding:12px 0; letter-spacing:2px; }
+  .cal.ink .d { background:var(--ink); }
+  .cal .n { font-weight:900; font-size:150px; letter-spacing:-6px; line-height:1.05; padding-top:6px; }
+  .cal .m { font-weight:800; font-size:40px; color:var(--slate); padding-bottom:18px; letter-spacing:2px; }
+  .cal.sm { width:220px; } .cal.sm .n { font-size:104px; } .cal.sm .d, .cal.sm .m { font-size:32px; }
+  .strike { height:16px; background:var(--accent); border-radius:8px; }
+  .dots { display:grid; gap:18px; }
+  .dots i { display:block; border-radius:50%; background:rgba(62,85,104,.25); }
+  .dots i.on { background:var(--accent); }
+  .dots.ov i { background:transparent; } .dots.ov i.on { background:var(--accent); }
+  .person { display:flex; gap:22px; }
+  .person i { display:block; width:70px; height:150px; position:relative; }
+  .person i::before { content:''; position:absolute; left:15px; top:0; width:40px; height:40px; border-radius:50%; background:currentColor; }
+  .person i::after { content:''; position:absolute; left:0; top:48px; width:70px; height:100px; border-radius:35px 35px 12px 12px; background:currentColor; }
+  .phone { width:440px; height:620px; background:var(--ink); border-radius:56px; padding:26px; box-sizing:border-box; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .phone .scr { background:#E9E4DA; border-radius:34px; height:100%; padding:30px 22px; box-sizing:border-box; display:flex; flex-direction:column; gap:18px; }
+  .phone .bub { background:#fff; border-radius:22px 22px 22px 6px; padding:20px 22px; font-weight:800; font-size:36px; line-height:1.2; }
+  .phone .who { font-weight:800; font-size:26px; color:var(--slate); }
+  .budi { width:340px; height:453px; }
+  .budi > div { position:absolute; inset:0; }
+  .lower { bottom:auto; top:132px; }
+
+  .dots i.dpd { background:var(--slate); }
+  .seat { width:200px; height:210px; border-radius:26px; background:var(--ink); color:var(--hi); font-weight:900; font-size:40px;
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .seat small { color:#fff; font-size:26px; font-weight:800; }
+  .seat.empty { background:transparent; border:8px dashed var(--accent); box-shadow:none; color:var(--accent); }
+  .seat.empty small { color:var(--accent); }
+  .gbar { position:absolute; width:170px; border-radius:18px 18px 0 0; background:var(--slate); opacity:0; }
+  .gbar.acc { background:var(--accent); } .gbar.green { background:#2E8B57; } .gbar.down { border-radius:0 0 18px 18px; background:var(--accent); }
+  .icon { width:150px; height:150px; display:block; margin:0 auto 12px; }
+  .note { position:absolute; left:440px; top:50px; z-index:6; background:#fff; color:var(--slate); border:3px solid var(--slate); border-radius:12px;
+          padding:5px 14px; font-weight:800; font-size:24px; opacity:0; }
+  .check { color:#2E8B57; }
+
+  .pin { width:34px; height:34px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 7px #fff,0 8px 14px rgba(27,36,48,.25); }
+  .pin.ink { background:var(--ink); } .pin.slate { background:var(--slate); }
+  .seat.sm { width:180px; height:190px; font-size:34px; }
+  .tube { width:70px; height:230px; border-radius:12px 12px 35px 35px; border:7px solid var(--ink); background:linear-gradient(to top, #F4A6A0 55%, #fff 55%); }
+  .mon { display:grid; grid-template-columns:repeat(11, 44px); gap:12px; }
+  .mon i { display:block; width:44px; height:32px; border-radius:6px; background:var(--slate); position:relative; }
+  .mon i::after { content:''; position:absolute; left:16px; bottom:-8px; width:12px; height:6px; background:var(--slate); }
+  .mdots { display:grid; grid-template-columns:repeat(61, 14px); gap:6px; }
+  .mdots i { display:block; width:14px; height:14px; border-radius:50%; background:var(--slate); opacity:.55; }
+  .pass { width:300px; height:400px; border-radius:26px; background:#7A2E3A; color:#F3D58A; display:flex; flex-direction:column; align-items:center;
+          justify-content:center; gap:16px; font-weight:900; font-size:44px; letter-spacing:3px; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .pass .em { width:120px; height:120px; border-radius:50%; border:8px solid #F3D58A; }
+  .tray { width:420px; height:250px; border-radius:30px; background:#fff; border:10px solid var(--slate); display:flex; align-items:center; justify-content:center;
+          box-shadow:0 18px 26px rgba(27,36,48,.22); }
+  .tray i { display:block; width:300px; height:140px; border-radius:60px; background:#D98C8C; }
+  .door { width:330px; height:460px; border-radius:20px 20px 0 0; background:var(--ink); position:relative; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .door::after { content:''; position:absolute; right:40px; top:220px; width:30px; height:30px; border-radius:50%; background:var(--hi); }
+  .rack { width:260px; height:360px; border-radius:18px; background:var(--ink); padding:22px; box-sizing:border-box; display:flex; flex-direction:column; gap:14px;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .rack i { display:block; height:44px; border-radius:8px; background:#3E5568; position:relative; }
+  .rack i::after { content:''; position:absolute; right:14px; top:15px; width:14px; height:14px; border-radius:50%; background:#2E8B57; }
+  .num { font-weight:900; font-size:170px; line-height:1; letter-spacing:-6px; }
+  .tgl { display:flex; align-items:center; gap:24px; width:44px; height:44px; border-radius:22px; }
+  .card s { text-decoration-color:var(--accent); text-decoration-thickness:8px; }
+</style>
+
+</head>
+
+<body>
+<!-- ch01. Listyo PART 6. Numbers spoken: 30 November, 8 saksi, 5 dari 6, 18 lokasi. -->
+<div id="stage">
+  <div id="world">
+    <div class="it seat empty" id="e1" style="left:400px;top:520px;width:290px;">KOSONG<small>Kamis lalu</small></div>
+    <div class="it cal" id="e2" style="left:960px;top:520px;"><div class="d">SENIN</div><div class="n">30</div><div class="m">NOVEMBER</div></div>
+    <div class="it seat empty" id="e3" style="left:1520px;top:520px;width:290px;">KOSONG<small>panggilan kedua</small></div>
+    <div class="it stamp" id="e4" style="left:960px;top:790px;font-size:70px;">Kosong lagi</div>
+    <div class="it hd" id="e5" style="left:2880px;top:290px;">Sidang tetap jalan <span class="acc">tanpa dia</span></div>
+    <div class="it lab" id="e6" style="left:2880px;top:350px;">kata Polri</div>
+    <div class="it x" id="e7" style="left:2880px;top:540px;"><div class="person" style="color:var(--slate)"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="it chip acc" id="e8" style="left:2880px;top:740px;">8 saksi didengar</div>
+    <div class="it chip light" id="e9" style="left:4800px;top:290px;">Senin sore · putusan</div>
+    <div class="it stamp" id="e10" style="left:4800px;top:470px;font-size:180px;">PTDH</div>
+    <div class="it card" id="e11" style="left:4800px;top:700px;width:1300px;">Pemberhentian <span class="acc">Tidak Dengan Hormat</span></div>
+    <div class="it hd" id="e12" style="left:6720px;top:290px;">Menurut Polri, dia terbukti</div>
+    <div class="it card" id="e13" style="left:6300px;top:520px;width:700px;">menyalahgunakan<br><span class="acc">wewenang</span></div>
+    <div class="it card" id="e14" style="left:7140px;top:520px;width:700px;">memerintahkan<br><span class="acc">akses ilegal</span></div>
+    <div class="it chip" id="e15" style="left:8640px;top:290px;">Dua kali tidak hadir</div>
+    <div class="it card" id="e16" style="left:8640px;top:470px;width:600px;">Hak banding</div>
+    <div class="it strike" id="e17" style="left:8640px;top:470px;width:560px;"></div>
+    <div class="it stamp ink" id="e18" style="left:8640px;top:680px;">FINAL</div>
+    <div class="it lab" id="e19" style="left:8640px;top:790px;">kata Polri</div>
+    <div class="it hd" id="e20" style="left:10560px;top:290px;">6 tersangka dugaan makar</div>
+    <div class="it x" id="e21" style="left:10560px;top:520px;"><div style="display:flex;gap:36px"><div class="seat sm">PTDH<small>tersangka</small></div><div class="seat sm">PTDH<small>tersangka</small></div><div class="seat sm">PTDH<small>tersangka</small></div><div class="seat sm">PTDH<small>tersangka</small></div><div class="seat sm">PTDH<small>tersangka</small></div><div class="seat sm">?<small>keenam</small></div></div></div>
+    <div class="it chip acc" id="e22" style="left:10360px;top:740px;font-size:40px;">5 diberhentikan lewat sidang etik</div>
+    <div class="it card" id="e23" style="left:11070px;top:760px;width:520px;font-size:40px;">Irjen Slamet Uliandi<small>disidang Rabu, lewat Zoom</small></div>
+    <div class="it hd" id="e24" style="left:12480px;top:290px;font-size:58px;">Yang paling ramai: <span class="acc">sehari sebelumnya</span></div>
+    <div class="it chip light" id="e25" style="left:12480px;top:380px;">Minggu malam · HUT Golkar</div>
+    <div class="it card quote" id="e26" style="left:12480px;top:620px;width:1300px;"><div class="q">Presiden Prabowo menuding Listyo</div>ingin <span class="acc">membunuhnya</span> dan<br>menjatuhkan pemerintahannya</div>
+    <div class="it hd" id="e27" style="left:14400px;top:290px;">Yang kami cek</div>
+    <div class="it card" id="e28" style="left:13980px;top:540px;width:720px;">Bukti<small>tidak ditunjukkan,<br>di laporan yang kami baca</small></div>
+    <div class="it card" id="e29" style="left:14820px;top:540px;width:720px;">Tanggapan Listyo<small>atau kuasa hukumnya:<br>belum kami temukan</small></div>
+    <div class="it x" id="e30" style="left:16320px;top:541px;"><svg width="1350" height="558" viewBox="0 0 1500 620" style="overflow:hidden;border-radius:30px;background:#DCE7EE"><path d="M1464.3,312.3L1518.8,334.0L1576.8,352.0L1598.5,368.0L1615.9,383.9L1620.8,402.5L1673.0,422.0L1680.7,438.7L1651.7,442.2L1658.7,463.2L1686.8,484.0L1707.1,517.7L1725.1,516.6L1723.9,530.7L1748.2,536.1L1738.7,542.1L1772.0,555.6L1768.6,564.8L1747.8,567.0L1740.0,558.7L1713.1,555.2L1681.4,550.4L1656.9,530.0L1639.1,512.5L1622.8,484.8L1581.9,470.9L1555.3,479.9L1536.1,490.4L1540.1,513.8L1515.4,524.8L1497.9,519.4L1465.3,518.1L1464.9,414.9ZM1829.8,345.6L1841.7,355.7L1845.5,372.0L1835.6,380.4L1829.8,361.9L1822.4,349.7L1808.2,339.4L1790.3,326.0L1767.7,316.7L1776.4,309.1L1793.4,317.9L1804.0,324.9L1817.2,332.4ZM1787.7,414.3L1770.5,422.0L1754.5,429.4L1737.8,429.3L1712.0,420.2L1694.1,411.4L1696.7,401.6L1724.9,406.2L1742.0,403.7L1746.8,388.6L1751.3,387.8L1754.4,404.6L1772.2,402.2L1781.0,391.4L1798.6,380.1L1795.2,361.6L1813.9,361.0L1820.3,366.2L1819.7,383.6L1809.2,402.9L1792.7,405.4ZM1896.3,398.5L1905.8,405.7L1921.1,425.7L1935.9,436.4L1931.5,445.3L1922.7,448.4L1909.1,436.3L1895.3,416.2L1888.7,392.2L1892.9,389.2Z M961.0,510.9L964.6,503.5L991.6,496.3L1013.5,495.2L1023.4,491.3L1035.3,495.2L1023.7,503.8L991.1,517.7L964.7,526.9L964.2,517.2Z M340.9,-222.3L311.4,-226.9L270.8,-220.7L250.7,-193.8L258.1,-155.0L230.0,-169.7L203.1,-169.1L207.7,-194.4L180.0,-194.2L177.6,-158.8L160.6,-112.0L150.4,-83.8L152.6,-60.7L173.0,-59.8L185.8,-30.8L191.5,-3.3L209.0,14.8L228.0,18.5L244.2,34.9L234.0,47.8L213.3,51.6L210.8,35.4L185.1,21.6L179.7,27.2L167.3,15.1L162.0,-0.6L145.2,-18.5L130.0,-33.5L124.9,-14.9L118.9,-32.5L122.3,-52.3L131.6,-82.8L146.8,-115.6L164.0,-145.5L151.8,-174.8L152.2,-189.8L148.6,-207.8L127.7,-233.6L120.2,-249.9L131.1,-255.9L142.5,-284.2L129.7,-305.9L109.7,-329.8L94.6,-358.8L107.8,-364.8L122.2,-400.8L144.3,-402.3L162.6,-416.7L180.6,-424.5L194.2,-414.2L196.0,-394.1L217.2,-392.6L209.5,-357.6L210.2,-328.0L243.3,-347.7L252.7,-341.9L271.1,-342.8L277.5,-354.3L301.2,-352.1L325.1,-325.3L327.1,-292.9L352.4,-264.4L351.1,-236.9Z M1674.3,1636.4L1693.1,1639.1L1695.4,1688.9L1684.6,1703.5L1681.4,1738.0L1670.4,1726.2L1648.6,1756.3L1642.1,1753.9L1622.8,1752.5L1603.5,1715.8L1599.2,1687.7L1581.1,1651.1L1581.9,1632.0L1602.3,1635.7L1632.7,1650.1L1649.8,1644.3ZM998.0,1300.0L964.7,1319.1L937.5,1327.8L931.5,1347.4L919.8,1362.8L893.2,1363.7L873.5,1367.0L845.7,1360.2L823.2,1364.3L801.6,1366.0L783.0,1386.3L773.8,1384.6L758.0,1395.4L742.9,1407.5L720.0,1406.0L699.0,1406.0L665.6,1381.6L648.8,1374.4L649.5,1352.7L665.1,1347.6L670.4,1339.0L669.3,1325.6L673.1,1299.7L669.6,1277.8L653.0,1240.6L647.9,1219.9L649.2,1199.3L636.7,1175.9L635.9,1165.4L622.0,1151.2L618.0,1123.4L600.2,1095.5L595.8,1080.6L609.6,1095.7L599.1,1063.3L614.5,1073.4L623.9,1086.9L623.4,1069.0L607.8,1041.7L604.8,1030.8L597.5,1020.4L601.0,1000.6L607.3,992.1L611.6,975.0L608.3,955.1L621.2,930.7L623.6,956.5L636.9,933.2L662.4,921.9L677.7,907.5L701.7,895.2L715.9,892.6L724.6,896.7L749.4,884.2L768.4,880.5L773.1,873.2L781.5,870.1L798.8,870.9L831.8,861.2L848.9,846.4L856.9,828.6L875.3,811.8L876.8,798.6L877.6,780.8L899.5,752.9L912.7,781.2L926.2,774.6L915.0,759.1L924.8,743.3L938.6,750.3L942.5,725.5L959.6,709.5L967.2,696.7L983.0,691.1L983.5,682.1L997.3,685.9L997.8,677.7L1011.6,673.1L1026.8,668.7L1049.9,683.6L1067.5,702.8L1087.0,703.0L1107.0,706.1L1100.4,688.2L1115.4,662.3L1129.6,653.8L1124.7,645.8L1138.3,627.4L1157.3,616.1L1173.4,619.9L1199.8,613.9L1199.3,597.5L1176.2,586.9L1192.9,582.2L1213.7,590.2L1230.5,603.3L1256.9,611.5L1265.8,608.3L1285.3,618.1L1303.6,609.0L1315.5,611.7L1322.8,605.6L1337.2,621.5L1328.8,638.7L1316.9,651.7L1306.1,652.8L1309.7,665.7L1300.5,681.9L1289.4,697.8L1291.6,707.0L1316.6,725.0L1340.8,735.4L1356.9,746.7L1379.7,766.1L1388.5,766.0L1404.9,774.4L1409.7,784.6L1439.7,795.7L1460.4,784.5L1466.6,766.9L1472.9,752.3L1476.8,734.4L1486.4,708.5L1482.0,692.8L1484.2,683.4L1480.6,664.8L1484.8,640.5L1490.8,634.0L1485.9,623.3L1493.5,606.2L1499.4,588.6L1500.2,579.5L1511.9,567.5L1520.7,583.1L1522.9,603.3L1530.8,607.1L1532.0,620.6L1543.5,637.0L1545.8,655.3L1544.7,667.0L1556.0,692.4L1576.2,680.2L1586.6,693.9L1601.7,706.6L1598.4,721.0L1605.2,749.0L1609.9,765.3L1617.8,769.3L1626.3,797.4L1623.3,814.6L1633.4,837.0L1667.4,854.4L1689.7,870.3L1710.7,884.8L1706.6,892.9L1724.5,914.0L1736.7,950.6L1749.3,943.1L1762.1,957.9L1769.7,952.6L1775.2,988.7L1797.4,1009.8L1812.0,1023L1836.5,1051.0L1845.4,1079.0L1846.2,1099.0L1844.0,1120.8L1858.9,1150.9L1857.1,1182.5L1851.7,1199.2L1843.2,1231.5L1843.9,1252.5L1837.7,1278.8L1823.8,1312.5L1800.6,1330.8L1789.1,1360.0L1778.6,1378.7L1769.3,1411.7L1757.2,1430.9L1749.3,1459.9L1745.2,1486.9L1746.8,1499.4L1728.8,1513.2L1693.7,1514.7L1664.6,1531.0L1650.3,1546.5L1631.3,1563.8L1605.3,1546.0L1586.1,1538.9L1590.9,1518.1L1573.7,1525.6L1546.3,1554.7L1519.1,1543.8L1501.3,1537.4L1483.3,1534.6L1452.9,1523.0L1432.7,1498.6L1426.8,1468.7L1419.6,1449.0L1404.1,1433.2L1373.9,1428.6L1384.2,1409.9L1376.6,1381.6L1361.2,1408.0L1333.3,1415.0L1349.8,1393.8L1354.6,1371.9L1366.7,1353.4L1364.2,1325.5L1338.6,1357.6L1319.0,1370.5L1307.0,1400.8L1282.5,1385.1L1283.5,1365.0L1263.8,1337.6L1247.2,1323.6L1253.1,1315.0L1212.8,1292.5L1190.8,1291.4L1160.6,1273.5L1104.3,1276.9L1063.7,1290.1L1027.9,1302.5Z M831.1,-171.6L815.1,-196.2L842.0,-195.0L852.9,-183.3L844.6,-155.6ZM886.2,-84.4L894.1,-93.3L897.5,-113.1L914.8,-115.0L909.8,-93.5L933.0,-124.3L930.0,-93.9L918.7,-83.4L908.9,-63.3L899.0,-53.8L879.7,-75.9ZM1005.2,-34.5L1008.4,-13.5L1010.2,4.3L999.5,33.2L988.0,1.0L973.3,17.0L983.4,40.3L974.4,55.1L937.5,36.8L928.7,13.9L938.2,-1.1L918.3,-16.1L908.4,-3.0L893.6,-4.2L870.4,13.5L865.3,4.2L877.6,-22.5L897.4,-31.4L914.4,-43.4L925.5,-29.0L949.5,-37.7L954.5,-51.9L976.7,-52.7L974.9,-77.3L1000.3,-62.2L1002.9,-46.3ZM758.0,-63.2L716.3,-33.0L731.6,-55.3L754.3,-74.9L773.1,-97.0L789.6,-128.7L795.2,-102.6L774.5,-85.1ZM878.4,-351.5L873.2,-337.8L883.9,-314.2L875.6,-287.0L857.1,-276.2L852.3,-249.9L859.3,-224.0L875.9,-220.5L889.8,-224.3L929,-206.3L925.9,-188.8L936.2,-181.0L933.0,-166.2L908.5,-182.0L896.9,-198.9L888.9,-187.1L868.9,-206.4L840.3,-201.7L824.7,-208.8L826.3,-222.2L836.1,-230.4L826.7,-237.9L822.6,-226.2L807.1,-244.9L802.5,-259.1L801.3,-290.3L813.9,-279.5L817.2,-330.9L827.4,-360.8L846.5,-360.7L865.8,-351.3L875.4,-359.9ZM869.0,-130.2L864.1,-145.5L882.9,-135.6L902.9,-135.6L902.3,-122.2L887.7,-108.6L867.8,-99.0L866.7,-113.9ZM977.7,-154.2L986.5,-118.4L962.3,-126.9L962.9,-116.1L970.6,-96.4L955.7,-89.2L954.4,-111.7L944.9,-113.4L940.1,-132.7L958.5,-130.2L958.0,-142.4L938.9,-166.9L969.0,-166.2Z M179.7,27.2L185.1,21.6L210.8,35.4L213.3,51.6L234.0,47.8L244.2,34.9L251.5,37.8L270.0,56.9L283.1,78.0L284.9,99.2L281.7,113.5L284.7,124.3L287.0,142.9L298.0,151.6L310.4,179.4L309.8,190.0L287.5,192.1L257.8,168.8L220.6,143.9L217.0,127.9L198.8,106.8L194.5,80.8L183.2,63.6L186.6,40.6ZM738.4,100.6L711.2,95.3L675.1,95.3L664.3,131.1L652.2,142.0L636.0,185.7L610.5,192.4L580.7,183.6L565.7,186.3L547.4,202.2L527.4,199.9L507.2,206.4L485.7,188.6L480.4,167.6L503.4,178.3L527.6,172.5L533.9,145.9L547.4,139.9L585.0,133.1L607.5,108.3L623.0,88.3L637.3,104.7L643.8,93.9L658.9,94.9L660.7,74.8L662.1,59.3L686.3,37.4L702.1,12.7L714.8,12.5L731.0,28.5L732.4,42.3L753.1,51.1L779.2,60.5L777.0,72.9L755.9,74.5L761.6,89.9Z M662.1,59.3L660.7,74.8L658.9,94.9L643.8,93.9L637.3,104.7L623.0,88.3L635.5,76.6Z" fill="#E8E2D6" stroke="#B9B2A4" stroke-width="2"/><path d="M1464.3,312.3L1464.9,414.9L1465.3,518.1L1437.4,492.0L1405.5,485.7L1397.8,494.7L1358.0,495.7L1371.3,469.8L1391.1,461.1L1382.9,426.7L1367.8,400.2L1307.0,373.5L1281.1,370.9L1234.0,341.8L1224.7,357.1L1212.6,359.8L1205.5,348.3L1205.4,334.6L1181.4,319.2L1215.2,307.9L1237.6,308.5L1235.0,300.2L1189.0,300.1L1176.5,281.4L1148.5,275.6L1135.3,260.0L1177.6,252.4L1193.6,242.2L1244.0,255.1L1249.0,266.8L1257.8,317.6L1290.3,336.4L1316.5,303.0L1352.5,284.1L1380.5,284.1L1407.4,295.0L1430.6,306.3ZM961.0,510.9L964.2,517.2L964.7,526.9L944.3,550.6L917.4,557.7L913.6,553.8L916.5,543.0L929.9,523.6ZM1251.1,447.6L1248.1,423.8L1253.6,412.5L1260.2,401.8L1267.3,411.0L1267.3,426.1ZM738.4,100.6L720.6,129.0L743.6,158.8L738.2,173.2L773.5,202.3L736.3,206.0L725.8,227.4L727.1,255.8L696.9,277.3L696.2,308.6L684.1,356.7L679.4,345.5L643.7,359.7L631.3,340.4L608.9,338.6L593.2,328.6L555.9,339.9L544.5,324.7L523.9,326.4L498.0,322.8L493.1,280.6L477.5,271.9L462.4,245.0L458.1,217.6L461.7,188.4L480.4,167.6L485.7,188.6L507.2,206.4L527.4,199.9L547.4,202.2L565.7,186.3L580.7,183.6L610.5,192.4L636.0,185.7L652.2,142.0L664.3,131.1L675.1,95.3L711.2,95.3ZM1099.2,318.6L1133.7,327.8L1145.1,351.8L1118.7,338.9L1092.4,336.2L1074.7,338.3L1053.0,337.2L1060.3,319.9ZM1020.8,349.7L999.1,344.0L993.0,330.4L1024.7,328.9L1032.5,339.3ZM1054.0,162.3L1056.3,179.5L1074.8,182.2L1077.8,195.0L1076.1,222.5L1059.9,219.4L1055.1,238.5L1068.0,255.1L1059.2,258.9L1046.6,239.0L1037.3,198.9L1043.6,173.8ZM896.9,203.1L933.0,201.8L964.0,179.0L969.5,186.0L944.3,217.2L920.6,223.2L890.5,217.1L838.1,218.6L810.7,223.1L806.2,246.9L834.3,274.9L851.2,260.6L909.8,249.9L907.3,264.4L893.6,259.8L879.9,278.3L852.3,290.4L882.0,330.7L876.3,341.5L904.5,377.9L904.2,398.6L887.5,407.8L875.2,396.7L890.3,370.9L859.5,383.1L851.7,374.4L855.8,362.2L833.1,343.8L835.5,313.1L814.5,322.7L817.2,359.4L818.5,404.5L798.6,409.0L785.1,399.8L794.0,370.8L789.2,340.4L776.0,340.2L766.2,318.6L779.2,298.0L783.8,273.1L799.5,225.8L806.0,212.8L832.8,189.5L857.3,198.8ZM814.2,554.4L772.6,532.1L801.8,525.8L818.3,535.5L829.3,545.2L827.4,553.8ZM847.1,499.6L868.0,497.2L896.1,485.6L891.5,503.2L844.3,512.3L802.5,508.3L802.5,496.7L827.4,490.1ZM750.3,494.1L769.7,491.5L777.5,505.0L741.3,511.4L719.4,515.7L702.6,515.4L713.3,497.1L730.6,496.8L739.0,485.6ZM443.4,432.7L447.7,443.9L508.0,447.1L514.8,434.0L573.1,449.2L584.5,469.7L631.6,475.5L670.2,494.4L634.3,506.5L599.7,493.7L571.4,494.5L538.8,492.2L509.4,486.5L473.0,474.4L450.0,471.2L436.9,475.2L379.7,462.2L374.2,448.6L345.4,446.2L367.0,416.1L405.1,417.9L430.4,430.3ZM314.2,264.7L319.5,286.6L330.5,304.1L353.5,306.9L368.8,326.8L360.9,365.9L359.7,414.7L324.8,415.3L298.4,388.9L258.1,363.2L244.7,344.2L221.0,318.6L205.4,295.0L181.4,251.1L153.8,224.8L144.7,197.9L133.0,173.3L104.8,153.6L88.4,126.6L64.7,109.1L32.0,74.3L29.3,58.3L49.4,59.6L98.0,65.7L125.8,96.4L150.1,117.8L167.4,130.9L197.1,164.7L229.1,165.2L255.4,186.7L273.6,213.0L297.5,227.3L284.9,253.0L302.9,263.9Z" fill="#FFD23F" stroke="#1B2430" stroke-width="3"/></svg></div>
+    <div class="it x" id="e31" style="left:16320px;top:541px;"><svg width="1350" height="558" viewBox="0 0 1500 620" style="overflow:visible"><circle cx="654" cy="503" r="17" fill="#FF5A36" stroke="#fff" stroke-width="7"/></svg></div>
+    <div class="it card" id="e32" style="left:16174px;top:385px;width:980px;font-size:46px;">Kamis, forum internasional di Bali<small>Prabowo menyinggung pemecatan itu lagi</small></div>
+    <div class="it chip light" id="e33" style="left:16174px;top:545px;font-size:36px;">menurut CNN Indonesia</div>
+    <div class="it chip" id="e34" style="left:18240px;top:290px;">Bareskrim · dilaporkan</div>
+    <div class="it stat ink" id="e35" style="left:17820px;top:500px;">18</div>
+    <div class="it lab" id="e36" style="left:17820px;top:650px;">lokasi digeledah</div>
+    <div class="it card" id="e37" style="left:18660px;top:450px;width:640px;">Senjata api<small>diterima dari Propam</small></div>
+    <div class="it chip acc" id="e38" style="left:18660px;top:650px;font-size:40px;">jumlah & jenis: belum dibuka</div>
+    <div class="it chip hi" id="e39" style="left:20160px;top:290px;">Ingat</div>
+    <div class="it card ink" id="e40" style="left:20160px;top:420px;width:900px;">PTDH = sanksi etik</div>
+    <div class="it card" id="e41" style="left:20160px;top:600px;width:900px;">Pidana makarnya<small>belum diadili</small></div>
+    <div class="it stamp" id="e42" style="left:20160px;top:780px;font-size:56px;">Tersangka belum tentu bersalah</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="l0">PART 6 · tersangka belum tentu bersalah</div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = "" || ch.kicker || ''; $('cTitle').textContent = "" || ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+window.FRAME_ZOOM = 0.88; window.FRAME_CY = 490;  // keep content clear of the 3-line subtitle block
+const T0 = 2.15;  // nothing pops under the 2 s title card
+const IT = [{id:"e1",tin:(K.at("a1")),tout:Infinity,rot:-2},{id:"e2",tin:(K.word("a1","senin",0)),tout:Infinity,rot:0},{id:"e3",tin:(K.word("a1","panggilan",0)),tout:Infinity,rot:2},{id:"e4",tin:(K.word("a1","kosong",1)),tout:Infinity,rot:-3},{id:"e5",tin:(K.at("a2")),tout:Infinity,rot:0},{id:"e6",tin:(K.at("a2")),tout:Infinity,rot:0},{id:"e7",tin:(K.word("a2","8",0)),tout:Infinity,rot:0,fade:1},{id:"e8",tin:(K.word("a2","8",0)),tout:Infinity,rot:0},{id:"e9",tin:(K.at("a3")),tout:Infinity,rot:0},{id:"e10",tin:(K.word("a3","putusannya",0)),tout:Infinity,rot:-4},{id:"e11",tin:(K.word("a3","pemberhentian",0)),tout:Infinity,rot:0},{id:"e12",tin:(K.at("a4")),tout:Infinity,rot:0},{id:"e13",tin:(K.word("a4","menyalahgunakan",0)),tout:Infinity,rot:-1.5},{id:"e14",tin:(K.word("a4","memerintahkan",0)),tout:Infinity,rot:1.5},{id:"e15",tin:(K.at("a5")),tout:Infinity,rot:0},{id:"e16",tin:(K.word("a5","dia",0)),tout:Infinity,rot:0},{id:"e17",tin:(K.word("a5","tidak",1)),tout:Infinity,rot:-6},{id:"e18",tin:(K.word("a5","final",0)),tout:Infinity,rot:-3},{id:"e19",tin:(K.word("a5","final",0)),tout:Infinity,rot:0},{id:"e20",tin:(K.at("a6")),tout:Infinity,rot:0},{id:"e21",tin:(K.word("a6","lima",0)),tout:Infinity,rot:0,fade:1},{id:"e22",tin:(K.word("a6","diberhentikan",0)),tout:Infinity,rot:-1},{id:"e23",tin:(K.word("a6","keenam",0)),tout:Infinity,rot:1.5},{id:"e24",tin:(K.at("a7")),tout:Infinity,rot:0},{id:"e25",tin:(K.word("a7","minggu",0)),tout:Infinity,rot:0},{id:"e26",tin:(K.word("a7","menuding",0)),tout:Infinity,rot:0},{id:"e27",tin:(K.at("a8")),tout:Infinity,rot:0},{id:"e28",tin:(K.word("a8","bukti",0)),tout:Infinity,rot:-1.5},{id:"e29",tin:(K.word("a8","tanggapan",0)),tout:Infinity,rot:1.5},{id:"e30",tin:(K.at("a9")),tout:Infinity,rot:0,fade:1},{id:"e31",tin:(K.word("a9","bali",0)),tout:Infinity,rot:0,fade:1},{id:"e32",tin:(K.word("a9","bali",0)),tout:Infinity,rot:0},{id:"e33",tin:(K.word("a9","menurut",0)),tout:Infinity,rot:0},{id:"e34",tin:(K.at("a10")),tout:Infinity,rot:0},{id:"e35",tin:(K.word("a10","18",0)),tout:Infinity,rot:0},{id:"e36",tin:(K.word("a10","18",0)),tout:Infinity,rot:0},{id:"e37",tin:(K.word("a10","senjata",0)),tout:Infinity,rot:0},{id:"e38",tin:(K.word("a10","jumlah",0)),tout:Infinity,rot:-1.5},{id:"e39",tin:(K.at("a11")),tout:Infinity,rot:0},{id:"e40",tin:(K.word("a11","ptdh",0)),tout:Infinity,rot:0},{id:"e41",tin:(K.word("a11","pidana",0)),tout:Infinity,rot:0},{id:"e42",tin:(K.word("a11","tersangka",0)),tout:Infinity,rot:-2}].map((o) => ({...o, tin: Math.max(T0, o.tin), el: $(o.id)}));
+const LOW = [["l0",(K.at("a1")),(K.at("a11")-0.3)]].map(([id, a, b]) => [$(id), Math.max(T0 + 0.6, a), b]);
+const CAM = [{t:0,x:960,y:540,z:1},{t:(K.at("a2"))-0.35,x:2880,y:540,z:1},{t:(K.at("a3"))-0.35,x:4800,y:540,z:1},{t:(K.at("a4"))-0.35,x:6720,y:540,z:1},{t:(K.at("a5"))-0.35,x:8640,y:540,z:1},{t:(K.at("a6"))-0.35,x:10560,y:540,z:1},{t:(K.at("a7"))-0.35,x:12480,y:540,z:1},{t:(K.at("a8"))-0.35,x:14400,y:540,z:1},{t:(K.at("a9"))-0.35,x:16320,y:540,z:1},{t:(K.at("a10"))-0.35,x:18240,y:540,z:1},{t:(K.at("a11"))-0.35,x:20160,y:540,z:1}];
+function seek(t) {
+  K.cam16($('world'), CAM, t);
+  K.titleCard($('card'), t, 2.0);
+  IT.forEach((o) => {
+    if (o.fade) { o.el.style.opacity = K.clamp((t - o.tin) / 0.3) * (1 - K.clamp((t - o.tout) / 0.25)); o.el.style.transform = 'translate(-50%,-50%)'; }
+    else K.pop(o.el, t, o.tin, o.tout, o.rot);
+    if (o.draw) o.el.querySelectorAll('[data-draw]').forEach((p) => { p.style.strokeDashoffset = 1 - K.easeInOut(K.prog(t, o.tin, o.draw)); });
+  });
+  LOW.forEach(([el, a, b]) => K.lower(el, t, a, b));
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

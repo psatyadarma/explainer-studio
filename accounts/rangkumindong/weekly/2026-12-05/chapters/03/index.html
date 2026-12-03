@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="../../../../../../styles/sticker/characters/budi.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  .it { position:absolute; transform:translate(-50%,-50%); opacity:0; width:max-content; max-width:1600px; box-sizing:border-box; }
+  .nw { white-space:nowrap; }
+  .big { font-weight:900; font-size:116px; letter-spacing:-4px; line-height:1.02; text-align:center; white-space:nowrap; }
+  .big .acc, .hd .acc, .card .acc { color:var(--accent); }
+  .hd { font-weight:900; font-size:66px; letter-spacing:-1.5px; text-align:center; white-space:nowrap; }
+  .stat { font-weight:900; font-size:230px; letter-spacing:-9px; color:var(--accent); line-height:1; white-space:nowrap; }
+  .stat.ink { color:var(--ink); } .stat.slate { color:var(--slate); }
+  .lab { font-weight:800; font-size:44px; color:var(--slate); text-align:center; white-space:nowrap; }
+  .card { background:#fff; border-radius:28px; padding:28px 42px; text-align:center; font-weight:900; font-size:54px; line-height:1.15;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card small { display:block; font-weight:700; font-size:32px; color:var(--slate); margin-top:10px; line-height:1.25; }
+  .card .q { font-weight:800; font-size:30px; color:var(--slate); margin-bottom:10px; text-align:left; }
+  .card.quote { text-align:left; border-left:16px solid var(--accent); }
+  .card.ink { background:var(--ink); color:#fff; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card.ink small { color:#c9d3dc; }
+  .card.dim { color:var(--slate); }
+  .chip { background:var(--ink); color:#fff; font-weight:800; font-size:48px; padding:16px 30px; border-radius:18px; white-space:nowrap;
+          box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .chip.acc { background:var(--accent); } .chip.light { background:#fff; color:var(--ink); } .chip.hi { background:var(--hi); color:var(--ink); }
+  .stamp { background:var(--accent); color:#fff; font-weight:900; font-size:84px; letter-spacing:-2px; padding:12px 34px; border-radius:18px;
+           white-space:nowrap; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .stamp.ink { background:var(--ink); }
+  .arrow { font-weight:900; font-size:120px; color:var(--accent); line-height:1; }
+  .cal { width:300px; background:#fff; border-radius:26px; overflow:hidden; text-align:center; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .cal .d { background:var(--accent); color:#fff; font-weight:900; font-size:40px; padding:12px 0; letter-spacing:2px; }
+  .cal.ink .d { background:var(--ink); }
+  .cal .n { font-weight:900; font-size:150px; letter-spacing:-6px; line-height:1.05; padding-top:6px; }
+  .cal .m { font-weight:800; font-size:40px; color:var(--slate); padding-bottom:18px; letter-spacing:2px; }
+  .cal.sm { width:220px; } .cal.sm .n { font-size:104px; } .cal.sm .d, .cal.sm .m { font-size:32px; }
+  .strike { height:16px; background:var(--accent); border-radius:8px; }
+  .dots { display:grid; gap:18px; }
+  .dots i { display:block; border-radius:50%; background:rgba(62,85,104,.25); }
+  .dots i.on { background:var(--accent); }
+  .dots.ov i { background:transparent; } .dots.ov i.on { background:var(--accent); }
+  .person { display:flex; gap:22px; }
+  .person i { display:block; width:70px; height:150px; position:relative; }
+  .person i::before { content:''; position:absolute; left:15px; top:0; width:40px; height:40px; border-radius:50%; background:currentColor; }
+  .person i::after { content:''; position:absolute; left:0; top:48px; width:70px; height:100px; border-radius:35px 35px 12px 12px; background:currentColor; }
+  .phone { width:440px; height:620px; background:var(--ink); border-radius:56px; padding:26px; box-sizing:border-box; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .phone .scr { background:#E9E4DA; border-radius:34px; height:100%; padding:30px 22px; box-sizing:border-box; display:flex; flex-direction:column; gap:18px; }
+  .phone .bub { background:#fff; border-radius:22px 22px 22px 6px; padding:20px 22px; font-weight:800; font-size:36px; line-height:1.2; }
+  .phone .who { font-weight:800; font-size:26px; color:var(--slate); }
+  .budi { width:340px; height:453px; }
+  .budi > div { position:absolute; inset:0; }
+  .lower { bottom:auto; top:132px; }
+
+  .dots i.dpd { background:var(--slate); }
+  .seat { width:200px; height:210px; border-radius:26px; background:var(--ink); color:var(--hi); font-weight:900; font-size:40px;
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .seat small { color:#fff; font-size:26px; font-weight:800; }
+  .seat.empty { background:transparent; border:8px dashed var(--accent); box-shadow:none; color:var(--accent); }
+  .seat.empty small { color:var(--accent); }
+  .gbar { position:absolute; width:170px; border-radius:18px 18px 0 0; background:var(--slate); opacity:0; }
+  .gbar.acc { background:var(--accent); } .gbar.green { background:#2E8B57; } .gbar.down { border-radius:0 0 18px 18px; background:var(--accent); }
+  .icon { width:150px; height:150px; display:block; margin:0 auto 12px; }
+  .note { position:absolute; left:440px; top:50px; z-index:6; background:#fff; color:var(--slate); border:3px solid var(--slate); border-radius:12px;
+          padding:5px 14px; font-weight:800; font-size:24px; opacity:0; }
+  .check { color:#2E8B57; }
+
+  .pin { width:34px; height:34px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 7px #fff,0 8px 14px rgba(27,36,48,.25); }
+  .pin.ink { background:var(--ink); } .pin.slate { background:var(--slate); }
+  .seat.sm { width:180px; height:190px; font-size:34px; }
+  .tube { width:70px; height:230px; border-radius:12px 12px 35px 35px; border:7px solid var(--ink); background:linear-gradient(to top, #F4A6A0 55%, #fff 55%); }
+  .mon { display:grid; grid-template-columns:repeat(11, 44px); gap:12px; }
+  .mon i { display:block; width:44px; height:32px; border-radius:6px; background:var(--slate); position:relative; }
+  .mon i::after { content:''; position:absolute; left:16px; bottom:-8px; width:12px; height:6px; background:var(--slate); }
+  .mdots { display:grid; grid-template-columns:repeat(61, 14px); gap:6px; }
+  .mdots i { display:block; width:14px; height:14px; border-radius:50%; background:var(--slate); opacity:.55; }
+  .pass { width:300px; height:400px; border-radius:26px; background:#7A2E3A; color:#F3D58A; display:flex; flex-direction:column; align-items:center;
+          justify-content:center; gap:16px; font-weight:900; font-size:44px; letter-spacing:3px; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .pass .em { width:120px; height:120px; border-radius:50%; border:8px solid #F3D58A; }
+  .tray { width:420px; height:250px; border-radius:30px; background:#fff; border:10px solid var(--slate); display:flex; align-items:center; justify-content:center;
+          box-shadow:0 18px 26px rgba(27,36,48,.22); }
+  .tray i { display:block; width:300px; height:140px; border-radius:60px; background:#D98C8C; }
+  .door { width:330px; height:460px; border-radius:20px 20px 0 0; background:var(--ink); position:relative; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .door::after { content:''; position:absolute; right:40px; top:220px; width:30px; height:30px; border-radius:50%; background:var(--hi); }
+  .rack { width:260px; height:360px; border-radius:18px; background:var(--ink); padding:22px; box-sizing:border-box; display:flex; flex-direction:column; gap:14px;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .rack i { display:block; height:44px; border-radius:8px; background:#3E5568; position:relative; }
+  .rack i::after { content:''; position:absolute; right:14px; top:15px; width:14px; height:14px; border-radius:50%; background:#2E8B57; }
+  .num { font-weight:900; font-size:170px; line-height:1; letter-spacing:-6px; }
+  .tgl { display:flex; align-items:center; gap:24px; width:44px; height:44px; border-radius:22px; }
+  .card s { text-decoration-color:var(--accent); text-decoration-thickness:8px; }
+</style>
+
+</head>
+
+<body>
+<!-- ch03. Wapres PART 7. Numbers spoken: 1 Desember, 1, 2, 7 Desember, 732, 11 Desember. -->
+<div id="stage">
+  <div id="world">
+    <div class="it chip light" id="e1" style="left:960px;top:290px;">Selasa, 1 Desember</div>
+    <div class="it card" id="e2" style="left:960px;top:440px;width:900px;">MPR: dua calon wapres</div>
+    <div class="it stamp" id="e3" style="left:960px;top:640px;">LOLOS VERIFIKASI</div>
+    <div class="it card" id="e4" style="left:2460px;top:540px;width:680px;"><span class="num">1</span><br>Andi Amran Sulaiman<small>Menteri Pertanian</small></div>
+    <div class="it card" id="e5" style="left:3300px;top:540px;width:680px;"><span class="num">2</span><br>Sugiono<small>&nbsp;</small></div>
+    <div class="it card" id="e6" style="left:4800px;top:420px;width:900px;">Pakta integritas<small>ditandatangani keduanya</small></div>
+    <div class="it stamp ink" id="e7" style="left:4800px;top:640px;">Tidak boleh mundur</div>
+    <div class="it lab" id="e8" style="left:6280px;top:290px;">Presiden Prabowo, di HUT Golkar</div>
+    <div class="it card quote" id="e9" style="left:6280px;top:420px;width:760px;">jangan saling serang</div>
+    <div class="it card quote" id="e10" style="left:6280px;top:600px;width:760px;">jangan main uang</div>
+    <div class="it card" id="e11" style="left:7160px;top:420px;width:780px;font-size:46px;">Panen bawang putih, Lombok Timur<small>bercanda: "petani mungkin maunya Amran"</small></div>
+    <div class="it chip acc" id="e12" style="left:7160px;top:640px;">tapi: terserah MPR</div>
+    <div class="it hd" id="e13" style="left:8640px;top:290px;">Dukungan mulai terlihat</div>
+    <div class="it card" id="e14" style="left:8210px;top:520px;width:720px;">PAN → Sugiono<small>menurut CNN Indonesia</small></div>
+    <div class="it card" id="e15" style="left:9070px;top:520px;width:780px;font-size:48px;">PDIP → suara bulat<small>kata Said Abdullah · nama belum diumumkan</small></div>
+    <div class="it big" id="e16" style="left:10560px;top:440px;">Voting <span class="acc">atau</span> musyawarah?</div>
+    <div class="it stamp ink" id="e17" style="left:10560px;top:630px;">Belum diputuskan</div>
+    <div class="it card" id="e18" style="left:11920px;top:450px;width:520px;">Gerindra<small>ingin musyawarah</small></div>
+    <div class="it card" id="e19" style="left:12480px;top:450px;width:520px;">Ketua DPD<small>condong ke aklamasi</small></div>
+    <div class="it card" id="e20" style="left:13040px;top:450px;width:520px;">Senator DPD Kaltim<small>minta voting</small></div>
+    <div class="it chip acc" id="e21" style="left:12480px;top:700px;font-size:44px;">Panitia Ad Hoc MPR: sampai 7 Desember</div>
+    <div class="it x" id="e22" style="left:14400px;top:410px;"><div class="mdots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="it stat ink" id="e23" style="left:13980px;top:690px;font-size:150px;">732</div>
+    <div class="it lab" id="e24" style="left:13980px;top:800px;">anggota MPR</div>
+    <div class="it card" id="e25" style="left:14800px;top:700px;width:720px;">surat suara tertulis<small>suara terbanyak menang</small></div>
+    <div class="it cal" id="e26" style="left:16320px;top:470px;"><div class="d">JUMAT</div><div class="n">11</div><div class="m">DESEMBER</div></div>
+    <div class="it chip" id="e27" style="left:16320px;top:720px;">Paripurna, kata MPR</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="l0">PART 7 · Pemilihan wapres</div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = "" || ch.kicker || ''; $('cTitle').textContent = "Wapres: nomor 1 dan nomor\u00a02" || ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+window.FRAME_ZOOM = 0.88; window.FRAME_CY = 490;  // keep content clear of the 3-line subtitle block
+const T0 = 2.15;  // nothing pops under the 2 s title card
+const IT = [{id:"e1",tin:(K.at("c1")),tout:Infinity,rot:0},{id:"e2",tin:(K.word("c1","mpr",0)),tout:Infinity,rot:0},{id:"e3",tin:(K.word("c1","lolos",0)),tout:Infinity,rot:-3},{id:"e4",tin:(K.word("c2","nomor",0)),tout:Infinity,rot:-1.5},{id:"e5",tin:(K.word("c2","nomor",1)),tout:Infinity,rot:1.5},{id:"e6",tin:(K.at("c3")),tout:Infinity,rot:0},{id:"e7",tin:(K.word("c3","isinya",0)),tout:Infinity,rot:-3},{id:"e8",tin:(K.at("c4")),tout:Infinity,rot:0},{id:"e9",tin:(K.word("c4","saling",0)),tout:Infinity,rot:0},{id:"e10",tin:(K.word("c4","uang",0)),tout:Infinity,rot:0},{id:"e11",tin:(K.word("c4","panen",0)),tout:Infinity,rot:0},{id:"e12",tin:(K.word("c4","terserah",0)),tout:Infinity,rot:-2},{id:"e13",tin:(K.at("c5")),tout:Infinity,rot:0},{id:"e14",tin:(K.word("c5","pan",0)),tout:Infinity,rot:0},{id:"e15",tin:(K.word("c5","pdip",0)),tout:Infinity,rot:0},{id:"e16",tin:(K.word("c6","voting",0)),tout:Infinity,rot:0},{id:"e17",tin:(K.at("c6")),tout:Infinity,rot:-3},{id:"e18",tin:(K.word("c7","gerindra",0)),tout:Infinity,rot:-1},{id:"e19",tin:(K.word("c7","ketua",0)),tout:Infinity,rot:1},{id:"e20",tin:(K.word("c7","seorang",0)),tout:Infinity,rot:-1},{id:"e21",tin:(K.word("c7","panitia",0)),tout:Infinity,rot:0},{id:"e22",tin:(K.word("c8","732",0)),tout:Infinity,rot:0,fade:1},{id:"e23",tin:(K.word("c8","732",0)),tout:Infinity,rot:0},{id:"e24",tin:(K.word("c8","732",0)),tout:Infinity,rot:0},{id:"e25",tin:(K.word("c8","surat",0)),tout:Infinity,rot:0},{id:"e26",tin:(K.word("c9","jumat",0)),tout:Infinity,rot:-2},{id:"e27",tin:(K.at("c9")),tout:Infinity,rot:0}].map((o) => ({...o, tin: Math.max(T0, o.tin), el: $(o.id)}));
+const LOW = [["l0",(K.at("c1")),(T.duration-0.4)]].map(([id, a, b]) => [$(id), Math.max(T0 + 0.6, a), b]);
+const CAM = [{t:0,x:960,y:540,z:1},{t:(K.at("c2"))-0.35,x:2880,y:540,z:1},{t:(K.at("c3"))-0.35,x:4800,y:540,z:1},{t:(K.at("c4"))-0.35,x:6720,y:540,z:1},{t:(K.at("c5"))-0.35,x:8640,y:540,z:1},{t:(K.at("c6"))-0.35,x:10560,y:540,z:1},{t:(K.at("c7"))-0.35,x:12480,y:540,z:1},{t:(K.at("c8"))-0.35,x:14400,y:540,z:1},{t:(K.at("c9"))-0.35,x:16320,y:540,z:1}];
+function seek(t) {
+  K.cam16($('world'), CAM, t);
+  K.titleCard($('card'), t, 2.0);
+  IT.forEach((o) => {
+    if (o.fade) { o.el.style.opacity = K.clamp((t - o.tin) / 0.3) * (1 - K.clamp((t - o.tout) / 0.25)); o.el.style.transform = 'translate(-50%,-50%)'; }
+    else K.pop(o.el, t, o.tin, o.tout, o.rot);
+    if (o.draw) o.el.querySelectorAll('[data-draw]').forEach((p) => { p.style.strokeDashoffset = 1 - K.easeInOut(K.prog(t, o.tin, o.draw)); });
+  });
+  LOW.forEach(([el, a, b]) => K.lower(el, t, a, b));
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

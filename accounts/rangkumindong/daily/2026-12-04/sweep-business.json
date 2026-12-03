@@ -1,0 +1,147 @@
+{
+  "area": "business",
+  "run_date": "2026-12-04",
+  "checked": ["detikInet section page + terpopuler", "CNBC Indonesia tech section page", "Katadata digital", "CNN Indonesia teknologi", "DailySocial", "Bisnis teknologi (page failed to fetch)", "Storylines nvidia-huang-probe, anthropic-ipo", "Watch list found: startup shutdown (Ninja Xpress), Mekari cyberattack, scam/loan-app warning, Nvidia chip smuggling, AI data centres, consumer phone prices (Vivo X500, Xiaomi 18), pinjol debt"],
+  "events": [
+    {
+      "date": "2026-12-01",
+      "category": "BIZ",
+      "event": "PT Andiarta Muzizat, operator of logistics startup Ninja Xpress, entered liquidation after shareholders approved its dissolution, ending about 10 years of operations in Indonesia.",
+      "key_numbers": "Dissolution effective 10 Nov 2026 · liquidation announcement signed 20 Nov 2026 · creditors have 60 days to file claims · about 10 years of operations · 225 employees laid off (bisnisterkini, search result only)",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/20261201172805-4-790217/ninja-xpress-resmi-bubar-pemegang-saham-sepakat-likuidasi"},
+        {"label": "Katadata", "url": "https://katadata.co.id/digital/startup/6b0f7b3a6462d/ninja-xpress-resmi-tutup-setelah-10-tahun-umumkan-akhiri-perjalanan"},
+        {"label": "Bisnis", "url": "https://teknologi.bisnis.com/read/20261201/84/2026018/ninja-xpress-pamit-berhenti-beroperasi-setelah-10-tahun"}
+      ],
+      "why_it_matters": "Online sellers lose a courier and hundreds of staff lose jobs, a sign of how brutal the logistics price war is.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Covered by CNBC, Bisnis, Katadata, Fortune IDN, Monitor Indonesia; Katadata ran two pieces",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "TECH",
+      "event": "CNBC Indonesia, citing McAfee via Tom's Guide, reported 15 predatory loan apps on Google Play that harvested personal and financial data, three of them targeting Indonesian users.",
+      "key_numbers": "15 apps · about 8 million downloads in total · 3 apps aimed at Indonesia, about 2 million installs · apps since removed from Google Play",
+      "storyline": "online-scams",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261203114212-37-790797/15-aplikasi-jalan-masuk-maling-m-banking-banyak-warga-ri-download"}
+      ],
+      "why_it_matters": "Millions of phones may still hold apps that leak data used to harass borrowers and hijack m-banking accounts.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "TECH",
+      "event": "BSSN said it is handling the Mekari cyberattack that took down Mekari Jurnal and other services, and Mekari CEO Suwandi Soh apologised to customers.",
+      "key_numbers": "Attack the week before 3 Dec 2026 · BSSN statement 1 Dec 2026 · affected users and data not disclosed · outage began around payday 25 Nov 2026",
+      "storyline": "cyber-threats-gov",
+      "update_of": "E1258",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261203064913-37-790658/bssn-turun-tangan-mekari-lapor-kena-serangan-siber"},
+        {"label": "DailySocial", "url": "https://news.dailysocial.id/post/pelajaran-dari-insiden-mekari-untuk-perusahaan-pengguna-saas/"}
+      ],
+      "why_it_matters": "Businesses that run payroll and accounting on one SaaS app were frozen for over a week.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported Nvidia CEO Jensen Huang acknowledged under oath, in a closed-door US congressional session of over 11 hours, that some Nvidia chips were diverted to China, contradicting his earlier denials; Rubio said Nvidia pledged full cooperation.",
+      "key_numbers": "Session of 11+ hours on 1 Dec 2026 · Huang's written statement: 'to my knowledge Megaspeed did not divert chips to China' · no chip count or value given · Katadata says questioned 12 hours",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1339",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261203114533-37-790798/jensen-huang-akhirnya-mengaku-chip-nvidia-diselundupkan-ke-china"},
+        {"label": "detikInet (Terpopuler #5)", "url": "https://inet.detik.com/"},
+        {"label": "Katadata", "url": "https://katadata.co.id/digital/teknologi/6b0fbd93d877d/bos-nvidia-dicecar-soal-hubungan-dengan-terduga-mata-mata-cina-selama-12-jam"}
+      ],
+      "why_it_matters": "Upgrades E1339 from headline to confirmed admission; it hits the Nvidia story that already moved a US$1 T swing.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet Terpopuler #5 (chip smuggling proof); CNBC tech front page had 4 Huang stories on 3 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "TECH",
+      "event": "CNBC Indonesia, relaying Politico, reported Google and AWS are pushing to build AI training data centres outside the US, with Australia a main target, after Trump announced a plan to bar US firms from building data centres abroad and threatened very large taxes.",
+      "key_numbers": "Trump ban: no legal text, date or tax rate given · Queensland paused new permits · CNBC survey: 64% of US voters oppose a data centre within 10 miles, 13% support · 41% of planned US data-centre projects are in states with freezes or bans",
+      "storyline": "ai-data-centres",
+      "update_of": "E1346",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261202121155-37-790440/dilarang-presiden-google-dan-aws-ngotot-bangun-pusat-ai-di-dekat-ri"}
+      ],
+      "why_it_matters": "Decides whether Indonesia, already blocked on Nvidia servers, gets any of the next wave of AI data centres.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "BIZ",
+      "event": "Katadata reported PKB chair Muhaimin Iskandar (Cak Imin) highlighted Rp106 trillion of pinjol (online loan) debt and said Prabowo instructed it be stopped (headline only; article could not be opened).",
+      "key_numbers": "Rp106 triliun pinjol debt (headline) · date 2 Dec 2026 09:30 WIB",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Katadata", "url": "https://katadata.co.id/digital/fintech/6b0f82c0bd3fd/cak-imin-soroti-utang-pinjol-rp-106-triliun-sebut-prabowo-instruksikan-setop"}
+      ],
+      "why_it_matters": "A crackdown on pinjol could change who can borrow and how much UMKM and households pay.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Katadata featured a second Cak Imin pinjol/UMKM piece",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "TECH",
+      "event": "CNN Indonesia reported Vivo released the X500 series in Indonesia, and CNBC Indonesia headlined that the X500 Pro Max costs more than Rp30 million (headline only).",
+      "key_numbers": "X500 Pro Max price above Rp30 juta (CNBC headline; not verified in article) · launched 3 Dec 2026",
+      "storyline": "chip-ram-prices",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261203173207-206-1434710/vivo-x500-series-resmi-dirilis-cek-spek-dan-harganya"},
+        {"label": "CNBC Indonesia", "url": "https://cnbcindonesia.com/tech/20261203202034-37-791000/harga-vivo-x500-pro-max-di-ri-tembus-rp-30-juta-cek-fitur-jagoannya"}
+      ],
+      "why_it_matters": "Flagship phones now cost like a motorbike, tied to the chip and RAM price squeeze.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "TECH",
+      "event": "Xiaomi 18 Pro Series, with two 200 MP cameras, is confirmed to launch in Indonesia on 9 December 2026.",
+      "key_numbers": "Launch 9 Dec 2026 · two 200 MP cameras",
+      "storyline": "chip-ram-prices",
+      "update_of": "E1347",
+      "status": "upcoming",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261202161323-206-1434189/xiaomi-18-pro-series-dipastikan-rilis-di-indonesia-9-desember-2026"}
+      ],
+      "why_it_matters": "Indonesian pricing will show how much the RAM squeeze reaches buyers.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Ninja Xpress: reason for closure unconfirmed (price war/monopoly only in a headline); 225 layoffs from a search snippet only; bisnis idEA article and Katadata article blocked/failed",
+    "Pinjol Rp106T (Katadata) article could not be opened (fetch blocked); numbers and Prabowo instruction unverified",
+    "CNN Indonesia piece on Anthropic model reportedly breaking encryption (RSA-2048 rumour, also Katadata/CNN 2 Dec) could not be opened; worth a second look",
+    "Bisnis teknologi section page failed to load; CNBC/CNN terpopuler lists were empty; Telkom subsidiaries trimming, OVO-Superbank merger not re-checked"
+  ]
+}

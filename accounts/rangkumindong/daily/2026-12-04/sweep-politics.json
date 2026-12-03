@@ -1,0 +1,307 @@
+{
+ "area": "politics",
+ "run_date": "2026-12-04",
+ "checked": [
+  "Detik news section",
+  "CNN Indonesia nasional/politik",
+  "ANTARA politik (terkini/terpopuler)",
+  "Tempo politik (blocked by robots)",
+  "Presiden/Istana (NAF Bali)",
+  "DPR/MPR (Pilwapres, RUU Pemilu, Komisi III)",
+  "KPK",
+  "Polri/Bareskrim (makar)",
+  "TNI/Komnas HAM (Papua unrest)",
+  "Aceh flag Milad GAM (already E1354)",
+  "storyline: gibran-ijazah-mk",
+  "storyline: listyo-sigit-penyadapan",
+  "storyline: corruption-cases",
+  "storyline: pengadaan-480t (no new development)",
+  "storyline: definisi-korupsi (no new development)",
+  "storyline: tentara-bayaran-rusia (no new development)",
+  "storyline: survival-mode (not searched, economy area)"
+ ],
+ "events": [
+  {
+   "date": "2026-12-03",
+   "category": "POL",
+   "event": "Government sources and DPR members put the death toll from the 1 December Kendari clash and the unrest that followed in Papua at 13, and the President sent the Kapolri, TNI Commander and BIN head to Papua on 3 December.",
+   "key_numbers": "13 deaths per one outlet's tally as of 3 Dec (Kendari 1 · Jayapura 6 · Nduga 4 · Wamena 2) · 29 injured and 72 Papuan students evacuated in Kendari · 33 shophouses/homes burned in Jayapura · Menko Polkam: hoax of '18 dead' in Kendari triggered the Papua attacks (earlier reports gave 10 deaths) · 300 extra Polri personnel to Jayapura · 580 refugees in Sorong",
+   "storyline": "",
+   "update_of": "E1332",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Detik",
+     "url": "https://news.detik.com/berita/d-8781626/habiburokhman-ungkap-kelompok-dimobilisasi-terkait-kericuhan-maut-di-kendari"
+    },
+    {
+     "label": "Kaldera News",
+     "url": "https://www.kalderanews.com/2026/12/rincian-13-korban-tewas-imbas-ricuh-kendari-hingga-papua-desember-2026/"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5897483/mabes-polri-kirim-300-personel-tambahan-ke-jayapura-untuk-pengamanan"
+    }
+   ],
+   "why_it_matters": "A hoax about deaths set off a chain of deadly riots across several regions, and the toll is still being counted.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "ANTARA and Detik front pages dominated by Kendari/Papua items; Puan, PDIP, Komnas HAM, Haedar statements",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "POL",
+   "event": "At the New Asia Forum in Bali, Prabowo referred to his dismissal of ex-Kapolri Listyo Sigit before foreign leaders, saying a good leader knows how to fire someone very close, and reportedly hinting other generals could follow.",
+   "key_numbers": "Speech 3 Dec 2026 · quote per CNN Indonesia headline: 'Pemimpin yang baik tahu cara pecat orang yang sangat dekat' · 'other generals could follow' is per smaller outlets only",
+   "storyline": "listyo-sigit-penyadapan",
+   "update_of": "E1314",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261203102337-32-1434443/prabowo-singgung-pemecatan-listyo-sigit-di-forum-internasional"
+    },
+    {
+     "label": "Reqnews",
+     "url": "https://www.reqnews.com/read/news/100945/singgung-pemecatan-listyo-sigit-di-forum-internasional-prabowo-tegaskan-tak-lindungi-pelanggar-hukum"
+    }
+   ],
+   "why_it_matters": "The President is publicly framing the case to international audiences, which affects how investors and partners read Indonesia's stability.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNN Indonesia nasional top 2 items 3 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "POL",
+   "event": "Bareskrim said it searched 18 locations on 30 November, received firearms and ammunition from Divpropam, may name new suspects after a case conference, and is studying whether to summon ex-President Jokowi in the makar case; Habiburokhman (DPR Komisi III) said anyone including Jokowi may be summoned depending on evidence.",
+   "key_numbers": "18 simultaneous searches on 30 Nov (stage searches 28-30 Nov) · firearms count, type and owner not disclosed · forensic (labfor) tests planned · Komisi III asks Polri for updates every 2 weeks · Jokowi summons only 'being studied' per CNN headline; no official quote seen",
+   "storyline": "listyo-sigit-penyadapan",
+   "update_of": "E1338",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Detik",
+     "url": "https://news.detik.com/berita/d-8781915/habiburokhman-respons-temuan-senpi-kasus-makar-kaitkan-dengan-cerita-prabowo"
+    },
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/news/2026/12/03/104141/senjata-18-penggeledahan-dan-sinyal-jokowi-bakal-diperiksa-kasus-makar"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261202175010-32-1434251/bareskrim-kaji-pemanggilan-jokowi-di-kasus-dugaan-makar-ke-prabowo"
+    }
+   ],
+   "why_it_matters": "The case is widening to firearms and possibly a former president, but nothing is charged beyond the named police officers.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Detik featured; ANTARA video; many outlets on 3 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "POL",
+   "event": "The MPR set vice-presidential candidates Amran Sulaiman (No. 1) and Sugiono (No. 2); PDIP's Said Abdullah said PDIP's votes will be united, and CNN Indonesia reported Megawati has already chosen one candidate to back at the plenary.",
+   "key_numbers": "Plenary scheduled 11 Dec 2026 per Koma.id (earlier DB entries say 9 Dec; verify) · candidates signed integrity pact 2 Dec, cannot withdraw · MPR does not bar political lobbying; votes sit with faction leaders and DPD per Ad Hoc MPR · written ballot if voting is set",
+   "storyline": "gibran-ijazah-mk",
+   "update_of": "E1227",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261203105308-32-1434486/megawati-sudah-tetapkan-1-cawapres-pilihan-pdip-di-sidang-mpr"
+    },
+    {
+     "label": "Detik",
+     "url": "https://news.detik.com/berita/d-8781608/said-abdullah-pastikan-suara-pdip-bulat-pilih-wapres-mau-nomor-2-ya-bulat"
+    },
+    {
+     "label": "Koma.id",
+     "url": "https://koma.id/catat-jadwalnya-mpr-gelar-sidang-paripurna-pemilihan-wapres-antara-amran-dan-sugiono-pada-11-desember-2026/"
+    }
+   ],
+   "why_it_matters": "The MPR vote picks the next vice president, and PDIP's votes may decide it.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNN Indonesia nasional top items; Detik headlines",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "POL",
+   "event": "KPK detained Reza Maullana Maghribi (RMM), a former commitment-making official at the East Java Railway Engineering Agency (BTP), as a suspect in alleged bribery over railway projects.",
+   "key_numbers": "Alleged receipt at least Rp19.3 billion from 13 work packages · 16 packages worth Rp1.10 trillion in 2021-2022 · bids allegedly set at 80% of HPS · detained 3 Dec for 20 days to 22 Dec · Articles 11 and 12 Tipikor · Sudewo (suspended Regent of Pati) among other suspects in the wider case",
+   "storyline": "corruption-cases",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Detik",
+     "url": "https://news.detik.com/berita/d-8782002/kpk-tahan-1-tersangka-suap-proyek-jalur-ka-jatim-diduga-terima-rp-19-miliar"
+    }
+   ],
+   "why_it_matters": "Railway projects paid for by the state budget allegedly had contracts steered for bribes.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "POL",
+   "event": "KPK deputy Asep Guntur Rahayu said KPK suspects PT Djarum split production across affiliated companies so each stayed under the volume threshold for the higher excise tariff; Djarum's response was not in the ANTARA report.",
+   "key_numbers": "Tariff gap between grade I and II 'almost half' · illustrative threshold of 3 billion sticks · possible state loss 'in the trillions' (KPK) · no suspect named in the excise probe · 28 Oct searches incl. six affiliated companies",
+   "storyline": "corruption-cases",
+   "update_of": "E1336",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5895543/kpk-duga-pt-djarum-pecah-hasil-produksi-untuk-mengakali-tarif-cukai"
+    }
+   ],
+   "why_it_matters": "It shows the alleged mechanism behind a multi-trillion excise probe; these are allegations only.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-01",
+   "category": "POL",
+   "event": "PBNU's Asrorun Ni'am proposed at a Komisi II DPR hearing on the RUU Pemilu that governors, regents and mayors be elected through the DPRD again, while Muhammadiyah said its position is not final but leans that way.",
+   "key_numbers": "Hearing 1 Dec 2026 · PBNU studying the issue since 2012 · reasons: money politics, social conflict, cost · Muhammadiyah also wants national and local elections separated",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261201192656-32-1433834/pbnu-usul-pilkada-lewat-dprd-muhammadiyah-masih-kaji"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5897535/gubernur-jateng-beri-masukan-soal-ruu-pemilu"
+    }
+   ],
+   "why_it_matters": "Two of the largest Muslim organisations backing indirect pilkada could change whether ordinary people vote for their governor or mayor.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "POL",
+   "event": "Komisi III chair Habiburokhman told the 212 reunion crowd the commission will receive aspirations to reopen the KM 50 case, and on 3 December said Komisi III is ready to receive Habib Rizieq's aspirations.",
+   "key_numbers": "212 reunion 2 Dec 2026 · KM 50 case from the 2020 toll-road shooting of FPI members (background) · no hearing date seen",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261202222647-32-1434357/di-reuni-212-habiburohkman-janji-tampung-aspirasi-buka-kasus-km-50"
+    },
+    {
+     "label": "Detik",
+     "url": "https://news.detik.com/berita/d-8781939/komisi-iii-dpr-siap-terima-aspirasi-habib-rizieq-soal-kasus-km-50"
+    }
+   ],
+   "why_it_matters": "A DPR commission signals openness to revisit a long-contested police-killing case.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "POL",
+   "event": "KPK said detained suspect Fahd Arafiq consumed prohibited drugs before detention and misbehaved at the KPK detention centre (visits barred), and he is now in BNN rehabilitation while still under KPK detention.",
+   "key_numbers": "KPK statement 1 Dec 2026 · visit ban sanction · BNN rehab while detained (details unverified)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261201195419-12-1433844/kpk-fahd-arafiq-konsumsi-obat-terlarang-sebelum-ditahan-di-rutan"
+    },
+    {
+     "label": "Detik",
+     "url": "https://news.detik.com/berita/d-8779113/kok-bisa-fahd-arafiq-direhab-bnn-padahal-ditahan-kpk"
+    }
+   ],
+   "why_it_matters": "People ask why a detained graft suspect gets rehab instead of a cell.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "Several CNN pages (Jokowi summons, MPR/Megawati) could not be opened; Jokowi summons only 'being studied' per headline and Megawati's pick unnamed",
+  "MPR plenary date: Koma.id says 11 Dec, earlier DB entries 9 Dec",
+  "Papua death toll inconsistent (10 per Menko Polkam vs 13 per one tally); Menko Polkam article not opened",
+  "Prabowo NAF Bali speeches (Garuda 123 aircraft by Jun 2027, education plan, smart cities Mar 2027) seen only as headlines",
+  "KM 50 and Fahd Arafiq details from headlines/snippets only",
+  "Danantara: IPO of BUMN decided after restructuring (ANTARA headline), not opened"
+ ]
+}
