@@ -1,0 +1,99 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-05",
+  "checked": ["detik news front page", "antaranews politik (Terpopuler list)", "cnnindonesia nasional", "tempo politik (robots-blocked, search listing only)", "Presiden/Istana", "DPR bills (RUU Pemilu, RUU Pidana Mati)", "KPK", "Kejagung", "Polri big cases", "demonstrations/unrest (Kendari-Papua)", "storyline gibran-ijazah-mk (MPR VP election)", "storyline listyo-sigit-penyadapan", "storyline corruption-cases", "storyline pengadaan-480t (no new item)", "storyline definisi-korupsi (no new item)", "storyline tentara-bayaran-rusia (no new item)"],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "category": "POL",
+      "event": "Andi Amran Sulaiman, chair of Kerukunan Keluarga Sulawesi Selatan (KKSS), said in Makassar that a provisional 19 South Sulawesi residents died in the Papua unrest, with bodies being returned from Wamena.",
+      "key_numbers": "19 South Sulawesi victims (provisional, per KKSS, data collection ongoing) · earlier 3 Dec: Kapolda Sulsel said 5 Sulsel residents dead in Wamena · 2 dead in Kendari (police)",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1380",
+      "status": "partial",
+      "sources": [{"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261204192412-12-1435173/amran-update-korban-tewas-warga-sulsel-di-papua-ada-19-orang"}, {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261204060709-12-1434803/perkembangan-terbaru-gejolak-di-kendari-dan-papua"}],
+      "why_it_matters": "The toll quoted by community groups has jumped well beyond earlier police figures, and police have not confirmed it.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Antara Terpopuler/Top News and detik front page carry Kendari-Papua unrest items",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "POL",
+      "event": "Polda Papua Barat Daya said 88 people were detained over the riot in Sorong, and Bareskrim arrested two suspected spreaders of the hoax that 18 Papuan students died in Kendari.",
+      "key_numbers": "88 detained in Sorong · 2 hoax-spreader suspects (Papua and Jakarta) · 300 extra police personnel (3 SSK) sent to Papua · 580 refugees in Sorong (Antara headline, Papua Barat Daya governor)",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1333",
+      "status": "verified",
+      "sources": [{"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261203203610-20-1434777/bareskrim-tangkap-2-penyebar-hoaks-kematian-18-mahasiswa-papua"}, {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261204060709-12-1434803/perkembangan-terbaru-gejolak-di-kendari-dan-papua"}, {"label": "ANTARA", "url": "https://www.antaranews.com/video/5897483/mabes-polri-kirim-300-personel-tambahan-ke-jayapura-untuk-pengamanan"}],
+      "why_it_matters": "Shows how a single hoax escalated into riots across several cities and now into arrests.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Antara Terpopuler: Mabes Polri 300 personel ke Jayapura",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "POL",
+      "event": "Deputy chair of DPR Komisi III Ahmad Sahroni said he is sure the intellectual actor behind the wiretapping is a very powerful figure, echoing Menko Yusril's 1 December claim that Listyo Sigit is not the end user.",
+      "key_numbers": "Yusril statement 1 Dec; Sahroni statement reported 3 Dec 14:15 WIB; no named actor",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1367",
+      "status": "partial",
+      "sources": [{"label": "detikNews", "url": "https://news.detik.com/berita/d-8781471/sahroni-yakin-aktor-intelektual-penyadapan-listyo-orang-superbesar"}, {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261201170419-12-1433763/yusril-listyo-sigit-bukan-end-user-penyadapan-prabowo-ada-orang-lain"}],
+      "why_it_matters": "Officials now publicly suggest the case may reach beyond the ex-Kapolri, though no one has been named and these are only allegations.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 0, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "detik front page item #5; Okezone and CNN follow-ups",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "POL",
+      "event": "KPK questioned BNPB Sekretaris Utama Rustian as a witness for the third time in the disaster-fund (dana siap pakai) corruption case.",
+      "key_numbers": "3rd examination (4 Dec) · 5 suspects · alleged bribes Rp4.8 billion + 325 grams of gold + cash in SGD/USD · earlier examination 19 Nov",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "detikNews", "url": "https://news.detik.com/berita/d-8782752/ketiga-kalinya-sestama-bnpb-diperiksa-kpk-terkait-kasus-korupsi-dana-bencana"}],
+      "why_it_matters": "Money meant for disaster victims is at the centre of a case that is moving up the BNPB hierarchy.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "POL",
+      "event": "PAN Waketum Eddy Soeparno said PAN is considering backing Sugiono (candidate no. 2) in the MPR vice-presidential election and will follow the President's direction.",
+      "key_numbers": "MPR plenary scheduled 11 Dec 2026 (per earlier MPR schedule change) · PAN cites 3 presidential elections with Gerindra",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1368",
+      "status": "partial",
+      "sources": [{"label": "detikNews", "url": "https://news.detik.com/berita/d-8782706/pan-beri-sinyal-dukung-sugiono-ungkit-sudah-3-pilpres-bersama-gerindra"}, {"label": "Kompas", "url": "https://nasional.kompas.com/read/2026/11/23/12510181/mpr-ubah-jadwal-sidang-pemilihan-pelantikan-wapres-pengganti-gibran-jadi-11"}],
+      "why_it_matters": "Party alignments before the 11 Dec vote show who is likely to become Indonesia's next vice president.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "POL",
+      "event": "The government allowed the Bulan Bintang Aceh flag to be flown during the Milad GAM anniversary, and IKAL said the policy aims to preserve peace.",
+      "key_numbers": "Milad GAM 4 Dec",
+      "storyline": "",
+      "update_of": "E1354",
+      "status": "partial",
+      "sources": [{"label": "detikNews", "url": "https://news.detik.com/berita/d-8782659/dibolehkan-pemerintah-bendera-bulan-bintang-berkibar-di-aceh-saat-milad-gam"}, {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5896915/ikal-kebijakan-soal-pengibaran-bendera-aceh-untuk-merawat-perdamaian"}],
+      "why_it_matters": "A rare, sensitive central-government concession on a symbol tied to the Aceh peace deal.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": [
+    "Satgas PKH reportedly received Rp18 trillion in fines from palm-oil and mining firms (detik headline 5 Dec; article fetch blocked, numbers unverified)",
+    "detik: auditor handed MBG corruption findings to Prabowo (article fetch blocked, no figures)",
+    "KPK / PT Djarum excise case: new summons of Djarum subsidiary directors and an alleged tariff gap near 50 percent seen only in search snippets",
+    "Bareskrim seized dozens of work phones in the makar case (Suara, 4 Dec; snippet only)",
+    "Tempo politik page blocked by robots; Tempo not scanned",
+    "Bengkayang police HQ burning: new detik items on injured TNI-Polri members not opened (E1381 known)"
+  ]
+}

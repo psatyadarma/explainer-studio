@@ -1,0 +1,72 @@
+{
+  "area": "business",
+  "run_date": "2026-12-05",
+  "checked": ["cnbcindonesia.com/tech (31 headlines, newest 2026-12-03)", "inet.detik.com/business (38 headlines, undated)", "cnnindonesia.com/teknologi (17 headlines, newest 2026-12-04)", "teknologi.bisnis.com (fetch failed)", "katadata/dailysocial not scanned", "watch list found: Nvidia/Huang probe, Komdigi game rules, AI labels, WhatsApp eSIM, Mekari (known), predatory loan apps (known), Megaspeed (known)", "storyline searches: only 2 general searches run; article fetches blocked"],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "CNN Indonesia reported that Instagram is tightening its rules so that AI-generated content must be labelled.",
+      "key_numbers": "",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261204094027-185-1434844/instagram-perketat-aturan-konten-ai-wajib-diberi-label"}],
+      "why_it_matters": "Creators and ordinary users posting AI images or video on Instagram will have to disclose it.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "TECH",
+      "event": "Komdigi responded to the withdrawal of the game Asphalt Legends and denied it was related to the IGRS age-rating system, per CNN Indonesia.",
+      "key_numbers": "",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261203191437-185-1434754/komdigi-respons-penarikan-asphalt-legends-bantah-terkait-igrs"}],
+      "why_it_matters": "Gamers want to know whether government rating rules are making games disappear from Indonesian stores.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "CNN Indonesia reported that US President Trump defended Nvidia CEO Jensen Huang and asked that the Nvidia investigation be handled proportionally, and that Huang said he spoke with Trump twice after the scandal surfaced.",
+      "key_numbers": "Huang-Trump conversations: 2 (per Huang)",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1339",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261204093151-185-1434838/trump-bela-jensen-huang-minta-penyelidikan-nvidia-secara-proposional"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261204100234-189-1434852/jensen-huang-ngaku-2-kali-bicara-dengan-trump-usai-skandal-terkuak"}
+      ],
+      "why_it_matters": "Shows how far the US political leadership is shielding the chief of the world's most valuable AI chip maker.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Huang stories fill most of CNN Indonesia teknologi and CNBC Indonesia tech lists, 2-4 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported that WhatsApp now sells travel eSIMs so users can buy mobile data when abroad.",
+      "key_numbers": "",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261203104344-37-790763/beli-internet-mudah-saat-ke-luar-negeri-whatsapp-jual-travel-esim"}],
+      "why_it_matters": "Indonesians travelling over the year-end holidays may be able to buy roaming data without leaving the app; availability in Indonesia is unconfirmed.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Full-article fetches were blocked this session, so no numbers were taken beyond headlines; all events are partial.",
+    "CNBC 3 Dec 'Petaka Hantam Bank Besar, M-Banking Lumpuh' (which bank, which country) unverified.",
+    "detikInet (undated): SAP reportedly to lay off 10,000; 'Nvidia dimintai bukti soal dugaan penyelundupan chip'; Microsoft emergency status after ~24h outage; global smartphone shipments forecast -14% - dates and numbers unchecked.",
+    "No 4-5 Dec headlines from CNBC/detik; bisnis, katadata, dailysocial not read; latest fetched content is 4 Dec."
+  ]
+}

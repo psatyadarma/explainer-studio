@@ -1,0 +1,287 @@
+{
+ "area": "national",
+ "run_date": "2026-12-05",
+ "checked": [
+  "detik news indeks (4 Dec, 20 headlines)",
+  "antaranews anti-hoax index (stale, newest 6 Nov)",
+  "hoaxes: Kendari 18-deaths hoax suspects",
+  "crime/viral: Serpong, Bantul, Silva",
+  "public services: Gapeka KRL, BULOG Papua",
+  "disasters/environment: BNPB karhutla aircraft; BNPB flood search (no new 4 Dec data found)",
+  "storylines searched: mbg-food-safety, online-scams (no new dev), karhutla",
+  "Papua/Kendari unrest, Bengkayang, makar case"
+ ],
+ "events": [
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "Bareskrim's cyber directorate named two people, JF and RV, as suspects for spreading the hoax that 18 Papuan students died in the 1 December Kendari unrest.",
+   "key_numbers": "2 suspects (JF arrested in North Bekasi, RV in Pondok Labu) · claim: 18 deaths (denied by Polda Sultra) · JF post ~44.1k likes, 798 shares · RV post ~729 likes, 375 shares · charges: Law 1/2023 Art. 246/247 and 263/264 · posts 1 Dec, detected 2 Dec",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "E1333",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8783192/2-penyebar-hoaks-18-mahasiswa-papua-meninggal-di-kendari-jadi-tersangka"
+    }
+   ],
+   "why_it_matters": "Sharing an unverified viral claim can now get an ordinary account owner arrested under the new Criminal Code.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik news index 4 Dec, 15:xx WIB (top of feed)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "POL",
+   "event": "Bareskrim Dittipidum seized 5 cars and 9 motorcycles said to be used for surveillance in the alleged makar (subversion) case involving ex-Kapolri Listyo Sigit and others.",
+   "key_numbers": "5 cars · 9 motorbikes · 6 makar suspects named (Listyo Sigit, Slamet Uliandi, Eko Hadi Santoso, Ahrie Sonta Nasution, Kombes Iman Imanuddin, Brigjen Tedjo Kusumo) · also 3 laptops, 58 phones seized from surveillance team (detik headline) · press conference pending",
+   "storyline": "listyo-sigit-penyadapan",
+   "update_of": "E1367",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/foto-news/d-8783306/bareskrim-sita-5-mobil-dan-9-motor-dugaan-makar-listyo-sigit"
+    }
+   ],
+   "why_it_matters": "The wiretapping case against a former police chief keeps escalating into a treason case, with physical evidence now shown.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "detik news index 4 Dec (two related headlines in top 20)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "Pemuda Dayak Bengkayang urged calm after a mob attacked Mapolres Bengkayang following Bareskrim's operation against alleged illegal gold trading; police say they are working to defuse tension.",
+   "key_numbers": "3 residents arrested for illegal gold mining (PETI) · 7 police/TNI injured (detik related headline, not verified in text) · Polda Kalbar coordinating with deputy governor, DAD, bupati",
+   "storyline": "",
+   "update_of": "E1381",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews (citing Antara)",
+     "url": "https://news.detik.com/berita/d-8783194/pemuda-dayak-bengkayang-imbau-warga-tenang-dan-tak-terprovokasi"
+    }
+   ],
+   "why_it_matters": "Shows the trigger behind the police-station burning: a gold-smuggling raid and arrests of locals.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik news index 4 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "Police in South Tangerang arrested an 18-year-old suspect (SW), met via social media, for suffocating a 21-year-old woman in her Serpong home after a dispute over a pawned laptop.",
+   "key_numbers": "victim 21 · suspect SW 18 · killed 1 Dec ~08:00 WIB · suspect entered via window 30 Nov ~23:30 · arrested in Braga, Bandung · cause: suffocation per autopsy",
+   "storyline": "online-dating-crime",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8783317/detik-detik-wanita-di-serpong-dibunuh-teman-medsos-pelaku-masuk-via-jendela"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8783230/kronologi-wanita-dibunuh-teman-di-serpong-hingga-pelaku-ditangkap-di-braga"
+    }
+   ],
+   "why_it_matters": "Two violent cases in a day (Serpong, Bantul) involve people who first met through social media.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik news index 4 Dec, 3 related headlines",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-02",
+   "category": "NEWS",
+   "event": "A woman in Bantul was pushed into a ravine at Kelok 23, Kretek, by a man she met on Facebook, who stole her motorcycle and phone; the case went viral and police are investigating.",
+   "key_numbers": "~17:00 WIB 2 Dec · victim injured, rescued by residents · motorbike and phone stolen · Polsek Kretek investigating",
+   "storyline": "online-dating-crime",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews (citing detikJogja)",
+     "url": "https://news.detik.com/berita/d-8783271/wanita-bantul-didorong-pria-baru-kenal-di-medsos-ke-jurang-motor-dirampas"
+    }
+   ],
+   "why_it_matters": "Meeting strangers from social media carries real physical and robbery risk.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Reported as viral on social media; detik index 4 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "Bekasi-line KRL commuters complained about too few 12-car trains under the new Gapeka 2026; KAI Commuter apologised and said it will optimise 10- and 12-car use from 4 December.",
+   "key_numbers": "Gapeka effective 1 Dec · Cikarang Line 8-car trains max 2 trips · evening trains cut to 10 cars (commuter report) · 4 Dec optimisation start · Rp2,000 special fare for people with disabilities (related headline)",
+   "storyline": "",
+   "update_of": "E1318",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8783274/ada-gapeka-baru-anker-bekasi-masih-ngeluh-jarang-ada-krl-12-gerbong"
+    }
+   ],
+   "why_it_matters": "Hundreds of thousands of daily commuters feel crowding and delays directly.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik news index 4 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "ENV",
+   "event": "BNPB said it now has 4 new types of aircraft to counter forest and land fires expected in 2027.",
+   "key_numbers": "4 new aircraft types · target season: 2027",
+   "storyline": "karhutla",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikUpdate",
+     "url": "https://20.detik.com/detikupdate/20261204-261204047/video-bnpb-punya-4-jenis-pesawat-baru-untuk-antisipasi-karhutla-2027"
+    }
+   ],
+   "why_it_matters": "Preparation for next year's haze season after this year's fires and Prabowo's no-tolerance statement.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik news index 4 Dec (video)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "Visitors keep coming to the grave of murdered Malang student Silva, leaving flowers and snacks, as her mother demands a heavy sentence for the killer.",
+   "key_numbers": "Silva 17 · TPU Bale 1, Balearjosari, Malang · visitors from outside the area",
+   "storyline": "",
+   "update_of": "E1316",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews (citing detikJatim)",
+     "url": "https://news.detik.com/berita/d-8783228/peziarah-terus-datangi-makam-silva-di-malang-tinggalkan-bunga-hingga-snack"
+    }
+   ],
+   "why_it_matters": "Public sympathy keeps the case, and pressure on police over its handling, alive.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik news index 4 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-01",
+   "category": "NEWS",
+   "event": "Lab tests confirmed 90 kg of frozen meat delivered to SPPG Babakan 2 (Cirebon Regency) as beef was pork; Babakan police questioned the kitchen head and aide and will summon the supplier.",
+   "key_numbers": "90 kg frozen pork · ordered as beef from an RPH · delivery in early September, viral 1 Dec · none cooked or served as MBG · supplier contract ended",
+   "storyline": "mbg-food-safety",
+   "update_of": "E1383",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "RCTI+",
+     "url": "https://www.rctiplus.com/news/detail/inews/5529215/geger-temuan-90-kg-daging-babi-di-dapur-mbg-cirebon--polisi-turun-tangan"
+    }
+   ],
+   "why_it_matters": "Raises halal and supply-chain checks for the free-meals programme that feeds millions of children.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "BULOG distributed 14 tons of rice and staples to residents in 9 Papuan cities as TNI and Polri escorted repatriation of unrest victims.",
+   "key_numbers": "14 tons rice and sembako · 9 cities in Papua",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8783287/bulog-salurkan-14-ton-beras-sembako-untuk-masyarakat-papua-di-9-kota"
+    }
+   ],
+   "why_it_matters": "Shows the state response to supply disruption after the Papua unrest.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "cnbcindonesia.com and cnnindonesia.com section pages blocked or unreadable (WebFetch permission not granted); most-read lists not seen, so spreading signals rely on detik latest index only",
+  "antaranews cek-fakta index stale (newest 6 Nov); no fresh hoax debunks found for 3-4 Dec",
+  "No BMKG/BNPB daily flood/quake report for 3-4 Dec found",
+  "Hormuz shipping attacks (150 ships, 26 deaths) seen in detik headlines: belongs to GLB area",
+  "Bengkayang: 7 injured police/TNI is a headline only, not verified"
+ ]
+}

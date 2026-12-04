@@ -1,0 +1,142 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-05",
+  "checked": [
+    "detik finance home (headlines to 4 Dec ~13:00 WIB)",
+    "detik finance moneter",
+    "detik finance berita-ekonomi-bisnis",
+    "detik finance market-watch (ticker only, no news)",
+    "cnbcindonesia market/news (not reached: no section URL returned by search)",
+    "bisnis.com market/ekonomi (search results only; article fetch failed)",
+    "antaranews ekonomi (via search results; BI rupiah article fetched)",
+    "watch list found: IHSG close, rupiah/BI, OJK, MSCI/index providers (HSC), Fed, Danantara/BUMN, APBN/mega-projects",
+    "watch list not seen in headlines: BPS release, new PHK, fuel price change, IPO/suspension news",
+    "storyline searches: msci-reclassification, rupiah, survival-mode (fuel), anthropic-ipo, Danantara/Pandu, PHK"
+  ],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "category": "MKT",
+      "event": "The rupiah closed at Rp18,420 per US dollar on 4 December, up 0.07% from the previous close and recovering from its weakest level of the session.",
+      "key_numbers": "Rp18,420/US$ close 4 Dec (+0.07%) · prior close Rp18,433 (record low, Kontan) · Antara/BI quoted Thursday close as Rp18,405 (different benchmark, not reconciled) · most Asian currencies fell on the day (baht -0.69%, won -0.57%, ringgit -0.45%)",
+      "storyline": "rupiah",
+      "update_of": "E1355",
+      "status": "verified",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/rupiah-rebound-ditutup-menguat-ke-rp-18420-per-dolar-as-hari-ini-412"},
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5897943/bi-level-rupiah-masih-di-rp18400-per-dolar-bukan-rp18800-per-dolar"}
+      ],
+      "why_it_matters": "The rupiah stays near Rp18.400 with a US rate hike expected next week, which keeps imported goods and fuel costs under pressure.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "MKT",
+      "event": "A Bank Indonesia official rejected reports that the rupiah had hit Rp18,800 per dollar on Friday morning, saying it traded around Rp18,400; detik and Bisnis headlines tied the figure to a Google display and a Komdigi reprimand.",
+      "key_numbers": "Rp18,800 (circulating figure, denied) vs about Rp18,400 actual · BI (Erwin Gunawan Hutapea) says it intervenes via offshore NDF, spot, domestic NDF and secondary SBN purchases · detik headline: 'Dolar AS sempat tembus Rp 18.800 di Google' · Bisnis headline: 'Komdigi beri teguran' (article body not read)",
+      "storyline": "rupiah",
+      "update_of": "E1355",
+      "status": "partial",
+      "sources": [
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5897943/bi-level-rupiah-masih-di-rp18400-per-dolar-bukan-rp18800-per-dolar"},
+        {"label": "detikFinance (headline)", "url": "https://finance.detik.com/bursa-dan-valas/d-8782508/dolar-as-sempat-tembus-rp-18-800-di-google"},
+        {"label": "Bisnis (headline)", "url": "https://market.bisnis.com/read/20261204/93/2026955/rupiah-sempat-rp18800-per-dolar-as-di-google-komdigi-beri-teguran"}
+      ],
+      "why_it_matters": "A wrong number on Google search can spark panic buying of dollars, so the central bank had to correct it within hours.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik finance front-page headline; Bisnis and Antara also covered it",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "MKT",
+      "event": "The IHSG closed down 0.05% at 5,410.69 on 4 December but gained 1.35% over the week, with foreign investors reported as net buyers on the day.",
+      "key_numbers": "IHSG 5,410.69 (-2.45 points, -0.05%) on 4 Dec · week +1.35% · foreign net buy on 4 Dec (amount not stated) · analysts' next-week range 5,330-5,500 (Phintraco), support 5,377 / resistance 5,440 (MNC) · top LQ45 losers AADI, BUMI, AMMN",
+      "storyline": "msci-reclassification",
+      "update_of": "E1356",
+      "status": "verified",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-menguat-135-selama-sepekan-begini-sentimen-dan-proyeksi-untuk-pekan-depan"},
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-005-ke-5410-pada-jumat-412-aadi-bumi-ammn-top-losers-lq45"}
+      ],
+      "why_it_matters": "The index is stable around 5.400 after the MSCI-driven plunge, but next week's Fed decision and rupiah are the swing factors.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "BIZ",
+      "event": "President Prabowo said at the New Asia Forum in Bali that about 400 of Indonesia's 1,074 state-owned enterprises have been closed, about 250 more will close by year-end, and he wants only about 70 strategic, profitable BUMN left.",
+      "key_numbers": "1,074 BUMN · about 400 closed as of 3 Dec · about 250 more by end-2026 (total about 650) · target about 70 remaining · Prabowo claims profit rises of 200-400% at some BUMN after a year under Danantara and 900% at a tin company (unverified)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8782320/rencana-prabowo-pangkas-bumn-dari-1-074-jadi-70-perusahaan"},
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8781427/prabowo-bersih-bersih-bumn-400-perusahaan-sudah-ditutup"}
+      ],
+      "why_it_matters": "A cut from over 1,000 state companies to about 70 changes who runs big parts of the economy; the arithmetic in the speech (1,074 minus about 650 is not 70) is unexplained.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik finance multiple front-page items; Danantara 'pangkas 380 BUMN' earlier",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ECO",
+      "event": "Prabowo said at the New Asia Forum that the 575 km Giant Sea Wall along Java's north coast cannot be postponed, putting the cost at US$100 billion (about Rp1,840 trillion) with groundbreaking planned for 2027.",
+      "key_numbers": "575 km · US$100 B = Rp1,840 T at Rp18,400/US$ · construction 15-20 years · first phase 2027 at Teluk Jakarta (42.82 km, 3 packages, about 7,000 ha raw-water reservoir) and Teluk Semarang · funding sources not named",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/infrastruktur/d-8781872/proyek-giant-sea-wall-telan-rp-1-840-triliun-prabowo-sebut-tak-bisa-ditunda"}
+      ],
+      "why_it_matters": "Rp1,840 triliun is about 7x the entire 2027 energy subsidy budget (Rp261.5 T), and no funding source has been named while the budget is tight.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "detik finance front page lead item on 3 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "GLB",
+      "event": "Detik, citing CNBC, reported that Tesla and SpaceX have formed special committees to weigh a merger that Elon Musk said could be announced before Christmas, though Tesla's chair said no agreement has been reached.",
+      "key_numbers": "Musk owns about 80% of SpaceX and about 20% of Tesla · combined value described as 'up to trillions of dollars' (no figure) · needs majority Tesla shareholder and regulator approval · deal announcement targeted before 25 Dec per Musk",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance (citing CNBC)", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8782563/tesla-dan-spacex-milik-elon-musk-mau-merger"}
+      ],
+      "why_it_matters": "A Tesla-SpaceX combination would create one of the largest companies in the world and shift AI/space investor flows, including to Indonesian investors holding US stocks.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "GLB",
+      "event": "Detik reported that President Trump, after a call with Fed Chair Kevin Warsh, urged rate cuts while Warsh was described as seeing strong US data; the Fed declined to comment and the November US jobs report was due Friday.",
+      "key_numbers": "Fed meets 8-9 Dec, hike expected (Kontan cites 9 Dec) · US jobless claims at lowest level (3 Dec release) · consensus for November payrolls +90,000 (October +165,000) · unemployment 4.1% expected · Warsh's view is Trump's account only; headline's 'hike signal' not confirmed by the Fed",
+      "storyline": "rupiah",
+      "update_of": "E1363",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/moneter/d-8782555/bos-the-fed-beri-sinyal-naikkan-suku-bunga-trump-minta-dipangkas"},
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-menguat-135-selama-sepekan-begini-sentimen-dan-proyeksi-untuk-pekan-depan"}
+      ],
+      "why_it_matters": "A US rate hike pulls money out of emerging markets and is the main risk for the rupiah and BI's 15-16 December decision.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik moneter lead story",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia and Bisnis section pages could not be fetched (no section URL returned by search; Bisnis article fetch failed), so most-read lists were not checked.",
+    "WebFetch was blocked mid-run (permission timeout) for: detik d-8782423 (index providers dropping HSC stocks, incl. S&P DJI details), d-8781369 (standalone status June 2027), d-8780765 (26 financial conglomerates, Rp11,995 T assets), d-8781401 (5 suspended issuers could be delisted), d-8781252 (PPN hike cancelled, Rp69.5 T lost). Worth a second look, especially the HSC/standalone pair for the MSCI storyline.",
+    "US November jobs report result (released 4 Dec US time) not found; consensus only.",
+    "Rupiah Thursday close differs between Kontan (Rp18,433) and Antara/BI (Rp18,405); not reconciled."
+  ]
+}
