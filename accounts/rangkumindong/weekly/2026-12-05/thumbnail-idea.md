@@ -1,7 +1,7 @@
 # Thumbnail: Rangkumin Seminggu #7 · 28 Nov–4 Des 2026 (1280×720)
 
 **Big number:** **18.433**, small label "Rp/US$ · ditutup Kam 3 Des, rekor terlemah", red down arrow on a rupiah coin.
-Verified: CNN Indonesia & Bisnis, 3 Dec close (claim d3). **PLACEHOLDER:** Friday 4 Dec close is pending (after ~15:30 WIB). If it is weaker than 18.433, use it with "ditutup Jum 4 Des".
+Verified: CNN Indonesia & Bisnis, 3 Dec close (claim d3). **Friday check (16:45 WITA):** Fri 4 Dec close checked 16:45 WITA: Rp18.420 (Kontan, 4/12, +0,07% vs 18.433), stronger than Thu, so d3 and thumbnail stay on Thu 18.433 (still the record). Bloomberg Technoz: 18.411 (other measure, prev 18.419). No change.
 
 **Title (3–4 words):** **"KURSI KOSONG, LALU PTDH"**, with a smaller kicker "+ HOAKS KENDARI–PAPUA"
 Alternative: "SEMINGGU YANG BERAT" (no death toll on the cover; the total is unconfirmed, factcheck #2)

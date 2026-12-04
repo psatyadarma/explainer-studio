@@ -109,3 +109,20 @@ Visual f7: "Nvidia jajaki Batam? · kata Menko Airlangga (Sep) · belum dikonfir
 - Disclaimers present: "Bukan ajakan jual beli valas" (ch 4) and "saham" (ch 6). OK.
 - Neutral wording: a7/a8 attributed and paired with balance. b-chapter keeps out ethnic labels (do not use CNN's victim-origin tallies). OK.
 - Blocked or unopened URLs (permission timed out): detik d-8779423 (Nduga), detik d-8781626 (Menko Polkam/dispatch), antaranews 5897483 (Jayapura), Disway 982692 (robots). These were covered by the other sources listed above.
+
+## 16:45 update
+VERDICT: PASS (0 FIX; 2 optional notes). Lines a6, a8, b3, b7, b8, c6, c7, g6. Sources opened by me on 4 Dec.
+
+| Line | Claim | Verdict | What the source says | Source |
+|---|---|---|---|---|
+| a6 | All 6 makar suspects now dismissed via ethics hearing, per Polri; Slamet Uliandi last, Wed; he appealed | OK | Slamet PTDH Wed 2 Dec (Trunoyudo quote); all six listed (Ahrie 10 Nov, Eko 17 Nov, Tedjo 24 Nov, Iman 27 Nov, Listyo 30 Nov, Slamet 2 Dec). "Slamet mengajukan banding" is detik's own narration, not attributed to an official; "kata Polri" covers the sanctions, not the appeal. Acceptable. | https://news.detik.com/berita/d-8780924/semua-tersangka-penyadapan-ilegal-dan-makar-dipecat-dari-polri |
+| a8 | Lawyer Soesilo Aribowo denied the accusations on Wed | OK | 2 Dec; asked by Bloomberg whether Listyo firmly denies both accusations (plan to kill the President, topple the government): "Tentu saja", by text. | https://news.republika.co.id/berita/tpenby377/listyo-sigit-bantah-ingin-bunuh-presiden-prabowo |
+| a8 | "Di laporan yang kami baca, bukti tidak ditunjukkan" | OK (hedged) | Republika does not say evidence was not shown; it says the lawyer wants the evidence examined in court first. The hedge "di laporan yang kami baca" keeps it true; carried from the earlier check. | same |
+| b3 | Kata Polri, Kendari 2 dead | OK | detik lists 2 deaths in Kota Kendari, separate from the Papua 62. "Puluhan luka, 72 dievakuasi" is not in this article (earlier-verified, unchanged). | https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena |
+| b7 | Jumat, Kadiv Humas Polri: 62 dead in Papua, 39 in Wamena; >11 ribu mengungsi | OK | Irjen Johnny Eddizon Isir, Polda Papua press conference, Fri 4 Dec; 62 dead (data as of 15:47 WIT), Wamena 39 (highest), 11.111 displaced. | same |
+| b8 | "Angka ini masih bisa berubah." | OK (editorial) | Article does not say the figures may change, but they are time-stamped and preliminary (injured "kurang lebih" 69). Reads as our caveat, which is fine. Optional sharper wording: "Angka ini data Jumat sore dan masih bisa berubah." | same |
+| c6 | Rabu, Panitia Ad Hoc MPR agreed: musyawarah mufakat first | OK | ANTARA 2/12/2026: "Pemilihannya mendahulukan musyawarah mufakat." | https://www.antaranews.com/berita/5893543/panitia-ad-hoc-mpr-sepakat-mekanisme-pemilihan-wapres-lewat-musyawarah |
+| c7 | If no consensus, voting; Benny K. Harman: all factions and DPD groups agree | OK | Article: voting follows if consensus fails; Harman says all factions and DPD groups agreed that deliberation comes first. | same |
+| g6 | Fri 11 Dec paripurna MPR; musyawarah first, voting if deadlocked; No. 1 Amran, No. 2 Sugiono | OK | Plenary 11 Dec 2026 per ANTARA. Candidate numbers and names were verified in the earlier full check, not re-opened here. | same |
+
+Other checks: neutral and attributed wording; no verdict implied on the court matter; no new on-screen numbers beyond those spoken (62, 39, 11 ribu, 2). No market claim in these lines.
