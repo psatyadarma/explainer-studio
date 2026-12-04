@@ -1,0 +1,86 @@
+{
+ "direction": "[calm, neutral reporter, brisk, no drama]",
+ "voice": "male:Pratama",
+ "format": "short",
+ "hook_style": "story",
+ "hook_style_planned": "person_collage",
+ "hook_fallback_note": "person_collage → story (next in brand.json hook_styles): no licensed face. The arrested men are private individuals; no Commons photo of the Kapolres or Kabid Humas. Log as story.",
+ "subs": "block",
+ "storyline": "",
+ "part": null,
+ "events": [
+  "E1381"
+ ],
+ "disclaimer": "",
+ "title_card": "PAGI DATANG / MALAM TERBAKAR",
+ "title_card_chip": "Mapolres Bengkayang, Kalbar · Kamis 3 Des 2026",
+ "sensitivity_note": "Neutral reconstruction. No names of the arrested men (private individuals). Arrest reason only as Polda Kalbar's words ('dugaan perdagangan emas ilegal'). No Bea Cukai / Aruk background (link not confirmed by police). Re-check before render: rioter arrests, Bareskrim statement, the men's status, final damage/injury count.",
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[calm, setting the scene]",
+   "text": "Kamis pagi, warga datangi Polres. Malamnya, Polres terbakar.",
+   "say": "Kamis pagi, warga datangi Polres. Malamnya, Polres terbakar."
+  },
+  {
+   "id": "h2",
+   "tag": "[curious, direct]",
+   "text": "Kok bisa? Ini kronologinya.",
+   "say": "Kok bisa? Ini kronologinya."
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "l1",
+   "tag": "[matter-of-fact]",
+   "text": "Satu. Kamis, tim Bareskrim menangkap dua warga Bengkayang.",
+   "say": "Satu. Kamis, tim Bareskrim menangkap dua warga Bengkayang."
+  },
+  {
+   "id": "l2",
+   "tag": "[neutral, attributing]",
+   "text": "Kata Polda Kalbar, terkait dugaan perdagangan emas ilegal. Keduanya dibawa ke Pontianak.",
+   "say": "Kata Polda Kalbar, terkait dugaan perdagangan emas ilegal. Keduanya dibawa ke Pontianak."
+  },
+  {
+   "id": "l3",
+   "tag": "[explaining]",
+   "text": "Dua. Warga datang ke Polres Bengkayang. Mereka tanya: di mana keduanya? Minta video call.",
+   "say": "Dua. Warga datang ke Polres Bengkayang. Mereka tanya: di mana keduanya? Minta video kol."
+  },
+  {
+   "id": "l4",
+   "tag": "[leaning in, the turn]",
+   "text": "Tiga. Kapolres menemui warga. Tapi, katanya, Bareskrim tidak berkoordinasi dengan Polres.",
+   "say": "Tiga. Kapolres menemui warga. Tapi, katanya, Bareskrim tidak berkoordinasi dengan Polres."
+  },
+  {
+   "id": "l5",
+   "tag": "[serious, slower]",
+   "text": "Empat. Sekitar pukul 18.10, massa merusak, lalu membakar Mapolres.",
+   "say": "Empat. Sekitar pukul enam sore lewat sepuluh, massa merusak, lalu membakar Mapolres."
+  },
+  {
+   "id": "l6",
+   "tag": "[serious, attributing]",
+   "text": "Polda Kalbar: 6 polisi dan 1 anggota TNI luka.",
+   "say": "Polda Kalbar: enam polisi, dan satu anggota, Te En I, luka."
+  },
+  {
+   "id": "l7",
+   "tag": "[neutral]",
+   "text": "Polisi bilang, penegakan hukum kasus emas jalan terus.",
+   "say": "Polisi bilang, penegakan hukum kasus emas jalan terus."
+  },
+  {
+   "id": "l8",
+   "tag": "[friendly, asking the viewer]",
+   "text": "Menurut kamu, di langkah mana ini bisa dicegah? Komen.",
+   "say": "Menurut kamu, di langkah mana ini bisa dicegah? Komen."
+  }
+ ]
+}
