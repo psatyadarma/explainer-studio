@@ -284,3 +284,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - #46 Rupiah tembus 18.400: BBM kamu aman sampai kapan? (PART 3; question_reveal, block subs, short 44.6 s; FC 2 FIX applied; QA PASS after 3 FIX: mixed spot/JISDOR chart, Destry placeholder → name tag). User live "Ok post" 11:18 → scheduled, live 19:00 (IG Dge-Rqchg3y · YT WOBfm04h9lc). 17:05 news re-check: no change.
 - Analyst: MBG 24 h IG 1,301 views / 54.6% / hold 57.6%, YT 29; Listyo P5 72 h IG 1,269 / 46.8%, YT 1,519.
 - User asked about vanishing permission prompts: repo already allows all WebFetch and the task is "auto"; prompts come from the platform's extra check and expire unanswered. Commons rate-limited Destry photo (no cut-out).
+
+## 2026-12-04 (Fri, wildcard: Polres Bengkayang dibakar (default pick); Pratama, person_collage→story fallback, block subs, short, no B) + weekly #7
+- Sweeps 35 events (33 new merged). Ideas: ⭐ Bengkayang 11/12; light FC 3 FIX (Cak Imin Rp106 T already out 6 Okt → rescored 9; Rizieq/PDIP framing dropped; Huang attributed to Meeks). No pick by 14:00 → default #1.
+- #47 Polres Bengkayang kronologi (44.6 s; FC 2 FIX: arrest "pagi" dropped, Pemuda Dayak/DAD added; QA PASS after 2 FIX: SUB_LEAD −0.03, end card). User live "Ok post" 17:56 → scheduled, live 19:00 (IG DghjBOehrtr · YT _Vehz9UX6JM).
+- Weekly #7 (28 Nov–4 Des, 8:53, YouTube only): writer → FC 5 FIX → producer → editor 3 FIX → 16:45 news re-check found 4 outdated lines (all 6 PTDH, Listyo lawyer denial, Polri 62 dead/39 Wamena, MPR musyawarah first) → rewritten, FC PASS, re-voiced ch 1/2/3/7. Fri rupiah close Rp18.420 (18.433 stays record). Sent ~17:15; awaiting "OK weekly" (07:00 news check + 07:40 default post wake-ups set).
+- Analyst: Rupiah P3 24 h IG 121 views / 24.1% / hold 45.7% (weak); Paspor 72 h IG 429 / 25.6%, YT 184. Health WARN: IG metrics missing 24 Nov + 2 Dec 24 h.
