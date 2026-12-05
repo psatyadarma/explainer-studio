@@ -1,0 +1,85 @@
+{
+ "direction": "[calm, neutral reporter, steady, no drama]",
+ "voice": "male:Pratama",
+ "format": "chapter_cut",
+ "hook_style": "story",
+ "subs": "word",
+ "source_chapter": "weekly/2026-12-05 ch02 (BAB 2, Satu hoaks, Kendari sampai Papua), tightened; numbers re-checked 5 Des pagi: Polri data Jumat 4 Des still the latest (62 Papua + 2 Kendari = 64; 11.111 mengungsi); 2 tersangka (Bareskrim, 4 Des) added; factcheck 5 Des: 3 FIX applied (l7 hoaks dan hasutan; no weekly #7 refs, not posted; Menko Polkam dropped). Kendari 2 attributed to Polri (Komisi III via Liputan6 says 3)",
+ "storyline": "kendari-papua-unrest",
+ "part": null,
+ "events": [
+  "E1332",
+  "E1333",
+  "E1365",
+  "E1380",
+  "E1405"
+ ],
+ "title_card": "SATU HOAKS / SAMPAI PAPUA",
+ "title_card_chip": "Kendari, Sultra · Selasa 1 Des 2026",
+ "sensitivity_note": "HIGH. Official numbers only (Polri 4 Des), every cause attributed ('kata polisi dan Menko Polkam'). No ethnic or regional victim tallies, no victim images, no fire footage, no names of the two suspects (private individuals; initials not used). Dorm fire = 'terbakar' (media say burned by a mob; a Komisi III member disputes it), not 'dibakar'. No fictional person (story scene = the real place). Re-check the Polri total before render. Kendari deaths: Polri 2 (4/12) vs 3 per a Komisi III delegation (Liputan6 5/12); script attributes '2' to police data. Re-check before render.",
+ "tail": 1.4,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[quiet, storytelling]",
+   "text": "Selasa malam, asrama mahasiswa Papua di Kendari terbakar."
+  },
+  {
+   "id": "h2",
+   "tag": "[serious, curious]",
+   "text": "Lalu menyebar kabar: 18 mahasiswa tewas. Kabar itu sampai mana?",
+   "say": "Lalu menyebar kabar: delapan belas mahasiswa tewas. Kabar itu sampai mana?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "l1",
+   "tag": "[clear, matter-of-fact]",
+   "text": "Kata polisi, 18 itu hoaks. Data polisi: 2 meninggal di Kendari.",
+   "say": "Kata polisi, delapan belas itu hoaks. Data polisi: dua meninggal di Kendari."
+  },
+  {
+   "id": "l2",
+   "tag": "[serious, slow]",
+   "text": "Terlambat. Kabarnya sudah menyebar, sampai ke Papua."
+  },
+  {
+   "id": "l3",
+   "tag": "[serious, measured]",
+   "text": "Kata polisi, hoaks itu memicu serangan di sana."
+  },
+  {
+   "id": "l4",
+   "tag": "[serious, measured]",
+   "text": "Jumat, kata Kadiv Humas Polri: 62 orang meninggal di Papua, 39 di Wamena.",
+   "say": "Jumat, kata Kadiv Humas Polri: enam puluh dua orang meninggal di Papua, tiga puluh sembilan di Wamena."
+  },
+  {
+   "id": "l5",
+   "tag": "[calm, careful]",
+   "text": "Lebih dari 11 ribu warga mengungsi. Angka ini masih bisa berubah.",
+   "say": "Lebih dari sebelas ribu warga mengungsi. Angka ini masih bisa berubah."
+  },
+  {
+   "id": "l6",
+   "tag": "[turning point, slow]",
+   "text": "Tapi bandingkan. Angka palsunya: 18. Total Polri, termasuk Kendari: 64.",
+   "say": "Tapi bandingkan. Angka palsunya: delapan belas. Total Polri, termasuk Kendari: enam puluh empat."
+  },
+  {
+   "id": "l7",
+   "tag": "[clear]",
+   "text": "Jumat, Bareskrim menetapkan 2 tersangka terkait hoaks dan hasutan itu.",
+   "say": "Jumat, Bareskrim menetapkan dua tersangka terkait hoaks dan hasutan itu."
+  },
+  {
+   "id": "l8",
+   "tag": "[warm, asking the viewer]",
+   "text": "Kabar korban masuk ke HP-mu. Sebelum membagikan, apa yang kamu cek? Komen."
+  }
+ ]
+}
