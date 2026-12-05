@@ -1,0 +1,159 @@
+{
+  "area": "business",
+  "run_date": "2026-12-06",
+  "checked": [
+    "detikInet front page (stored copy 5 Dec)",
+    "CNBC Indonesia Tech (stored copy 5 Dec; most-read list not loaded)",
+    "CNN Indonesia Teknologi (stored copy 5 Dec)",
+    "Katadata digital/teknologi (stale, no dates)",
+    "DailySocial (only old 2025 results)",
+    "bisnis teknologi (not loaded)",
+    "watch list found: consumer tech prices (iPhone), telco vs platform (WhatsApp eSIM), scams (IASC), e-commerce (Harbolnas), AI chips (Nvidia/Huang), Google account blocking, startup fraud (eFishery/KWAP)",
+    "storyline searches: anthropic-ipo, chip-ram-prices, google-youtube-channels, nvidia-huang-probe, online-scams, telco-ai-tokens, crypto-hacks",
+    "upcoming 7-13 Dec: phone launches (CNN list), Komdigi rules, Harbolnas, Anthropic dates"
+  ],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "Apple Indonesia pricing for the iPhone 18 Pro Max rose by Rp500,000-1,000,000 per variant while the iPhone 17 Pro Max was cut by Rp500,000, as the rupiah weakened to about Rp18,400 per US dollar.",
+      "key_numbers": "iPhone 18 Pro Max 256GB Rp30,499,000 (from Rp29,499,000, +Rp1,000,000) · 512GB Rp35,499,000 (+Rp500,000) · 1TB Rp44,999,000 (+Rp500,000) · 2TB Rp58,999,000 (unchanged) · iPhone 17 Pro Max 256GB Rp24,499,000 (-Rp500,000) · USD/IDR about 18,400 · prices as of 4 Dec",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikInet", "url": "https://inet.detik.com/consumer/d-8783905/harga-iphone-18-pro-max-naik-rp-1-juta-iphone-17-pro-max-malah-turun"},
+        {"label": "Medcom", "url": "https://www.medcom.id/teknologi/news-teknologi/VNxAmJxb-iphone-18-pro-max-naik-harga-iphone-17-pro-max-turun"}
+      ],
+      "why_it_matters": "The weak rupiah is now showing up on the shelf price of the phone many Indonesians aspire to buy, just before year-end shopping.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet front page #4, repeated by many regional outlets",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "ATSI (operators association) asked Komdigi to ban and KPPU to examine WhatsApp's planned Travel eSIM feature for selling international data packages, saying it competes with operators without equal licensing and tax obligations.",
+      "key_numbers": "Feature found in WhatsApp for Android v2.26.47.10 (via Android Authority) · not officially launched · price not stated · ATSI slogan: 'same service, same regulation'",
+      "storyline": "telco-ai-tokens",
+      "update_of": "E1404",
+      "status": "partial",
+      "sources": [
+        {"label": "detikInet", "url": "https://inet.detik.com/telecommunication/d-8783689/atsi-protes-whatsapp-jual-paket-internet-minta-komdigi-turun-tangan"},
+        {"label": "Investortrust", "url": "https://investortrust.id/business/124389/whatsapp-mau-jual-paket-internet-di-ri-atsi-minta-kemenkomdigi-turun-tangan"}
+      ],
+      "why_it_matters": "If WhatsApp sells data directly, the telco data-package business and the question of who regulates apps both change.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "Four ministers launched Harbolnas 2026 at Gandaria City, expanding the shopping campaign beyond e-commerce to tourism, transport and digital entertainment, with a Rp40 trillion transaction target.",
+      "key_numbers": "Harbolnas 10-16 Dec 2026 (7 days, 6 reserved for local products) · target Rp40 triliun vs Rp36.4 triliun in 2025 · 1,200+ businesses registered · tagline 'Pilih Lokal untuk Nusantara'",
+      "storyline": "",
+      "update_of": "E0843",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261204161852-37-791227/diluncurkan-4-menteri-prabowo-diskon-harbolnas-tak-hanya-di-ecommerce"}
+      ],
+      "why_it_matters": "Starts Thursday: the official year-end discount window, with a government push for local products.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "OJK said the Indonesia Anti-Scam Centre (IASC) has received 780,706 fraud reports since its start on 22 Nov 2024, with 792,397 accounts blocked and US$51.78 million frozen.",
+      "key_numbers": "780,706 reports through 30 Nov 2026 · 792,397 accounts blocked · US$51.78 juta frozen · US$11.48 juta returned to victims (about 22% of frozen funds)",
+      "storyline": "online-scams",
+      "update_of": "E1343",
+      "status": "verified",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ojk-ungkap-iasc-menerima-780706-laporan-kasus-penipuan-hingga-akhir-november-2026"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/bisnis/read/8348526/ojk-ungkap-780-ribu-laporan-penipuan-hampir-rp-1-triliun-dana-diblokir"}
+      ],
+      "why_it_matters": "Only about a fifth of frozen scam money gets back to victims, which is the number to know when you are scammed.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "Two House committees released the 253-page transcript of Nvidia CEO Jensen Huang's 1 Dec interview, in which he said 'I do not recall' 138 times and 'I don't know' 122 times about Megaspeed and former executive Alice Huang.",
+      "key_numbers": "253 pages · 138 'do not recall' + 122 'don't know' = 260 · Megaspeed logged 110 contracts (Reuters, 2 Dec) · committees accuse 'willful blindness' · urge export-control law before year end",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1339",
+      "status": "verified",
+      "sources": [
+        {"label": "Fox Business", "url": "https://www.foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks"},
+        {"label": "detikInet", "url": "https://inet.detik.com/cyberlife/d-8784107/transkrip-dibuka-pengakuan-jensen-huang-soal-alice-bikin-geleng-geleng"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261205145032-185-1435335/diperiksa-dpr-as-jensen-huang-ngaku-tak-tahu-dan-lupa-260-kali"}
+      ],
+      "why_it_matters": "The head of the world's most valuable chip firm answered 'I don't recall' 260 times, which hits Nvidia's plans in Indonesia too.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet front page #2, #5 and #15; CNN Indonesia #2, #7, #8",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "BIZ",
+      "event": "Malaysian PM Anwar Ibrahim told Parliament pension fund KWAP lost on its eFishery investment because of financial-statement fraud by the Indonesian startup's management.",
+      "key_numbers": "KWAP stake about RM200 juta (about Rp880 miliar; sources vary Rp865-893 miliar) · US$47.7 juta in the 2023 US$200 juta Series D · revenue inflated by nearly US$600 juta · ex-CEO Gibran Huzaifah sentenced to 9 years and Rp1 miliar fine (Bandung, April)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261205131312-37-791333/anwar-ibrahim-buka-suara-usai-malaysia-jadi-korban-gibran-rp880-miliar"}
+      ],
+      "why_it_matters": "An Indonesian startup scandal has now cost a foreign state pension fund, which hurts the image of Indonesian startups with investors.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TECH",
+      "event": "A Google account suspension by its automated security system went viral on X, prompting Sundar Pichai to respond; Google restored the account and said it will add SMS verification for recovery.",
+      "key_numbers": "Affected user: Noah, Railway support engineer · account restored Fri 4 Dec · no count of affected accounts given",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia (citing TechCrunch)", "url": "https://www.cnbcindonesia.com/tech/20261204163246-37-791231/viral-pemilik-akun-google-tiba-tiba-diblokir-bos-besar-turun-tangan"}
+      ],
+      "why_it_matters": "One automated flag can lock you out of Gmail, Drive and everything tied to your Google account.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "TECH",
+      "event": "Anthropic (ANT) begins trading as a Russell index member on 14 Dec, and its first lock-up expiry on 15 Dec frees up to 303 million shares for sale.",
+      "key_numbers": "15 Dec: up to 303 juta shares (174 juta Class A + 129 juta Class N), about US$26.9 miliar, roughly 21% more tradable shares · first of 23 unlock dates · IPO price US$83 (18 Nov), raised about US$81 miliar · 14 Dec: Russell membership and underwriter research starts",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1289",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Pluang", "url": "https://pluang.com/news-feed/perlukah-beli-saham-anthropic-sebelum-14-desember"},
+        {"label": "KuCoin News (CryptoBriefing repost)", "url": "https://www.kucoin.com/news/flash/anthropic-s-first-major-share-unlock-set-for-december-15-2026"}
+      ],
+      "why_it_matters": "A big supply of new shares hits the market of the world's most talked-about AI stock, which Indonesian retail investors can also buy via tokenised apps.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Telkomsel network recovering in five Papua regions (CNN Indonesia 5 Dec): page fetch blocked, headline only; relates to the kendari-papua-unrest storyline.",
+    "CNN Indonesia 3 Dec 'chip memori AI naik, harga HP makin mahal' (chip-ram-prices): fetch blocked, not read.",
+    "Crypto sell-off (Bitcoin reportedly about US$42K on 5 Dec, cryptotimes snippet; 'quantum scare') could not be opened; coordinator should check markets sweep.",
+    "Seller complaint of 50% income drop in Oct-Nov on e-commerce (CNBC 4 Dec) is a single seller anecdote, not a market statistic.",
+    "Dated events 7-13 Dec: only Xiaomi 18 Pro launch in Indonesia on 9 Dec (E1347) and Harbolnas from 10 Dec (E0843) found, both already known; no Komdigi rule with a fixed date this week (ojol derivative rule only 'before 31 Dec'). Anthropic Nasdaq-100 entry 21 Dec seen in snippets only, unverified.",
+    "Section pages were stored copies up to 5 Dec; CNBC most-read list did not load; Katadata page stale; bisnis not loaded."
+  ]
+}

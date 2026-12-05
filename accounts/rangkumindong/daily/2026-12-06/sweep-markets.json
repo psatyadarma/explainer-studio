@@ -1,0 +1,122 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-06",
+  "checked": [
+    "known-events window 14d (MKT/ECO/GLB/BIZ)",
+    "CNBC Indonesia market page (WebFetch blocked, provenance refused; search snippets only, stale)",
+    "Bisnis market (search results only; 30 Nov and 2-3 Dec headlines)",
+    "Detik finance (search only, no fresh Dec 4-6 hits)",
+    "Kontan (insight/pusatdata pages fetched: 4 Dec IHSG preview, FX reserves)",
+    "Katadata (FX reserves infographic, 3 Dec)",
+    "Antara ekonomi (not reached)",
+    "storyline searches: rupiah, msci-reclassification, survival-mode (via known events E1388-E1390, E1363, E1364)",
+    "watch list found: IHSG close, foreign flow, rupiah, FX reserves, BI-Rate, delisting/suspension, RKAB, Danantara, FOMC (upcoming)",
+    "Sunday look-ahead 7-13 Dec: FOMC 8-9 Dec (E1363), BI RDG 15-16 Dec (E1364), BI Nov FX reserves (date unconfirmed)"
+  ],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "category": "MKT",
+      "event": "The IHSG stood about 37% lower year to date at roughly 5,413 even after a week of gains, per Kontan's market wrap.",
+      "key_numbers": "IHSG 5,413.14 on 3 Dec · -37.40% YTD · closed 5,410.69 on 4 Dec · week +1.35% (Kontan 4 Dec; a second Kontan line cites +3.26% for the week to 3 Dec, definitions differ)",
+      "storyline": "msci-reclassification",
+      "update_of": "E1390",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan", "url": "https://insight.kontan.co.id/news/intip-arah-ihsg-dan-rekomendasi-saham-jelang-akhir-pekan-jumat-412"}
+      ],
+      "why_it_matters": "Stock-market losses this year wiped out over a third of index value, which hits retail investors and pension/insurance portfolios.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ECO",
+      "event": "Katadata charted that Indonesia's FX reserves fell about US$9.7 billion since end-2025 while BI raised its policy rate from 4.75% to 6%, yet the rupiah still weakened about 9%.",
+      "key_numbers": "FX reserves US$146.8 bn end-Oct 2026 (+0.34% mom from US$146.3 bn; -2.08% yoy) · down US$9.7 bn (~Rp177.5 tn) since end-2025 · import cover ~5.2 months vs ~3-month benchmark · rupiah Rp16,777 (Dec 2025) to Rp18,332 (Nov 2026) · BI-Rate 4.75% to 6%",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Katadata", "url": "https://katadata.co.id/infografik/6b10b85c2b76e/infografik-pelemahan-rupiah-kuras-cadangan-devisa"}
+      ],
+      "why_it_matters": "Shows BI spent reserves and raised rates but still could not stop the rupiah sliding, which feeds import prices.",
+      "signals": {"spreading": 0, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "MKT",
+      "event": "PT Solusi Bangun Indonesia (SMCB) sent IDX a letter dated 2 December 2026 saying it plans to delist after a long trading suspension and failing to meet free-float requirements, per Kontan.",
+      "key_numbers": "Letter dated 2 Dec 2026 · suspended 17 months as of 30 Jun 2026 (BEI Peng-S-00019, forced delisting possible at 24 months) · parent SIG, under Danantara/BP BUMN guidance",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan (4 Dec market wrap)", "url": "https://insight.kontan.co.id/news/intip-arah-ihsg-dan-rekomendasi-saham-jelang-akhir-pekan-jumat-412"},
+        {"label": "Kontan (July background)", "url": "https://investasi.kontan.co.id/news/solusi-bangun-indonesia-smcb-buka-suara-soal-potensi-delisting-saham-oleh-bei"}
+      ],
+      "why_it_matters": "Minority shareholders of a state-linked cement firm face being cashed out or stuck, a test of how BEI treats long-suspended stocks.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "ECO",
+      "event": "The Energy and Mineral Resources Ministry signalled possible cuts to 2027 coal and nickel production quotas (RKAB), per Kontan's market wrap.",
+      "key_numbers": "RKAB 2027 quota cuts under consideration for coal and nickel; amounts not stated in the fetched page",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan", "url": "https://insight.kontan.co.id/news/intip-arah-ihsg-dan-rekomendasi-saham-jelang-akhir-pekan-jumat-412"}
+      ],
+      "why_it_matters": "Lower quotas would cut earnings of big mining stocks and could affect export revenue and the rupiah.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "BIZ",
+      "event": "The MSME ministry and Danantara plan to form a state-backed 'Marketplace Merah Putih', and TPIA said it plans US$600 million of 2027 capex, per Kontan's market wrap.",
+      "key_numbers": "TPIA 2027 capex US$600 million (petrochemicals, downstream chemicals, energy and infrastructure) · Marketplace Merah Putih: no budget stated",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan", "url": "https://insight.kontan.co.id/news/intip-arah-ihsg-dan-rekomendasi-saham-jelang-akhir-pekan-jumat-412"}
+      ],
+      "why_it_matters": "A state-run marketplace would compete with Tokopedia/Shopee-type platforms for small sellers.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ECO",
+      "event": "Bank Indonesia is expected to publish November 2026 FX reserves in the first days of the week; the exact date is not confirmed.",
+      "key_numbers": "October 2026 reserves US$146.8 bn (+0.34% mom) · rupiah averaged Rp18,332 in Nov per Katadata",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Katadata", "url": "https://katadata.co.id/infografik/6b10b85c2b76e/infografik-pelemahan-rupiah-kuras-cadangan-devisa"}
+      ],
+      "why_it_matters": "Shows how much BI spent defending the rupiah during November's record lows.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia market page (WebFetch refused, provenance) and Antara ekonomi not read; Detik finance only via search, so Dec 4-6 headline coverage is thin.",
+    "No Friday 4 Dec foreign net-buy amount or Saturday/Sunday news found; Kontan details were paywalled.",
+    "Kontan weekly figure conflict: IHSG +1.35% vs +3.26% for the week; check before using.",
+    "Next-week calendar unverified beyond FOMC 8-9 Dec (E1363) and BI RDG 15-16 Dec (E1364): date of BI Nov FX reserves, US Nov CPI (~10 Dec), China trade/inflation, BPS releases for 7-13 Dec not confirmed.",
+    "Kontan week-ahead article (ihsg-menguat-135-selama-sepekan...) was blocked; may hold the week's sentiment list."
+  ]
+}

@@ -1,0 +1,260 @@
+{
+ "area": "national",
+ "run_date": "2026-12-06",
+ "checked": [
+  "detik terpopuler (cached 5 Des 09:08 WIB, top 20)",
+  "CNN Indonesia nasional index (cached 4-5 Des, 10 items)",
+  "antaranews terkini (search only; no section page fetched)",
+  "cnbcindonesia (search only, no list readable)",
+  "turnbackhoax/antaranews cek-fakta (search only)",
+  "storylines: kendari-papua-unrest, mbg-food-safety, karhutla (no new dev), online-scams (no new dev), corruption-cases",
+  "watch list found: disasters (cyclone Bertrand), viral crime (Serpong, already E1408), PPPK protest, hoax-triggered unrest",
+  "weekly look-ahead 7-13 Des: PPPK aksi 11, Hakordia 9, Unila verdict 10, KLB FFI 12"
+ ],
+ "events": [
+  {
+   "date": "2026-12-05",
+   "category": "NEWS",
+   "event": "Polri sent 1,900 more personnel to Papua and kept its 4 December toll of 62 dead in Papua plus 2 in Kendari, with over 11,000 people displaced.",
+   "key_numbers": "64 dead (62 Papua + 2 Kendari) per Polri 4 Dec · 11,111 displaced · 69 injured · 277 buildings damaged · 1,900 extra personnel · no newer official figure as of 5 Dec",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "E1380",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "periskop.id",
+     "url": "https://periskop.id/hukum/20261205/polri-kirim-1900-personel-62-warga-tewas-dan-11111-mengungsi-pascakonflik-kendari-papua"
+    },
+    {
+     "label": "Viva",
+     "url": "https://www.viva.co.id/berita/nasional/1948601-update-data-kericuhan-di-papua-polri-62-orang-meninggal-69-luka-luka-277-bangunan-alami-kerusakan"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://www.detik.com/sulsel/berita/d-8783743/data-dan-fakta-kerusuhan-di-papua-62-orang-tewas-akibat-hoax"
+    }
+   ],
+   "why_it_matters": "Official toll is now about 3.5x the 18 deaths in the hoax that sparked the violence, and it is still preliminary.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler 5 Des #4 'Seruan Jalan Damai Usai Kericuhan Maut di Kendari dan Papua'",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "NEWS",
+   "event": "Southwest Papua police held trauma healing for Sorong residents after the 1 December unrest, while naming six suspects and citing hoaxes as a trigger.",
+   "key_numbers": "6 suspects (CNN Indonesia headline, 4 Dec) · trauma-healing session 4 Dec at Masjid At-Taubah, Malanu, Sorong · 88 Sorong detainees per storyline file (not re-verified)",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "E1380",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8785080/polda-papua-bara-daya-beri-trauma-healing-ke-warga-usai-kerusuhan-sorong"
+    },
+    {
+     "label": "CNN Indonesia index",
+     "url": "https://www.cnnindonesia.com/nasional/indeks/3"
+    }
+   ],
+   "why_it_matters": "Shows the unrest reached Sorong too, and that police now frame hoaxes as a trigger.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "detik news feed 6 Des 01:07 WIB; CNN index headline 4 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-05",
+   "category": "NEWS",
+   "event": "The SPPG Babakan 2 kitchen in Cirebon formally reported the supplier of 90 kg of pork, ordered as beef for the free-meals programme, to police.",
+   "key_numbers": "90 kg frozen meat · lab: rapid test, PCR and ELISA positive for pork · not yet cooked or distributed · Polsek Babakan questioned SPPG head and field coordinator · supplier unnamed · no BGN statement yet",
+   "storyline": "mbg-food-safety",
+   "update_of": "E1413",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8784007/temuan-90-kg-daging-babi-di-sppg-cirebon-berlanjut-ke-laporan-polisi"
+    },
+    {
+     "label": "detikJabar",
+     "url": "https://www.detik.com/jabar/cirebon-raya/d-8782485/imbas-temuan-daging-babi-di-mbg-cirebon-pemasok-dipolisikan/amp"
+    }
+   ],
+   "why_it_matters": "A mislabelled-meat case in MBG touches halal worries for millions of schoolchildren's meals.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler 5 Des #7",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "ENV",
+   "event": "BMKG reported Tropical Cyclone Bertrand formed in the Indian Ocean southwest of Bengkulu, bringing heavy rain risk to West Sumatra and Bengkulu, plus disturbance 92W near North Kalimantan.",
+   "key_numbers": "Cyclone status 4 Dec 01:00 WIB · forecast to reach category 3 within 24 h · waves 1.25-2.5 m (west Lampung to Sunda Strait, off Mentawai) · moving west/northwest away from Indonesia · 92W: low cyclone chance in 24 h",
+   "storyline": "",
+   "update_of": "E1295",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8782716/siklon-tropis-bertrand-muncul-waspada-hujan-lebat-di-sumbar-bengkulu"
+    },
+    {
+     "label": "Media Indonesia",
+     "url": "https://mediaindonesia.com/humaniora/963930/prakiraan-cuaca-bmkg-5-desember-2026-waspada-siklon-tropis-bertrand-dan-hujan-petir"
+    }
+   ],
+   "why_it_matters": "Two cyclone systems arrive right as the December-February rainy-season peak begins.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "covered by detik, Media Indonesia, Kumparan, MetroTV 4-5 Des",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "NEWS",
+   "event": "About 30,000 part-time PPPK technical workers plan a protest at the Istana Negara on 11 December, demanding to be funded from the state budget like part-time teachers and health workers; part-time PPPK education staff plan to join.",
+   "key_numbers": "~30,000 participants (organiser claim) · 11 Dec 2026 · organiser Aliansi PPPK Paruh Waktu Indonesia · 3 demands from education staff: budget certainty, move to full-time, welfare guarantees · no government response reported",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "JPNN",
+     "url": "https://www.jpnn.com/news/merasa-dimarginalkan-30-ribu-pppk-paruh-waktu-teknis-siap-kepung-istana"
+    },
+    {
+     "label": "JPNN",
+     "url": "https://www.jpnn.com/news/pppk-paruh-waktu-tendik-ikut-aksi-11-desember-bawa-tiga-tuntutan-utama"
+    }
+   ],
+   "why_it_matters": "Decides whether hundreds of thousands of contract civil servants get state-budget pay certainty.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "JPNN terpopuler 4 Des (PPPK aksi 11 Desember)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "NEWS",
+   "event": "KPK will hold the peak of Hakordia 2026 (Anti-Corruption Day) simultaneously in five provinces on 9 December, theme 'Berantas Korupsi untuk Negeri'.",
+   "key_numbers": "9 Dec 2026 · 5 provinces: Jambi, DKI Jakarta, Central Java, Central Sulawesi, North Maluku · Prabowo's attendance unconfirmed",
+   "storyline": "corruption-cases",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8780519/puncak-hakordia-2026-digelar-serentak-di-5-provinsi-pada-9-desember"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://nasional.kompas.com/read/2026/12/02/21241631/kpk-akan-peringati-hari-antikorupsi-sedunia-di-5-provinsi-prabowo-diundang"
+    }
+   ],
+   "why_it_matters": "A hook for corruption-case videos: expect speeches and new announcements on the day.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "NEWS",
+   "event": "Tanjungkarang District Court will read the verdict for eight defendants in the Unila Mahepel basic-training assault-causing-death case on 10 December, delayed from 3 December.",
+   "key_numbers": "8 defendants · case 445/Pid.B/2026/PN Tjk · verdict 10 Dec (was 3 Dec) · prosecution sentencing demand had been postponed 3 times",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Lampost",
+     "url": "https://lampost.co/hukum/sidang-putusan-kasus-diksar-mahepel-unila-ditunda-hingga-10-desember-2026"
+    }
+   ],
+   "why_it_matters": "A campus hazing-style death case that will set a signal for student organisation training.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-12",
+   "category": "NEWS",
+   "event": "The Indonesian Futsal Federation (FFI) extraordinary congress moved from 11 to 12 December in Jakarta, with Farazandi Fidinansyah as sole candidate for the 2026-2030 chair.",
+   "key_numbers": "12 Dec 2026 (was 11 Dec) · Jakarta · 1 candidate · final candidate decision due 6 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5900915/klb-ffi-mundur-ke-12-desember-farazandi-masih-calon-tunggal"
+    }
+   ],
+   "why_it_matters": "Leadership change after members' dissatisfaction with the Michael Sianipar administration; niche sports story.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Section pages are stale cached copies (4-5 Des); nothing from 6 Dec morning, no CNBC Indonesia most-read list",
+  "Cikande (Serang) candy factory fire with 4 missing and Garut deputy-regent assistant hotel video are CNN index headlines only, not opened",
+  "No newer Polri toll than 4 Dec; Kendari 2 vs 3 deaths dispute unresolved",
+  "No fresh ANTARA/turnbackhoax debunks found for 5-6 Dec",
+  "F-16 crash near Hormuz and Makar case (Bareskrim 14 vehicles, 58 phones) seen in detik most-read: belong to GLB/politics areas",
+  "Weekly calendar likely incomplete: no confirmed BMKG/BNPB schedule, school holiday, haji, or other 7-13 Dec dates beyond those listed"
+ ]
+}
