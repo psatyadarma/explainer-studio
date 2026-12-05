@@ -455,7 +455,7 @@
     "subs": "block",
     "format": "minggu_depan"
    },
-  {
+   {
     "date": "2026-11-30",
     "voice": "male:Pratama",
     "slot": "19:00",
@@ -463,8 +463,8 @@
     "hook_b": "",
     "subs": "word",
     "format": "standard"
-  },
-  {
+   },
+   {
     "date": "2026-12-01",
     "voice": "male:Pratama",
     "slot": "19:00",
@@ -472,8 +472,8 @@
     "hook_b": "",
     "subs": "word",
     "format": "standard"
-  },
-  {
+   },
+   {
     "date": "2026-12-02",
     "voice": "male:Pratama",
     "slot": "19:00",
@@ -481,8 +481,8 @@
     "hook_b": "",
     "subs": "block",
     "format": "standard"
-  },
-  {
+   },
+   {
     "date": "2026-12-03",
     "voice": "male:Pratama",
     "slot": "19:00",
@@ -490,8 +490,8 @@
     "hook_b": "",
     "subs": "block",
     "format": "short"
-  },
-  {
+   },
+   {
     "date": "2026-12-04",
     "voice": "male:Pratama",
     "slot": "19:00",
@@ -499,8 +499,8 @@
     "hook_b": "",
     "subs": "block",
     "format": "short"
-  },
-  {
+   },
+   {
     "date": "2026-12-05",
     "voice": "male:Pratama",
     "slot": "19:00",
@@ -508,8 +508,8 @@
     "hook_b": "",
     "subs": "word",
     "format": "chapter_cut"
-  },
-  {
+   },
+   {
     "date": "2026-12-06",
     "voice": "male:Pratama",
     "slot": "19:00",
@@ -517,9 +517,72 @@
     "hook_b": "",
     "subs": "block",
     "format": "minggu_depan"
-  }
+   },
+   {
+    "date": "2026-12-07",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "question_reveal",
+    "hook_b": "",
+    "subs": "word",
+    "format": "standard"
+   },
+   {
+    "date": "2026-12-08",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "person_collage",
+    "hook_b": "",
+    "subs": "block",
+    "format": "standard"
+   },
+   {
+    "date": "2026-12-09",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "shock_number",
+    "hook_b": "",
+    "subs": "word",
+    "format": "standard"
+   },
+   {
+    "date": "2026-12-10",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "story",
+    "hook_b": "",
+    "subs": "block",
+    "format": "short"
+   },
+   {
+    "date": "2026-12-11",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "question_reveal",
+    "hook_b": "",
+    "subs": "word",
+    "format": "standard"
+   },
+   {
+    "date": "2026-12-12",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "story",
+    "hook_b": "",
+    "subs": "block",
+    "format": "chapter_cut"
+   },
+   {
+    "date": "2026-12-13",
+    "voice": "male:Pratama",
+    "slot": "19:00",
+    "hook": "question_reveal",
+    "hook_b": "",
+    "subs": "word",
+    "format": "minggu_depan"
+   }
   ],
-  "repeat": "rows are explicit through 2026-12-06 (W48 proposed schedule, applied by the 30 Nov daily run; 23-29 Nov from W47). Hooks are A only. Format and subs are crossed (not alternated together) so they are no longer confounded; person_collage needs a licensed face, else use story and log it. kamu_stakes rests another week. The Sunday review (W48) sets the next block.",
+  "repeat": "rows are explicit through 2026-12-13 (W49 proposed schedule, applied by the 6 Dec daily run so Monday has a row; user still to confirm W49 recs: standard as default weekday format, stop alternating subs). Hooks are A only. person_collage needs a licensed face, else question_reveal (W49). kamu_stakes and myth retired. The Sunday review (W50) sets the next block.",
   "trial_reels": "daily: A = main post (IG+YouTube+TikTok); B = same video, only the opening differs (hook_b style), posted to Instagram only as a Trial Reel (engine/variant.py + post.py --trial). Compare A vs B on IG 3-s hold and avg % watched.",
   "primary_metric": "avg_percent_watched",
   "review": "weekly, Sunday",
@@ -554,6 +617,7 @@
   "2026-11-08: 17 videos with rubric + metrics. wallet did not track IG avg % watched for the second week and reversed sign (wallet 2 n=6 ~20.4% vs wallet 0-1 ~26%; W45 wallet 0 mean 32.8% vs wallet 2 17.6%), so wallet 1.0 -> 0.75. All other signals unchanged (constant or no relation). Low confidence: one storyline + P3 outlier dominate; recheck 15 Nov.",
   "2026-11-15: 21 videos with rubric + metrics. wallet again did not track IG avg % watched (third week): this week wallet 0 (Gibran P1 38.7, Gibran P2 35.2, tentara 23.7 partial; mean 32.5) vs wallet 1 (Nvidia 17.1). Shares+saves per 1k ~0 on every daily, so no signal there. wallet 0.75 -> 0.5 (max step 0.25, floor 0.5). Low confidence: wallet-0 items are all politics/crime with a face, so topic is confounded with the signal. Other signals constant (spreading/fresh 2 on almost every row) or flat; unchanged. Recheck 22 Nov.",
   "2026-11-22: 28 videos with rubric + metrics (7 new this week). wallet at its floor 0.5: this week wallet 0 mean 25.9% (n=3), wallet 1 35.7% (n=2, Pengadaan 53.6 outlier), wallet 2 22.0% (n=2); no relation to hold, but the one wallet-2 item with real shares+saves (Penipuan, 60 per 1k) is a single video; unchanged. surprise: surprise 2 (n=5) 30.1% mean hold vs surprise 1 (n=2) 21.4%, and every video with shares+saves had surprise 2 (mean 24 per 1k vs 0); without the Pengadaan outlier still +13% on hold. surprise 1.0 -> 1.25 (max step 0.25). Low confidence: one week, n=2 on the low arm. spreading/visual/fresh/rivals constant or flat; unchanged. Recheck 29 Nov.",
-  "2026-11-29: 35 videos with rubric + metrics (7 new). surprise 2 (n=4: Anthropic 34.0, Nvidia 31.7, Listyo P4 64.0, Tarif 24.6; mean 38.6, 30.1 without Listyo) vs surprise 1 (n=3: Minggu Depan 19.3, Octa 15.0, rupiah 23.7; mean 19.3), and both shares+saves cases (Listyo 8.1, Anthropic 7.9 per 1k) are surprise 2: second week in a row, so surprise 1.25 -> 1.5 (cap). spreading split identically this week (collinear with surprise, +100% / +56% without Listyo; W47 only +9%), so unchanged at 1.0 to avoid double counting; recheck 6 Dec. rivals 2 below rivals 1 for the second week (n=3 rows, 15.0 vs 32.9 this week): unchanged, lower to 0.75 on 6 Dec if it repeats. wallet stays at floor 0.5 (wallet 2: Octa 15.0, rupiah 23.7 vs wallet 0 Listyo 64.0; fifth week no relation). visual/fresh flat; total score no relation (11/12 Tarif 24.6, 8/12 Minggu Depan 19.3). Low confidence: one outlier (Listyo P4) and n=3-4 per arm."
+  "2026-11-29: 35 videos with rubric + metrics (7 new). surprise 2 (n=4: Anthropic 34.0, Nvidia 31.7, Listyo P4 64.0, Tarif 24.6; mean 38.6, 30.1 without Listyo) vs surprise 1 (n=3: Minggu Depan 19.3, Octa 15.0, rupiah 23.7; mean 19.3), and both shares+saves cases (Listyo 8.1, Anthropic 7.9 per 1k) are surprise 2: second week in a row, so surprise 1.25 -> 1.5 (cap). spreading split identically this week (collinear with surprise, +100% / +56% without Listyo; W47 only +9%), so unchanged at 1.0 to avoid double counting; recheck 6 Dec. rivals 2 below rivals 1 for the second week (n=3 rows, 15.0 vs 32.9 this week): unchanged, lower to 0.75 on 6 Dec if it repeats. wallet stays at floor 0.5 (wallet 2: Octa 15.0, rupiah 23.7 vs wallet 0 Listyo 64.0; fifth week no relation). visual/fresh flat; total score no relation (11/12 Tarif 24.6, 8/12 Minggu Depan 19.3). Low confidence: one outlier (Listyo P4) and n=3-4 per arm.",
+  "2026-12-06: 42 videos with rubric + metrics (7 new; Kendari is a 10 h early read). Weights unchanged. surprise 2 (Listyo P5 46.8, MBG 54.5, Bengkayang 42.0; Kendari 27.1*) mean 47.8 settled vs surprise 1 (Minggu Depan 32.1, Paspor 25.6, rupiah P3 24.1) 27.3: third week in a row on hold/watch, already at the 1.5 cap; shares+saves per 1k do not follow it (surprise 1: Paspor 9.3, rupiah 8.3). spreading reversed (spreading 2 mean 29.7 n=4 vs spreading 1 44.5 n=3; W48 +100%, W47 +9%), so no stable relation: stays 1.0. rivals reversed too (rivals 2 MBG/Bengkayang 48.3 vs rivals 1 32.9; W47-W48 it was lower), so the planned drop to 0.75 is cancelled: stays 1.0. wallet 0 (Listyo, Bengkayang) 44.4 settled vs wallet 2 (Minggu Depan, Paspor, rupiah) 27.3: sixth week with no positive relation, stays at the 0.5 floor. visual reversed (visual 1 = Listyo/MBG 50.7 vs visual 2 30.2) and fresh constant: unchanged. Total score no relation (11/12 Bengkayang 42.0 and Paspor 25.6). Low confidence: n=3 per arm."
  ]
 }
