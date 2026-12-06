@@ -1,0 +1,188 @@
+{
+  "area": "national",
+  "run_date": "2026-12-07",
+  "checked": [
+    "detik terpopuler (cached 6 Dec)",
+    "CNBC Indonesia homepage (cached 6 Dec)",
+    "CNN Indonesia nasional (cached 5-6 Dec)",
+    "ANTARA humaniora (cached 6 Dec)",
+    "ANTARA periksa-fakta tag (stale, 2025 items only)",
+    "watch list found: most-read lists, Papua/Kendari hoax, BNPB disaster recap, Bengkulu flood, scams, CPNS, viral WNA incident",
+    "storyline searches: kendari-papua-unrest, mbg-food-safety, karhutla/BNPB-BMKG, online-scams",
+    "not found in headlines: haji/umrah Indonesian victims, BPJS, school news"
+  ],
+  "events": [
+    {
+      "date": "2026-12-05",
+      "category": "NEWS",
+      "event": "Police named 11 suspects in the Kendari and Papua unrest: 6 in Sorong, 3 for the Kendari Papuan-student dormitory attack (MY, LMB, LR) and 2 hoax spreaders (JF, RV), with about 20 more people still being examined in Sorong.",
+      "key_numbers": "11 suspects total · 6 Sorong · 3 Kendari dormitory (stones, Molotov cocktails, machetes) · 2 online hoax spreaders · ~20 others examined · 18 deaths falsely claimed in hoax · unrest began 1 Dec 2026",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1405",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261205171033-12-1435369/daftar-11-tersangka-kerusuhan-kendari-papua-ada-penyebar-hoaks"}
+      ],
+      "why_it_matters": "Shows how a single viral false claim of 18 dead helped turn a local clash into a multi-city riot with 60+ deaths.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional top list 5 Dec; detik terpopuler #2 'Sebaran Hoax Tokoh Separatis di Balik Kerusuhan Papua' (6 Dec)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "NEWS",
+      "event": "TNI said separatist figure Sebby Sambom spread hoaxes that 18 Papuan students were killed in Kendari, and detik reported separatist-linked hoaxes circulating behind the Papua unrest.",
+      "key_numbers": "18 students falsely claimed killed · Polri toll 62 dead in Papua per E1436 (4-5 Dec)",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1405",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261205180640-12-1435388/tni-sebut-sebby-sambom-sebar-hoaks-18-mahasiswa-tewas-di-kendari"},
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8785140/sebaran-hoax-tokoh-separatis-di-balik-kerusuhan-papua"}
+      ],
+      "why_it_matters": "A named-figure attribution by TNI; the 18-dead claim is the same false number police cite against the arrested posters.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik terpopuler #2 (6 Dec); CNN Indonesia nasional list",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "NEWS",
+      "event": "Air Force Hercules aircraft evacuated 103 residents from Wamena and carried the bodies of unrest victims.",
+      "key_numbers": "103 residents evacuated · Wamena toll 39 dead per Polri 4 Dec (E1423)",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1423",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261205191341-20-1435400/hercules-au-evakuasi-103-warga-antar-jenazah-korban-kerusuhan-wamena"}
+      ],
+      "why_it_matters": "Evacuation by military airlift shows the scale of displacement in Wamena after the riots.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional list (headline only; article not opened)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "NEWS",
+      "event": "A Korwil SPPG in Dompu, West Nusa Tenggara, told partner kitchens by WhatsApp to halt MBG distribution from 7 December 2026 to 9 January 2027, drawing protests from schools still in session until 19 December.",
+      "key_numbers": "Stop period 7 Dec 2026 - 9 Jan 2027 (~34 days) · classes continue to 19 Dec 2026 (~13 days overlap) · directive sent 4 Dec 2026 · schools named: SDN 7 Manggelewa, SDN 26 Woja, SMPN 4 Dompu",
+      "storyline": "mbg-food-safety",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "ANTARA", "url": "https://antaranews.com/berita/5902387/sekolah-di-dompu-protes-penghentian-distribusi-mbg-hingga-januari-2027"}
+      ],
+      "why_it_matters": "Schoolchildren in Dompu lose free meals for weeks while classes run, and it is unclear whether other regions will follow.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "ENV",
+      "event": "BNPB recorded 2,579 disasters in Indonesia so far in 2026 and warned December, the peak of the rainy season, raises the risk of extreme weather and landslides.",
+      "key_numbers": "2,579 disasters year to date (as of 4 Dec 2026) · +15 events in latest recap · Majalengka 36 houses damaged (1 Dec) · Konawe Selatan 55 houses affected (3 Dec)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/lifestyle/20261206052208-33-791405/2579-bencana-terjang-ri-di-2026-akhir-tahun-bahaya-cuaca-ekstrem"},
+        {"label": "BNPB", "url": "https://bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-3-desember-2026"}
+      ],
+      "why_it_matters": "Year-end flood and landslide season is starting, and BNPB lists warning signs households can check.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia news page 6 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ENV",
+      "event": "A bridge linking Bengkulu and South Sumatra that was washed out by flooding is being repaired.",
+      "key_numbers": "",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261205195114-20-1435407/jembatan-penghubung-bengkulu-sumsel-diperbaiki-usai-diterjang-banjir"}
+      ],
+      "why_it_matters": "A cut inter-province link affects transport and goods prices in the area during the wet season.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "NEWS",
+      "event": "CPNS 2026-2027 applications reached 570,546 people who picked a position, but only 97,788 had completed submission, with BIN, Kemlu and Kejaksaan among the least applied-to agencies.",
+      "key_numbers": "570,546 applicants (data 4 Dec 11:00 WIB) · 97,788 completed submission · registration 27 Nov - 21 Dec 2026 · admin selection to 4 Jan 2027 · BIN 1,963 applicants / 154 submitted · Kemlu 1,620 applicants / 294 submitted · Kejaksaan 2,811 / 345 · BKKBN 4,641 / 1,024 · tax officer 566 slots with salary up to Rp11 juta (headline)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/20261206044219-4-791403/pelamar-cpns-tembus-570546-orang-instansi-ini-masih-sepi-pelamar"},
+        {"label": "CNBC Indonesia (tax officers)", "url": "https://www.cnbcindonesia.com/news/20261206074144-4-791414/mau-jadi-petugas-pajak-kebutuhan-cpns-566-orang-gaji-tembus-rp11-juta"}
+      ],
+      "why_it_matters": "Civil-service jobs are a big draw for job seekers, and the deadline is 21 December.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Three CPNS stories on CNBC Indonesia news page 6 Dec (07:41, 04:59, 04:42)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "NEWS",
+      "event": "Police arrested five young men in Sidrap, South Sulawesi, for a fake scientific-journal publication service that allegedly defrauded 20 students of Rp200 million.",
+      "key_numbers": "5 suspects · 20 student victims · Rp200 juta losses",
+      "storyline": "online-scams",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261205173701-12-1435381/20-mahasiswa-ditipu-jasa-publikasi-jurnal-ilmiah-kerugian-rp200-juta"},
+        {"label": "detik Sulsel", "url": "https://www.detik.com/sulsel/hukum-dan-kriminal/d-8784172/5-passobis-jasa-publikasi-karya-ilmiah-ditangkap-di-sidrap"}
+      ],
+      "why_it_matters": "Students needing publications to graduate are a target for a new scam angle.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "NEWS",
+      "event": "Palmerah police in Jakarta arrested a 24-year-old man who sold 13 fictitious BTS concert tickets and spent the money on online gambling.",
+      "key_numbers": "13 fake tickets · Rp93 juta victim loss · suspect age 24",
+      "storyline": "online-scams",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Suara.com", "url": "https://www.suara.com/news/2026/12/06/213042/tipu-korban-rp-93-juta-dengan-modus-tiket-bts-uangnya-malah-dipakai-judi-online"},
+        {"label": "JawaPos", "url": "https://www.jawapos.com/jabodetabek/2612060428/modal-janji-13-tiket-konser-bts-pria-24-tahun-tilap-rp-93-juta-untuk-judol"}
+      ],
+      "why_it_matters": "Concert-ticket fraud is common ahead of big shows and often links to online gambling debts.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "NEWS",
+      "event": "A foreign national dubbed the 'Spider-Man' WNA, who caused disturbances on streets and in malls, was deported.",
+      "key_numbers": "",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8785162/aksi-bikin-onar-wna-spider-man-di-jalan-dan-mal-berujung-deportasi"}
+      ],
+      "why_it_matters": "A viral foreigner-behaviour case that shows immigration deportation in action; details not verified (page blocked).",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik terpopuler #3 (6 Dec)",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Section pages were cached copies dated 5-6 Dec; nothing from 7 Dec itself was visible.",
+    "Blocked by permission timeout, not read: CNN 'fakta-fakta terkini konflik sosial di Papua' and detik 'WNA Spider-Man deportasi' (nationality, location, dates unknown).",
+    "Kompas Ombudsman MBG poisoning by region (Jateng ~4,800 victims per search snippet) is robots-blocked and unverified.",
+    "CPNS source table is inconsistent (97,788 appears as total submit and as Kemenhut applicants).",
+    "Pertamina Balikpapan refinery incident (CNBC, 6 Dec) and Kalideres fire headline only, not opened."
+  ]
+}

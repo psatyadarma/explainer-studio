@@ -1,0 +1,199 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-07",
+  "checked": [
+    "CNBC Indonesia /market (stored copy to 5 Dec; no terpopuler list)",
+    "detik finance (terpopuler #1-5 read; headlines to 6 Dec)",
+    "Antara ekonomi (stored copy to 6 Dec)",
+    "bisnis.com market (fetch failed)",
+    "CNBC Indonesia research week-ahead preview 7-11 Dec",
+    "Vibiznews domestic market outlook 7-11 Dec",
+    "Watch list found: IHSG weekly close, rupiah record low, OJK actions (capital market fines), MSCI/FTSE/S&P DJI HSC, Fed/global shock, PHK, fuel/Pertamina, FX reserves",
+    "Storyline searches: msci-reclassification, rupiah, survival-mode (soy/fuel), pengadaan-480t, anthropic-ipo, crypto (bitcoin)",
+    "Not searched separately (no new items in headlines): chip-ram-prices"
+  ],
+  "events": [
+    {
+      "date": "2026-12-06",
+      "category": "ECO",
+      "event": "President Prabowo said at a Universitas Kebangsaan graduation session in Bandung that he hopes to form and inaugurate the Badan Pengadaan Belanja Negara this week or next, to stop what he estimates is about Rp400 trillion of annual procurement leakage.",
+      "key_numbers": "Leakage est. ~Rp400 triliun per year (Prabowo's estimate) · ~30% of APBN goes to goods and services · reports of up to 40% leakage · ~500 central/regional hospitals buying the same medicines at different prices · slogan 'satu badan, satu harga'",
+      "storyline": "pengadaan-480t",
+      "update_of": "E1337",
+      "status": "verified",
+      "sources": [
+        {"label": "Suara.com (citing Antara)", "url": "https://www.suara.com/news/2026/12/06/141218/cegah-kebocoran-apbn-prabowo-bentuk-badan-pengadaan-belanja-negara-pekan-ini"},
+        {"label": "detikFinance (headline, top story 6 Dec)", "url": "https://finance.detik.com/"}
+      ],
+      "why_it_matters": "A new agency would centralise state buying; the claimed leakage is now Rp400T per year, versus Rp480T in November, and the figure is the President's estimate, not an audit.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik finance top headline 6 Dec; many outlets (Suara, Kumparan, Periskop, Pontianak Post)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ECO",
+      "event": "Tofu and tempeh makers in DKI Jakarta and West Java plan to halt production and sales on 8-10 December over soybean prices that rose about 50% to roughly Rp12,000 per kg, and Gakoptindo warns tofu and tempeh prices could rise 10-20% afterwards.",
+      "key_numbers": "Soy producer price Rp11,800-12,350/kg in Java (Aceh Rp13,450-13,650) vs ~Rp8,000 before (about +50%) · Bapanas reference price Rp11,400 local / Rp12,000 imported · retail soy Rp16,000-20,000/kg · plastic packaging Rp30,000 to Rp50,000-60,000/kg · ~95% of soy is imported (2.56 juta ton in 2025) · 200+ of 700-1,000 West Java producers joining · strike 8-10 Dec",
+      "storyline": "survival-mode",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Liputan6", "url": "https://www.liputan6.com/bisnis/read/8348750/perajin-tahu-tempe-terhimpit-lonjakan-harga-kedelai-hingga-plastik"},
+        {"label": "detik News (Puan Maharani statement)", "url": "https://news.detik.com/berita/d-8785355/puan-sebut-kenaikan-harga-kedelai-tambah-beban-rakyat-minta-segera-diatasi"},
+        {"label": "Antara (Bapanas says soy stock is secure)", "url": "https://www.antaranews.com/ekonomi"}
+      ],
+      "why_it_matters": "Tempe and tahu are everyday cheap protein; a weak rupiah on imported soy is hitting ordinary kitchens directly.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik finance headlines 'Harga Kedelai Bikin Cemas' and 'Perajin Tahu Tempe di Ujung Tanduk' on 6 Dec; Puan Maharani commented; Antara covering Bapanas response",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ECO",
+      "event": "Kemnaker data showed 80,801 workers were laid off (PHK) between January and November 2026, with West Java the highest.",
+      "key_numbers": "80.801 pekerja PHK Jan-Nov 2026 · Jawa Barat 16.764 · Banten 10.197 · Jawa Tengah 7.760 · Jawa Timur 7.054 · DKI Jakarta 6.226 · Kaltim 4.561 · Sumut 3.891 · Kalsel 3.723",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "iNews", "url": "https://www.inews.id/news/nasional/80801-pekerja-jadi-korban-phk-sepanjang-tahun-ini-paling-banyak-di-jabar"},
+        {"label": "detikFinance (headline: Rincian Jumlah Korban PHK Setiap Provinsi)", "url": "https://finance.detik.com/"},
+        {"label": "Radar Solo", "url": "https://radarsolo.jawapos.com/nasional/2612050032/daftar-10-provinsi-dengan-korban-phk-terbanyak-jawa-tengah-di-urutan-ketiga"}
+      ],
+      "why_it_matters": "Layoffs are concentrated in Java's factory belt, and a province-by-province ranking is easy for viewers to check against their own region.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik finance headline on 5-6 Dec; covered by iNews, Radar Solo, Warta Ekonomi and others",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "MKT",
+      "event": "OJK announced fines on five listed companies (Alumindo Light Metal, Abadi Lestari Indonesia, Bima Sakti Pertiwi, Winner Nusantara Jaya, Lautan Luas) plus AKR's main shareholder Arthakencana Rayatama for affiliated-transaction, late-AGM and buyback violations.",
+      "key_numbers": "Total about Rp4,76 miliar (Koranmanado's tally; OJK announcement PENG-10/PM.2/2026) · ALMI Rp300 juta + Rp1,5 miliar + Rp675 juta (directors) · RLCO Rp325 juta · PAMG Rp650 juta + Rp155 juta x2 · WINR Rp650 juta · LTLS Rp25 juta · Arthakencana Rayatama Rp325 juta over buyback of 181.005.000 AKR shares",
+      "storyline": "msci-reclassification",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/bursa-dan-valas/d-8785989/langgar-aturan-pasar-modal-5-emiten-didenda-ojk"},
+        {"label": "Suara.com (counts 6 companies)", "url": "https://www.suara.com/bisnis/2026/12/06/151219/ojk-jatuhkan-sanksi-ke-6-emiten-pelanggar-aturan-pasar-modal-ada-saham-sejuta-umat"},
+        {"label": "Koranmanado (total Rp4,76 miliar)", "url": "https://www.koranmanado.co.id/ojk-denda-enam-korporasi-pasar-modal"}
+      ],
+      "why_it_matters": "OJK is visibly enforcing market-conduct rules as MSCI watches, but the fines are small (Rp25 juta to Rp1,5 miliar) next to the stocks involved.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik finance terpopuler #3 on 6 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "MKT",
+      "event": "Bitcoin fell about 12% in 24 hours to roughly US$44,000, briefly touching US$41,000, on fears that quantum computers could break its signatures after a US NSA call for post-quantum cryptography, plus leveraged liquidations.",
+      "key_numbers": "~US$44.000 on 5 Dec (low ~US$41.000) per CoinMarketCap via detik · -12% in 24 jam, ~-25% in a week · US$987 juta liquidated in 24 jam (US$678 juta long) per CoinGlass · futures net selling US$8,3 miliar vs US$349 juta spot since 3 Dec · CNBC Indonesia: Rp3.680 triliun wiped from crypto market on 4 Dec",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya"},
+        {"label": "Liputan6 (14,52% drop)", "url": "https://www.liputan6.com/bisnis/read/8347959/harga-bitcoin-anjlok-1452-ini-pemicunya"},
+        {"label": "CNBC Indonesia (market page headline, 4 Dec)", "url": "https://www.cnbcindonesia.com/market"}
+      ],
+      "why_it_matters": "Indonesian crypto holders saw a large paper loss in days; the quantum scare is a new, easily explained cause.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik finance and CNBC Indonesia both ran bitcoin crash headlines 4-6 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "MKT",
+      "event": "The rupiah ended the week at about Rp18,400 per dollar, a record low for the fourth straight week, as Bank Indonesia blamed rising expectations of a US rate hike, and the 10-year government bond yield rose to about 7.96%.",
+      "key_numbers": "Weekly close Rp18.400, down 105 points (-0,57%) · Rp18.420 on 4 Dec (Bloomberg) · Rp18.405 on 3 Dec · 10-year SBN yield ~7,96% vs 7,74% a week earlier · BI denied claim of Rp18.800 (Google Finance glitch) · Philippine peso -0,33%, Vietnamese dong -0,36% on 4 Dec · expected range 7-11 Dec: support Rp18.283/18.126, resistance Rp18.435/18.500",
+      "storyline": "rupiah",
+      "update_of": "E1388",
+      "status": "verified",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/bursa-dan-valas/d-8785055/terungkap-penyebab-dolar-as-terus-gencet-rupiah"},
+        {"label": "Vibiznews", "url": "https://vibiznews.com/index.php/2026/12/06/rekor-lemahnya-rupiah-ihsg-yang-rally-dan-minggu-kenaikan-bunga-the-fed-domestic-market-outlook-7-11-december-2026/"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/bisnis/read/8349450/dolar-as-menguat-ancaman-geopolitik-dan-suku-bunga-bayangi-pasar-keuangan"}
+      ],
+      "why_it_matters": "The weak rupiah is feeding into prices of imports such as soy, fuel and electronics.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 0},
+      "spreading_evidence": "detik finance headline 'Terungkap Penyebab Dolar AS Terus Gencet Rupiah' 6 Dec; heavily covered",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "GLB",
+      "event": "The US Fed decides on rates on 9 December (10 December 02:00 WIB), with markets almost fully pricing a 25 bp hike, one official reportedly floating 50 bp, and the US 10-year yield back above 5%.",
+      "key_numbers": "Consensus: +25 bp to 4,00%-4,25% from 3,75%-4,00% (CNBC Indonesia) · US 10-year yield above 5% · US November CPI on 10 Dec 20:30 WIB, consensus 3,7% yoy headline / 2,9% core · dollar near 21-month high (Vibiznews) · BI RDG 15-16 Dec",
+      "storyline": "rupiah",
+      "update_of": "E1363",
+      "status": "upcoming",
+      "sources": [
+        {"label": "CNBC Indonesia (week-ahead)", "url": "https://www.cnbcindonesia.com/research/20261206142612-128-791480/pasar-deg-degan-ada-pengumuman-penting-dari-mpr-sampai-kabar-as-china"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/bisnis/read/8349450/dolar-as-menguat-ancaman-geopolitik-dan-suku-bunga-bayangi-pasar-keuangan"}
+      ],
+      "why_it_matters": "A US hike would add pressure on a rupiah that is already at record lows and could force BI's hand on 15-16 Dec.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "MKT",
+      "event": "S&P Dow Jones Indices will remove Indonesian high-shareholding-concentration (HSC) stocks from its indexes effective 21 December, following MSCI and FTSE Russell, while IDX's latest HSC list stands at 386 stocks.",
+      "key_numbers": "Effective 21 Des 2026, using 18 Des last price · S&P DJI announced 30 Nov (NY) · CNBC Indonesia headline cites 383 stocks affected · IDX HSC list now 386 stocks (4 Dec) · FTSE Russell removing 14 HSC stocks, also 21 Des · MSCI consultation to 30 Apr 2027, decision by 30 Jun 2027 · IHSG 5.410,69 on 4 Dec (+1,35% week, ~-37% YTD)",
+      "storyline": "msci-reclassification",
+      "update_of": "E1358",
+      "status": "verified",
+      "sources": [
+        {"label": "Bareksa", "url": "https://www.bareksa.com/berita/saham/2026-12-01/sp-dji-coret-saham-hsc-mulai-21-desember-susul-msci-dan-ftse"},
+        {"label": "detikFinance", "url": "https://finance.detik.com/bursa-dan-valas/d-8781823/msci-s-p-dji-coret-saham-hsc-ri-bos-bursa-buka-suara"},
+        {"label": "CNBC Indonesia (market page, 4 Dec)", "url": "https://www.cnbcindonesia.com/market"}
+      ],
+      "why_it_matters": "Another global index provider is dropping hard-to-trade Indonesian stocks; passive funds may sell before 21 December.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ECO",
+      "event": "A tank at Pertamina's Balikpapan refinery (Tank Farm R3) caught fire; Pertamina said the fire is out, there are no fatalities, the refinery keeps operating and national fuel stock is normal.",
+      "key_numbers": "Tank Farm R3, Kilang Balikpapan · no casualties · operations normal · stock 'normal' (no days figure given) · tank capacity and cause not stated",
+      "storyline": "survival-mode",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/energi/d-8785605/kilang-balikpapan-tetap-beroperasi-usai-tangki-kebakaran"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/bisnis/read/8348899/kebakaran-tangki-kilang-balikpapan-padam-pertamina-pastikan-pasokan-bbm-aman"},
+        {"label": "Antara (headline)", "url": "https://www.antaranews.com/ekonomi"}
+      ],
+      "why_it_matters": "Fuel supply worries are already high; Pertamina is trying to head off panic ahead of Nataru.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "GLB",
+      "event": "Anthropic (ANT) is due to join the Russell indexes on 14 December, and about 303 million locked-up shares become tradable on 15 December, raising the tradable float by about 21%.",
+      "key_numbers": "ANT ~US$117,50 on 4 Dec (-2,92%; page header US$118,60, figures conflict) · Russell inclusion 14 Des · up to 303 juta shares eligible 15 Des (+~21% tradable) · IPO price US$83 (from earlier record) · 3 Dec premarket ~US$119",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1362",
+      "status": "partial",
+      "sources": [
+        {"label": "Pluang", "url": "https://pluang.com/news-feed/perlukah-beli-saham-anthropic-sebelum-14-desember"}
+      ],
+      "why_it_matters": "Index buying and a lock-up expiry in the same week can move the price sharply, which Indonesian retail investors in US stocks are watching.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia and detik pages are stored copies from 5-6 Dec; CNBC terpopuler list empty. IHSG close for Monday 7 Dec and the FX reserves release (due 10:00 WIB) not yet available.",
+    "bisnis.com market page could not be fetched. Headlines seen but not opened: Prabowo B50/E50 to end fuel imports, 30% Nataru toll discount, Prabowo 'new gold/rare-earth finds every week', Bank lending rates rising / ATM and branch decline, MNC Bank (BABP) Rp2 juta withdrawal limit (relevant to bank-withdrawal-rumors), voluntary delistings under 15% free float, Nasdaq presence at IDX, Indonesia FX reserves forecast US$145,5-147,5 miliar (Kontan headline only).",
+    "Bitcoin price levels differ across outlets (US$41,000 to US$57,000 quoted); 44,000 taken from detik/CoinMarketCap.",
+    "Number of stocks S&P DJI removes (383) appears only in CNBC Indonesia/aggregator headlines; Bareksa says S&P did not name the stocks."
+  ]
+}

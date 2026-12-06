@@ -1,0 +1,50 @@
+{
+  "area": "business",
+  "run_date": "2026-12-07",
+  "checked": ["CNBC Indonesia tech (stored copy 6 Dec)", "detik inet (stale copy, 4 Dec)", "storyline: nvidia-huang-probe (search)", "Komdigi content blocking (search)", "watch list: e-commerce rules, government cyber attacks, Komdigi takedown"],
+  "events": [
+    {
+      "date": "2026-12-06",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported that the government and Danantara plan to build a new e-commerce platform called Merah Putih.",
+      "key_numbers": "Platform name: Merah Putih · details not verified (article not opened)",
+      "storyline": "ecommerce-seller-rules",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261206110304-37-791446/pemerintah-dan-danantara-mau-bikin-ecommerce-baru-namanya-merah-putih"}],
+      "why_it_matters": "A state-backed rival to Shopee and TikTok Shop could change where and how Indonesians shop and sell online.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported that cyberattacks on Indonesian government digital systems reach 1.4 billion per day.",
+      "key_numbers": "1.4 billion attacks per day (per headline, source of figure not verified)",
+      "storyline": "cyber-threats-gov",
+      "update_of": "E1310",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261206090214-37-791432/serangan-siber-ke-sistem-digital-pemerintah-ri-capai-14-miliar-sehari"}],
+      "why_it_matters": "Government services people rely on (taxes, health, ID) sit under constant attack.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported on Chinese autonomous robot stores as a potential replacement for Indomaret and Alfamart workers.",
+      "key_numbers": "none verified",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261205162056-37-791366/pegawai-indomaret-alfamart-terancam-punah-ada-penggantinya-dari-china"}],
+      "why_it_matters": "Raises the question of jobs at Indonesia's biggest minimarket chains.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": ["Article pages on cnbcindonesia.com were blocked (permission), so all events are headline-only; numbers unverified", "detik inet copy was from 4 Dec (stale); katadata, bisnis, cnnindonesia, dailysocial section pages not read", "Komdigi 4-hour takedown rule (Bisnis/Katadata, Oct-Nov) and Jensen Huang hearing aftermath had no new 6-7 Dec developments found in search", "Upcoming already known: Xiaomi 18 Pro launch 9 Dec, Harbolnas 10-16 Dec"]
+}
