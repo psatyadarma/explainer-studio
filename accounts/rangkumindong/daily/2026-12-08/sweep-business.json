@@ -1,0 +1,64 @@
+{
+  "area": "business",
+  "run_date": "2026-12-08",
+  "checked": ["detikInet front page (most popular)", "CNBC Indonesia tech front page", "katadata/bisnis/cnn/dailysocial section pages not fetched (no search result gave the URL)", "storyline searches: anthropic-ipo, telco-ai-tokens, online-scams, chip-ram-prices, nvidia-huang-probe, Komdigi platform rules", "watch list found: data leaks/cyberattack (LG), Komdigi/platform rules (Meta age-ban item), AI/chips (Nvidia probe)"],
+  "events": [
+    {
+      "date": "2026-12-06",
+      "category": "TECH",
+      "event": "LG Energy Solution halted production at its plants worldwide after a suspected ransomware attack detected on 6 December, including the PT HLI Green Power battery plant in Karawang, West Java, which had not restarted as of 7 December.",
+      "key_numbers": "15 LGES facilities halted worldwide · 8 still awaiting recovery at 13:00 WIB 7 Dec incl. Karawang · 7 US plants restarted ~32 hours after stoppage · Karawang capacity 10 GWh/yr (~150,000 EVs) · LGES shares -2.74% to 302,000 won on 7 Dec · loss estimate of Rp600 miliar/day appears only in an idxchannel headline, unverified",
+      "storyline": "cyber-threats-gov",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Kumparan", "url": "https://kumparan.com/kumparantekno/lg-energy-solution-kena-serangan-ransomware-jaringan-dimatikan-produksi-dihentikan-28ib65EOTKN"},
+        {"label": "Warta Finansial", "url": "https://wartafinansial.com/detail/805987/serangan-siber-lg-energy-solution-hentikan-produksi-pabrik-baterai-karawang"},
+        {"label": "detikInet most popular #1", "url": "https://inet.detik.com/"}
+      ],
+      "why_it_matters": "A cyberattack on a Korean company switched off an EV battery factory in Karawang, showing how hacks abroad hit Indonesian industry and jobs.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detikInet terpopuler #1; CNBC Indonesia tech top item 7 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "TECH",
+      "event": "US Attorney General Todd Blanche said on CBS Face the Nation that the DOJ has no evidence Nvidia CEO Jensen Huang or Nvidia committed a crime, while the probe into banned Nvidia servers reaching China continues, including Singapore firm Megaspeed.",
+      "key_numbers": "17 people charged over ~1.5 years for export-rule violations · Huang Senate testimony 3 Dec · Nvidia general counsel House closed session 2 Dec",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1339",
+      "status": "partial",
+      "sources": [
+        {"label": "JawaPos", "url": "https://jawapos.com/internasional/2612070441/doj-belum-temukan-bukti-pidana-jensen-huang-penyelidikan-cip-nvidia-ke-tiongkok-masih-berlanjut"}
+      ],
+      "why_it_matters": "It shapes whether Nvidia's Batam plans and chip supply to Indonesian data centres face new US limits.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "TECH",
+      "event": "Meta said it removed or blocked about 1.5 million Instagram and Facebook accounts of users aged 16 and under in Australia in the first year of that country's social media age law, per Reuters via CNBC Indonesia.",
+      "key_numbers": "~1.5 million accounts · age limit 16 · Australia law effective Dec 2025 · Indonesia: 750,000 accounts blocked Aug 2026, ban effective 28 Mar 2026 under Permen Komdigi No. 9 (per CNBC related headlines)",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261207120556-37-791637/15-juta-akun-instagram-facebook-diblokir-ikut-aturan-pemerintah"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261207115339-185-1435812/meta-blokir-15-juta-akun-facebook-instagram-remaja-australia"}
+      ],
+      "why_it_matters": "Indonesia has a similar under-16 rule, so Australia's first-year result shows what it looks like in practice. Note the CNBC front-page headline does not say it is Australia.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech front page 7 Dec",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "detikInet headlines (title only, not opened): '43 HP dan Tablet Oppo, Realme, OnePlus Kebagian Android 17 Desember Ini' and 'Intel Nova Lake-S dirilis Februari 2027'",
+    "CNBC headline 'startup AI gagal meski valuasi Rp1,5 triliun setahun lalu' (not opened, unclear if Indonesian) and 'pendiri Bukalapak klaim punya 1%' (not opened)",
+    "Katadata, Bisnis, CNN Indonesia and DailySocial section pages not scanned (no search result gave their URL); ajaib.co.id fetch for ANT price refused (logged), so no fresh ANT price",
+    "LG loss estimate of Rp600 miliar/day only seen in an idxchannel headline (page fetch failed); ransomware group not named; worth rechecking restart of Karawang"
+  ]
+}

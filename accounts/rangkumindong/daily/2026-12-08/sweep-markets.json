@@ -1,0 +1,302 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-08",
+ "checked": [
+  "CNBC Indonesia market page (31 headlines, cached 6 Dec)",
+  "detikFinance front page and terpopuler (cached 6 Dec)",
+  "Bisnis.com via search snippets only",
+  "ANTARA ekonomi via search only (not fetched)",
+  "watch list found: IHSG close, rupiah/Fed, FX reserves, OJK fines (known E1447), HSC/S&P DJI (known E1358), delistings, crypto (known E1448), PHK (known E1446), tofu-tempe strike (known E1445), Fed 9 Dec (known E1363)",
+  "storyline searches: MSCI, Anthropic IPO, tahu-tempe, pengadaan"
+ ],
+ "events": [
+  {
+   "date": "2026-12-07",
+   "category": "MKT",
+   "event": "The IHSG closed down 0.97% at 5,357.99 on 7 December with all 11 sectors in the red, after a fourth straight weakening day.",
+   "key_numbers": "IHSG 5,357.99 (-0.97% from 5,410.68) · 486 stocks down, 168 up, 180 unchanged · energy -2.26%, industrial -1.70%, property -1.45% · value Rp6.86 triliun · session-I close 5,369.41 (-0.76%)",
+   "storyline": "msci-reclassification",
+   "update_of": "E1390",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "InfoBank News",
+     "url": "https://infobanknews.com/turun-hampir-1-persen-ihsg-ditutup-ke-posisi-5-357"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261207120644-17-791638/akhir-sesi-i-ihsg-ditutup-melemah-076-ke-level-5369"
+    }
+   ],
+   "why_it_matters": "IHSG keeps sliding into the Fed decision, which hits investors' portfolios and retail savings in stocks.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC Indonesia market page, IHSG closing stories",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "MKT",
+   "event": "The rupiah closed at Rp18,380 per US dollar on 7 December, up 0.11%, after briefly weakening to Rp18,410, with the dollar index near a 21-month high ahead of an expected Fed hike.",
+   "key_numbers": "Rp18,380/US$ (+0.11%) · range Rp18,360-18,410 · DXY 104.955 · Fed 25 bp hike expected 9 Dec · 4 Dec close Rp18,420",
+   "storyline": "rupiah",
+   "update_of": "E1449",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261207145504-17-791707/rupiah-ditutup-ke-posisi-rp18380-per-dolar-as"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8785055/terungkap-penyebab-dolar-as-terus-gencet-rupiah"
+    }
+   ],
+   "why_it_matters": "A weak rupiah makes imports, fuel and electronics pricier for ordinary Indonesians.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "detikFinance: dolar gencet rupiah article in latest list",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "ECO",
+   "event": "Bank Indonesia reported FX reserves of US$147.9 billion at end-November, up US$1.1 billion from October, mainly from government global bond and sukuk issuance and tax receipts.",
+   "key_numbers": "US$147.9 miliar end-Nov 2026 · US$146.8 miliar Oct · +US$1.1 miliar · cover about 5.2 months of imports vs ~3-month benchmark",
+   "storyline": "rupiah",
+   "update_of": "E1416",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261207145504-17-791707/rupiah-ditutup-ke-posisi-rp18380-per-dolar-as"
+    }
+   ],
+   "why_it_matters": "Shows how much ammunition BI has to defend the rupiah.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-06",
+   "category": "MKT",
+   "event": "CNBC Indonesia reported that PT Bank SMBC Indonesia Tbk (BTPN) plans to leave the IDX and go private, citing weak liquidity and limited public participation, with other banks following a history of delistings.",
+   "key_numbers": "SMBC delisting plan (no effective date given) · treasury share sales and rights issue missed targets · listed banks fell from 45 (1996) to 26 (2004)",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc"
+    }
+   ],
+   "why_it_matters": "Fewer listed banks and voluntary delistings of low free-float firms shrink the investable market.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNBC Indonesia market page, top of 6 Dec list",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "ECO",
+   "event": "Prabowo said the planned Badan Pengadaan Belanja Negara would centralise procurement with one price standard across ministries and regions, targeting roughly Rp400 trillion of yearly leakage; the head has not been named.",
+   "key_numbers": "Rp400 triliun/year leakage (Prabowo estimate) · 38 provinces and 514 regencies procure separately · 400-500 hospitals buy the same drugs at 15-20 different prices · inauguration 'this week' (no confirmed date)",
+   "storyline": "pengadaan-480t",
+   "update_of": "E1444",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261207064002-4-791539/pejabat-badan-pengadaan-belanja-dilantik-pekan-ini-siapa-kepalanya"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785710/ungkap-kebocoran-rp-400-t-tahun-prabowo-bikin-badan-pengadaan-belanja-negara"
+    }
+   ],
+   "why_it_matters": "If it works, the same item costs the same everywhere, and APBN money leaks less.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikFinance top list 6 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-06",
+   "category": "ECO",
+   "event": "Prabowo said B50 and E50 biofuel mandates will let Indonesia stop fuel imports, and said new gold and rare-earth reserves are found every week.",
+   "key_numbers": "B50 and E50 claim: stop BBM imports (no date or volume in source) · 'every week' new reserves (Prabowo)",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/energi/d-8785643/prabowo-yakin-b50-dan-e50-bikin-ri-setop-impor-bbm"
+    }
+   ],
+   "why_it_matters": "Bears on future fuel prices and pump supply.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikFinance latest list; details only from headline",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-06",
+   "category": "ECO",
+   "event": "The government said 31,500 Kopdes Merah Putih cooperative buildings are finished and 6,700 already operating; detik also reported why some were built on mountainsides and pond edges.",
+   "key_numbers": "31.500 Kopdes built · 6.700 operating (per headline)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785582/31-500-kopdes-merah-putih-rampung-dibangun-6-700-sudah-beroperasi"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785736/terungkap-ini-penyebab-kopdes-merah-putih-dibangun-di-gunung-pinggir-tambak"
+    }
+   ],
+   "why_it_matters": "A flagship village program funded with public money; only about a fifth operating.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikFinance terpopuler #1 and #5",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "MKT",
+   "event": "MNC Bank (BABP) responded to its Rp2 million per-customer cash withdrawal limit, and CNBC Indonesia reported bank loan rates are starting to rise, with small and mid-sized banks highest.",
+   "key_numbers": "Rp2 juta per nasabah cash withdrawal limit (MNC Bank) · loan rates rising, small/mid banks highest (no figures read)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261204140927-17-791188/tarik-tunai-dibatasi-rp2-juta-per-nasabah-mnc-bank--babp--buka-suara"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261204140719-17-791187/bunga-kredit-bank-mulai-naik-bank-kecil-menengah-paling-tinggi"
+    }
+   ],
+   "why_it_matters": "Withdrawal caps and costlier credit affect everyday bank customers and borrowers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNBC Indonesia market page 4 Dec; article bodies not read",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-05",
+   "category": "MKT",
+   "event": "CNBC Indonesia reported on December minimum-balance rules at Mandiri, BRI and BNI.",
+   "key_numbers": "figures not read (headline only)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261205134920-17-791339/cek-aturan-terbaru-saldo-minimum-bank-mandiri-bri-bni-per-desember"
+    }
+   ],
+   "why_it_matters": "Low balances can be eaten by admin fees.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "MKT",
+   "event": "Nasdaq is set to start working from the IDX office in the second week of December, preparing staff, per CNBC Indonesia.",
+   "key_numbers": "second week of December 2026 (start)",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261204145948-17-791200/minggu-ii-desember-mulai-berkantor-di-bei-nasdaq-siapkan-sdm"
+    }
+   ],
+   "why_it_matters": "Part of the exchange reform push after the MSCI warning.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Section pages were stored copies dated 6-7 Dec; 8 Dec morning headlines not seen",
+  "detik PHK article refused (logged in blocked-domains.txt); E1446 already covers it",
+  "Foreign net sell on 7 Dec (Rp71.24 miliar in a snippet) unverified",
+  "Anthropic (ANT) latest price: only a stale 27 Nov page; no December data",
+  "Bisnis.com and ANTARA pages not fetched; Kopdes, MNC Bank, loan-rate and minimum-balance items rely on headlines",
+  "Tofu/tempeh strike 8-10 Dec (Jabar) already in E1445; Tirto page unreadable"
+ ]
+}

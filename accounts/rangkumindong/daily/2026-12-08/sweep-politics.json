@@ -1,0 +1,98 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-08",
+  "checked": ["detik news front page", "CNN Indonesia nasional", "ANTARA politik", "Tempo politik (robots-blocked, snippets only)", "Presiden/Istana", "reshuffle (speculation only)", "DPR bills (RUU HPI, RUU Perampasan Aset)", "MPR/Wapres election (watch-list: found)", "KPK (found)", "Kejagung/Bareskrim", "demonstrations/Papua unrest (found)", "party moves/KIM (found)", "storyline searches: gibran-ijazah-mk, listyo-sigit-penyadapan, kendari-papua-unrest, corruption-cases, pengadaan-480t"],
+  "events": [
+    {
+      "date": "2026-12-11",
+      "category": "POL",
+      "event": "The MPR said its plenary to elect the new Vice President on 11 December will follow three scenarios (consensus, then voting, then a second vote, then a presidential decision if still tied) and could run until midnight.",
+      "key_numbers": "Plenary 11 Dec 2026 starts 09.00 WIB · consensus path ends ~15.30 WIB · vote ends ~20.00 WIB · second vote ~22.00 WIB · presidential decision ~23.30 WIB",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1418",
+      "status": "upcoming",
+      "sources": [{"label": "ANTARA", "url": "https://antaranews.com/berita/5905259/mpr-siapkan-3-skenario-pemilihan-wapres-yang-bisa-hingga-tengah-malam"}],
+      "why_it_matters": "Ordinary people get a new Vice President on 11 December, and a tie could hand the final choice to President Prabowo.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "ANTARA, CNN Indonesia and detik all lead with the MPR VP mechanism on 7 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "POL",
+      "event": "Coalition (KIM) party secretaries-general met and are reported to lean toward backing Gerindra's Sugiono (candidate no. 2) for Vice President, with PSI not at the meeting, per detik, CNN Indonesia and Tirto.",
+      "key_numbers": "7 party secretaries-general reported leaning to Sugiono (NasDem claim) · candidates: Amran Sulaiman (no. 1), Sugiono (no. 2) · vote 11 Dec 2026",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1368",
+      "status": "partial",
+      "sources": [{"label": "detik", "url": "https://news.detik.com/"}, {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional"}, {"label": "Tirto", "url": "https://tirto.id/tak-ada-psi-di-pertemuan-sekjen-kim-bahas-dukungan-sugiono-iezw"}],
+      "why_it_matters": "It shows who is likely to become Vice President before the MPR vote, and which parties are split.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik page's most-read story on 7 Dec (Gerindra: no PSI at KIM secretaries-general meeting)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "POL",
+      "event": "KPK chair Setyo Budiyanto said President Prabowo has a basis to form a State Procurement Agency (Badan Pengadaan Belanja Negara) and expects it not to overlap with LKPP, after Prabowo said on 6 December he wants it formed 'this week or next'.",
+      "key_numbers": "State spending ~US$70 billion (> Rp1,000 trillion) a year · Prabowo cites 40% leakage ≈ US$28 billion ≈ Rp400 trillion a year · 400+ hospitals buy drugs at their own prices · formation targeted 'this week or next' (said 6 Dec)",
+      "storyline": "pengadaan-480t",
+      "update_of": "E1444",
+      "status": "verified",
+      "sources": [{"label": "detik", "url": "https://news.detik.com/berita/d-8786654/prabowo-bakal-bentuk-badan-pengadaan-belanja-negara-kpk-yakin-ada-dasarnya"}, {"label": "ANTARA", "url": "https://www.antaranews.com/politik"}],
+      "why_it_matters": "A single buyer for government spending could change how Rp1,000 trillion a year is spent, but the 40% leakage figure is Prabowo's own claim.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik, ANTARA and Liputan6 all carried it on 6-7 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "NEWS",
+      "event": "Papua Police chief Irjen Alfred Papare said police have issued 17 reports, detained 21 people and named 2 suspects (theft, looting, murder) over the Wamena riot.",
+      "key_numbers": "17 police reports · 21 detained · 2 suspects · 38 dead in Wamena per detik (earlier tally E1423: 39)",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1423",
+      "status": "verified",
+      "sources": [{"label": "detik", "url": "https://news.detik.com/berita/d-8786522/21-orang-diamankan-imbas-kerusuhan-di-wamena-2-ditetapkan-tersangka"}, {"label": "Kompas", "url": "https://regional.kompas.com/read/2026/12/07/052206178/kapolda-papua-21-orang-ditangkap-terkait-kerusuhan-wamena-2-jadi-tersangka"}],
+      "why_it_matters": "The first criminal cases from the deadliest riot in Papua in years show how the state will handle it.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "POL",
+      "event": "KPK detained Dicky Erlangga, a former head of a national road work unit at BBPJN Sumatera Utara, on suspicion of receiving gratuities in 2023-2025 in the North Sumatra road-project case.",
+      "key_numbers": "Detention 7-26 Dec 2026 (first 20 days) · gratuity period 2023-2025 · 8 suspects named since Sep 2026 · inilah reports bribe Rp1.77 billion (not confirmed by ANTARA)",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "verified",
+      "sources": [{"label": "ANTARA", "url": "https://www.antaranews.com/berita/5904983/kpk-tahan-tersangka-pengembangan-kasus-pembangunan-jalan-sumut"}, {"label": "Kompas", "url": "https://nasional.kompas.com/read/2026/12/07/19194261/kpk-tahan-tersangka-kasus-korupsi-proyek-pembangunan-jalan-sumut"}],
+      "why_it_matters": "Another road-project corruption case reaches detention a day before Anti-Corruption Day (9 Dec).",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "POL",
+      "event": "The DPR handed the government 387 DIM (problem inventory list items) for the international private law bill (RUU HPI), with deliberations to start in January 2027.",
+      "key_numbers": "387 DIM · deliberations from Jan 2027",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "detik", "url": "https://news.detik.com/"}],
+      "why_it_matters": "A minor step in a bill that sets which country's law applies in cross-border disputes.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Bareskrim finished the PT SMI case file in the NET89 case and seized Rp1.5 trillion (detik headline only, not opened)",
+    "Densus 88 arrested a newlywed in Klaten over ISIS links; five named suspects for hoaxes about 18 Papuan students (CNN headlines only)",
+    "Reshuffle talk: Denny Indrayana claims a big cabinet change after 11 Dec (snippets only, unverified)",
+    "Tempo politik page blocked by robots; tirto and suaramerdeka article pages failed to fetch",
+    "Syahganda (Bakom) responded to Jokowi's denial, 'wait for the police' (headline only)"
+  ]
+}

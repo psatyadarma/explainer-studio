@@ -1,0 +1,131 @@
+{
+  "area": "national",
+  "run_date": "2026-12-08",
+  "checked": ["detikNews front page + most-read (stored copy 7 Dec)", "CNBC Indonesia /news latest", "ANTARA nasional (fetch failed, robots unreachable; used search snippets)", "turnbackhoax / cek fakta (search only)", "watch list found: most-read lists, staple prices, layoffs, Papua/Kendari unrest, BNPB floods, crime, viral incident", "storyline search: kendari-papua-unrest", "storyline search: karhutla (no new haze item; BNPB flood/season items instead)", "known-events window 14 days (--brief)"],
+  "events": [
+    {
+      "date": "2026-12-07",
+      "category": "ECO",
+      "event": "Tofu and tempeh producers in Jakarta (and Bogor) agreed to halt production and sales on 11-16 December over rising soybean costs, with retail tofu/tempeh prices expected to rise.",
+      "key_numbers": "Strike 11-16 Dec 2026 (6 days; headlines also say 3-day production halt) · Bisnis headline: tofu/tempeh prices could rise up to 20% · soybean price figures vary by outlet (Rp12,000-13,650/kg, unverified)",
+      "storyline": "survival-mode",
+      "update_of": "E1445",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia (tofu/tempeh headline, via ANTARA list)", "url": "https://www.cnbcindonesia.com/news"},
+        {"label": "Periskop", "url": "https://periskop.id/nasional/20261207/pengrajin-tahu-tempe-di-jakarta-dan-bogor-sepakat-mogok-produksi-desember-2026"},
+        {"label": "Bisnis.com", "url": "https://ekonomi.bisnis.com/read/20261206/12/2027173/dolar-as-bikin-kedelai-makin-mahal-harga-tahu-tempe-terancam-naik-20"}
+      ],
+      "why_it_matters": "Tahu and tempe are everyday cheap protein; a strike and price hike hits ordinary household budgets.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia latest list (several tofu/tempeh items) and widely covered by Suara, Bisnis, IDN Times, Beritasatu",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ECO",
+      "event": "Home Affairs Minister Tito Karnavian ordered regional governments to hold coordination meetings on rising prices of rice, cooking oil and chilies, and the Palace (KSP) issued an ultimatum to regions.",
+      "key_numbers": "Price rises in first week of Dec 2026: red chili 114 kab/kota · bird's eye chili 99 kab/kota · rice 74 kab/kota · national avg red chili Rp69,243/kg (above HAP, but down from previous months) · bird's eye chili in Bolaang Mongondow Rp136,667/kg (139% above HAP)",
+      "storyline": "survival-mode",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/20261207115334-4-791633/4-harga-bahan-pokok-bikin-was-was-tito-keluarkan-perintah-ini"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/news/read/8311306/harga-beras-naik-di-127-daerah-tito-minta-pemda-segera-intervensi"}
+      ],
+      "why_it_matters": "Chili and rice are the biggest items in household food spending, and year-end demand makes prices harder to hold.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia news list: 'Tito orders action on rising staple prices', 'Palace flags rising rice and chili prices'; Cayenne chili surge item",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ECO",
+      "event": "KSPI president Said Iqbal said layoffs (PHK) recorded by KSPI and Partai Buruh reached about 89,000 by 7 December and could approach 100,000 for all of 2026.",
+      "key_numbers": "~89,000 PHK Jan-7 Dec 2026 (KSPI) · ~70,000 Jan-Jun + ~19,000 Jul-7 Dec · projection nearly 100,000 through 25 Dec · Kemnaker: ~80,000 Jan-Nov · up to ~41,000 PT RAPP workers possibly affected after Satgas PKH takeover (unverified)",
+      "storyline": "survival-mode",
+      "update_of": "E1446",
+      "status": "verified",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8786749/said-iqbal-prediksi-100-ribu-buruh-kena-phk-sepanjang-2026"},
+        {"label": "CNBC Indonesia", "url": "https://cnbcindonesia.com/news/20261207124437-4-791653/said-iqbal-bilang-korban-phk-di-ri-bisa-sampai-100000-orang-ada-rapp"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5904539/said-iqbal-nilai-diperlukan-adanya-pendataan-bersama-terkait-data-phk"}
+      ],
+      "why_it_matters": "Layoffs of this scale mean lost income for tens of thousands of families; union and government counts differ.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia news list 'Said Iqbal says layoffs could reach 100,000'; covered by detik, CNN, Viva, Suara, Okezone",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "NEWS",
+      "event": "Polri said it is handling 78 reports from the Papua and Kendari unrest and has named 17 suspects across three regional police commands.",
+      "key_numbers": "78 reports · 17 suspects (Polda Papua 6, Polda Papua Barat Daya 8, Polda Sultra 3) · data as of 7 Dec 21:00 WIT · earlier Polri totals: 64 dead, 11,111 displaced (4-5 Dec)",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1461",
+      "status": "verified",
+      "sources": [
+        {"label": "Viva", "url": "https://www.viva.co.id/berita/nasional/1949121-buntut-kerusuhan-di-papua-dan-kendari-17-orang-jadi-tersangka"},
+        {"label": "IDN Times", "url": "https://www.idntimes.com/news/indonesia/kerusuhan-papua-dan-kendari-polri-tetapkan-17-tersangka-00-84mpg-63j4gj"},
+        {"label": "iNews", "url": "https://www.inews.id/news/nasional/kerusuhan-di-papua-dan-kendari-polri-tangani-78-laporan-dan-tetapkan-17-tersangka"}
+      ],
+      "why_it_matters": "Suspect count rose from 11 to 17 as the unrest triggered by a hoax moves into prosecution.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik news list: Kemensos aid for Papua conflict victims; several outlets same day",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "NEWS",
+      "event": "An elderly online motorcycle-taxi (ojol) driver was stabbed to death by a suspected robber (begal) in East Bekasi, and his motorbike was taken.",
+      "key_numbers": "Found 6 Dec night, East Bekasi · police hunting suspect in brown jacket · victim elderly (age not confirmed from fetched sources)",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261207130319-12-1435833/driver-ojol-lansia-tewas-dibegal-di-bekasi-timur-motor-dibawa-kabur"},
+        {"label": "detik", "url": "https://news.detik.com/berita/d-8786583/teriakan-terakhir-ojol-lansia-sebelum-tewas-ditikam-begal-di-bekasi"},
+        {"label": "Kompas", "url": "https://megapolitan.kompas.com/read/2026/12/06/23372591/driver-ojol-lansia-tewas-dibegal-di-bekasi-jasad-tergeletak-di-jalan"}
+      ],
+      "why_it_matters": "Ojol drivers work alone at night; the case raises safety questions for platform workers.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik most-read #2",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "NEWS",
+      "event": "Police named the former driver and former personal assistant (aspri) of the Garut deputy regent suspects after a viral video of them being caught in a hotel room; the deputy regent apologised.",
+      "key_numbers": "Both dismissed; deputy regent says neither was ASN · wife filed the police report",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261207082303-12-1435706/sopir-dan-aspri-wabup-garut-kepergok-ngamar-di-hotel-jadi-tersangka"},
+        {"label": "detik", "url": "https://news.detik.com/berita/d-8786441/eks-sopir-dan-aspri-wabup-garut-viral-digerebek-ngamar-jadi-tersangka"}
+      ],
+      "why_it_matters": "A viral private-conduct case; the legal basis for suspect status is the angle people ask about.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "detik front page latest item and several detik/CNN/Viva follow-ups",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "ENV",
+      "event": "BNPB reported floods and landslides in Bengkulu and Riau after heavy rain on 4 December, with no casualties reported, as BMKG says the rainy-season peak runs December 2026 to February 2027.",
+      "key_numbers": "Bengkulu Tengah 115 families, 113 houses flooded · Seluma ~300 families isolated after road and bridge cut · Indragiri Hulu 333 houses flooded · peak rainy season Dec 2026-Feb 2027 (BMKG, per CNBC headline)",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "BNPB", "url": "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-6-desember-2026"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/video/5899447/bnpb-banjir-dan-cuaca-ekstrem-melanda-15-daerah-dalam-3-hari-terakhir"}
+      ],
+      "why_it_matters": "The rainy-season peak is starting, so flood and landslide risk stays high for months.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": ["ANTARA nasional/terkini page could not be fetched (robots unreachable); no most-read list from CNBC (popular section did not load)", "Soybean price (Rp12,000 vs Rp13,650/kg) and the 20% price-rise figure for tofu/tempeh are from headlines only; Periskop and Bisnis pages failed to load, worth a second look", "No newer Polri death toll for Papua/Kendari than 64 (4-5 Dec)", "ojol victim age and Garut case legal details not confirmed from full text"]
+}
