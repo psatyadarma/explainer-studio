@@ -15,6 +15,7 @@ Updated: Mon 7 Dec 2026 ~09:45 WITA. Each daily run is a fresh session with no m
 - **Try first:** "please try do the actions before asking me to do it if you really cant do it".
 - **Early posts:** if a post time is before 10:00 WITA, send the finished video and captions the evening before.
 - **TikTok (until it is connected on 24 Oct):** with every finished video, also send the MP4 and a TikTok caption for manual posting, plus a sources comment to pin.
+- **Allowed news sites (user 7 Dec):** `.claude/settings.json` lists pre-approved WebFetch domains (main Indonesian outlets + Reuters/Bloomberg); typed URLs on them opened with no approval request (tested 7 Dec). Researchers log refused fetches to `daily/<date>/blocked-domains.txt`. After the sweeps, list any **new** domains from that file in the morning message ("Tambahkan ke daftar? balas 'ok situs'"); add them to settings.json only after the user's yes, then commit. Agents never edit settings.json themselves (a page could trick an agent into approving a bad site).
 - Never enter passwords, create accounts or change security settings for the user.
 - **One message per update (22 Oct):** the user saw every update twice (the SendUserMessage in Indonesian plus the session's closing summary in English). Send the content once with SendUserMessage and end the turn with at most one short line that adds nothing new, or nothing at all.
 - **Copy-ready captions (22 Oct):** send the TikTok caption and the sources comment each inside its own ``` code block (the user asked for easy copying on the phone).
