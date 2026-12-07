@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Bitcoin bisa dibobol komputer kuantum? — Rangkumin Dong</title>
+<link rel="stylesheet" href="../../../../styles/sticker/sticker.css">
+<script src="../../../../styles/sticker/sticker.js"></script>
+<script>window.SUB_MODE = "word"; window.SUB_LEAD = 0.0; /* qa_sync 7 Des at lead 0: median -31 ms, 94% in window */</script>
+<script src="build/timing.js"></script>
+<style>
+  .zone { position: absolute; width: 1080px; height: 1920px; }
+  .big { font-weight: 900; letter-spacing: -6px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 26px 18px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 26px; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 28px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; }
+  .stampx small { display: block; font-size: .42em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .stampx.g { color: #2E9E5B; border-color: #2E9E5B; }
+  .lbar { background: var(--ink); color: var(--hi); font-weight: 900; font-size: 44px; letter-spacing: 3px; padding: 8px 22px 12px; border-radius: 8px; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 26px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 26px; padding: 4px 14px 7px; border-radius: 10px; letter-spacing: .5px; white-space: nowrap; }
+  .bub { background: #fff; border-radius: 26px; padding: 14px 28px 18px; font-weight: 900; font-size: 44px; white-space: nowrap; text-align: center; line-height: 1.08;
+         box-shadow: 0 0 0 7px var(--ink), 0 14px 22px rgba(27,36,48,.2); }
+  .bub small { display: block; font-size: 26px; font-weight: 800; color: var(--slate); margin-top: 6px; }
+  .tc { font-weight: 900; font-size: 74px; letter-spacing: -1px; line-height: 1; padding: 14px 34px 24px; border-radius: 26px; white-space: nowrap; }
+  .tc.k { background: var(--ink); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  .tc.a { background: var(--accent); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  .card { width: 400px; height: 440px; background: #fff; border-radius: 28px; box-shadow: 0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.2);
+          display: flex; flex-direction: column; align-items: center; gap: 12px; overflow: hidden; }
+  .card .hd { width: 100%; text-align: center; color: #fff; font-weight: 900; font-size: 40px; letter-spacing: -1px; padding: 12px 0 16px; }
+  .card .tx { font-weight: 900; font-size: 34px; text-align: center; line-height: 1.08; letter-spacing: -1px; }
+  .card .tx small { display: block; font-size: 24px; color: var(--slate); font-weight: 700; letter-spacing: 0; margin-top: 4px; }
+  .mini { font-weight: 900; font-size: 30px; padding: 6px 16px 10px; border-radius: 14px; background: #F3EFE6; white-space: nowrap; }
+  .keyl { font-weight: 900; font-size: 36px; letter-spacing: -1px; text-align: center; line-height: 1.05; white-space: nowrap; }
+  .keyl small { display: block; font-size: 26px; font-weight: 800; letter-spacing: 0; margin-top: 4px; }
+  .arrow { position: absolute; height: 0; border-top: 12px solid var(--ink); }
+  .arrow::after { content: ''; position: absolute; right: -6px; top: -25px; border-left: 30px solid var(--ink); border-top: 19px solid transparent; border-bottom: 19px solid transparent; }
+  .doc { width: 520px; height: 440px; background: #fff; border-radius: 22px; box-shadow: 0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.2); padding: 30px 36px; box-sizing: border-box; }
+  .doc .t1 { font-weight: 900; font-size: 44px; letter-spacing: -1px; }
+  .doc .t2 { font-weight: 700; font-size: 28px; color: var(--slate); margin-top: 4px; }
+  .doc .ln { height: 18px; border-radius: 9px; background: #D5DBE1; margin-top: 22px; }
+  #disc { position: absolute; left: 40px; width: 1000px; top: 204px; z-index: 5; background: rgba(255,255,255,.96); color: var(--ink); font-weight: 800; font-size: 25px;
+          line-height: 1.2; padding: 6px 12px 8px; border-radius: 10px; text-align: center; white-space: nowrap; }
+  #endcard { position: absolute; inset: 0; z-index: 8; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 22px; background: var(--paper); opacity: 0; }
+  #endcard .logo { background: var(--accent); color: #fff; font-weight: 900; font-size: 116px; letter-spacing: -4px;
+                   padding: 30px 58px 40px; border-radius: 44px; line-height: .95; text-align: center; transform: rotate(-3deg); }
+  #endcard .tl2 { font-weight: 800; font-size: 54px; color: var(--slate); }
+  #endcard .h { font-weight: 900; font-size: 50px; background: var(--ink); color: #fff; padding: 12px 26px; border-radius: 16px; }
+  #endcard .src { font-weight: 700; font-size: 30px; color: var(--slate); margin-top: 6px; text-align: center; line-height: 1.4; max-width: 920px; }
+  #endcard .p4 { font-weight: 900; font-size: 46px; color: #fff; background: var(--accent); padding: 10px 28px 14px; border-radius: 18px; text-align: center; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="stk" x="-10%" y="-10%" width="120%" height="125%">
+    <feMorphology in="SourceAlpha" operator="dilate" radius="8" result="d"/>
+    <feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="o"/>
+    <feGaussianBlur in="d" stdDeviation="10" result="b"/><feOffset in="b" dy="14" result="bo"/>
+    <feFlood flood-color="#1B2430" flood-opacity=".22"/><feComposite in2="bo" operator="in" result="sh"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</svg>
+<div id="stage">
+  <div id="world">
+    <!-- z0 (0,0): hook, question_reveal -->
+    <div id="z0" class="zone" style="left:0; top:0;">
+      <div id="hT1" class="abs tc k" style="left:540px; top:410px;">BITCOIN DIBOBOL</div>
+      <div id="hT2" class="abs tc a" style="left:540px; top:545px;">KOMPUTER KUANTUM?</div>
+      <div id="hCh" class="abs tag light sticker" style="left:540px; top:672px; font-size:34px;">Bitcoin −25% seminggu · 30 Nov–6 Des</div>
+      <div id="hCoin" class="abs sticker-svg" style="left:290px; top:980px;"></div>
+      <div id="hZap" class="abs big" style="left:540px; top:990px; font-size:120px; color:var(--accent);">⚡</div>
+      <div id="hChip" class="abs sticker-svg" style="left:790px; top:980px;"></div>
+      <div id="hChipL" class="abs ill" style="left:790px; top:1150px; font-size:24px;">ilustrasi chip kuantum</div>
+      <div id="hDon" class="abs sticker-svg" style="left:540px; top:960px;"></div>
+      <div id="hQ" class="abs big" style="left:540px; top:960px; font-size:120px; color:var(--accent); letter-spacing:-4px;">?%</div>
+      <div id="hEnd" class="abs chip" style="left:540px; top:1205px; font-size:36px; background:var(--hi);">jawabannya di akhir ↓</div>
+    </div>
+
+    <!-- zT (1240,0): tagline -->
+    <div id="zT" class="zone" style="left:1240px; top:0;">
+      <div id="stamp" class="abs stamp sticker" style="left:540px; top:860px; font-size:110px;">Rangkumin dong!</div>
+    </div>
+
+    <!-- zA (2480,0): l1-l2 price, reused on l12 -->
+    <div id="zA" class="zone" style="left:2480px; top:0;">
+      <div id="aDy" class="abs day" style="left:540px; top:380px;">SABTU · <b>5 DES</b></div>
+      <div id="aDy2" class="abs day" style="left:540px; top:380px;">SENIN · <b>7 DES</b> · 02.14 WIB</div>
+      <div id="aBig" class="abs big" style="left:540px; top:505px; font-size:110px; letter-spacing:-4px;">±US$<span style="color:var(--accent)">44.000</span></div>
+      <div id="aBig2" class="abs big" style="left:540px; top:505px; font-size:110px; letter-spacing:-4px;">±US$<span style="color:#2E9E5B">46.500</span></div>
+      <div id="aChart" class="abs" style="left:540px; top:820px; width:800px; height:428px;"></div>
+      <div id="aCr" class="abs ill" style="left:540px; top:1088px; font-size:22px; white-space:normal; width:760px; text-align:center;">titik harian 00:00 UTC: CoinGecko via FinanceFeeds · 5 Des: CoinMarketCap via detikFinance</div>
+      <div id="aCr2" class="abs ill" style="left:540px; top:1088px; font-size:22px; white-space:normal; width:760px; text-align:center;">7 Des 02.14 WIB: Investing.com · titik harian: CoinGecko via FinanceFeeds</div>
+      <div id="aC1" class="abs chip" style="left:320px; top:1205px; font-size:56px; color:var(--accent);">−12%<small>dalam 24 jam</small></div>
+      <div id="aC2" class="abs chip" style="left:740px; top:1205px; font-size:56px; color:var(--accent);">−25%<small>seminggu</small></div>
+      <div id="aC3" class="abs chip" style="left:540px; top:1205px; font-size:40px; background:var(--hi);">balik ke <span style="color:#2E9E5B">±US$46.500</span><small>Senin dini hari · Investing.com</small></div>
+    </div>
+
+    <!-- zB (3720,0): l3-l4 trigger -->
+    <div id="zB" class="zone" style="left:3720px; top:0;">
+      <div id="bHd" class="abs lbar" style="left:540px; top:390px;">PEMICUNYA?</div>
+      <div id="bDoc" class="abs doc" style="left:540px; top:740px;">
+        <div class="t1">Imbauan NSA</div><div class="t2">badan keamanan nasional AS · 2–3 Des 2026</div><div class="t2" style="color:var(--ink); font-weight:800;">untuk sistem keamanan nasional AS</div>
+        <div class="ln" style="width:94%"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:88%"></div><div class="ln" style="width:60%"></div>
+      </div>
+      <div id="bSt" class="abs stampx" style="left:560px; top:860px; font-size:66px; transform:rotate(-6deg);">SEGERA<small>pindah ke sandi tahan kuantum</small></div>
+      <div id="bBub" class="abs bub" style="left:540px; top:1150px; font-size:40px;">aksi jual Kamis:<br><span style="color:var(--accent)">kebanyakan takut kuantum</span><small>kata CoinShares</small></div>
+      <div id="bDn" class="abs sticker-svg" style="left:850px; top:1060px;"></div>
+    </div>
+
+    <!-- zC (0,2400): l5-l7 keys -->
+    <div id="zC" class="zone" style="left:0; top:2400px;">
+      <div id="cHd" class="abs lbar" style="left:540px; top:390px;">JADI GINI</div>
+      <div id="cCoin" class="abs sticker-svg" style="left:540px; top:560px;"></div>
+      <div id="cK1" class="abs sticker-svg" style="left:240px; top:760px;"></div>
+      <div id="cK1l" class="abs keyl" style="left:240px; top:890px; color:#2E9E5B; font-size:32px;">KUNCI PUBLIK<small style="color:var(--slate)">boleh dilihat</small></div>
+      <div id="cK2" class="abs sticker-svg" style="left:830px; top:760px;"></div>
+      <div id="cK2l" class="abs keyl" style="left:820px; top:890px; color:var(--accent); font-size:32px;">KUNCI RAHASIA<small style="color:var(--slate)">cuma kamu</small></div>
+      <div id="cAr1" class="arrow" style="left:340px; top:760px; width:0;"></div>
+      <div id="cQc" class="abs sticker-svg" style="left:540px; top:760px;"></div>
+      <div id="cTh" class="abs ill" style="left:540px; top:630px; font-size:28px;">secara teori</div>
+      <div id="cAr2" class="arrow" style="left:640px; top:760px; width:0;"></div>
+      <div id="cTx" class="abs sticker-svg" style="left:300px; top:1120px;"></div>
+      <div id="cPl" class="abs stampx" style="left:300px; top:1120px; font-size:64px; transform:rotate(-8deg);">PALSU</div>
+      <div id="cFly" class="abs sticker-svg" style="left:300px; top:1120px;"></div>
+      <div id="cWl" class="abs sticker-svg" style="left:790px; top:1120px;"></div>
+      <div id="cWlL" class="abs ill" style="left:790px; top:1230px; font-size:24px;">dompet orang lain</div>
+    </div>
+
+    <!-- zD (1240,2400): l8 the turn -->
+    <div id="zD" class="zone" style="left:1240px; top:2400px;">
+      <div id="dHd" class="abs headline" style="left:540px; top:400px; font-size:140px;"><span class="acc">TAPI...</span></div>
+      <div id="dL" class="abs card" style="left:310px; top:790px; width:390px;">
+        <div class="hd" style="background:var(--accent);">TERANCAM</div>
+        <div id="dLt" class="tx">kunci publik<br>sudah kelihatan</div>
+        <div id="dLw" class="sticker-svg"></div>
+        <div id="dLa" class="mini">alamat dipakai berulang</div>
+      </div>
+      <div id="dR" class="abs card" style="left:760px; top:790px; width:340px;">
+        <div class="hd" style="background:#2E9E5B; font-size:32px;">BELUM KELIHATAN</div>
+        <div class="tx">kunci publik<br>masih tertutup</div>
+        <div id="dRw" class="sticker-svg"></div>
+      </div>
+      <div id="dX2" class="abs stampx" style="left:440px; top:1080px; font-size:40px; transform:rotate(-8deg);">2x</div>
+      <div id="dX3" class="abs stampx" style="left:520px; top:1040px; font-size:40px; transform:rotate(6deg);">3x</div>
+      <div id="dEg" class="abs ill" style="left:310px; top:1060px; font-size:24px;">misalnya</div>
+    </div>
+
+    <!-- zE (2480,2400): l9 counterweight -->
+    <div id="zE" class="zone" style="left:2480px; top:2400px;">
+      <div id="eSh" class="abs sticker-svg" style="left:540px; top:530px;"></div>
+      <div id="eNt" class="abs chip" style="left:540px; top:780px; font-size:36px;">Pemerintah AS<small>pernyataan bersama ONCD · NSA · CISA</small></div>
+      <div id="eQ" class="abs bub" style="left:540px; top:960px; font-size:50px;">"belum ada ancaman<br><span style="color:var(--accent)">langsung &amp; meluas</span>"</div>
+      <div id="eSt" class="abs stampx g" style="left:540px; top:1170px; font-size:54px; transform:rotate(-4deg);">BELUM TERBUKTI<small>serangan kuantum ke Bitcoin</small></div>
+    </div>
+
+    <!-- zF (3720,2400): l10 liquidations -->
+    <div id="zF" class="zone" style="left:3720px; top:2400px;">
+      <div id="fHd" class="abs headline" style="left:540px; top:400px; font-size:76px; line-height:1.05; white-space:nowrap;">Kenapa <span class="acc">sedalam</span> itu?</div>
+      <div id="fStk" class="abs" style="left:540px; top:740px; width:420px; height:360px;"></div>
+      <div id="fLb" class="abs ill" style="left:540px; top:505px; font-size:30px;">posisi pakai utang</div>
+      <div id="fBig" class="abs big" style="left:540px; top:1030px; font-size:118px; letter-spacing:-4px;">US$<span id="fN" style="color:var(--accent)">0</span> juta</div>
+      <div id="fCh" class="abs chip" style="left:540px; top:1190px; font-size:40px; background:var(--hi);">dilikuidasi · 24 jam<small>CoinGlass via detikFinance</small></div>
+    </div>
+
+    <!-- zG (0,4800): l11 what's next -->
+    <div id="zG" class="zone" style="left:0; top:4800px;">
+      <div id="gHd" class="abs lbar" style="left:540px; top:400px;">SELANJUTNYA</div>
+      <div id="gDev" class="abs chip" style="left:540px; top:540px; font-size:38px;">pengembang Bitcoin<small>pernyataan bersama 3 Des</small></div>
+      <div id="gCal" class="abs sticker-svg" style="left:300px; top:850px;"></div>
+      <div id="gTx" class="abs chip" style="left:720px; top:850px; font-size:38px; background:var(--hi);">draf tanda tangan<br><span style="color:var(--accent)">tahan kuantum</span><small>target</small></div>
+    </div>
+
+    <!-- zH (1240,4800): l13 payoff -->
+    <div id="zH" class="zone" style="left:1240px; top:4800px;">
+      <div id="jHd" class="abs headline" style="left:540px; top:410px; font-size:64px; line-height:1.08;">Kuncinya sudah <span class="acc">kelihatan?</span></div>
+      <div id="jSrc" class="abs ill" style="left:540px; top:520px; font-size:28px;">riset Glassnode · Mei 2026</div>
+      <div id="jDon" class="abs sticker-svg" style="left:540px; top:800px;"></div>
+      <div id="jN" class="abs big" style="left:540px; top:800px; font-size:76px; letter-spacing:-4px;">±<span id="jNn" style="color:var(--accent)">0</span>%</div>
+      <div id="jCh" class="abs chip" style="left:540px; top:1150px; font-size:38px;">±6 juta dari ±20 juta BTC<small>±2/3 karena alamat dipakai ulang</small></div>
+    </div>
+
+    <!-- zQ (2480,4800): l14-l15 -->
+    <div id="zQ" class="zone" style="left:2480px; top:4800px;">
+      <div id="qDs" class="abs chip" style="left:540px; top:400px; font-size:40px; background:var(--ink); color:#fff; box-shadow:0 0 0 8px #fff;">Bukan ajakan jual/beli.</div>
+      <div id="qHd" class="abs headline" style="left:540px; top:640px; font-size:66px; line-height:1.08;">Bitcoin keburu<br><span class="acc">di-upgrade</span><br>sebelum kuantum siap?</div>
+      <div id="qCm" class="abs sticker-svg" style="left:330px; top:1010px;"></div>
+      <div id="qKm" class="abs chip" style="left:660px; top:1010px; font-size:60px;">Komen!</div>
+    </div>
+  </div>
+
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="disc">Bukan ajakan jual/beli. Harga per tanggal yang disebut.</div>
+  <div id="subs"></div>
+  <div id="endcard">
+    <div class="logo">RANGKUMIN<br>DONG</div>
+    <div class="tl2">Berita ribet? Rangkumin dong.</div>
+    <div class="h">@rangkumindong</div>
+    <div class="p4">Follow buat kabar terbarunya</div>
+    <div class="src">Sumber: detikFinance, Liputan6, FinanceFeeds, Investing.com,<br>CSO Online, The Block, Glassnode, Bankless · lengkap di komentar</div>
+    <div class="src" style="font-size:30px; margin-top:0; color:var(--ink);">Bukan ajakan jual/beli.</div>
+  </div>
+  <div id="progress"></div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING;
+window.DURATION = T.duration;
+const at = K.at, W = K.word;
+const END = K.line('l15').end + 0.12;
+
+// ---------- SVG stickers (generic icons, no logos) ----------
+const coinSVG = (w = 260, lock = true) => `<svg width="${w}" height="${w}" viewBox="0 0 260 260">
+  <circle cx="130" cy="130" r="118" fill="#F7931A" stroke="#1B2430" stroke-width="10"/>
+  <circle cx="130" cy="130" r="92" fill="none" stroke="#FFC46B" stroke-width="8"/>
+  <g transform="rotate(12 130 130)"><text x="130" y="168" text-anchor="middle" font-family="Inter" font-weight="900" font-size="120" fill="#fff">B</text>
+  <rect x="104" y="44" width="12" height="30" rx="4" fill="#fff"/><rect x="134" y="44" width="12" height="30" rx="4" fill="#fff"/>
+  <rect x="104" y="160" width="12" height="30" rx="4" fill="#fff"/><rect x="134" y="160" width="12" height="30" rx="4" fill="#fff"/></g>
+  ${lock ? `<g transform="translate(168,150)"><path d="M18 40 V22 a26 26 0 0 1 52 0 V40" fill="none" stroke="#1B2430" stroke-width="12"/>
+  <rect x="0" y="38" width="88" height="70" rx="12" fill="#3E5568" stroke="#1B2430" stroke-width="8"/><circle cx="44" cy="68" r="9" fill="#FFD23F"/><rect x="40" y="70" width="8" height="20" rx="3" fill="#FFD23F"/></g>` : ''}</svg>`;
+const chipSVG = (w = 230) => `<svg width="${w}" height="${w}" viewBox="0 0 230 230">
+  ${[50, 85, 120, 155, 180].map((p) => `<rect x="${p - 6}" y="6" width="12" height="34" rx="4" fill="#1B2430"/><rect x="${p - 6}" y="190" width="12" height="34" rx="4" fill="#1B2430"/><rect x="6" y="${p - 6}" width="34" height="12" rx="4" fill="#1B2430"/><rect x="190" y="${p - 6}" width="34" height="12" rx="4" fill="#1B2430"/>`).join('')}
+  <rect x="30" y="30" width="170" height="170" rx="22" fill="#3E5568" stroke="#1B2430" stroke-width="9"/>
+  <g fill="none" stroke="#7EC8E3" stroke-width="7"><ellipse cx="115" cy="115" rx="58" ry="22"/><ellipse cx="115" cy="115" rx="58" ry="22" transform="rotate(60 115 115)"/><ellipse cx="115" cy="115" rx="58" ry="22" transform="rotate(-60 115 115)"/></g>
+  <circle cx="115" cy="115" r="13" fill="#FFD23F"/></svg>`;
+const donutSVG = (w = 320, pct = 0) => { const r = 120, C = 2 * Math.PI * r, d = C * pct / 100;
+  return `<svg width="${w}" height="${w}" viewBox="0 0 320 320"><circle cx="160" cy="160" r="${r + 26}" fill="#fff"/>
+  <circle cx="160" cy="160" r="${r}" fill="none" stroke="#D5DBE1" stroke-width="44"/>
+  <circle cx="160" cy="160" r="${r}" fill="none" stroke="#FF5A36" stroke-width="44" stroke-dasharray="${d} ${C}" transform="rotate(-90 160 160)"/>
+  <circle cx="160" cy="160" r="${r + 22}" fill="none" stroke="#1B2430" stroke-width="5"/><circle cx="160" cy="160" r="${r - 22}" fill="none" stroke="#1B2430" stroke-width="5"/></svg>`; };
+const keySVG = (w = 200, col = '#2E9E5B') => `<svg width="${w}" height="${w * 0.55}" viewBox="0 0 200 110">
+  <circle cx="50" cy="55" r="42" fill="${col}" stroke="#1B2430" stroke-width="8"/><circle cx="50" cy="55" r="15" fill="#F3EFE6" stroke="#1B2430" stroke-width="6"/>
+  <path d="M90 45 H190 V65 H174 V88 H156 V65 H140 V80 H124 V65 H90 Z" fill="${col}" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/></svg>`;
+const txSVG = (w = 330) => `<svg width="${w}" height="${w * 0.6}" viewBox="0 0 330 198">
+  <rect x="8" y="8" width="314" height="182" rx="20" fill="#fff" stroke="#1B2430" stroke-width="8"/>
+  <text x="30" y="52" font-family="Inter" font-weight="900" font-size="26" fill="#1B2430">TRANSAKSI</text>
+  <rect x="30" y="72" width="200" height="12" rx="6" fill="#C9D1D9"/><rect x="30" y="96" width="150" height="12" rx="6" fill="#C9D1D9"/>
+  <path d="M34 160 q24 -34 44 -6 q16 22 34 -10 q18 -28 36 4 q14 22 40 -8" stroke="#3E5568" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <text x="200" y="168" font-family="Inter" font-weight="800" font-size="20" fill="#3E5568">tanda tangan</text></svg>`;
+const walletSVG = (w = 200, old = false, closed = false) => `<svg width="${w}" height="${w * 0.78}" viewBox="0 0 200 156">
+  <rect x="8" y="22" width="184" height="126" rx="20" fill="${old ? '#A88B6A' : '#3E5568'}" stroke="#1B2430" stroke-width="8"/>
+  <path d="M8 46 Q8 22 32 22 H160 L150 8 H40 Z" fill="${old ? '#8E7356' : '#56708A'}" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="122" y="66" width="70" height="44" rx="12" fill="${old ? '#C9AE8C' : '#7891A6'}" stroke="#1B2430" stroke-width="7"/><circle cx="148" cy="88" r="9" fill="#FFD23F"/>
+  ${old ? '<g stroke="#E9DCC8" stroke-width="6" stroke-linecap="round"><path d="M30 70 l20 10"/><path d="M40 120 l24 -8"/><path d="M80 60 l12 18"/></g><g fill="#CFC4B2"><circle cx="24" cy="140" r="7"/><circle cx="60" cy="146" r="5"/><circle cx="182" cy="18" r="6"/></g>' : ''}
+  ${closed ? '<g transform="translate(36,58)"><path d="M14 30 V18 a20 20 0 0 1 40 0 V30" fill="none" stroke="#1B2430" stroke-width="9"/><rect x="0" y="28" width="68" height="52" rx="10" fill="#2E9E5B" stroke="#1B2430" stroke-width="7"/><path d="M18 54 l10 10 l20 -22" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g>' : ''}</svg>`;
+const shieldSVG = (w = 190) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 200 220"><path d="M100 10 L184 40 V104 Q184 172 100 210 Q16 172 16 104 V40 Z" fill="#3E5568" stroke="#1B2430" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M62 112 l28 28 l52 -56" stroke="#fff" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const downSVG = (w = 110) => `<svg width="${w}" height="${w}" viewBox="0 0 100 100"><path d="M36 8 H64 V56 H86 L50 94 L14 56 H36 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/></svg>`;
+const billHTML = (i) => `<div class="bill" style="position:absolute; left:${60 + (i % 2) * 14}px; width:300px; height:54px; border-radius:10px; background:#7DBE6A; border:7px solid #1B2430; box-shadow:0 0 0 5px #fff;
+  display:flex; align-items:center; justify-content:center; font-weight:900; font-size:26px; color:#1B2430; letter-spacing:1px;">${i === 6 ? 'PINJAMAN' : '$'}</div>`;
+const calSVG = (w = 220, mon = 'JAN', sub = '2027', top = 'akhir', col = '#FF5A36') => `<svg width="${w}" height="${w * 1.05}" viewBox="0 0 200 210">
+  <rect x="10" y="24" width="180" height="176" rx="18" fill="#fff" stroke="#1B2430" stroke-width="8"/>
+  <path d="M10 42 Q10 24 28 24 H172 Q190 24 190 42 V80 H10 Z" fill="${col}" stroke="#1B2430" stroke-width="8"/>
+  <rect x="50" y="6" width="14" height="36" rx="7" fill="#1B2430"/><rect x="136" y="6" width="14" height="36" rx="7" fill="#1B2430"/>
+  <text x="100" y="68" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#fff">${sub}</text>
+  <text x="100" y="138" text-anchor="middle" font-family="Inter" font-weight="900" font-size="62" fill="#1B2430">${mon}</text>
+  <text x="100" y="180" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" fill="#3E5568">${top}</text></svg>`;
+const commentSVG = () => `<svg width="190" height="168" viewBox="0 0 260 230"><path d="M20 30 Q20 10 40 10 H220 Q240 10 240 30 V150 Q240 170 220 170 H110 L60 214 L70 170 H40 Q20 170 20 150 Z" fill="#fff" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="80" cy="90" r="14" fill="#1B2430"/><circle cx="130" cy="90" r="14" fill="#1B2430"/><circle cx="180" cy="90" r="14" fill="#1B2430"/></svg>`;
+
+// ---------- price chart (only verified points) ----------
+// CoinGecko daily 00:00 UTC via FinanceFeeds: 3 Des 58.890 · 4 Des 52.886 · 5 Des 45.365 · 6 Des 43.042; 7 Des 02.14 WIB 46.564 (Investing.com, dashed)
+const PTS = [[0, 58890, '3 Des'], [1, 52886, '4 Des'], [2, 45365, '5 Des'], [3, 43042, '6 Des'], [4, 46564, '7 Des']];
+const CX = (i) => 110 + i * 170, CY = (v) => 400 - (v - 38000) / (62000 - 38000) * 360;
+function chartSVG(p, low, last) { // p: 0..3 segments drawn; low: 0..1 low marker; last: 0..1 dashed 7 Des
+  let s = `<svg width="800" height="428" viewBox="0 0 860 460" style="display:block"><rect x="0" y="0" width="860" height="460" rx="26" fill="#fff"/>`;
+  [40000, 50000, 60000].forEach((v) => { s += `<line x1="96" x2="830" y1="${CY(v)}" y2="${CY(v)}" stroke="#E3DED3" stroke-width="3"/>
+    <text x="86" y="${CY(v) + 9}" text-anchor="end" font-family="Inter" font-weight="800" font-size="24" fill="#3E5568">${v / 1000}rb</text>`; });
+  PTS.forEach(([i, , lb]) => { s += `<text x="${CX(i)}" y="444" text-anchor="middle" font-family="Inter" font-weight="800" font-size="25" fill="${i === 4 ? '#2E9E5B' : '#3E5568'}">${lb}</text>`; });
+  const n = Math.floor(p), f = p - n; let d = `M${CX(0)} ${CY(PTS[0][1])}`;
+  for (let i = 1; i <= Math.min(n, 3); i++) d += ` L${CX(i)} ${CY(PTS[i][1])}`;
+  if (n < 3 && f > 0) { const a = PTS[n], b = PTS[n + 1]; d += ` L${CX(n) + (CX(n + 1) - CX(n)) * f} ${CY(a[1] + (b[1] - a[1]) * f)}`; }
+  s += `<path d="${d}" stroke="#FF5A36" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+  PTS.slice(0, 4).forEach(([i, v]) => { if (p >= i - 0.001) s += `<circle cx="${CX(i)}" cy="${CY(v)}" r="12" fill="#fff" stroke="#1B2430" stroke-width="6"/>`; });
+  if (low > 0) { const x = CX(2) + 0.45 * 170, y = CY(41000);
+    s += `<g opacity="${low}"><line x1="${x}" x2="${x}" y1="${CY(44200)}" y2="${y - 14}" stroke="#1B2430" stroke-width="4" stroke-dasharray="8 6"/>
+      <circle cx="${x}" cy="${y}" r="${10 + 4 * (1 - low)}" fill="#FF5A36" stroke="#1B2430" stroke-width="5"/>
+      <rect x="${x - 118}" y="${y + 16}" width="236" height="40" rx="10" fill="#1B2430"/>
+      <text x="${x}" y="${y + 45}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="25" fill="#FFD23F">sempat ±41rb</text></g>`; }
+  if (last > 0) { const x0 = CX(3), y0 = CY(PTS[3][1]), x1 = CX(4), y1 = CY(PTS[4][1]);
+    s += `<path d="M${x0} ${y0} L${x0 + (x1 - x0) * last} ${y0 + (y1 - y0) * last}" stroke="#2E9E5B" stroke-width="10" stroke-dasharray="18 12" fill="none" stroke-linecap="round"/>`;
+    if (last >= 1) s += `<circle cx="${x1}" cy="${y1}" r="16" fill="#2E9E5B" stroke="#1B2430" stroke-width="6"/>`; }
+  return s + '</svg>';
+}
+
+$('hCoin').innerHTML = coinSVG(300); $('hChip').innerHTML = chipSVG(250); $('hDon').innerHTML = donutSVG(380, 0);
+$('bDn').innerHTML = downSVG(120);
+$('cCoin').innerHTML = coinSVG(170, false); $('cK1').innerHTML = keySVG(190, '#2E9E5B'); $('cK2').innerHTML = keySVG(190, '#FF5A36'); $('cQc').innerHTML = chipSVG(170);
+$('cTx').innerHTML = txSVG(330); $('cFly').innerHTML = coinSVG(110, false); $('cWl').innerHTML = walletSVG(190);
+$('dLw').innerHTML = walletSVG(150, true); $('dRw').innerHTML = walletSVG(170, false, true);
+$('eSh').innerHTML = shieldSVG(180);
+$('fStk').innerHTML = [...Array(7)].map((_, i) => billHTML(i)).join('');
+$('gCal').innerHTML = calSVG(240);
+$('qCm').innerHTML = commentSVG();
+
+// ---------- helpers ----------
+const slam = (el, t, tIn, rot = 0, from = 2, tOut = Infinity) => { const s = K.spring(t - tIn, 320, 18), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn && o < 1 ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) scale(${(from - (from - 1) * s) * (1 - 0.2 * o)}) rotate(${rot}deg)`; };
+const drop = (el, t, tIn, rot = 0, tOut = Infinity) => { const s = K.spring(t - tIn, 260, 15), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn && o < 1 ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) translateY(${(1 - s) * -420}px) rotate(${rot}deg)`; };
+const slideIn = (el, t, tIn, dx = -700, tOut = Infinity) => { const s = K.spring(t - tIn, 240, 20), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn && o < 1 ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) translateX(${(1 - s) * dx}px)`; };
+const pulse = (el, t, tIn, amt = 0.1) => { if (t >= tIn) { const k = K.clamp((t - tIn) / 0.45); el.style.transform += ` scale(${1 + amt * Math.sin(Math.PI * k)})`; } };
+const count = (el, t, t0, dur, n, fmt = String) => { const v = fmt(Math.round(n * K.easeOut(K.prog(t, t0, dur)))); if (el.textContent !== v) el.textContent = v; };
+const arrow = (el, t, tIn, w, tOut = Infinity) => { const k = K.easeOut(K.prog(t, tIn, 0.4)), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn && o < 1 ? 1 - o : 0; el.style.width = (w * k) + 'px'; };
+
+const POS = { z0: [0, 0], zT: [1240, 0], zA: [2480, 0], zB: [3720, 0], zC: [0, 2400], zD: [1240, 2400], zE: [2480, 2400], zF: [3720, 2400],
+  zG: [0, 4800], zH: [1240, 4800], zQ: [2480, 4800] };
+const t12 = at('l12', -0.3);
+const ZT = [['z0', 0], ['zT', at('rd', -0.05)], ['zA', at('l1', -0.3)], ['zB', at('l3', -0.3)], ['zC', at('l5', -0.3)], ['zD', at('l8', -0.3)],
+  ['zE', at('l9', -0.25)], ['zF', at('l10', -0.3)], ['zG', at('l11', -0.3)], ['zA', t12], ['zH', at('l13', -0.3)], ['zQ', at('l14', -0.3)]];
+let lastChart = '';
+
+function seek(t) {
+  const Z = (x, y, z = 1.0) => ({ x, y: y + 60 / z, z });
+  const zc = (id, z = 1, dx = 0, dy = 0) => Z(POS[id][0] + 540 + dx, POS[id][1] + 960 + dy, z);
+  const rd = at('rd', -0.05), h2 = at('h2', -0.1);
+  const keys = [{ t: 0, ...zc('z0', 1.0) },
+    { t: W('h1', 'dibobol') - 0.1, ...zc('z0', 1.04, 0, 40), dur: 0.6 },
+    { t: h2, ...zc('z0', 1.0, 0, 30), dur: 0.5 }];
+  ZT.slice(1).forEach(([id, t0]) => keys.push({ t: t0, ...zc(id, id === 'zT' ? 1.08 : 1), dur: id === 'zT' ? 0.001 : 0.55 }));
+  keys.push({ t: at('l2', -0.2), ...zc('zA', 1.03, 0, 60), dur: 0.5 },
+    { t: at('l4', -0.2), ...zc('zB', 1.03, 0, 110), dur: 0.6 },
+    { t: at('l7', -0.2), ...zc('zC', 1.02, 0, 120), dur: 0.6 },
+    { t: W('l8', 'misalnya') - 0.2, ...zc('zD', 1.03, 0, 40), dur: 0.5 },
+    { t: W('l9', 'serangan') - 0.2, ...zc('zE', 1.03, 0, 100), dur: 0.5 },
+    { t: W('l10', 'dilikuidasi') - 0.2, ...zc('zF', 1.03, 0, 40), dur: 0.5 },
+    { t: W('l11', 'akhir') - 0.2, ...zc('zG', 1.05, 0, 40), dur: 0.5 },
+    { t: W('l13', 'sekitar') - 0.2, ...zc('zH', 1.04, 0, 60), dur: 0.5 },
+    { t: at('l15', -0.2), ...zc('zQ', 1.03, 0, 60), dur: 0.5 });
+  keys.sort((a, b) => a.t - b.t);
+  K.camera($('world'), keys, t, 1080, 1920, 0.6);
+
+  // ---------- hook: title card is the cover from frame 0 (kept through h2) ----------
+  { const s1 = t < 0.02 ? 1 : K.spring(t + 0.25, 320, 18), off = K.clamp((t - rd) / 0.25);
+    [['hT1', -2], ['hT2', 1.5], ['hCh', -1]].forEach(([id, r]) => { const el = $(id);
+      el.style.opacity = 1 - off; el.style.transform = `translate(-50%,-50%) scale(${(0.9 + 0.1 * s1) * (1 - 0.15 * off)}) rotate(${r}deg)`; });
+    pulse($('hT1'), t, W('h1', 'dibobol') - 0.05, 0.05);
+    pulse($('hT2'), t, W('h1', 'kuantum') - 0.05, 0.05);
+    // h1: coin pops (0.15), chip slides on "komputer", zap on "kuantum"
+    const tOut1 = h2 + 0.05;
+    K.pop($('hCoin'), t, at('h1', -0.45), tOut1, -6);
+    if (t >= W('h1', 'dibobol') && t < tOut1) $('hCoin').style.transform += ` translateX(${8 * Math.sin(t * 60) * K.clamp(1 - (t - W('h1', 'dibobol')) / 0.5)}px)`;
+    slideIn($('hChip'), t, W('h1', 'komputer') - 0.12, 600, tOut1);
+    K.pop($('hChipL'), t, W('h1', 'komputer'), tOut1, 0);
+    slam($('hZap'), t, W('h1', 'kuantum') - 0.08, -8, 2.2, tOut1);
+    // h2: empty donut "?%" on "berapa", pulse on "terancam", "jawabannya di akhir" chip
+    K.pop($('hDon'), t, W('h2', 'berapa') - 0.08, rd, 0);
+    slam($('hQ'), t, W('h2', 'persen') - 0.08, -4, 2.2, rd);
+    pulse($('hQ'), t, W('h2', 'terancam') - 0.05, 0.14);
+    pulse($('hDon'), t, W('h2', 'terancam') - 0.05, 0.06);
+    K.pop($('hEnd'), t, W('h2', 'jawabannya') - 0.1, rd, -2);
+    if (t >= W('h2', 'akhir')) $('hEnd').style.transform += ` translateY(${10 * Math.sin((t - W('h2', 'akhir')) * 9)}px)`;
+  }
+
+  // ---------- tagline ----------
+  K.pop($('stamp'), t, at('rd', -0.1), at('l1', -0.2), -6);
+
+  // ---------- zA: l1-l2 price; l12 reprise ----------
+  { const tA = at('l1', -0.1), tR = at('l12', -0.15), tOutA = at('l3', 0);
+    K.pop($('aDy'), t, tA, tR, -1);
+    K.pop($('aBig'), t, W('l1', 'sekitar') - 0.1, tR, 0);
+    pulse($('aBig'), t, W('l1', '44') - 0.05, 0.06);
+    K.pop($('aChart'), t, at('l1', 0.2), Infinity, 0);
+    K.pop($('aCr'), t, at('l1', 0.4), tR, 0);
+    const p = 3 * K.easeInOut(K.prog(t, W('l1', 'bitcoin') - 0.1, 2.4));
+    const low = K.clamp((t - (W('l2', '41') - 0.1)) / 0.3);
+    const last = K.easeOut(K.prog(t, W('l12', 'balik') - 0.1, 0.7));
+    const key = p.toFixed(3) + '|' + low.toFixed(2) + '|' + last.toFixed(3);
+    if (key !== lastChart) { lastChart = key; $('aChart').innerHTML = chartSVG(p, low, last); }
+    $('aChart').firstChild.style.borderRadius = '26px';
+    $('aChart').style.boxShadow = '0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.18)'; $('aChart').style.borderRadius = '26px';
+    slam($('aC1'), t, W('l1', 'turun') - 0.1, -3, 1.8, tR);
+    pulse($('aC1'), t, W('l1', 'sehari') - 0.05, 0.1);
+    slam($('aC2'), t, W('l2', 'seminggu') - 0.1, 3, 1.8, tR);
+    pulse($('aC2'), t, W('l2', '25') - 0.05, 0.1);
+    // l12 reprise
+    K.pop($('aDy2'), t, tR, Infinity, -1);
+    K.pop($('aBig2'), t, W('l12', 'sekitar') - 0.1, Infinity, 0);
+    pulse($('aBig2'), t, W('l12', '46500') - 0.05, 0.06);
+    K.pop($('aCr2'), t, tR + 0.2, Infinity, 0);
+    K.pop($('aC3'), t, W('l12', 'balik') - 0.05, Infinity, -1);
+    void tOutA; }
+
+  // ---------- zB: l3-l4 trigger ----------
+  K.pop($('bHd'), t, at('l3', -0.15), Infinity, -1);
+  drop($('bDoc'), t, W('l3', 'badan') - 0.12, -2);
+  pulse($('bDoc'), t, W('l3', 'nsa') - 0.05, 0.05);
+  slam($('bSt'), t, W('l3', 'segera') - 0.08, -6, 2.0);
+  pulse($('bSt'), t, W('l3', 'kuantum') - 0.05, 0.06);
+  K.pop($('bBub'), t, W('l4', 'coinshares') - 0.1, Infinity, -1);
+  pulse($('bBub'), t, W('l4', 'takut') - 0.05, 0.05);
+  drop($('bDn'), t, W('l4', 'jual') - 0.1, 8);
+
+  // ---------- zC: l5-l7 keys ----------
+  K.pop($('cHd'), t, at('l5', -0.15), Infinity, -1);
+  K.pop($('cCoin'), t, W('l5', 'bitcoin') - 0.1, W('l6', 'secara') - 0.3, -4);
+  slideIn($('cK1'), t, W('l5', 'publik') - 0.12, -500); K.pop($('cK1l'), t, W('l5', 'publik'), Infinity, 0);
+  slideIn($('cK2'), t, W('l5', 'rahasia') - 0.12, 500); K.pop($('cK2l'), t, W('l5', 'rahasia'), Infinity, 0);
+  drop($('cQc'), t, W('l6', 'komputer') - 0.12, 0);
+  K.pop($('cTh'), t, W('l6', 'secara') - 0.1, Infinity, -2);
+  arrow($('cAr1'), t, W('l6', 'hitung') - 0.1, 110);
+  arrow($('cAr2'), t, W('l6', 'rahasia') - 0.05, 90);
+  { const tk = W('l6', 'rahasia') + 0.25; if (t >= tk) { const k = K.clamp((t - tk) / 0.5); $('cK2').style.transform += ` rotate(${-25 * Math.sin(Math.PI * k)}deg)`; } }
+  pulse($('cK1'), t, W('l6', 'publik', 0) - 0.05, 0.08);
+  K.pop($('cTx'), t, W('l7', 'tanda') - 0.12, Infinity, -2);
+  slam($('cPl'), t, W('l7', 'dipalsukan') - 0.08, -10, 2.2);
+  { const tf = W('l7', 'dipindah') - 0.15, k = K.easeInOut(K.prog(t, tf, 0.6)), el = $('cFly');
+    el.style.opacity = t >= tf ? 1 : 0;
+    el.style.transform = `translate(-50%,-50%) translate(${490 * k}px, ${-150 * Math.sin(Math.PI * k)}px) scale(${1 - 0.35 * k}) rotate(${360 * k}deg)`; }
+  K.pop($('cWl'), t, W('l7', 'bitcoinnya') - 0.1, Infinity, 3);
+  K.pop($('cWlL'), t, W('l7', 'orang') - 0.1, Infinity, 0);
+  pulse($('cWl'), t, W('l7', 'dipindah') + 0.45, 0.1);
+
+  // ---------- zD: l8 the turn ----------
+  slam($('dHd'), t, at('l8', -0.05), -3, 1.8);
+  slideIn($('dL'), t, W('l8', 'terancam') - 0.12, -700);
+  slideIn($('dR'), t, W('l8', 'cuma') - 0.1, 700);
+  { const tk = W('l8', 'kelihatan') - 0.08; $('dLt').style.color = t >= tk ? 'var(--accent)' : 'var(--ink)';
+    if (t >= tk) { const k = K.clamp((t - tk) / 0.4); $('dLt').style.transform = `scale(${1 + 0.08 * Math.sin(Math.PI * k)})`; } }
+  { const tw = W('l8', 'dompet') - 0.1, s = K.spring(t - tw); $('dLw').style.opacity = t >= tw ? 1 : 0; $('dLw').style.transform = `scale(${0.4 + 0.6 * s})`; }
+  { const ta = W('l8', 'alamat') - 0.1, s = K.spring(t - ta); $('dLa').style.opacity = t >= ta ? 1 : 0; $('dLa').style.transform = `scale(${0.4 + 0.6 * s})`; }
+  K.pop($('dEg'), t, W('l8', 'misalnya') - 0.1, Infinity, -2);
+  slam($('dX2'), t, W('l8', 'dipakai') - 0.08, -8, 2.0);
+  slam($('dX3'), t, W('l8', 'berulang') - 0.05, 6, 2.0);
+
+  // ---------- zE: l9 ----------
+  K.pop($('eSh'), t, at('l9', -0.1), Infinity, -3);
+  slideIn($('eNt'), t, W('l9', 'pemerintah') - 0.1, -700);
+  K.pop($('eQ'), t, W('l9', 'belum') - 0.1, Infinity, -1);
+  pulse($('eQ'), t, W('l9', 'meluas') - 0.05, 0.05);
+  slam($('eSt'), t, W('l9', 'belum', 1) - 0.08, -4, 2.0);
+
+  // ---------- zF: l10 ----------
+  K.pop($('fHd'), t, at('l10', -0.15), Infinity, -1);
+  K.pop($('fLb'), t, W('l10', 'utang') - 0.15, Infinity, -2);
+  { const tb = W('l10', 'banyak') - 0.1, tc = W('l10', 'dilikuidasi') - 0.05, el = $('fStk'); el.style.opacity = t >= tb ? 1 : 0;
+    el.style.transform = 'translate(-50%,-50%)';
+    [...el.children].forEach((b, i) => { const ti = tb + 0.12 * i, s = K.spring(t - ti, 300, 16), c = K.clamp((t - tc - 0.04 * i) / 0.5);
+      b.style.opacity = t >= ti ? 1 - c : 0;
+      const yy = 300 - i * 46, fall = c * c * (160 + i * 40), dx = c * (i % 2 ? 1 : -1) * (40 + i * 22);
+      b.style.top = (yy - (1 - s) * 260 + fall) + 'px'; b.style.transform = `translateX(${dx}px) rotate(${c * (i % 2 ? 1 : -1) * (12 + i * 5)}deg)`; }); }
+  { const tn = W('l10', '987') - 0.12; K.pop($('fBig'), t, tn, Infinity, -1); count($('fN'), t, tn, 1.1, 987); pulse($('fBig'), t, W('l10', 'juta') - 0.05, 0.06); }
+  K.pop($('fCh'), t, W('l10', 'dilikuidasi') - 0.1, Infinity, 2);
+  pulse($('fCh'), t, W('l10', '24') - 0.05, 0.08);
+
+  // ---------- zG: l11 ----------
+  K.pop($('gHd'), t, at('l11', -0.15), Infinity, -1);
+  slideIn($('gDev'), t, W('l11', 'pengembang') - 0.05, -700);
+  K.pop($('gTx'), t, W('l11', 'draf') - 0.12, Infinity, 2);
+  pulse($('gTx'), t, W('l11', 'kuantum') - 0.05, 0.05);
+  drop($('gCal'), t, W('l11', 'akhir') - 0.15, -4);
+  pulse($('gCal'), t, W('l11', '2027') - 0.05, 0.1);
+
+  // ---------- zH: l13 payoff ----------
+  K.pop($('jHd'), t, at('l13', -0.15), Infinity, -1);
+  K.pop($('jSrc'), t, W('l13', 'riset') - 0.1, Infinity, -1);
+  pulse($('jSrc'), t, W('l13', 'glassnode') - 0.05, 0.08);
+  K.pop($('jDon'), t, at('l13', 0.1), Infinity, 0);
+  { const t30 = W('l13', '30') - 0.15, k = K.easeOut(K.prog(t, t30, 0.9)), key = (30.2 * k).toFixed(1);
+    if ($('jDon').dataset.k !== key) { $('jDon').dataset.k = key; $('jDon').innerHTML = donutSVG(440, 30.2 * k); }
+    K.pop($('jN'), t, t30, Infinity, 0); count($('jNn'), t, t30, 0.9, 30); pulse($('jN'), t, t30 + 0.9, 0.1); }
+  K.pop($('jCh'), t, W('l13', 'dari') - 0.1, Infinity, -1);
+
+  // ---------- zQ: l14-l15 ----------
+  const qOut = END - 0.3;
+  slam($('qDs'), t, at('l14', -0.1), -2, 1.6, qOut);
+  K.pop($('qHd'), t, at('l15', -0.1), qOut, -1);
+  pulse($('qHd'), t, W('l15', 'diupgrade') - 0.05, 0.05);
+  K.pop($('qCm'), t, W('l15', 'komen') - 0.15, qOut, -4);
+  K.pop($('qKm'), t, W('l15', 'komen') - 0.08, qOut, 3);
+
+  // ---------- overlays ----------
+  const en = K.prog(t, END, 0.3);
+  $('disc').style.opacity = 1 - en;
+  $('endcard').style.opacity = en;
+  $('endcard').querySelector('.logo').style.transform = `rotate(-3deg) scale(${0.6 + 0.4 * K.spring(t - END)})`;
+  K.subtitles($('subs'), t);
+  $('subs').style.visibility = en > 0.5 ? 'hidden' : 'visible';
+  if (en > 0) $('subs').style.opacity = Math.max(0, 1 - 3 * en);
+  $('progress').style.width = (100 * t / window.DURATION) + '%';
+  return true;
+}
+window.seek = seek; seek(0);
+</script>
+</body>
+</html>

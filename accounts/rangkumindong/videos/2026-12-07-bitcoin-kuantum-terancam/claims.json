@@ -1,0 +1,121 @@
+[
+ {
+  "claim": "Sabtu 5 Des 2026 Bitcoin bergerak di kisaran US$44.000 (CoinMarketCap), turun sekitar 12% dalam 24 jam",
+  "numbers": "44.000; 12%",
+  "sources": [
+   "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya",
+   "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+  ],
+  "note": "FinanceFeeds/CoinGecko 00:00 UTC: 4 Des 52.886 → 5 Des 45.365 (-14%); 6 Des 06:43 UTC 43.728. Liputan6 '-14,52% ke US$52.341' is 3 Des, a different day: not used on screen."
+ },
+ {
+  "claim": "Bitcoin sempat menyentuh sekitar US$41.000 (low Sabtu 5 Des)",
+  "numbers": "41.000 (Binance low 40.833; Investing 41.050,8)",
+  "sources": [
+   "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya",
+   "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+   "https://id.investing.com/news/cryptocurrency-news/bitcoin-naik-ke-46500-setelah-kekhawatiran-enkripsi-picu-crash-kripto-3146344"
+  ]
+ },
+ {
+  "claim": "Bitcoin turun sekitar 25% dalam sepekan",
+  "numbers": "~25% (detik); 26,6% 7 hari CoinGecko 6 Des",
+  "sources": [
+   "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya",
+   "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+  ]
+ },
+ {
+  "claim": "Pemicu yang dikutip: NSA meminta pemilik/vendor sistem keamanan nasional AS segera mempercepat transisi ke kriptografi pasca-kuantum (2–3 Des 2026)",
+  "numbers": "2–3 Des",
+  "sources": [
+   "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+   "https://theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+   "https://www.liputan6.com/bisnis/read/8347959/harga-bitcoin-anjlok-1452-ini-pemicunya",
+   "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya"
+  ]
+ },
+ {
+  "claim": "Menurut CoinShares (James Butterfill, via CNBC), sebagian besar aksi jual hari itu (Kamis 3 Des) dipicu kekhawatiran kriptografi terkait kuantum",
+  "numbers": "",
+  "sources": [
+   "https://www.liputan6.com/bisnis/read/8347959/harga-bitcoin-anjlok-1452-ini-pemicunya"
+  ],
+  "note": "Single Indonesian outlet citing CNBC; fact-checker: confirm the CNBC original if possible."
+ },
+ {
+  "claim": "Komputer kuantum yang cukup kuat, secara teori (algoritma Shor), bisa menghitung kunci rahasia dari kunci publik, sehingga tanda tangan transaksi bisa dipalsukan dan koin dipindahkan",
+  "numbers": "",
+  "sources": [
+   "https://www.deloitte.com/nl/en/services/risk-advisory/perspectives/quantum-computers-and-the-bitcoin-blockchain.html",
+   "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya"
+  ]
+ },
+ {
+  "claim": "Yang rawan hanya koin yang kunci publiknya sudah terlihat di jaringan, misalnya dompet lama (P2PK era awal) atau alamat yang dipakai berulang",
+  "numbers": "",
+  "sources": [
+   "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/",
+   "https://www.deloitte.com/nl/en/services/risk-advisory/perspectives/quantum-computers-and-the-bitcoin-blockchain.html"
+  ],
+  "note": "Glassnode also counts Taproot outputs as structurally exposed; 'misalnya' keeps the list non-exhaustive."
+ },
+ {
+  "claim": "Pernyataan bersama ONCD, NSA dan CISA: kemajuan terbaru belum menjadi ancaman langsung dan meluas terhadap kriptografi yang dipakai sekarang",
+  "numbers": "",
+  "sources": [
+   "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+   "https://www.liputan6.com/bisnis/read/8347959/harga-bitcoin-anjlok-1452-ini-pemicunya"
+  ]
+ },
+ {
+  "claim": "Belum ada serangan kuantum praktis ke Bitcoin yang terbukti secara publik",
+  "numbers": "",
+  "sources": [
+   "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+   "https://www.liputan6.com/bisnis/read/8347959/harga-bitcoin-anjlok-1452-ini-pemicunya"
+  ],
+  "note": "FinanceFeeds (Saylor: no practical attack demonstrated); Liputan6 (QCP: no public evidence encryption broken)."
+ },
+ {
+  "claim": "Likuidasi 24 jam US$987 juta (US$678 juta posisi long), dipicu posisi yang didanai pinjaman",
+  "numbers": "987 juta; 678 juta",
+  "sources": [
+   "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya"
+  ],
+  "note": "CoinGlass via detik; single outlet."
+ },
+ {
+  "claim": "Sembilan pengembang Bitcoin (secara pribadi, termasuk Pieter Wuille) dalam pernyataan bersama 3 Des 2026 menargetkan draf proposal tanda tangan pasca-kuantum akhir Januari 2027 (draf saja, tanpa tanggal aktivasi)",
+  "numbers": "Jan 2027",
+  "sources": [
+   "https://www.bankless.com/read/news/nine-bitcoin-developers-make-post-quantum-signatures-their-top-priority",
+   "https://www.altcoinbuzz.io/bitcoin-s-quantum-deadline-is-january-2027-for-draft-text-only",
+   "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya"
+  ],
+  "note": "Fact-check FIX 2 applied: attributed to the 9 developers' joint statement (Delving Bitcoin, 3 Des)."
+ },
+ {
+  "claim": "Senin 7 Des 2026 pukul 02.14 WIB Bitcoin sekitar US$46.564, naik sekitar 8%",
+  "numbers": "46.564; ~8% (on screen: sekitar 46.500)",
+  "sources": [
+   "https://id.investing.com/news/cryptocurrency-news/bitcoin-naik-ke-46500-setelah-kekhawatiran-enkripsi-picu-crash-kripto-3146344",
+   "https://finance.biggo.com/news/77b68153-eedc-460b-bb1e-b335bb3f2839"
+  ],
+  "note": "BigGo/CoinMarketCap 7 Des 8:20: US$46.249 (+8,51%). Re-check before render."
+ },
+ {
+  "claim": "Riset Glassnode (terbit 20 Mei 2026): 6,04 juta BTC (30,2% pasokan) kunci publiknya sudah terlihat; 4,12 juta BTC (20,6%) operasional (≈ dua pertiga, alamat/kunci dipakai ulang) dan 1,92 juta BTC (9,6%) struktural",
+  "numbers": "30,2%; 6,04 juta; 4,12 juta; 1,92 juta",
+  "sources": [
+   "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/",
+   "https://www.deloitte.com/nl/en/services/risk-advisory/perspectives/quantum-computers-and-the-bitcoin-blockchain.html"
+  ],
+  "note": "On screen 'Riset Glassnode, Mei' / label 'Glassnode, riset Mei 2026' (FIX 1: publish date, not a data snapshot date). Deloitte older estimate ~25%."
+ },
+ {
+  "claim": "Bukan ajakan jual/beli (disclaimer)",
+  "numbers": "",
+  "sources": []
+ }
+]

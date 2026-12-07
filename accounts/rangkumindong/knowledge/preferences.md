@@ -33,6 +33,7 @@ _One dated line per piece of feedback about topics or angles. The coordinator ap
 - 2026-12-01: No pick by 14:00 (default ⭐ #1 data paspor 90 juta used, not a preference). ~18:41 said "K ti post" after the 18:40 default post was held.
 - 2026-12-02: No pick by 14:00 (default ⭐ #1 daging MBG Cirebon used, not a preference). ~18:41 said "K to post" after the 18:40 default post was held.
 - 2026-12-03: Picked #5 (rupiah tembus Rp18.400, 8/12, wallet) over the ⭐ #1 (Kendari hoax, 10/12) on politics Thursday. Said: "focus on the impact" and "we got traction whenever it's related to important things about the govt" — favour impact on people + what the government/BI does about it.
+- 2026-12-07: Picked #2 (Bitcoin jatuh 12% sehari / komputer kuantum, crypto/tech explainer, 10/12) over the recommended #1 (tahu-tempe mogok, kedelai, 11/12) on markets Monday, and said "ok to post" in the same reply (~early morning). Crypto topics picked again (cf. Binance, Ledger).
 
 ## What the audience shows
 _Written by the analyst each Sunday from real IG/YT numbers (W49, 6 Dec). The writer weighs this next to the user's picks; it is a tiebreaker, not an override._
@@ -47,7 +48,7 @@ _Written by the analyst each Sunday from real IG/YT numbers (W49, 6 Dec). The wr
 
 ## What the picks show
 
-_Recomputed by engine/prefs.py from 46 days of offers, 22 picks._
+_Recomputed by engine/prefs.py from 50 days of offers, 23 picks._
 
 - 2026-10-20: picked #3  "Rupiah Rp18.046: besok BI putuskan, tahan 5,75% atau naik ke 6%?", storyline rupiah
 - 2026-10-21: picked #?  "Karhutla: siapa yang tanggung jawab atas asap? (Lutfi vs Singapura)", storyline karhutla
@@ -94,8 +95,12 @@ _Recomputed by engine/prefs.py from 46 days of offers, 22 picks._
 - 2026-12-01: no pick by the deadline (default #1 used; not counted)
 - 2026-12-02: no pick by the deadline (default #1 used; not counted)
 - 2026-12-03: picked #5  "Rupiah tembus Rp18.400: Rp1 juta tinggal berapa dolar?", score 8/12, storyline rupiah
+- 2026-12-04: no pick by the deadline (default #1 used; not counted)
+- 2026-12-05: no pick by the deadline (default #1 used; not counted)
+- 2026-12-06: no pick by the deadline (default #1 used; not counted)
+- 2026-12-07: picked #2  "Bitcoin jatuh 12% sehari: komputer kuantum bikin panik?", score 10/12, storyline -
 
-- Picks the recommended idea 6/22 times; average pick rank 2.5.
+- Picks the recommended idea 6/23 times; average pick rank 2.4.
 - Storylines picked often when offered: definisi-korupsi, crypto-hacks.
 - Offered 3+ times, never picked: tax-policy, msci-reclassification, ai-data-centres, ump-2027, minggu-depan, chip-ram-prices, corruption-cases, jokowi-ijazah-roy-suryo, nvidia-huang-probe, danantara (lower priority unless big news).
-- Sensitivity of picks: {'medium': 1, '?': 21}.
+- Sensitivity of picks: {'medium': 1, '?': 22}.
