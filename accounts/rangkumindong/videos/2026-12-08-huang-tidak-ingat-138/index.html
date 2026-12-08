@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Huang "tidak ingat" 138 kali — Rangkumin Dong</title>
+<link rel="stylesheet" href="../../../../styles/sticker/sticker.css">
+<script src="../../../../styles/sticker/sticker.js"></script>
+<script>window.SUB_MODE = "block"; window.SUB_LEAD = -0.03; /* start from the last block-mode QA value (4 & 6 Des) */</script>
+<script src="build/timing.js"></script>
+<style>
+  .zone { position: absolute; width: 1080px; height: 1920px; }
+  .big { font-weight: 900; letter-spacing: -6px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 26px 18px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 26px; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 28px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; }
+  .stampx.green { color: #23894F; border-color: #23894F; }
+  .stampx.slate { color: var(--slate); border-color: var(--slate); }
+  .lbar { background: var(--ink); color: var(--hi); font-weight: 900; font-size: 40px; letter-spacing: 3px; padding: 8px 22px 12px; border-radius: 8px; white-space: nowrap; }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 26px; padding: 4px 14px 7px; border-radius: 10px; letter-spacing: 1px; white-space: nowrap; }
+  .name { background: #fff; border-radius: 16px; padding: 12px 22px; font-weight: 900; font-size: 36px; line-height: 1.1;
+          box-shadow: 0 0 0 7px #fff, 0 14px 24px rgba(27,36,48,.2); white-space: nowrap; text-align: center; }
+  .name small { display: block; font-weight: 700; font-size: 25px; color: var(--slate); }
+  .person { position: absolute; transform-origin: 50% 100%; filter: url(#cut); }
+  .person img { width: 100%; display: block; }
+  .ledge { position: absolute; left: -80px; width: 1240px; height: 700px; background: var(--paper); border-top: 6px solid #fff; }
+  .thumb { width: 540px; height: 310px; border-radius: 22px; background: #1B2430; box-shadow: 0 0 0 9px #fff, 0 18px 26px rgba(27,36,48,.22); overflow: hidden; }
+  .thumb .pb { position: absolute; left: 22px; top: 20px; background: var(--accent); color: #fff; font-weight: 900; font-size: 30px; padding: 4px 14px 7px; border-radius: 10px; }
+  .thumb .tt { position: absolute; left: 22px; right: 22px; bottom: 26px; color: #fff; font-weight: 900; font-size: 52px; line-height: 1; letter-spacing: -1px; }
+  .thumb .tt span { color: var(--hi); }
+  .thumb .play { position: absolute; right: 26px; top: 22px; width: 70px; height: 70px; border-radius: 50%; background: rgba(255,255,255,.9); }
+  .thumb .play::after { content: ""; position: absolute; left: 27px; top: 19px; border-left: 26px solid #1B2430; border-top: 16px solid transparent; border-bottom: 16px solid transparent; }
+  .tally { width: 400px; background: #fff; border-radius: 28px; padding: 22px 20px 26px; text-align: center; box-shadow: 0 0 0 9px #fff, 0 18px 26px rgba(27,36,48,.2); }
+  .tally .k { font-weight: 900; font-size: 40px; letter-spacing: 1px; color: #fff; border-radius: 12px; padding: 6px 14px 10px; display: inline-block; }
+  .tally .n { font-weight: 900; font-size: 170px; letter-spacing: -6px; line-height: 1; margin-top: 14px; font-variant-numeric: tabular-nums; }
+  .tally .e { font-weight: 700; font-size: 28px; color: var(--slate); margin-top: 6px; font-style: italic; }
+  .qcard { width: 880px; background: #fff; border-radius: 30px; padding: 34px 40px 40px; text-align: center; border: 8px solid #1B2430;
+           box-shadow: 0 18px 26px rgba(27,36,48,.2); }
+  .qcard .q { font-weight: 900; font-size: 66px; letter-spacing: -2px; line-height: 1.05; }
+  .qcard .q span { color: var(--accent); }
+  .qcard .s { font-weight: 800; font-size: 34px; color: var(--slate); margin-top: 14px; }
+  .qcard .who { position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%); }
+  #disc { position: absolute; left: 230px; top: 206px; z-index: 5; background: rgba(255,255,255,.94); color: var(--ink); font-weight: 800; font-size: 24px;
+          padding: 6px 14px 8px; border-radius: 10px; white-space: nowrap; }
+  #part { position: absolute; left: 60px; top: 204px; z-index: 5; background: var(--ink); color: #fff; font-weight: 900; font-size: 30px;
+          padding: 4px 16px 7px; border-radius: 12px; letter-spacing: 1px; }
+  #credit { position: absolute; left: 60px; top: 254px; z-index: 6; font-weight: 700; font-size: 22px; color: var(--slate); background: rgba(243,239,230,.92);
+            padding: 4px 10px 6px; border-radius: 8px; white-space: nowrap; }
+  #endcard { position: absolute; inset: 0; z-index: 8; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 22px; background: var(--paper); opacity: 0; }
+  #endcard .logo { background: var(--accent); color: #fff; font-weight: 900; font-size: 96px; letter-spacing: -4px;
+                   padding: 30px 58px 40px; border-radius: 44px; line-height: .95; text-align: center; transform: rotate(-3deg); }
+  #endcard .tl2 { font-weight: 800; font-size: 46px; color: var(--slate); }
+  #endcard .h { font-weight: 900; font-size: 50px; background: var(--ink); color: #fff; padding: 12px 26px; border-radius: 16px; }
+  #endcard .src { font-weight: 700; font-size: 30px; color: var(--slate); margin-top: 6px; text-align: center; line-height: 1.4; max-width: 840px; }
+
+  /* ---------- hook: collage look (copied from tests/hook-collage, after mg-styles-15 #06, MIT) ---------- */
+  #hookA { position: absolute; inset: 0; z-index: 4; overflow: hidden; --kraft: #E4D7BC; --news: #F1ECE0; --red: #D6301F; --blk: #17130E; background: var(--kraft); }
+  #hookA .cols { position: absolute; background: repeating-linear-gradient(180deg, rgba(23,19,14,.13) 0 5px, transparent 5px 15px); }
+  #redblock { position: absolute; left: -160px; top: 620px; width: 1400px; height: 450px; background: var(--red);
+              transform: rotate(-9deg); box-shadow: 0 16px 26px rgba(23,19,14,.25); }
+  #redblock::after { content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle, rgba(23,19,14,.18) 2.2px, transparent 2.8px) 0 0 / 11px 11px; }
+  #blkline { position: absolute; left: -100px; top: 1100px; width: 1300px; height: 26px; background: var(--blk); transform: rotate(-9deg); }
+  #hP { position: absolute; left: 700px; top: 0; width: 600px; transform-origin: 50% 100%; filter: url(#cut); }
+  #hP img { width: 100%; display: block; filter: grayscale(1) contrast(1.3) brightness(1.08); }
+  #hP .ht { position: absolute; inset: 0; mix-blend-mode: multiply;
+    -webkit-mask: url(../../assets/people/jensen-huang.png) 0 0 / 100% 100%;
+    background: radial-gradient(circle, rgba(23,19,14,.42) 1.9px, transparent 2.5px) 0 0 / 8px 8px,
+                linear-gradient(rgba(214,160,90,.18), rgba(214,160,90,.18)); }
+  #hookA .strip { position: absolute; padding: 14px 34px 20px; font-weight: 900; text-transform: uppercase; white-space: nowrap;
+           box-shadow: 0 10px 16px rgba(23,19,14,.28); }
+  #hookA .tape { position: absolute; width: 120px; height: 38px; background: rgba(238,226,170,.78); box-shadow: 0 2px 4px rgba(23,19,14,.15); }
+  #hookA .label { position: absolute; background: #fff; padding: 14px 24px 16px; font-family: "Courier 10 Pitch", Courier, monospace;
+           font-weight: 700; font-size: 38px; color: var(--blk); white-space: nowrap; box-shadow: 0 10px 16px rgba(23,19,14,.25); }
+  #hookA .label small { display: block; font-size: 26px; font-weight: 400; margin-top: 4px; }
+  #hookA .bub { position: absolute; background: #fff; color: var(--blk); font-family: "Courier 10 Pitch", Courier, monospace; font-weight: 700;
+           font-size: 24px; padding: 8px 16px 10px; border-radius: 22px; border: 4px solid var(--blk); white-space: nowrap; box-shadow: 0 8px 12px rgba(23,19,14,.25); }
+  #hookA .bub::after { content: ""; position: absolute; left: 34px; bottom: -22px; border-top: 22px solid var(--blk); border-right: 18px solid transparent; }
+  #hLedge { position: absolute; left: -40px; top: 1190px; width: 1160px; height: 760px; background: var(--news); box-shadow: 0 -10px 22px rgba(23,19,14,.22); }
+  #hLedge::before { content: ""; position: absolute; left: 70px; right: 70px; top: 300px; bottom: 0;
+    background: repeating-linear-gradient(180deg, rgba(23,19,14,.10) 0 4px, transparent 4px 13px); }
+  #hCnt { background: var(--red); color: #fff; font-weight: 900; font-size: 128px; letter-spacing: -4px; padding: 10px 34px 18px; line-height: 1;
+          white-space: nowrap; box-shadow: 0 14px 22px rgba(23,19,14,.3); font-variant-numeric: tabular-nums; }
+  #hCnt small { font-size: 54px; letter-spacing: 0; margin-left: 10px; }
+  #grain { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: .28; mix-blend-mode: multiply; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+    <feMorphology in="SourceAlpha" operator="dilate" radius="9" result="d"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="d" in2="n" scale="10" result="dd"/>
+    <feFlood flood-color="#FBF8F1"/><feComposite in2="dd" operator="in" result="edge"/>
+    <feGaussianBlur in="dd" stdDeviation="9" result="b"/><feOffset in="b" dy="14" result="bo"/>
+    <feFlood flood-color="#17130E" flood-opacity=".35"/><feComposite in2="bo" operator="in" result="sh"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7"/>
+    <feColorMatrix values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 1.1 -.35"/></filter>
+</svg>
+<div id="stage">
+  <div id="world">
+    <!-- zT: tagline -->
+    <div id="zT" class="zone" style="left:0; top:0;">
+      <div id="stamp" class="abs stamp sticker" style="left:540px; top:860px; font-size:110px;">Rangkumin dong!</div>
+    </div>
+
+    <!-- zA: l1 Jensen Huang, Nvidia, chip AI -->
+    <div id="zA" class="zone" style="left:1240px; top:0;">
+      <div id="aHd" class="abs headline" style="left:540px; top:450px; font-size:120px;">NVIDIA</div>
+      <div id="aP" class="person" data-r="1.2129" data-base="1230" style="left:360px; top:0; width:500px;"><img src="../../assets/people/jensen-huang.png" alt=""></div>
+      <div class="ledge" style="top:1210px;"></div>
+      <div id="aNm" class="abs name" style="left:360px; top:1180px;">Jensen Huang<small>bos Nvidia</small></div>
+      <div id="aCh" class="abs sticker-svg" style="left:790px; top:740px;"></div>
+      <div id="aCl" class="abs chip" style="left:790px; top:1000px; font-size:42px;">pembuat<br>chip AI</div>
+    </div>
+
+    <!-- zB: l2 PART 2 recap; l3 jawaban terpenting bukan dari dia -->
+    <div id="zB" class="zone" style="left:2480px; top:0;">
+      <div id="bTh" class="abs thumb" style="left:540px; top:600px;"><div class="pb">PART 2</div><div class="play"></div>
+        <div class="tt">Huang<br><span>dipanggil balik</span></div></div>
+      <div id="bCeo" class="abs tag accent sticker" style="left:760px; top:820px; font-size:50px;">CEO lagi</div>
+      <div id="bHd" class="abs chip" style="left:540px; top:500px; font-size:58px;">Jawaban paling penting?</div>
+      <div id="bBub" class="abs sticker-svg" style="left:540px; top:810px;"></div>
+      <div id="bSt" class="abs stampx" style="left:540px; top:1110px; font-size:72px;">BUKAN DARI DIA</div>
+    </div>
+
+    <!-- zC: l4 1 Des, wawancara tertutup, di bawah sumpah, hampir 12 jam -->
+    <div id="zC" class="zone" style="left:3720px; top:0;">
+      <div id="cCal" class="abs sticker-svg" style="left:300px; top:560px;"></div>
+      <div id="cWt" class="abs chip" style="left:740px; top:520px; font-size:44px;">wawancara<br>tertutup</div>
+      <div id="cLock" class="abs sticker-svg" style="left:740px; top:700px;"></div>
+      <div id="cSt" class="abs stampx" style="left:540px; top:830px; font-size:76px;">DI BAWAH SUMPAH</div>
+      <div id="cClk" class="abs sticker-svg" style="left:330px; top:1070px;"></div>
+      <div id="cHr" class="abs chip" style="left:740px; top:1070px; font-size:56px; background:#FFD23F;">hampir<br>12 jam</div>
+    </div>
+
+    <!-- zD: l5-l6 Megaspeed, Singapura -> China, dicurigai; membantah -->
+    <div id="zD" class="zone" style="left:0; top:2400px;">
+      <svg id="dMap" class="abs" width="760" height="656" viewBox="0 0 880 760" style="left:540px; top:900px; overflow:visible"></svg>
+      <div id="dHd" class="abs lbar" style="left:540px; top:380px; font-size:54px;">MEGASPEED</div>
+      <div id="dPl" class="abs chip" style="left:540px; top:490px; font-size:38px;">pelanggan Nvidia di Singapura</div>
+      <div id="dSg" class="abs ill" style="left:330px; top:1180px; font-size:32px;">Singapura</div>
+      <div id="dCn" class="abs ill" style="left:700px; top:640px; font-size:32px;">China</div>
+      <div id="dCu" class="abs stampx" style="left:800px; top:930px; font-size:52px;">DICURIGAI</div>
+      <div id="dBt" class="abs stampx slate" style="left:400px; top:820px; font-size:52px;">MEGASPEED<br>MEMBANTAH</div>
+    </div>
+
+    <!-- zE: l7 4 Des, dua komite DPR AS, transkrip 253 halaman -->
+    <div id="zE" class="zone" style="left:1240px; top:2400px;">
+      <div id="eHd" class="abs lbar" style="left:540px; top:400px;">2 KOMITE DPR AS</div>
+      <div id="eCal" class="abs sticker-svg" style="left:290px; top:660px;"></div>
+      <div id="eDoc" class="abs sticker-svg" style="left:760px; top:660px;"></div>
+      <div id="eRl" class="abs tag accent sticker" style="left:760px; top:860px; font-size:42px;">dirilis</div>
+      <div id="eStk" class="abs sticker-svg" style="left:540px; top:1020px;"></div>
+      <div id="eN" class="abs stampx" style="left:540px; top:1180px; font-size:70px;"><span id="eNv">0</span> HALAMAN</div>
+    </div>
+
+    <!-- zF: l8-l9 tallies 138 / 122 -> 260; rata-rata tiap 3 menit -->
+    <div id="zF" class="zone" style="left:2480px; top:2400px;">
+      <div id="fHd" class="abs lbar" style="left:540px; top:400px;">HITUNGAN KOMITE</div>
+      <div id="fT1" class="abs tally" style="left:300px; top:690px;"><div class="k" style="background:#FF5A36">TIDAK INGAT</div>
+        <div class="n" id="fN1" style="color:#FF5A36">0</div><div class="e">"I do not recall"</div></div>
+      <div id="fT2" class="abs tally" style="left:780px; top:690px;"><div class="k" style="background:#3E5568">TIDAK TAHU</div>
+        <div class="n" id="fN2" style="color:#3E5568">0</div><div class="e">"I don't know"</div></div>
+      <div id="fTot" class="abs" style="left:540px; top:640px; text-align:center;">
+        <div class="lbar" style="display:inline-block; font-size:44px;">TOTAL</div>
+        <div class="big" style="font-size:230px; color:var(--accent); margin-top:6px;">260</div></div>
+      <div id="fRing" class="abs" style="left:540px; top:1010px;"></div>
+      <div id="fMt" class="abs ill" style="left:540px; top:1200px; font-size:28px;">rata-rata ±1 tiap 3 menit · hitungan kami</div>
+    </div>
+
+    <!-- zG: l10 kebutaan yang disengaja (two chairs) -->
+    <div id="zG" class="zone" style="left:3720px; top:2400px;">
+      <div id="gN1" class="abs name" style="left:300px; top:460px; font-size:34px;">Brian Mast<small>ketua Komite Luar Negeri</small></div>
+      <div id="gN2" class="abs name" style="left:780px; top:460px; font-size:34px;">John Moolenaar<small>ketua Komite Khusus China</small></div>
+      <div id="gKt" class="abs ill" style="left:540px; top:590px;">kata dua ketua komite DPR AS</div>
+      <div id="gQ" class="abs qcard" style="left:540px; top:830px;"><div class="q">Huang menunjukkan<br><span>"kebutaan yang<br>disengaja"</span></div></div>
+      <div id="gS" class="abs chip" style="left:540px; top:1110px; font-size:40px;">soal perannya di keamanan nasional</div>
+    </div>
+
+    <!-- zH: l11 Senat 3 Des -->
+    <div id="zH" class="zone" style="left:0; top:4800px;">
+      <div id="hSn" class="abs sticker-svg" style="left:300px; top:470px;"></div>
+      <div id="hCal" class="abs lbar" style="left:720px; top:430px; font-size:48px;">SENAT AS · 3 DES</div>
+      <div id="hNm" class="abs name" style="left:720px; top:560px;">Jensen Huang<small>bos Nvidia</small></div>
+      <div id="hQ" class="abs qcard" style="left:540px; top:840px;"><div class="q">"Tidak percaya"<br><span>Megaspeed menyalurkan<br>chip ke China</span></div></div>
+      <div id="hKt" class="abs ill" style="left:540px; top:1100px;">kata Huang</div>
+    </div>
+
+    <!-- zI: l12 TAPI... -->
+    <div id="zI" class="zone" style="left:1240px; top:4800px;">
+      <div id="iHd" class="abs headline" style="left:540px; top:640px; font-size:170px;"><span class="acc">TAPI...</span></div>
+      <div id="iMg" class="abs sticker-svg" style="left:780px; top:950px;"></div>
+      <div id="iKl" class="abs chip" style="left:420px; top:940px; font-size:48px;">yang sering<br>kelewat</div>
+    </div>
+
+    <!-- zJ: l13 6 Des, Jaksa Agung AS -->
+    <div id="zJ" class="zone" style="left:2480px; top:4800px;">
+      <div id="jCal" class="abs sticker-svg" style="left:280px; top:520px;"></div>
+      <div id="jSrc" class="abs ill" style="left:280px; top:720px; font-size:28px;">di CBS</div>
+      <div id="jNm" class="abs name" style="left:730px; top:470px; font-size:40px;">Todd Blanche<small>Jaksa Agung AS</small></div>
+      <div id="jScl" class="abs sticker-svg" style="left:730px; top:660px;"></div>
+      <div id="jQ" class="abs chip" style="left:540px; top:860px; font-size:48px;">Huang / Nvidia terbukti<br>melanggar hukum?</div>
+      <div id="jA" class="abs stampx green" style="left:540px; top:1040px; font-size:70px;">"SAMA SEKALI TIDAK."</div>
+      <div id="jSi" class="abs chip" style="left:540px; top:1180px; font-size:44px; background:#FFD23F;">setidaknya, untuk saat ini</div>
+    </div>
+
+    <!-- zK: l14 penyelidikan Megaspeed jalan terus -->
+    <div id="zK" class="zone" style="left:3720px; top:4800px;">
+      <div id="kHd" class="abs lbar" style="left:540px; top:420px; font-size:48px;">PENYELIDIKAN</div>
+      <div id="kMs" class="abs chip" style="left:540px; top:700px; font-size:96px; letter-spacing:-3px;">MEGASPEED</div>
+      <div id="kMg" class="abs sticker-svg" style="left:540px; top:700px;"></div>
+      <div id="kJt" class="abs stampx" style="left:540px; top:1020px; font-size:76px;">JALAN TERUS ▶</div>
+    </div>
+
+    <!-- zL: l15 dokumen Megaspeed, Reuters, Indonesia ±US$340 juta -->
+    <div id="zL" class="zone" style="left:0; top:7200px;">
+      <svg id="lMap" class="abs" width="800" height="373" viewBox="0 0 900 420" style="left:540px; top:790px; overflow:visible"></svg>
+      <div id="lHd" class="abs lbar" style="left:540px; top:390px;">DOKUMEN MEGASPEED</div>
+      <div id="lRt" class="abs chip" style="left:540px; top:500px; font-size:38px;">dilihat Reuters</div>
+      <div id="lId" class="abs ill" style="left:540px; top:640px; font-size:32px;">proyek di Indonesia</div>
+      <div id="lUs" class="abs big" style="left:540px; top:1060px; font-size:116px; color:var(--accent); letter-spacing:-4px;">±US$<span id="lUv">0</span> JUTA</div>
+      <div id="lNt" class="abs ill" style="left:540px; top:1180px; font-size:26px;">menurut dokumen · belum pasti terlaksana</div>
+    </div>
+
+    <!-- zM: l16 lupa bukan bukti -->
+    <div id="zM" class="zone" style="left:1240px; top:7200px;">
+      <div id="mHd" class="abs headline" style="left:540px; top:440px; font-size:110px; white-space:nowrap;">LUPA <span class="acc">≠</span> BUKTI</div>
+      <div id="mSc" class="abs sticker-svg" style="left:540px; top:780px;"></div>
+      <div id="mQ" class="abs chip" style="left:540px; top:1110px; font-size:50px;">pertanyaannya <span style="color:var(--accent)">belum selesai</span></div>
+    </div>
+
+    <!-- zQ: CTA -->
+    <div id="zQ" class="zone" style="left:2480px; top:7200px;">
+      <div id="qHd" class="abs headline" style="left:540px; top:440px; font-size:86px; white-space:nowrap;">Kalau kamu<br>ditanya <span class="acc">12 jam?</span></div>
+      <div id="qClk" class="abs sticker-svg" style="left:540px; top:780px;"></div>
+      <div id="qBr" class="abs chip" style="left:540px; top:1000px; font-size:50px;">berapa kali bilang <span style="color:var(--accent)">lupa?</span></div>
+      <div id="qCm" class="abs sticker-svg" style="left:340px; top:1160px;"></div>
+      <div id="qKm" class="abs chip" style="left:640px; top:1160px; font-size:60px; background:#FFD23F;">Komen!</div>
+    </div>
+  </div>
+
+  <!-- hook overlay (person_collage): cover from frame 0 -->
+  <div id="hookA">
+    <div class="cols" style="left:40px; top:200px; width:300px; height:1040px; transform:rotate(-2deg)"></div>
+    <div class="cols" style="left:380px; top:160px; width:300px; height:1080px; transform:rotate(1deg)"></div>
+    <div class="cols" style="left:720px; top:210px; width:330px; height:1040px; transform:rotate(-1deg)"></div>
+    <div id="redblock"></div>
+    <div id="blkline"></div>
+    <div id="hP"><img src="../../assets/people/jensen-huang.png" alt=""><div class="ht"></div></div>
+    <div id="hBubs"></div>
+    <div id="hHand" class="abs sticker-svg" style="left:170px; top:480px;"></div>
+    <div id="hCap" class="abs sticker-svg" style="left:420px; top:500px;"></div>
+    <div id="hLedge"></div>
+    <!-- title card (cover) -->
+    <div id="hT1W" class="abs" style="left:70px; top:300px;"><div id="hT1" class="strip" style="position:relative; background:var(--blk); color:#fff; font-size:120px; letter-spacing:-3px;">138 kali</div></div>
+    <div id="hT2W" class="abs" style="left:110px; top:450px;"><div id="hT2" class="strip" style="position:relative; background:#FFD23F; color:var(--blk); font-size:96px; letter-spacing:-3px;">"Tidak ingat"</div>
+      <div class="tape" style="right:-40px; top:-14px; transform:rotate(24deg)"></div></div>
+    <!-- counter -->
+    <div id="hCW" class="abs" style="left:70px; top:680px;"><div id="hCnt">×<span id="hCv">0</span><small>KALI</small></div></div>
+    <!-- name tag -->
+    <div id="hNmW" class="abs" style="left:70px; top:830px;"><div class="label" id="hNm" style="position:relative">JENSEN HUANG<small>bos Nvidia</small></div>
+      <div class="tape" style="left:-36px; top:-16px; transform:rotate(-30deg)"></div></div>
+    <!-- label bars over the torso (h2): black -> yellow -> white -->
+    <div id="hB1" class="strip abs" style="left:70px; top:960px; background:var(--blk); color:#fff; font-size:64px;">Di bawah sumpah</div>
+    <div id="hB2" class="strip abs" style="left:110px; top:1070px; background:#FFD23F; color:var(--blk); font-size:64px;">di depan DPR AS</div>
+    <svg id="grain" width="1080" height="1920"><rect width="1080" height="1920" filter="url(#paper)"/></svg>
+  </div>
+
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="part">PART 3</div>
+  <div id="disc">Bukan ajakan jual/beli saham</div>
+  <div id="credit">Foto: Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons</div>
+  <div id="subs"></div>
+  <div id="endcard">
+    <div class="logo">RANGKUMIN<br>DONG</div>
+    <div class="tl2">Berita ribet? Rangkumin dong.</div>
+    <div class="h">Follow @rangkumindong</div>
+    <div class="src">Sumber: Fox Business, NPR/OPB, detikInet, CNN Indonesia, JawaPos, CBS News, CNBC Indonesia/Reuters, The Standard HK</div>
+    <div class="h" style="background:var(--accent);">Sumber di komentar</div>
+    <div class="src" style="font-size:24px; margin-top:0;">Foto Jensen Huang: Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons</div>
+    <div class="src" style="font-size:26px; margin-top:0; color:var(--ink);">Tanggal = waktu AS · "±3 menit" = hitungan kami<br>Bukan ajakan jual/beli saham</div>
+  </div>
+  <div id="progress"></div>
+</div>
+
+<script>
+const MAP_SEA = {"W": 880, "H": 760, "china": "M464.002,410L450.648,404.69L450.18,389.872L458.204,382.067L476.01,377.204L485.322,377.614L488.954,384.232L481.808,391.827L478.06,401.756ZM-11.303,-50.806L-12.591,-63.42L-1.463,-69.224L-16.105,-108.537L16.109,-117.747L24.484,-122.887L36.199,-165.166L68.471,-157.309L77.55,-168.136L78.311,-192.478L91.783,-194.805L104.2,-211.263L110.584,-213.33L114.86,-196.012L128.507,-183.047L151.701,-173.932L162.947,-154.606L156.68,-127.101L162.537,-117.042L181.865,-113.095L203.771,-109.86L223.451,-95.612L233.466,-93.073L240.905,-72.324L250.452,-59.103L268.375,-59.628L301.995,-54.649L323.607,-57.716L339.656,-54.425L363.729,-41.078L383.409,-41.115L390.613,-34.323L409.59,-46.082L435.83,-53.715L460.254,-54.537L479.231,-62.33L490.945,-74.256L502.308,-81.82L499.672,-89.273L494.459,-98.002L503.011,-112.783L512.148,-110.717L528.899,-106.051L545.124,-118.256L569.899,-127.258L581.848,-142.775L593.269,-149.499L616.932,-152.633L629.759,-149.981L631.516,-158.44L616.815,-175.242L603.753,-183.006L591.219,-174.014L575.171,-177.783L565.975,-174.75L561.758,-184.655L573.296,-209.241L581.203,-228.157L600.708,-218.662L623.667,-234.585L623.492,-245.808L638.193,-273.313L647.272,-281.73L647.037,-296.39L638.135,-302.788L651.547,-316.241L671.754,-321.13L693.367,-321.87L717.674,-313.759L731.966,-303.835L742.04,-277.002L748.131,-265.749L753.813,-249.848L759.845,-224.913L788.135,-216.882L807.405,-199.223L813.965,-176.266L838.741,-176.225L852.798,-185.811L879.682,-193.06L871.131,-171.153L864.863,-162.366L859.241,-136.403L848.346,-113.759L828.549,-117.825L814.609,-109.704L818.885,-90.155L816.542,-63.646L808.225,-63.044L808.342,-51.812L797.858,-64.85L791.357,-52.446L766.23,-43.003L768.807,-31.491L754.691,-32.299L747.018,-39.118L735.831,-23.721L717.908,-12.147L704.613,1.528L681.887,7.655L669.939,17.527L652.367,23.235L661.036,13.508L657.639,5.293L670.524,-8.996L661.914,-20.254L647.74,-12.654L629.349,2.174L619.333,15.786L603.402,16.817L595.085,26.557L603.695,40.612L616.99,44.001L617.517,53.22L630.403,59.209L648.619,44.559L663.086,52.561L673.57,53.082L676.206,63.798L653.187,69.472L645.573,80.383L629.759,90.44L621.442,104.402L638.955,115.28L645.339,134.549L655.237,152.296L666.307,167.05L666.014,181.202L655.823,186.364L659.689,196.422L669.294,202.272L666.776,217.479L662.617,232.161L653.539,233.817L641.649,253.703L628.47,277.529L613.359,298.976L590.985,315.415L568.376,330.336L550.043,332.366L540.086,340.172L534.464,334.454L525.268,343.204L502.542,351.983L485.322,354.647L479.758,373.037L470.738,374.064L466.462,361.44L470.328,354.706L448.481,349.11L440.808,351.954L424.408,347.39L416.677,340.261L419.254,330.127L404.377,326.899L396.528,320.249L382.706,329.679L366.833,331.709L353.889,331.62L345.162,335.944L336.727,338.506L339.187,358.548L330.519,358.075L329.055,353.966L328.527,346.738L316.637,351.835L309.55,348.606L297.485,342.016L302.229,327.407L291.92,323.966L288.055,307.617L270.893,310.571L272.826,289.358L288.23,274.317L288.875,259.354L288.406,245.368L281.319,240.986L275.872,230.128L266.383,231.504L248.812,228.72L254.318,220.94L246.703,209.369L235.106,217.227L221.459,212.655L202.658,224.489L187.898,238.215L174.778,240.519L167.632,235.565L159.022,235.128L147.425,230.848L138.64,235.533L127.863,249.184L126.515,234.722L116.558,238.589L97.581,236.812L79.19,232.567L66.011,224.457L53.36,220.783L47.913,211.834L38.717,209.179L22.317,196.963L9.256,191.16L2.52,195.657L-20.088,182.453L-36.078,170.413L-40.647,149.258L-28.932,151.839L-28.405,141.985L-34.907,132.008L-33.267,116.013L-50.721,92.776L-77.488,84.672L-82.291,69.163L-94.298,59.659L-97.226,53.81L-99.686,42.08L-99.101,34.023L-108.999,29.308L-114.329,31.386L-118.429,12.047L-113.802,7.19L-116.086,2.246L-100.506,-7.803L-89.261,-12.002L-72.041,-9.105L-65.891,-22.844L-45.04,-25.403L-39.241,-33.992L-13.587,-45.822Z", "others": "M976.91,753.499L977.203,806.66L977.437,860.133L962.97,846.621L946.453,843.338L942.412,848.013L921.795,848.514L928.706,835.138L938.956,830.583L934.739,812.78L926.89,799.051L895.379,785.23L881.966,783.849L857.542,768.777L852.739,776.697L846.472,778.133L842.782,772.17L842.724,765.08L830.307,757.083L847.819,751.211L859.416,751.514L858.069,747.215L834.231,747.187L827.788,737.489L813.262,734.486L806.409,726.416L828.315,722.478L836.632,717.19L862.755,723.855L865.332,729.914L869.901,756.228L886.711,765.99L900.299,748.703L918.983,738.894L933.45,738.866L947.39,744.542L959.456,750.384ZM716.093,856.425L717.733,859.686L718.026,864.68L707.424,877.003L693.484,880.641L691.551,878.654L693.016,873.032L699.986,862.978ZM866.445,823.618L864.863,811.284L867.733,805.414L871.131,799.88L874.821,804.667L874.821,812.475ZM600.766,643.8L591.512,658.508L603.46,673.947L600.649,681.442L618.923,696.482L599.653,698.409L594.206,709.507L594.909,724.24L579.271,735.367L578.861,751.597L572.593,776.504L570.192,770.708L551.683,778.05L545.241,768.087L533.644,767.149L525.502,761.936L506.174,767.783L500.258,759.923L489.598,760.805L476.185,758.93L473.667,737.075L465.584,732.558L457.735,718.65L455.51,704.413L457.384,689.32L467.048,678.521L469.801,689.403L480.93,698.602L491.414,695.27L501.781,696.454L511.269,688.219L519.059,686.786L534.464,691.359L547.701,687.888L556.076,665.236L562.343,659.583L567.966,641.039L586.65,641.039ZM787.725,756.779L805.589,761.522L811.505,773.992L797.8,767.259L784.211,765.907L775.015,766.983L763.77,766.404L767.577,757.441ZM747.077,772.888L735.831,769.908L732.668,762.901L749.127,762.101L753.168,767.48ZM764.297,675.793L765.468,684.665L775.074,686.098L776.597,692.736L775.718,706.974L767.343,705.377L764.883,715.263L771.56,723.855L766.991,725.81L760.431,715.51L755.628,694.719L758.908,681.717ZM682.883,696.922L701.567,696.234L717.674,684.417L720.486,688.053L707.424,704.22L695.183,707.332L679.544,704.165L652.426,704.964L638.193,707.304L635.909,719.614L650.434,734.1L659.22,726.719L689.56,721.183L688.271,728.674L681.184,726.306L674.097,735.863L659.747,742.172L675.152,763.039L672.223,768.639L686.807,787.468L686.69,798.193L678.021,802.979L671.637,797.253L679.486,783.876L663.496,790.203L659.454,785.672L661.563,779.375L649.849,769.825L651.079,753.94L640.185,758.875L641.59,777.884L642.235,801.264L631.926,803.616L624.956,798.829L629.583,783.794L627.065,768.059L620.212,767.949L615.175,756.779L621.91,746.112L624.253,733.191L632.395,708.654L635.792,701.962L649.673,689.871L662.383,694.664ZM640.009,878.962L618.455,867.389L633.625,864.15L642.176,869.176L647.857,874.206L646.862,878.654ZM657.053,850.574L667.889,849.321L682.473,843.311L680.071,852.44L655.647,857.121L633.976,855.087L633.976,849.071L646.862,845.647ZM606.916,847.707L616.99,846.371L621.032,853.359L602.23,856.675L590.926,858.878L582.199,858.738L587.763,849.266L596.725,849.126L601.059,843.311ZM447.895,815.883L450.121,821.704L481.34,823.341L484.912,816.576L515.077,824.45L520.992,835.082L545.416,838.083L565.389,847.846L546.822,854.112L528.899,847.484L514.198,847.929L497.329,846.705L482.101,843.756L463.241,837.5L451.293,835.86L444.498,837.917L414.861,831.166L412.05,824.117L397.114,822.897L408.301,807.269L428.04,808.238L441.16,814.636ZM380.949,728.812L383.701,740.161L389.383,749.254L401.331,750.687L409.238,760.998L405.138,781.28L404.494,806.549L386.454,806.882L372.749,793.216L351.897,779.9L344.927,770.018L332.627,756.752L324.545,744.542L312.127,721.762L297.836,708.185L293.092,694.196L287.059,681.497L272.416,671.246L263.923,657.294L251.682,648.189L234.696,630.181L233.291,621.885L243.716,622.549L268.902,625.702L283.31,641.646L295.903,652.715L304.865,659.501L320.269,677.006L336.844,677.254L350.492,688.411L359.922,702.045L372.28,709.48L365.779,722.753L375.091,728.399Z M351.897,511.379L348.032,491.245L358.457,477.293L379.484,474.11L394.771,476.498L408.184,483.084L415.564,471.522L429.973,477.691L433.721,488.866L431.73,508.871L404.377,521.678L411.523,531.73L394.42,532.936L380.363,539.606L366.716,537.169L360.156,528.56Z M394.771,476.498L379.484,474.11L358.457,477.293L348.032,491.245L351.897,511.379L337.313,503.738L323.373,504.048L325.775,490.934L311.425,491.018L310.136,509.378L301.35,533.637L296.079,548.252L297.192,560.206L307.793,560.708L314.412,575.725L317.34,589.958L326.419,599.339L336.259,601.252L344.693,609.733L339.363,616.462L328.645,618.427L327.356,610.01L314.06,602.86L311.249,605.771L304.806,599.477L302.053,591.374L293.385,582.095L285.478,574.306L282.842,583.957L279.738,574.835L281.495,564.556L286.298,548.755L294.205,531.758L303.107,516.278L296.782,501.084L297.016,493.339L295.142,483.992L284.306,470.64L280.44,462.206L286.063,459.095L291.979,444.389L285.36,433.188L274.993,420.764L267.145,405.736L273.998,402.628L281.436,383.998L292.916,383.238L302.405,375.737L311.717,371.715L318.746,377.057L319.683,387.448L330.694,388.237L326.712,406.374L327.063,421.717L344.224,411.507L349.086,414.518L358.633,414.026L361.913,408.086L374.213,409.246L386.571,423.131L387.626,439.914L400.746,454.667L400.043,468.932Z M429.973,477.691L415.564,471.522L408.184,483.084L394.771,476.498L400.043,468.932L400.746,454.667L387.626,439.914L386.571,423.131L374.213,409.246L361.913,408.086L358.633,414.026L349.086,414.518L344.224,411.507L327.063,421.717L326.712,406.374L330.694,388.237L319.683,387.448L318.746,377.057L311.717,371.715L315.173,365.301L329.055,353.966L330.519,358.075L339.187,358.548L336.727,338.506L345.162,335.944L354.65,349.792L361.971,365.655L382.003,365.802L388.329,380.925L377.903,385.461L373.217,391.652L392.721,401.93L406.251,422.179L416.501,437.156L428.801,448.945L432.901,460.894Z M311.717,371.715L302.405,375.737L292.916,383.238L281.436,383.998L273.998,402.628L267.145,405.736L274.993,420.764L285.36,433.188L291.979,444.389L286.063,459.095L280.44,462.206L284.306,470.64L295.142,483.992L297.016,493.339L296.782,501.084L303.107,516.278L294.205,531.758L286.298,548.755L284.716,536.468L289.753,523.786L284.248,513.942L285.595,495.772L278.976,487.11L273.705,467.024L270.776,445.708L263.689,431.634L252.971,440.172L234.521,452.237L225.384,450.72L215.309,446.768L220.932,425.728L217.535,409.71L204.766,389.901L206.758,383.677L197.211,381.452L185.672,367.333L184.618,353.286L190.299,355.948L190.651,343.383L198.675,339.22L196.918,331.739L200.608,325.732L201.252,307.346L213.962,311.414L221.225,296.704L222.045,287.959L231.006,272.816L230.538,262.435L251.565,249.834L263.221,253.146L261.873,241.857L267.555,238.495L266.383,231.504L275.872,230.128L281.319,240.986L288.406,245.368L288.875,259.354L288.23,274.317L272.826,289.358L270.893,310.571L288.055,307.617L291.92,323.966L302.229,327.407L297.485,342.016L309.55,348.606L316.637,351.835L328.527,346.738L329.055,353.966L315.173,365.301Z M380.363,539.606L394.42,532.936L411.523,531.73L404.377,521.678L431.73,508.871L433.721,488.866L429.973,477.691L432.901,460.894L428.801,448.945L416.501,437.156L406.251,422.179L392.721,401.93L373.217,391.652L377.903,385.461L388.329,380.925L382.003,365.802L361.971,365.655L354.65,349.792L345.162,335.944L353.889,331.62L366.833,331.709L382.706,329.679L396.528,320.249L404.377,326.899L419.254,330.127L416.677,340.261L424.408,347.39L440.808,351.954L419.078,366.862L405.548,383.238L401.976,395.208L414.393,413.302L429.621,435.575L444.381,446.052L454.28,459.638L461.718,490.707L459.551,520.019L445.963,530.945L427.337,541.622L414.041,555.377L393.776,570.714L387.86,560.178L392.429,548.979Z M810.627,-47.94L810.627,-47.94L810.627,-47.94ZM808.342,-51.812L810.627,-47.94L804.418,-49.279L797.39,-41.855L792.528,-34.397L793.114,-18.869L784.738,-14.142L781.81,-10.335L775.718,-4.049L764.883,-0.557L757.795,5.15L757.268,14.291L755.394,16.603L761.895,20.011L771.091,29.167L768.748,34.198L761.837,35.567L750.298,36.585L743.973,45.884L736.71,45.152L735.714,47.034L727.807,43.128L725.816,46.999L721.071,48.705L720.486,44.803L716.268,42.919L711.876,39.633L716.327,30.506L720.193,28.074L718.728,24.26L722.887,12.938L721.833,9.514L712.286,7.19L704.613,1.528L717.908,-12.147L735.831,-23.721L747.018,-39.118L754.691,-32.299L768.807,-31.491L766.23,-43.003L791.357,-52.446L797.858,-64.85Z M735.714,47.034L736.71,45.152L743.973,45.884L750.298,36.585L761.837,35.567L768.748,34.198L771.091,29.167L785.148,53.533L789.131,66.758L789.307,90L783.157,100.974L768.397,104.772L755.394,112.976L740.751,114.679L738.935,103.899L741.923,88.949L734.777,67.961L746.843,64.556Z M266.383,231.504L267.555,238.495L261.873,241.857L263.221,253.146L251.565,249.834L230.538,262.435L231.006,272.816L222.045,287.959L221.225,296.704L213.962,311.414L201.252,307.346L200.608,325.732L196.918,331.739L198.675,339.22L190.651,343.383L182.041,315.385L177.589,315.445L174.895,326.749L165.992,317.578L171.03,307.467L178.292,306.441L185.789,291.303L176.418,288.233L161.365,288.476L145.844,286.011L144.438,273.49L136.648,272.571L123.763,264.743L118.023,277.04L129.737,286.59L119.604,293.277L115.973,299.793L125.988,304.6L123.235,315.325L128.858,328.633L131.377,343.115L129.093,349.525L118.023,349.317L97.933,352.931L98.87,366.067L90.201,376.324L66.773,387.974L48.557,408.202L36.316,419.001L20.15,430.166L20.092,437.961L12.009,442.152L-2.693,448.229L-10.248,449.117L-15.168,461.978L-11.771,483.85L-10.893,497.722L-17.804,513.548L-17.862,541.734L-26.297,542.545L-33.677,555.126L-28.757,560.568L-43.575,565.253L-49.022,576.421L-55.582,581.15L-70.987,565.783L-78.484,542.685L-84.751,525.977L-90.432,518.135L-99.101,502.129L-103.142,481.212L-105.954,470.725L-120.772,447.571L-127.508,414.605L-132.369,392.643L-132.311,371.685L-135.473,355.386L-159.136,365.802L-170.616,363.74L-191.819,342.551L-184.029,336.183L-188.832,329.26L-207.926,314.243L-197.09,302.334L-161.245,302.394L-164.525,287.016L-173.662,277.865L-175.477,263.912L-186.137,255.743L-168.215,236.531L-149.296,237.934L-132.311,218.518L-122.119,199.572L-106.305,180.624L-106.539,167.05L-92.716,155.947L-105.836,146.411L-111.459,133.262L-117.258,116.113L-109.233,107.589L-84.575,112.408L-66.418,109.465L-50.721,92.776L-33.267,116.013L-34.907,132.008L-28.405,141.985L-28.932,151.839L-40.647,149.258L-36.078,170.413L-20.088,182.453L2.52,195.657L-7.788,204.175L-14.114,221.631L1.642,228.657L16.987,237.685L38.19,248.006L60.506,250.361L69.877,259.662L82.47,261.388L102.033,265.635L115.563,265.327L117.437,258.12L115.328,246.517L116.558,238.589L126.515,234.722L127.863,249.184L128.214,252.868L142.974,259.785L153.224,256.947L166.93,258.151L180.225,257.626L181.397,246.393L174.778,240.519L187.898,238.215L202.658,224.489L221.459,212.655L235.106,217.227L246.703,209.369L254.318,220.94L248.812,228.72Z M190.651,343.383L190.299,355.948L184.618,353.286L185.672,367.333L181.045,358.252L180.108,349.347L177.004,340.886L170.21,330.634L155.215,329.948L156.68,337.196L151.584,346.975L144.672,343.412L142.271,346.619L137.703,344.69L131.377,343.115L128.858,328.633L123.235,315.325L125.988,304.6L115.973,299.793L119.604,293.277L129.737,286.59L118.023,277.04L123.763,264.743L136.648,272.571L144.438,273.49L145.844,286.011L161.365,288.476L176.418,288.233L185.789,291.303L178.292,306.441L171.03,307.467L165.992,317.578L174.895,326.749L177.589,315.445L182.041,315.385Z M174.778,240.519L181.397,246.393L180.225,257.626L166.93,258.151L153.224,256.947L142.974,259.785L128.214,252.868L127.863,249.184L138.64,235.533L147.425,230.848L159.022,235.128L167.632,235.565Z M116.558,238.589L115.328,246.517L117.437,258.12L115.563,265.327L102.033,265.635L82.47,261.388L69.877,259.662L60.506,250.361L38.19,248.006L16.987,237.685L1.642,228.657L-14.114,221.631L-7.788,204.175L2.52,195.657L9.256,191.16L22.317,196.963L38.717,209.179L47.913,211.834L53.36,220.783L66.011,224.457L79.19,232.567L97.581,236.812Z M13.532,588.431L11.072,605.494L4.277,610.148L-9.897,613.887L-17.628,600.864L-20.498,577.284L-13.118,550.544L-1.873,559.703L5.683,571.299Z M664.14,301.729L654.359,330.186L647.389,344.63L638.837,329.768L636.963,316.647L646.51,299.127L659.572,285.554L667.01,290.908Z M648.794,502.75L640.477,490.028L654.417,490.65L660.099,496.676L655.764,511.069ZM677.319,547.945L681.419,543.329L683.176,533.048L692.137,532.067L689.56,543.217L701.567,527.24L700.044,543.021L694.187,548.476L689.091,558.894L683.996,563.776L673.98,552.36ZM738.994,573.777L740.634,584.68L741.571,593.901L736.066,608.874L730.091,592.18L722.477,600.504L727.69,612.558L723.063,620.225L703.91,610.73L699.341,598.867L704.261,591.097L693.953,583.318L688.857,590.125L681.184,589.486L669.177,598.645L666.483,593.845L672.867,580.009L683.117,575.391L691.961,569.182L697.701,576.644L710.118,572.134L712.754,564.779L724.234,564.361L723.297,551.606L736.476,559.424L737.823,567.706ZM610.899,558.922L589.286,574.556L597.252,563.023L608.966,552.863L618.747,541.426L627.299,524.966L630.169,538.485L619.45,547.581ZM673.277,409.536L670.583,416.63L676.147,428.841L671.872,442.956L662.266,448.573L659.747,462.178L663.379,475.588L671.989,477.435L679.193,475.446L699.517,484.757L697.936,493.848L703.266,497.863L701.567,505.543L688.916,497.355L682.883,488.583L678.724,494.725L668.357,484.701L653.539,487.167L645.456,483.481L646.276,476.554L651.372,472.261L646.51,468.391L644.402,474.451L636.377,464.772L633.976,457.439L633.332,441.234L639.892,446.826L641.59,420.215L646.862,404.719L656.76,404.748L666.776,409.623L671.754,405.184ZM668.416,524.207L665.897,516.278L675.62,521.425L685.987,521.397L685.694,528.335L678.139,535.375L667.83,540.362L667.244,532.656ZM724.761,511.773L729.33,530.328L716.796,525.921L717.088,531.506L721.071,541.706L713.34,545.428L712.696,533.777L707.776,532.908L705.257,522.887L714.804,524.207L714.57,517.91L704.671,505.205L720.251,505.572Z M311.249,605.771L314.06,602.86L327.356,610.01L328.645,618.427L339.363,616.462L344.693,609.733L348.442,611.284L358.047,621.138L364.841,632.088L365.779,643.082L364.08,650.507L365.661,656.108L366.833,665.733L372.573,670.226L378.957,684.638L378.664,690.119L367.126,691.221L351.722,679.155L332.452,666.229L330.577,657.929L321.147,647.03L318.922,633.525L313.065,624.624L314.822,612.696ZM600.766,643.8L586.65,641.039L567.966,641.039L562.343,659.583L556.076,665.236L547.701,687.888L534.464,691.359L519.059,686.786L511.269,688.219L501.781,696.454L491.414,695.27L480.93,698.602L469.801,689.403L467.048,678.521L478.997,684.087L491.531,681.056L494.811,667.276L501.781,664.189L521.285,660.659L532.941,647.775L540.965,637.448L548.345,645.926L551.742,640.348L559.532,640.873L560.469,630.457L561.231,622.411L573.765,611.035L581.965,598.229L588.525,598.174L596.9,606.464L597.662,613.582L608.38,618.15L621.91,623.047L620.739,629.462L609.845,630.264L612.773,638.249Z M561.231,622.411L560.469,630.457L559.532,640.873L551.742,640.348L548.345,645.926L540.965,637.448L547.408,631.342Z M991.26,17.278L976.266,38.267L976.5,59.486L970.409,75.706L973.22,85.793L964.727,99.863L943.935,109.197L915.352,110.402L892.158,132.833L881.263,125.323L880.561,110.603L852.271,114.946L833.001,124.229L813.965,124.594L830.482,138.962L819.588,171.672L809.104,179.66L801.197,172.286L805.238,155.003L794.93,149.389L788.311,136.098L803.715,130.091L812.208,117.78L828.608,107.556L840.498,93.993L872.888,88L890.283,92.099L907.328,56.166L918.163,65.898L942.06,45.431L951.315,37.426L961.506,11.869L958.753,-12.002L965.606,-25.623L982.884,-29.581L991.787,0.162ZM1035.657,-86.746L1047.196,-96.344L1050.827,-71.038L1026.696,-64.925L1012.404,-43.003L986.867,-58.054L977.964,-34.065L959.924,-33.734L957.64,-55.509L965.723,-72.627L983.06,-73.877L987.804,-105.197L992.666,-123.162L1011.76,-99.198L1024.236,-91.575ZM836.515,132.833L845.535,121.173L854.789,123.432L861.466,115.18L873.415,119.411L875.465,126.152L866.328,137.942L859.651,131.71L851.275,136.23L846.999,147.59L836.398,142.083Z", "sg": [372, 689], "cn": [529, 255]};
+const MAP_ID = {"W": 900, "H": 420, "target": "M845.439,212.379L845.751,268.959L846,325.871L830.603,311.49L813.023,307.996L808.722,312.971L786.779,313.505L794.135,299.269L805.044,294.421L800.556,275.473L792.203,260.861L758.665,246.151L744.39,244.681L718.395,228.64L713.283,237.069L706.613,238.597L702.686,232.252L702.623,224.705L689.408,216.194L708.047,209.945L720.39,210.267L718.956,205.691L693.584,205.662L686.727,195.34L671.268,192.144L663.974,183.555L687.288,179.363L696.14,173.736L723.943,180.829L726.686,187.278L731.548,215.284L749.439,225.674L763.901,207.275L783.787,196.835L799.184,196.806L814.021,202.846L826.862,209.065ZM567.849,321.924L569.595,325.396L569.906,330.711L558.623,343.826L543.787,347.698L541.73,345.583L543.288,339.6L550.706,328.899ZM727.87,287.008L726.187,273.881L729.242,267.634L732.857,261.744L736.784,266.838L736.784,275.148ZM445.106,95.626L435.257,111.28L447.974,127.712L444.982,135.689L464.431,151.696L443.922,153.747L438.125,165.559L438.873,181.239L422.229,193.082L421.792,210.355L415.122,236.864L412.566,230.695L392.868,238.509L386.01,227.906L373.668,226.907L365.003,221.359L344.431,227.583L338.135,219.216L326.79,220.156L312.514,218.16L309.834,194.9L301.231,190.092L292.878,175.289L290.509,160.137L292.504,144.074L302.79,132.58L305.719,144.162L317.564,153.953L328.722,150.406L339.756,151.666L349.855,142.901L358.145,141.377L374.54,146.243L388.629,142.55L397.543,118.441L404.213,112.425L410.197,92.687L430.083,92.687ZM644.088,215.871L663.101,220.919L669.397,234.19L654.81,227.025L640.348,225.586L630.561,226.731L618.592,226.115L622.644,216.575ZM600.826,233.016L588.857,229.844L585.491,222.386L603.008,221.535L607.309,227.26ZM619.153,129.677L620.4,139.119L630.623,140.644L632.244,147.709L631.309,162.863L622.395,161.163L619.777,171.684L626.883,180.829L622.021,182.91L615.039,171.948L609.927,149.82L613.418,135.982ZM532.504,152.165L552.39,151.432L569.532,138.855L572.525,142.725L558.623,159.932L545.595,163.244L528.951,159.873L500.088,160.723L484.94,163.214L482.509,176.315L497.969,191.734L507.319,183.877L539.61,177.986L538.239,185.959L530.696,183.438L523.153,193.61L507.881,200.324L524.275,222.533L521.158,228.493L536.681,248.533L536.556,259.948L527.33,265.042L520.535,258.947L528.888,244.711L511.87,251.444L507.569,246.622L509.813,239.92L497.345,229.756L498.655,212.849L487.06,218.101L488.556,238.333L489.242,263.216L478.27,265.719L470.852,260.625L475.777,244.622L473.096,227.876L465.803,227.759L460.442,215.871L467.61,204.518L470.104,190.766L478.769,164.65L482.384,157.528L497.158,144.66L510.686,149.761ZM486.873,345.91L463.932,333.593L480.078,330.146L489.179,335.495L495.226,340.849L494.166,345.583ZM505.013,315.697L516.545,314.364L532.068,307.967L529.512,317.683L503.517,322.666L480.452,320.5L480.452,314.097L494.166,310.454ZM451.652,312.646L462.374,311.224L466.675,318.662L446.665,322.191L434.634,324.535L425.345,324.387L431.268,314.305L440.805,314.157L445.418,307.967ZM282.405,278.775L284.774,284.971L318,286.713L321.803,279.513L353.906,287.894L360.203,299.21L386.197,302.404L407.455,312.794L387.694,319.462L368.618,312.409L352.971,312.883L335.018,311.579L318.81,308.44L298.738,301.782L286.021,300.037L278.79,302.226L247.247,295.042L244.255,287.539L228.358,286.24L240.265,269.608L261.273,270.639L275.236,277.448ZM211.153,186.105L214.083,198.184L220.13,207.862L232.847,209.387L241.262,220.361L236.899,241.948L236.213,268.842L217.013,269.195L202.426,254.651L180.234,240.478L172.816,229.961L159.725,215.842L151.122,202.846L137.906,178.601L122.696,164.152L117.647,149.263L111.226,135.747L95.642,124.837L86.603,109.988L73.574,100.298L55.496,81.131L54,72.302L65.096,73.009L91.901,76.365L107.236,93.334L120.639,105.114L130.177,112.337L146.571,130.967L164.213,131.231L178.738,143.107L188.774,157.616L201.927,165.53L195.008,179.657L204.919,185.665Z", "others": "M845.439,212.379L875.486,224.324L907.465,234.249L919.434,243.123L929.034,251.856L931.714,262.127L960.514,272.879L964.753,282.109L948.795,283.997L952.66,295.603L968.119,307.079L979.34,325.663L989.252,325.069L988.566,332.85L1001.969,335.823L996.732,339.124L1015.122,346.536L1013.252,351.632L1001.782,352.854L997.481,348.294L982.644,346.327L965.127,343.677L951.662,332.464L941.813,322.814L932.836,307.493L910.27,299.83L895.621,304.829L885.023,310.602L887.205,323.526L873.616,329.552L863.953,326.613L846,325.871L845.751,268.959ZM1046.977,230.754L1053.584,236.306L1055.642,245.328L1050.218,249.944L1046.977,239.714L1042.925,232.986L1035.07,227.318L1025.221,219.921L1012.753,214.815L1017.553,210.619L1026.904,215.49L1032.764,219.304L1040.057,223.472ZM1023.787,268.635L1014.312,272.879L1005.46,276.947L996.234,276.917L982.021,271.877L972.171,267.015L973.605,261.626L989.127,264.158L998.603,262.804L1001.221,254.474L1003.714,254.033L1005.397,263.275L1015.247,261.95L1020.109,256.004L1029.771,249.797L1027.901,239.567L1038.249,239.244L1041.74,242.094L1041.429,251.709L1035.631,262.333L1026.53,263.746ZM1083.694,259.919L1088.93,263.864L1097.345,274.913L1105.512,280.811L1103.081,285.709L1098.218,287.451L1090.738,280.752L1083.132,269.696L1079.455,256.446L1081.823,254.769Z M567.849,321.924L569.844,317.802L584.743,313.86L596.836,313.268L602.26,311.076L608.805,313.268L602.447,318.009L584.431,325.663L569.906,330.711L569.595,325.396Z M225.865,-82.435L209.595,-84.976L187.216,-81.588L176.119,-66.739L180.234,-45.31L164.712,-53.443L149.875,-53.113L152.431,-67.07L137.158,-66.98L135.787,-47.44L126.436,-21.621L120.826,-6.066L122.01,6.656L133.294,7.191L140.338,23.174L143.455,38.322L153.117,48.306L163.59,50.343L172.566,59.369L166.894,66.53L155.486,68.621L154.114,59.663L139.964,52.054L136.971,55.152L130.114,48.454L127.184,39.83L117.958,29.953L109.543,21.663L106.738,31.935L103.434,22.226L105.304,11.287L110.416,-5.53L118.831,-23.62L128.306,-40.096L121.574,-56.267L121.823,-64.51L119.829,-74.459L108.296,-88.669L104.182,-97.645L110.166,-100.956L116.462,-116.608L109.418,-128.529L98.384,-141.753L90.031,-157.747L97.325,-161.055L105.242,-180.882L117.46,-181.692L127.558,-189.675L137.47,-193.956L144.951,-188.27L145.948,-177.211L157.668,-176.371L153.429,-157.067L153.803,-140.738L172.068,-151.605L177.242,-148.4L187.403,-148.923L190.894,-155.246L203.984,-154.011L217.138,-139.233L218.26,-121.371L232.223,-105.669L231.475,-90.487Z M210.53,-15.268L225.491,-22.367L243.694,-23.65L236.088,-34.349L265.2,-47.979L267.319,-69.27L263.33,-81.165L266.447,-99.042L262.083,-111.759L248.992,-124.306L238.083,-140.247L223.683,-161.797L202.925,-172.737L207.912,-179.326L219.008,-184.153L212.275,-200.249L190.956,-200.405L183.164,-217.289L173.065,-232.026L182.353,-236.629L196.13,-236.534L213.023,-238.695L227.735,-248.731L236.088,-241.654L251.922,-238.218L249.179,-227.432L257.408,-219.845L274.862,-214.987L251.735,-199.12L237.335,-181.692L233.532,-168.951L246.748,-149.694L262.956,-125.989L278.665,-114.838L289.2,-100.379L297.117,-67.311L294.81,-36.114L280.348,-24.486L260.525,-13.123L246.374,1.517L224.805,17.841L218.509,6.627L223.371,-5.292Z M89.221,-343.183L90.468,-335.742L84.421,-332.164L85.855,-320.149L73.449,-323.674L51.07,-310.263L51.569,-299.214L42.031,-283.097L41.158,-273.79L33.429,-258.134L19.901,-262.464L19.216,-242.896L15.288,-236.502L17.158,-228.54L8.618,-224.11L-0.545,-253.908L-5.283,-253.844L-8.151,-241.813L-17.626,-251.574L-12.265,-262.335L-4.535,-263.427L3.444,-279.538L-6.53,-282.806L-22.551,-282.547L-39.07,-285.171L-40.566,-298.497L-48.857,-299.475L-62.571,-307.807L-68.681,-294.719L-56.213,-284.555L-66.997,-277.437L-70.862,-270.503L-60.203,-265.387L-63.132,-253.972L-57.148,-239.808L-54.468,-224.394L-56.899,-217.573L-68.681,-217.793L-90.062,-213.948L-89.065,-199.966L-98.291,-189.05L-123.226,-176.651L-142.613,-155.122L-155.642,-143.628L-172.847,-131.746L-172.909,-123.45L-181.512,-118.989L-197.158,-112.521L-205.2,-111.576L-210.436,-97.888L-206.821,-74.61L-205.886,-59.845L-213.242,-43.002L-213.304,-13.003L-222.281,-12.14L-230.135,1.25L-224.899,7.042L-240.67,12.028L-246.468,23.914L-253.449,28.947L-269.844,12.592L-277.823,-11.991L-284.494,-29.774L-290.54,-38.12L-299.766,-55.155L-304.068,-77.418L-307.06,-88.578L-322.831,-113.222L-330,-148.307L-335.174,-171.681L-335.112,-193.987L-338.478,-211.335L-363.662,-200.249L-375.881,-202.443L-398.447,-224.995L-390.156,-231.773L-395.268,-239.14L-415.59,-255.124L-404.057,-267.799L-365.906,-267.734L-369.397,-284.101L-379.122,-293.84L-381.055,-308.691L-392.4,-317.386L-373.325,-337.832L-353.19,-336.339L-335.112,-357.004L-324.265,-377.169L-307.434,-397.335L-307.683,-411.781L-292.971,-423.598L-306.935,-433.748L-312.919,-447.742L-319.091,-465.994L-310.551,-475.066L-284.306,-469.937L-264.982,-473.07L-248.275,-490.832L-229.699,-466.1L-231.444,-449.078L-224.525,-438.459L-225.086,-427.971L-237.553,-430.718L-232.691,-408.202L-215.673,-395.388L-191.61,-381.335L-202.582,-372.269L-209.314,-353.69L-192.545,-346.213L-176.213,-336.604L-153.647,-325.62L-129.896,-323.114L-119.922,-313.214L-106.519,-311.378L-85.699,-306.858L-71.299,-307.185L-69.304,-314.856L-71.548,-327.205L-70.239,-335.643L-59.642,-339.758L-58.208,-324.366L-57.834,-320.445L-42.125,-313.083L-31.216,-316.104L-16.629,-314.823L-2.478,-315.381L-1.231,-327.337L-8.275,-333.588L5.688,-336.041L21.397,-350.649L41.408,-363.244L55.932,-358.378L68.275,-366.741L76.379,-354.426L70.519,-346.146Z M961.262,942.619L971.61,944.13L972.857,971.588L966.935,979.624L965.127,998.641L959.081,992.141L947.049,1008.729L943.496,1007.434L932.836,1006.665L922.177,986.387L919.808,970.917L909.834,950.733L910.27,940.22L921.553,942.232L938.322,950.15L947.735,947.001ZM588.234,757.121L569.906,767.647L554.883,772.426L551.579,783.252L545.158,791.705L530.447,792.235L519.6,794.072L504.265,790.294L491.86,792.553L479.953,793.507L469.668,804.675L464.618,803.75L455.891,809.697L447.6,816.38L434.945,815.556L423.351,815.556L404.961,802.116L395.673,798.107L396.047,786.171L404.649,783.322L407.579,778.619L406.956,771.204L409.075,756.913L407.143,744.829L397.979,724.359L395.174,712.917L395.922,701.575L389.003,688.657L388.566,682.845L380.899,675.022L378.717,659.692L368.868,644.339L366.436,636.098L374.042,644.437L368.244,626.554L376.784,632.119L381.958,639.593L381.647,629.709L373.044,614.624L371.423,608.617L367.371,602.914L369.304,591.966L372.795,587.294L375.164,577.879L373.356,566.882L380.462,553.436L381.771,567.675L389.127,554.825L403.153,548.581L411.631,540.655L424.847,533.848L432.701,532.407L437.501,534.694L451.153,527.808L461.626,525.745L464.244,521.718L468.857,520.033L478.395,520.47L496.597,515.08L506.01,506.936L510.436,497.143L520.597,487.874L521.408,480.601L521.844,470.735L533.938,455.364L541.231,470.981L548.649,467.361L542.478,458.818L547.901,450.052L555.506,453.959L557.626,440.273L567.101,431.43L571.278,424.364L580.005,421.305L580.255,416.313L587.86,418.4L588.171,413.925L595.777,411.357L604.13,408.942L616.909,417.129L626.571,427.728L637.356,427.85L648.39,429.548L644.712,419.701L653.003,405.412L660.857,400.741L658.114,396.315L665.657,386.155L676.13,379.915L684.982,382.014L699.569,378.686L699.257,369.641L686.54,363.811L695.766,361.241L707.236,365.634L716.462,372.874L731.049,377.397L735.974,375.599L746.696,381.054L756.795,375.989L763.34,377.517L767.392,374.131L775.309,382.884L770.696,392.375L764.151,399.566L758.166,400.168L760.161,407.282L755.112,416.192L748.94,425L750.187,430.034L763.964,439.968L777.304,445.722L786.218,451.944L798.748,462.643L803.61,462.612L812.649,467.238L815.33,472.853L831.849,479.001L843.257,472.792L846.686,463.071L850.177,455.058L852.296,445.174L857.595,430.883L855.164,422.213L856.41,417.039L854.416,406.8L856.722,393.397L860.026,389.79L857.345,383.874L861.522,374.491L864.764,364.767L865.2,359.748L871.683,353.123L876.545,361.749L877.73,372.844L882.094,374.97L882.779,382.434L889.075,391.443L890.384,401.524L889.761,407.976L895.995,422.001L907.153,415.255L912.888,422.819L921.179,429.821L919.371,437.779L923.112,453.195L925.73,462.214L930.094,464.419L934.769,479.924L933.086,489.386L938.696,501.756L957.46,511.347L969.74,520.096L981.335,528.12L979.029,532.595L988.94,544.238L995.673,564.409L1002.592,560.293L1009.636,568.405L1013.875,565.518L1016.868,585.44L1029.148,597.065L1037.19,604.33L1050.717,619.771L1055.579,635.217L1056.016,646.24L1054.831,658.241L1063.06,674.855L1062.062,692.306L1059.07,701.508L1054.395,719.326L1054.769,730.873L1051.34,745.38L1043.673,763.992L1030.894,774.104L1024.535,790.188L1018.738,800.518L1013.626,818.709L1006.956,829.283L1002.592,845.304L1000.348,860.194L1001.221,867.081L991.309,874.664L971.922,875.48L955.901,884.483L947.984,893.048L937.512,902.603L923.174,892.748L912.577,888.853L915.257,877.373L905.782,881.538L890.634,897.555L875.673,891.549L865.823,888.031L855.912,886.461L839.143,880.087L827.984,866.602L824.743,850.119L820.753,839.269L812.213,830.582L795.569,828.02L801.242,817.705L797.065,802.08L788.587,816.63L773.19,820.538L782.291,808.841L784.909,796.726L791.579,786.523L790.208,771.169L776.119,788.848L765.273,795.982L758.665,812.695L745.138,804.035L745.699,792.941L734.852,777.848L725.688,770.122L728.93,765.349L706.738,752.934L694.582,752.346L677.938,742.456L646.894,744.382L624.514,751.656L604.753,758.472Z M496.223,-54.494L487.371,-68.035L502.208,-67.372L508.255,-60.958L503.642,-45.64ZM526.582,-6.393L530.945,-11.306L532.816,-22.247L542.353,-23.292L539.61,-11.425L552.39,-28.429L550.769,-11.633L544.535,-5.828L539.112,5.261L533.688,10.456L523.029,-1.693ZM592.223,21.1L593.969,32.705L594.966,42.518L589.106,58.455L582.748,40.686L574.644,49.546L580.192,62.375L575.268,70.536L554.883,60.43L550.021,47.804L555.257,39.534L544.286,31.255L538.862,38.5L530.696,37.82L517.917,47.568L515.049,42.459L521.844,27.734L532.753,22.819L542.166,16.21L548.275,24.151L561.491,19.352L564.296,11.524L576.514,11.079L575.517,-2.496L589.543,5.825L590.977,14.639ZM455.891,5.29L432.888,21.93L441.366,9.655L453.834,-1.158L464.244,-13.331L473.345,-30.85L476.4,-16.461L464.992,-6.78ZM522.281,-153.702L519.413,-146.152L525.335,-133.156L520.784,-118.134L510.561,-112.155L507.881,-97.676L511.745,-83.402L520.909,-81.437L528.577,-83.554L550.208,-73.644L548.525,-63.968L554.197,-59.695L552.39,-51.521L538.925,-60.236L532.504,-69.572L528.078,-63.035L517.044,-73.704L501.273,-71.08L492.67,-75.002L493.543,-82.374L498.966,-86.943L493.792,-91.063L491.548,-84.613L483.008,-94.914L480.452,-102.719L479.766,-119.966L486.748,-114.015L488.556,-142.337L494.166,-158.829L504.701,-158.798L515.361,-153.61L520.66,-158.334ZM517.106,-31.657L514.426,-40.096L524.774,-34.618L535.808,-34.648L535.496,-27.264L527.455,-19.771L516.483,-14.464L515.86,-22.665ZM577.075,-44.89L581.938,-25.143L568.597,-29.833L568.909,-23.889L573.148,-13.033L564.919,-9.072L564.234,-21.471L558.997,-22.397L556.317,-33.062L566.478,-31.657L566.229,-38.359L555.694,-51.881L572.275,-51.491Z M136.971,55.152L139.964,52.054L154.114,59.663L155.486,68.621L166.894,66.53L172.566,59.369L176.556,61.019L186.779,71.507L194.01,83.161L195.008,94.862L193.2,102.765L194.883,108.726L196.13,118.969L202.239,123.752L209.034,139.09L208.722,144.924L196.442,146.097L180.047,133.255L159.538,119.497L157.543,110.663L147.506,99.064L145.138,84.691L138.904,75.217L140.774,62.523ZM445.106,95.626L430.083,92.687L410.197,92.687L404.213,112.425L397.543,118.441L388.629,142.55L374.54,146.243L358.145,141.377L349.855,142.901L339.756,151.666L328.722,150.406L317.564,153.953L305.719,144.162L302.79,132.58L315.506,138.504L328.847,135.278L332.338,120.612L339.756,117.326L360.514,113.569L372.919,99.857L381.46,88.866L389.314,97.889L392.93,91.953L401.221,92.511L402.218,81.426L403.029,72.862L416.369,60.754L425.096,47.125L432.078,47.066L440.992,55.889L441.803,63.466L453.21,68.327L467.61,73.539L466.364,80.367L454.769,81.22L457.886,89.719Z M403.029,72.862L402.218,81.426L401.221,92.511L392.93,91.953L389.314,97.889L381.46,88.866L388.317,82.367Z", "c": [437, 206]};
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING;
+window.DURATION = T.duration;
+const at = K.at, W = K.word;
+const END = K.line('cta').end + 0.1;
+
+// seeded randomness for the collage hook (every frame a pure function of t)
+const hash = (s) => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+const rnd = (s) => { let x = hash(s); x ^= x << 13; x ^= x >>> 17; x ^= x << 5; return ((x >>> 0) % 10000) / 10000; };
+const ST = (t) => Math.floor(t * 12 + 1e-6) / 12;
+const jit = (id, t, a = 2) => { const k = Math.floor(t * 12); return [(rnd(id + 'x' + k) - .5) * 2 * a, (rnd(id + 'y' + k) - .5) * 2 * a, (rnd(id + 'r' + k) - .5) * 1.2]; };
+function torn(el, seed, amp = 9, step = 26, sides = 'trbl') {
+  const w = el.offsetWidth, h = el.offsetHeight, P = [];
+  const j = (i) => (rnd(seed + i) * amp);
+  let i = 0;
+  for (let x = 0; x <= w; x += step) P.push([x, sides.includes('t') ? j(i++) : 0]);
+  for (let y = 0; y <= h; y += step) P.push([w - (sides.includes('r') ? j(i++) : 0), y]);
+  for (let x = w; x >= 0; x -= step) P.push([x, h - (sides.includes('b') ? j(i++) : 0)]);
+  for (let y = h; y >= 0; y -= step) P.push([sides.includes('l') ? j(i++) : 0, y]);
+  el.style.clipPath = 'polygon(' + P.map(([x, y]) => `${x.toFixed(1)}px ${y.toFixed(1)}px`).join(',') + ')';
+}
+function slap(el, id, tIn, tOut, t, rot = 0, from = 1.35, centre = false) {
+  const q = ST(t), k = Math.floor((q - tIn) * 12 + 1e-6);
+  if (t < tIn || t >= tOut + 0.17) { el.style.opacity = 0; return; }
+  el.style.opacity = 1;
+  const s = k <= 0 ? from : k === 1 ? 0.94 : 1;
+  const [jx, jy, jr] = jit(id, t, k < 3 ? 3 : 1.4);
+  const out = t >= tOut ? Math.min(1, Math.floor((t - tOut) * 12 + 1) / 2) : 0;
+  el.style.transformOrigin = centre ? '' : '0 50%';
+  el.style.transform = (centre ? 'translate(-50%,-50%) ' : '') + `translate(${jx + out * -1200}px, ${jy}px) rotate(${rot + jr + out * -12}deg) scale(${s})`;
+}
+
+// ---------- SVG stickers ----------
+const calSVG = (top, num, sub = '', w = 300) => `<svg width="${w}" height="${w * 0.95}" viewBox="0 0 380 360"><rect x="20" y="40" width="340" height="300" rx="24" fill="#fff" stroke="#1B2430" stroke-width="9"/>
+  <path d="M20 64 Q20 40 44 40 H336 Q360 40 360 64 V120 H20 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="9"/>
+  <text x="190" y="102" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${top.length > 9 ? 40 : 46}" fill="#fff">${top}</text>
+  <rect x="90" y="14" width="22" height="60" rx="10" fill="#1B2430"/><rect x="268" y="14" width="22" height="60" rx="10" fill="#1B2430"/>
+  <text x="190" y="${sub ? 250 : 275}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${sub ? 130 : 150}" fill="#1B2430">${num}</text>
+  ${sub ? `<text x="190" y="315" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#3E5568">${sub}</text>` : ''}</svg>`;
+const chipSVG = (w = 230) => `<svg width="${w}" height="${w}" viewBox="0 0 240 240">
+  ${[60, 95, 130, 165].map((p) => `<rect x="${p - 7}" y="10" width="14" height="40" rx="5" fill="#1B2430"/><rect x="${p - 7}" y="190" width="14" height="40" rx="5" fill="#1B2430"/><rect x="10" y="${p - 7}" width="40" height="14" rx="5" fill="#1B2430"/><rect x="190" y="${p - 7}" width="40" height="14" rx="5" fill="#1B2430"/>`).join('')}
+  <rect x="40" y="40" width="160" height="160" rx="20" fill="#4FC07A" stroke="#1B2430" stroke-width="9"/>
+  <rect x="68" y="68" width="104" height="104" rx="10" fill="#1B2430"/>
+  <text x="120" y="138" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="#fff">AI</text></svg>`;
+const magSVG = (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><circle cx="84" cy="84" r="58" fill="rgba(220,235,245,.55)" stroke="#1B2430" stroke-width="14"/>
+  <path d="M128 128 L184 184" stroke="#1B2430" stroke-width="26" stroke-linecap="round"/><path d="M58 64 Q66 46 86 42" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></svg>`;
+const bubbleQ = (w = 420) => `<svg width="${w}" height="${w * 0.62}" viewBox="0 0 420 260"><path d="M20 30 Q20 10 40 10 H380 Q400 10 400 30 V180 Q400 200 380 200 H150 L90 250 L100 200 H40 Q20 200 20 180 Z" fill="#fff" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <text x="210" y="160" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="#FF5A36">?</text></svg>`;
+const clockSVG = (frac, w = 240, label = '') => { const a = frac * Math.PI * 2, r = 92, x = 120 + r * Math.sin(a), y = 120 - r * Math.cos(a), big = frac > 0.5 ? 1 : 0;
+  return `<svg width="${w}" height="${w}" viewBox="0 0 240 240"><circle cx="120" cy="120" r="108" fill="#fff" stroke="#1B2430" stroke-width="10"/>
+  ${frac > 0.001 ? (frac >= 0.999 ? `<circle cx="120" cy="120" r="92" fill="#FFD23F"/>` : `<path d="M120 120 L120 28 A92 92 0 ${big} 1 ${x.toFixed(1)} ${y.toFixed(1)} Z" fill="#FFD23F"/>`) : ''}
+  ${[...Array(12)].map((_, i) => { const b = i / 12 * Math.PI * 2; return `<line x1="${120 + 84 * Math.sin(b)}" y1="${120 - 84 * Math.cos(b)}" x2="${120 + 98 * Math.sin(b)}" y2="${120 - 98 * Math.cos(b)}" stroke="#1B2430" stroke-width="7" stroke-linecap="round"/>`; }).join('')}
+  <line x1="120" y1="120" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#FF5A36" stroke-width="10" stroke-linecap="round"/>
+  <line x1="120" y1="120" x2="120" y2="62" stroke="#1B2430" stroke-width="12" stroke-linecap="round"/><circle cx="120" cy="120" r="12" fill="#1B2430"/>
+  ${label ? `<text x="120" y="186" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B2430">${label}</text>` : ''}</svg>`; };
+const lockSVG = (w = 130) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 130 143"><path d="M32 62 V42 Q32 12 65 12 Q98 12 98 42 V62" fill="none" stroke="#1B2430" stroke-width="14"/>
+  <rect x="14" y="60" width="102" height="74" rx="14" fill="#FFD23F" stroke="#1B2430" stroke-width="9"/><circle cx="65" cy="92" r="10" fill="#1B2430"/><rect x="60" y="94" width="10" height="22" fill="#1B2430"/></svg>`;
+const handSVG = (w = 220) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 220 275">
+  <path d="M60 262 V150 L40 110 Q30 88 50 84 Q64 82 72 104 L80 124 V40 Q80 22 96 22 Q112 22 112 40 V110 V24 Q112 6 128 6 Q144 6 144 24 V110 V36 Q144 20 160 20 Q176 20 176 36 V118 V64 Q176 50 190 50 Q204 50 204 64 V170 Q204 230 160 262 Z"
+    fill="#F2C9A0" stroke="#17130E" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M112 110 V60 M144 110 V60 M176 118 V80" stroke="#17130E" stroke-width="5" opacity=".35"/></svg>`;
+const capSVG = (w = 300) => `<svg width="${w}" height="${w * 0.8}" viewBox="0 0 300 240">
+  <rect x="120" y="14" width="60" height="22" rx="4" fill="#fff" stroke="#17130E" stroke-width="7"/><path d="M150 0 V14" stroke="#17130E" stroke-width="7"/>
+  <path d="M90 110 Q90 36 150 36 Q210 36 210 110 Z" fill="#fff" stroke="#17130E" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="80" y="108" width="140" height="22" fill="#fff" stroke="#17130E" stroke-width="7"/>
+  <rect x="14" y="150" width="272" height="20" fill="#fff" stroke="#17130E" stroke-width="7"/>
+  <rect x="10" y="212" width="280" height="22" fill="#fff" stroke="#17130E" stroke-width="7"/>
+  ${[30, 70, 110, 150, 190, 230, 270].map((x) => `<rect x="${x - 7}" y="170" width="14" height="42" fill="#fff" stroke="#17130E" stroke-width="5"/>`).join('')}
+  <path d="M120 130 V150 M150 130 V150 M180 130 V150" stroke="#17130E" stroke-width="6"/></svg>`;
+const docSVG = (w = 240) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 240 288"><path d="M20 14 H168 L220 66 V274 H20 Z" fill="#fff" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M168 14 V66 H220" fill="#DCE3EA" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <text x="120" y="110" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="#1B2430">TRANSKRIP</text>
+  ${[140, 170, 200, 230].map((y, i) => `<rect x="46" y="${y}" width="${i % 2 ? 110 : 148}" height="12" rx="6" fill="#9FB0BF"/>`).join('')}</svg>`;
+const stackSVG = (n, w = 560) => `<svg width="${w}" height="${w * 0.5}" viewBox="0 0 560 280" style="overflow:visible">
+  ${[...Array(n)].map((_, i) => `<g transform="translate(${(i % 3 - 1) * 6}, ${250 - i * 22}) rotate(${(i % 2 ? 1 : -1) * 1.5} 280 0)"><rect x="90" y="-18" width="380" height="26" rx="4" fill="${i % 2 ? '#fff' : '#F3EFE6'}" stroke="#1B2430" stroke-width="6"/></g>`).join('')}</svg>`;
+const ringSVG = (n, w = 330, label = '') => `<svg width="${w}" height="${w}" viewBox="0 0 330 330"><circle cx="165" cy="165" r="150" fill="#fff" stroke="#1B2430" stroke-width="8"/>
+  ${[...Array(n)].map((_, i) => { const a = i / 260 * Math.PI * 2, s = Math.sin(a), c = Math.cos(a); return `<line x1="${(165 + 118 * s).toFixed(1)}" y1="${(165 - 118 * c).toFixed(1)}" x2="${(165 + 140 * s).toFixed(1)}" y2="${(165 - 140 * c).toFixed(1)}" stroke="${i % 2 ? '#3E5568' : '#FF5A36'}" stroke-width="2.6"/>`; }).join('')}
+  <text x="165" y="158" text-anchor="middle" font-family="Inter" font-weight="900" font-size="56" fill="#1B2430">${label}</text>
+  <text x="165" y="200" text-anchor="middle" font-family="Inter" font-weight="800" font-size="26" fill="#3E5568">${label ? 'rata-rata' : ''}</text></svg>`;
+const senSVG = (w = 260) => `<svg width="${w}" height="${w * 0.8}" viewBox="0 0 300 240">
+  <rect x="120" y="14" width="60" height="22" rx="4" fill="#fff" stroke="#1B2430" stroke-width="7"/>
+  <path d="M90 110 Q90 36 150 36 Q210 36 210 110 Z" fill="#9FB0BF" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="80" y="108" width="140" height="22" fill="#fff" stroke="#1B2430" stroke-width="7"/>
+  <rect x="14" y="150" width="272" height="20" fill="#fff" stroke="#1B2430" stroke-width="7"/><rect x="10" y="212" width="280" height="22" fill="#fff" stroke="#1B2430" stroke-width="7"/>
+  ${[30, 70, 110, 150, 190, 230, 270].map((x) => `<rect x="${x - 7}" y="170" width="14" height="42" fill="#fff" stroke="#1B2430" stroke-width="5"/>`).join('')}</svg>`;
+const scalesSVG = (ang, w = 600) => `<svg width="${w}" height="${w * 0.66}" viewBox="0 0 600 396" style="overflow:visible">
+  <path d="M300 60 V350 M220 370 H380" stroke="#1B2430" stroke-width="16" stroke-linecap="round"/><circle cx="300" cy="56" r="18" fill="#FFD23F" stroke="#1B2430" stroke-width="7"/>
+  <g transform="rotate(${ang} 300 70)"><path d="M70 70 H530" stroke="#1B2430" stroke-width="14" stroke-linecap="round"/>
+    <g transform="rotate(${-ang} 90 70)"><path d="M90 70 L40 210 M90 70 L140 210" stroke="#1B2430" stroke-width="5"/><path d="M20 210 H160 Q150 250 90 250 Q30 250 20 210 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="8"/>
+      <text x="90" y="198" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#1B2430">LUPA</text></g>
+    <g transform="rotate(${-ang} 510 70)"><path d="M510 70 L460 210 M510 70 L560 210" stroke="#1B2430" stroke-width="5"/><path d="M440 210 H580 Q570 250 510 250 Q450 250 440 210 Z" fill="#3E5568" stroke="#1B2430" stroke-width="8"/>
+      <text x="510" y="198" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#1B2430">BUKTI</text></g></g></svg>`;
+const commentSVG = () => `<svg width="190" height="168" viewBox="0 0 260 230"><path d="M20 30 Q20 10 40 10 H220 Q240 10 240 30 V150 Q240 170 220 170 H110 L60 214 L70 170 H40 Q20 170 20 150 Z" fill="#fff" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="80" cy="90" r="14" fill="#1B2430"/><circle cx="130" cy="90" r="14" fill="#1B2430"/><circle cx="180" cy="90" r="14" fill="#1B2430"/></svg>`;
+const pin = (x, y, c = '#FF5A36', s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><path d="M0 0 C -10 -22, -34 -36, -34 -62 A34 34 0 1 1 34 -62 C 34 -36, 10 -22, 0 0 Z" fill="${c}" stroke="#1B2430" stroke-width="7"/><circle cx="0" cy="-62" r="13" fill="#fff"/></g>`;
+
+// maps
+{ const M = MAP_SEA, [sx, sy] = M.sg, [cx, cy] = M.cn, mx = (sx + cx) / 2 + 150, my = (sy + cy) / 2;
+  $('dMap').innerHTML = `<path d="${M.others}" fill="#DCE3EA" stroke="#9FB0BF" stroke-width="2"/><path id="dChina" d="${M.china}" fill="#DCE3EA" stroke="#9FB0BF" stroke-width="2"/>
+    <path id="dArr" d="M${sx} ${sy - 30} Q ${mx} ${my} ${cx} ${cy + 20}" fill="none" stroke="#FF5A36" stroke-width="12" stroke-dasharray="26 18" stroke-linecap="round"/>
+    <g id="dPinS">${pin(sx, sy, '#FF5A36', 1.1)}</g><g id="dPinC">${pin(cx, cy, '#1B2430', 1.1)}</g>`; }
+{ const M = MAP_ID;
+  $('lMap').innerHTML = `<path d="${M.others}" fill="#DCE3EA" stroke="#9FB0BF" stroke-width="2"/><path id="lIdn" d="${M.target}" fill="#DCE3EA" stroke="#1B2430" stroke-width="3"/>
+    <g id="lPin">${pin(M.c[0], M.c[1] + 20, '#FF5A36', 1.2)}</g>`; }
+
+$('aCh').innerHTML = chipSVG(260);
+$('bBub').innerHTML = bubbleQ(420);
+$('cCal').innerHTML = calSVG('DESEMBER', '1', '', 300); $('cLock').innerHTML = lockSVG(120);
+$('eCal').innerHTML = calSVG('DESEMBER', '4', '', 280); $('eDoc').innerHTML = docSVG(220);
+$('iMg').innerHTML = magSVG(240);
+$('hSn').innerHTML = senSVG(280);
+$('jCal').innerHTML = calSVG('DESEMBER', '6', '', 260); $('jScl').innerHTML = scalesSVG(0, 200);
+$('kMg').innerHTML = magSVG(300);
+$('qCm').innerHTML = commentSVG();
+$('hHand').innerHTML = handSVG(180); $('hCap').innerHTML = capSVG(250);
+
+// hook bubbles "I do not recall"
+const BUBS = [[600, 310, -5], [560, 400, 4], [620, 480, -3], [640, 870, 5]];
+BUBS.forEach(([x, y, r], i) => { const b = document.createElement('div'); b.className = 'bub'; b.id = 'hb' + i;
+  b.textContent = '"I do not recall."'; Object.assign(b.style, { left: x + 'px', top: y + 'px' }); $('hBubs').appendChild(b); });
+
+['hT1', 'hT2', 'hNm', 'hB1', 'hB2', 'hCnt'].forEach((id) => torn($(id), id, 8, 22));
+torn($('hLedge'), 'ledge', 22, 30, 't');
+document.querySelectorAll('#hookA .tape').forEach((e, i) => torn(e, 'tp' + i, 6, 12, 'lr'));
+
+// ---------- helpers ----------
+const slam = (el, t, tIn, rot = 0, from = 2, tOut = Infinity) => { const s = K.spring(t - tIn, 320, 18), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) scale(${(from - (from - 1) * s) * (1 - 0.2 * o)}) rotate(${rot}deg)`; };
+const rise = (el, t, tIn) => { const ps = K.spring(t - tIn, 140, 15), h = parseFloat(el.style.width) * parseFloat(el.dataset.r), base = parseFloat(el.dataset.base || 1400);
+  el.style.opacity = t >= tIn ? 1 : 0;
+  el.style.transform = `translate(-50%, ${base - h + (1 - ps) * 700}px) scale(${0.92 + 0.08 * ps})`; };
+const show = (el, on = true) => { el.style.opacity = on ? 1 : 0; el.style.transform = 'translate(-50%,-50%)'; };
+const setTxt = (el, v) => { if (el.textContent !== v) el.textContent = v; };
+const count = (t, t0, dur, n) => Math.round(n * K.easeOut(K.prog(t, t0, dur)));
+
+const POS = { zT: [0, 0], zA: [1240, 0], zB: [2480, 0], zC: [3720, 0], zD: [0, 2400], zE: [1240, 2400], zF: [2480, 2400], zG: [3720, 2400],
+  zH: [0, 4800], zI: [1240, 4800], zJ: [2480, 4800], zK: [3720, 4800], zL: [0, 7200], zM: [1240, 7200], zQ: [2480, 7200] };
+const ZT = [['hook', 0], ['zT', at('rd', -0.05)], ['zA', at('l1', -0.3)], ['zB', at('l2', -0.25)], ['zC', at('l4', -0.25)], ['zD', at('l5', -0.25)],
+  ['zE', at('l7', -0.25)], ['zF', at('l8', -0.25)], ['zG', at('l10', -0.2)], ['zH', at('l11', -0.2)], ['zI', at('l12', -0.2)], ['zJ', at('l13', -0.25)],
+  ['zK', at('l14', -0.3)], ['zL', at('l15', -0.25)], ['zM', at('l16', -0.2)], ['zQ', at('cta', -0.15)]];
+
+// Block subs: a line that wraps to 4+ visual lines is shown in balanced pages (4 lines -> 2 + 2); the page follows the spoken word.
+function subPages(box, t) {
+  const spans = [...box.querySelectorAll('span')]; if (!spans.length) return;
+  const id = box.dataset.id;
+  if (box._pid !== id) {
+    box._pid = id; spans.forEach((s) => { s.style.display = ''; });
+    const tops = [...new Set(spans.map((s) => s.offsetTop))].sort((a, b) => a - b);
+    const nl = tops.length, np = nl >= 4 ? Math.ceil(nl / 3) : 1, per = Math.ceil(nl / np);
+    box._page = spans.map((s) => Math.floor(tops.indexOf(s.offsetTop) / per));
+    box._np = np;
+  }
+  if (box._np <= 1) return;
+  const L = K.line(id), tt = t + (window.SUB_LEAD ?? 0.08);
+  let i = 0; L.words.forEach((w, k) => { if (tt >= w.start) i = k; });
+  const pg = box._page[Math.min(i, box._page.length - 1)];
+  spans.forEach((s, k) => { const d = box._page[k] === pg ? '' : 'none'; if (s.style.display !== d) s.style.display = d; });
+}
+
+function seek(t) {
+  const Z = (x, y, z = 1.0) => ({ x, y: y + 60 / z, z });
+  const zc = (id, z = 1, dx = 0, dy = 0) => Z(POS[id][0] + 540 + dx, POS[id][1] + 960 + dy, z);
+  const rd = at('rd', -0.05);
+  const keys = [{ t: 0, ...zc('zT', 1.08) }];
+  ZT.slice(2).forEach(([id, t0]) => keys.push({ t: t0, ...zc(id), dur: ['zB', 'zD', 'zF', 'zH', 'zJ', 'zL', 'zQ'].includes(id) ? 0.55 : 0.001 }));
+  keys.push({ t: at('l3', -0.2), ...zc('zB', 1.03, 0, 60), dur: 0.5 },
+    { t: W('l4', 'hampir') - 0.2, ...zc('zC', 1.04, 0, 80), dur: 0.5 },
+    { t: at('l6', -0.15), ...zc('zD', 1.03, -30, 20), dur: 0.5 },
+    { t: W('l7', '253') - 0.2, ...zc('zE', 1.04, 0, 80), dur: 0.5 },
+    { t: W('l8', 'saya', 1) - 0.2, ...zc('zF', 1.02, 40, 0), dur: 0.5 },
+    { t: W('l9', 'rata') - 0.2, ...zc('zF', 1.04, 0, 80), dur: 0.5 },
+    { t: W('l10', 'kebutaan') - 0.2, ...zc('zG', 1.04, 0, 60), dur: 0.5 },
+    { t: W('l11', 'tidak') - 0.2, ...zc('zH', 1.04, 0, 60), dur: 0.5 },
+    { t: W('l13', 'apakah') - 0.2, ...zc('zJ', 1.03, 0, 60), dur: 0.5 },
+    { t: W('l13', 'jawabnya') - 0.1, ...zc('zJ', 1.06, 0, 120), dur: 0.5 },
+    { t: W('l15', 'sekitar') - 0.2, ...zc('zL', 1.0, 0, 80), dur: 0.5 },
+    { t: W('l16', 'tapi') - 0.2, ...zc('zM', 1.04, 0, 70), dur: 0.5 },
+    { t: W('cta', 'komen') - 0.25, ...zc('zQ', 1.04, 0, 60), dur: 0.45 });
+  keys.sort((a, b) => a.t - b.t);
+  K.camera($('world'), keys, t, 1080, 1920, 0.6);
+  const cur = ZT.filter(([, t0]) => t >= t0).pop()[0];
+  const q = ST(t);
+
+  // ---------- hook (h1-h2), collage, cover from frame 0 ----------
+  { const gone = K.easeInOut(K.prog(t, rd, 0.3));
+    $('hookA').style.display = gone >= 1 ? 'none' : '';
+    $('hookA').style.transform = `translateX(${-1150 * gone}px) rotate(${-3 * gone}deg)`;
+    const h2 = at('h2', -0.05);
+    const ps = K.clamp(K.spring(q + 0.45, 140, 15)), [jx, jy, jr] = jit('p', t, 1.2);
+    const hh = 600 * 1.2129;
+    $('hP').style.transform = `translate(-50%, ${1210 - hh + (1 - ps) * 500 + jy}px) translateX(${jx}px) rotate(${jr * .6 + 1}deg)`;
+    const rb = K.clamp(K.spring(q + 0.3, 200, 18));
+    $('redblock').style.transform = `rotate(-9deg) translateX(${(1 - rb) * -1300}px)`;
+    $('blkline').style.transform = `rotate(-9deg) translateX(${(1 - rb) * 1300}px)`;
+    // title card: frame 0 -> start of h2
+    slap($('hT1W'), 'ht1', -1, h2, t, -3);
+    slap($('hT2W'), 'ht2', -1, h2, t, 2);
+    // name tag on "pria"
+    slap($('hNmW'), 'hnm', W('h1', 'pria') - 0.05, rd, t, -3);
+    // "I do not recall" bubbles: first three on bilang / tidak / ingat, the rest pile up while 138 is spoken
+    const tb = [W('h1', 'bilang') - 0.05, W('h1', 'tidak') - 0.05, W('h1', 'ingat') - 0.05];
+    const t138 = W('h1', '138') - 0.05, tk = at('h1', 0) + K.line('h1').end - at('h1', 0);
+    BUBS.forEach((b, i) => { const ti = i < 3 ? tb[i] : t138 + (i - 3) * ((tk - t138) / 2);
+      slap($('hb' + i), 'hb' + i, ti, rd, t, b[2], 1.5, false); });
+    // counter x0 -> x138 while "seratus tiga puluh delapan" is spoken
+    slap($('hCW'), 'hcw', t138, rd, t, -2, 1.4);
+    setTxt($('hCv'), String(count(t, t138, Math.max(0.6, tk - t138 - 0.1), 138)));
+    // h2: label bars black -> yellow, hand (sumpah), Capitol (DPR)
+    slap($('hB1'), 'hb1', W('h2', 'bawah') - 0.05, rd, t, -2);
+    slap($('hB2'), 'hb2', W('h2', 'depan') - 0.05, rd, t, 2);
+    [['hHand', W('h2', 'sumpah') - 0.05, -8, -600], ['hCap', W('h2', 'dpr') - 0.05, 6, -600]].forEach(([id, t0, r, dx]) => {
+      const el = $(id), k = K.clamp((q - t0) / 0.33), [x, y, rr] = jit(id, t, 2);
+      el.style.opacity = t >= t0 ? 1 : 0;
+      el.style.transform = `translate(-50%,-50%) translate(${(1 - K.easeOut(k)) * dx + x}px, ${(1 - K.easeOut(k)) * -200 + y}px) rotate(${r + rr * 3 + (1 - k) * 40}deg)`;
+    });
+  }
+
+  // ---------- tagline ----------
+  K.pop($('stamp'), t, at('rd', -0.1), at('l1', -0.2), -6);
+
+  // ---------- zA: l1 ----------
+  rise($('aP'), t, at('l1', -0.3));
+  K.pop($('aNm'), t, W('l1', 'jensen') - 0.05, Infinity, -1);
+  slam($('aHd'), t, W('l1', 'nvidia') - 0.08, -2, 1.6);
+  K.pop($('aCh'), t, W('l1', 'pembuat') - 0.1, Infinity, -5);
+  K.pop($('aCl'), t, W('l1', 'chip') - 0.1, Infinity, 2);
+
+  // ---------- zB: l2 PART 2 recap -> l3 ----------
+  { const tOut = at('l3', -0.2);
+    slam($('bTh'), t, at('l2', -0.15), -3, 1.5, tOut);
+    if (t >= tOut) $('bTh').style.transform += ` translateX(${-900 * K.easeInOut(K.prog(t, tOut, 0.4))}px)`;
+    slam($('bCeo'), t, W('l2', 'ceo') - 0.08, 4, 1.7, tOut); }
+  K.pop($('bHd'), t, W('l3', 'jawaban') - 0.08, Infinity, -1);
+  K.pop($('bBub'), t, W('l3', 'penting') - 0.05, Infinity, 3);
+  if (t >= W('l3', 'penting')) $('bBub').style.transform += ` rotate(${Math.sin(t * 5) * 3}deg)`;
+  slam($('bSt'), t, W('l3', 'bukan') - 0.08, -4, 1.8);
+
+  // ---------- zC: l4 ----------
+  slam($('cCal'), t, at('l4', -0.12), -4, 1.6);
+  K.pop($('cWt'), t, W('l4', 'wawancara') - 0.08, Infinity, 2);
+  K.pop($('cLock'), t, W('l4', 'tertutup') - 0.08, Infinity, -6);
+  slam($('cSt'), t, W('l4', 'sumpah') - 0.1, -3, 1.8);
+  { const th = W('l4', 'hampir') - 0.1, f = K.easeInOut(K.prog(t, th, 1.1)) * 0.98;
+    K.pop($('cClk'), t, th, Infinity, -3); $('cClk').innerHTML = clockSVG(f, 260);
+    slam($('cHr'), t, W('l4', '12') - 0.08, 3, 1.6); }
+
+  // ---------- zD: l5-l6 ----------
+  K.pop($('dHd'), t, W('l5', 'megaspeed') - 0.08, Infinity, -1);
+  K.pop($('dPl'), t, W('l5', 'pelanggan') - 0.08, Infinity, 1);
+  show($('dMap'), t >= at('l5', -0.3));
+  { const ts = W('l5', 'singapura') - 0.08, tc = W('l5', 'china') - 0.1, ta = W('l5', 'menyalurkan') - 0.08;
+    const ps = K.spring(t - ts, 300, 14), pc = K.spring(t - tc, 300, 14);
+    $('dPinS').style.opacity = t >= ts ? 1 : 0; $('dPinS').style.transform = `translateY(${(1 - ps) * -80}px)`;
+    $('dPinC').style.opacity = t >= tc ? 1 : 0; $('dPinC').style.transform = `translateY(${(1 - pc) * -80}px)`;
+    K.pop($('dSg'), t, ts + 0.05, Infinity, -2);
+    K.pop($('dCn'), t, tc + 0.05, Infinity, 2);
+    $('dChina').setAttribute('fill', t >= tc ? '#FFD9CF' : '#DCE3EA');
+    const len = 900, a = K.easeOut(K.prog(t, ta, 0.8));
+    $('dArr').style.opacity = t >= ta ? 1 : 0;
+    $('dArr').setAttribute('stroke-dashoffset', -((t * 40) % 44));
+    $('dArr').style.clipPath = `inset(${(1 - a) * 100}% 0 0 0)`;
+    slam($('dCu'), t, W('l5', 'dicurigai') - 0.08, 5, 1.7);
+    slam($('dBt'), t, at('l6', -0.08), -4, 1.7); }
+
+  // ---------- zE: l7 ----------
+  slam($('eCal'), t, at('l7', -0.12), -4, 1.6);
+  K.pop($('eHd'), t, W('l7', 'dua') - 0.08, Infinity, -1);
+  K.pop($('eDoc'), t, W('l7', 'merilis') - 0.1, Infinity, 4);
+  K.pop($('eRl'), t, W('l7', 'merilis') + 0.1, Infinity, -4);
+  { const t3 = W('l7', '253') - 0.08, n = Math.round(10 * K.easeOut(K.prog(t, t3, 1.2)));
+    $('eStk').innerHTML = stackSVG(n, 560); show($('eStk'), t >= t3);
+    slam($('eN'), t, t3, -2, 1.5);
+    setTxt($('eNv'), String(count(t, t3, Math.max(0.6, W('l7', 'halaman') - t3 - 0.1), 253))); }
+
+  // ---------- zF: l8-l9 ----------
+  K.pop($('fHd'), t, at('l8', -0.15), Infinity, -1);
+  { const tTot = at('l9', -0.08), m = K.easeInOut(K.prog(t, tTot, 0.35));
+    const t1 = W('l8', '138') - 0.08, t2 = W('l8', '122') - 0.08;
+    K.pop($('fT1'), t, W('l8', 'saya') - 0.1, Infinity, -3);
+    K.pop($('fT2'), t, W('l8', 'saya', 1) - 0.1, Infinity, 3);
+    setTxt($('fN1'), String(count(t, t1, Math.max(0.6, W('l8', 'kali') - t1 - 0.1), 138)));
+    setTxt($('fN2'), String(count(t, t2, Math.max(0.6, W('l8', 'kali', 1) - t2 - 0.1), 122)));
+    if (t >= tTot) { $('fT1').style.transform += ` translateX(${m * 240}px) scale(${1 - 0.5 * m})`; $('fT2').style.transform += ` translateX(${-m * 240}px) scale(${1 - 0.5 * m})`;
+      $('fT1').style.opacity = $('fT2').style.opacity = 1 - m; }
+    slam($('fTot'), t, tTot + 0.2, -2, 1.8); }
+  { const tr = W('l9', 'rata') - 0.1, n = Math.round(260 * K.easeInOut(K.prog(t, tr, 1.1))), t3 = W('l9', '3') - 0.08;
+    $('fRing').innerHTML = ringSVG(n, 330, t >= t3 ? '±3 mnt' : '');
+    K.pop($('fRing'), t, tr, Infinity, 0);
+    K.pop($('fMt'), t, at('l9', 0.3), Infinity, 0); }
+
+  // ---------- zG: l10 ----------
+  K.pop($('gN1'), t, W('l10', 'dua') - 0.1, Infinity, -2);
+  K.pop($('gN2'), t, W('l10', 'ketua') - 0.05, Infinity, 2);
+  K.pop($('gKt'), t, W('l10', 'bilang') - 0.08, Infinity, 0);
+  slam($('gQ'), t, W('l10', 'kebutaan') - 0.12, -2, 1.5);
+  K.pop($('gS'), t, W('l10', 'soal') - 0.08, Infinity, 1);
+
+  // ---------- zH: l11 (same card size as l10 = equal treatment) ----------
+  K.pop($('hSn'), t, at('l11', -0.1), Infinity, -3);
+  K.pop($('hCal'), t, W('l11', '3') - 0.08, Infinity, 1);
+  K.pop($('hNm'), t, W('l11', 'huang') - 0.08, Infinity, -1);
+  slam($('hQ'), t, W('l11', 'tidak') - 0.12, 2, 1.5);
+  K.pop($('hKt'), t, W('l11', 'tidak') + 0.3, Infinity, 0);
+
+  // ---------- zI: l12 ----------
+  slam($('iHd'), t, at('l12', -0.05), -3, 1.8);
+  K.pop($('iMg'), t, W('l12', 'sering') - 0.1, Infinity, 10);
+  K.pop($('iKl'), t, W('l12', 'yang') - 0.08, Infinity, -2);
+
+  // ---------- zJ: l13 ----------
+  slam($('jCal'), t, at('l13', -0.12), -4, 1.6);
+  K.pop($('jSrc'), t, W('l13', 'desember') + 0.1, Infinity, -2);
+  K.pop($('jNm'), t, W('l13', 'jaksa') - 0.08, Infinity, 2);
+  { const ta = W('l13', 'apakah') - 0.08, tj = W('l13', 'sama') - 0.08;
+    const ang = t < tj ? Math.sin(t * 3) * 10 * K.clamp((t - ta) / 0.3) : 0;
+    $('jScl').innerHTML = scalesSVG(ang.toFixed(1), 200); K.pop($('jScl'), t, ta, Infinity, 0);
+    K.pop($('jQ'), t, ta, Infinity, -1);
+    slam($('jA'), t, tj, -3, 1.8); }
+  K.pop($('jSi'), t, W('l13', 'setidaknya') - 0.08, Infinity, 2);
+
+  // ---------- zK: l14 ----------
+  K.pop($('kHd'), t, W('l14', 'penyelidikan') - 0.1, Infinity, -1);
+  K.pop($('kMs'), t, W('l14', 'megaspeed') - 0.12, Infinity, -2);
+  { const tm = W('l14', 'penyelidikan') - 0.05, p = K.prog(t, tm, 2.2);
+    K.pop($('kMg'), t, tm, Infinity, 0);
+    $('kMg').style.transform += ` translate(${(Math.sin(p * Math.PI * 2.25) * 200)}px, ${-20 + Math.cos(p * Math.PI * 4) * 30}px)`; }
+  slam($('kJt'), t, W('l14', 'jalan') - 0.08, -3, 1.7);
+  if (t >= W('l14', 'jalan')) $('kJt').style.transform += ` translateX(${Math.sin((t - W('l14', 'jalan')) * 6) * 8}px)`;
+
+  // ---------- zL: l15 ----------
+  K.pop($('lHd'), t, W('l15', 'dokumen') - 0.08, Infinity, -1);
+  K.pop($('lRt'), t, W('l15', 'reuters') - 0.08, Infinity, 1);
+  show($('lMap'), t >= at('l15', -0.3));
+  { const ti = W('l15', 'indonesia') - 0.08, p = K.spring(t - ti, 300, 14);
+    $('lPin').style.opacity = t >= ti ? 1 : 0; $('lPin').style.transform = `translateY(${(1 - p) * -90}px)`;
+    $('lIdn').setAttribute('fill', t >= ti ? '#FFD9CF' : '#DCE3EA');
+    K.pop($('lId'), t, ti + 0.05, Infinity, -2);
+    const tu = W('l15', '340') - 0.08;
+    slam($('lUs'), t, W('l15', 'sekitar') - 0.08, -2, 1.5);
+    setTxt($('lUv'), String(count(t, tu, Math.max(0.6, W('l15', 'juta') - tu), 340)));
+    K.pop($('lNt'), t, W('l15', 'juta') - 0.05, Infinity, 0); }
+
+  // ---------- zM: l16 ----------
+  slam($('mHd'), t, at('l16', -0.08), -2, 1.6);
+  { const tl = at('l16', -0.05), ang = -14 * K.easeOut(K.prog(t, W('l16', 'bukti') - 0.1, 0.5)) + Math.sin(t * 2.5) * 1.5;
+    $('mSc').innerHTML = scalesSVG(ang.toFixed(1), 600); K.pop($('mSc'), t, tl, Infinity, 0); }
+  K.pop($('mQ'), t, W('l16', 'pertanyaannya') - 0.08, Infinity, -1);
+
+  // ---------- CTA ----------
+  const qOut = END - 0.3;
+  K.pop($('qHd'), t, at('cta', -0.15), qOut, -1);
+  { const tc = W('cta', '12') - 0.1; K.pop($('qClk'), t, tc, qOut, 4); $('qClk').innerHTML = clockSVG(K.easeInOut(K.prog(t, tc, 1.4)) * 0.98, 240); }
+  K.pop($('qBr'), t, W('cta', 'berapa') - 0.08, qOut, 1);
+  K.pop($('qCm'), t, W('cta', 'komen') - 0.12, qOut, -4);
+  slam($('qKm'), t, W('cta', 'komen') - 0.08, 3, 1.7, qOut);
+
+  // ---------- overlays ----------
+  const en = K.prog(t, END, 0.3);
+  $('disc').style.opacity = $('part').style.opacity = 1 - en;
+  const photo = cur === 'hook' || cur === 'zA';
+  $('credit').style.opacity = photo ? 1 : 0;
+  $('endcard').style.opacity = en;
+  $('endcard').querySelector('.logo').style.transform = `rotate(-3deg) scale(${0.6 + 0.4 * K.spring(t - END)})`;
+  K.subtitles($('subs'), t);
+  subPages($('subs'), t);
+  $('subs').style.visibility = en > 0.5 ? 'hidden' : 'visible';
+  $('progress').style.width = (100 * t / window.DURATION) + '%';
+  return true;
+}
+window.seek = seek; seek(0);
+</script>
+</body>
+</html>

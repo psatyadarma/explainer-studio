@@ -48,7 +48,7 @@ _Written by the analyst each Sunday from real IG/YT numbers (W49, 6 Dec). The wr
 
 ## What the picks show
 
-_Recomputed by engine/prefs.py from 50 days of offers, 23 picks._
+_Recomputed by engine/prefs.py from 51 days of offers, 23 picks._
 
 - 2026-10-20: picked #3  "Rupiah Rp18.046: besok BI putuskan, tahan 5,75% atau naik ke 6%?", storyline rupiah
 - 2026-10-21: picked #?  "Karhutla: siapa yang tanggung jawab atas asap? (Lutfi vs Singapura)", storyline karhutla
@@ -99,6 +99,7 @@ _Recomputed by engine/prefs.py from 50 days of offers, 23 picks._
 - 2026-12-05: no pick by the deadline (default #1 used; not counted)
 - 2026-12-06: no pick by the deadline (default #1 used; not counted)
 - 2026-12-07: picked #2  "Bitcoin jatuh 12% sehari: komputer kuantum bikin panik?", score 10/12, storyline -
+- 2026-12-08: no pick by the deadline (default #1 used; not counted)
 
 - Picks the recommended idea 6/23 times; average pick rank 2.4.
 - Storylines picked often when offered: definisi-korupsi, crypto-hacks.
