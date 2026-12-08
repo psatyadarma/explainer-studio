@@ -1,0 +1,129 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-09",
+  "checked": ["CNN Indonesia nasional/politik (fetched, 8 Dec)", "Antara hukum (fetched, stale cache ~8 Dec)", "Detik politik tag (stale, 13 Nov)", "Tempo politik (robots disallowed)", "watch: DPR bills/Prolegnas", "watch: MPR VP election (gibran-ijazah-mk)", "watch: Kejagung/KPK haji case", "watch: Polri makar/penyadapan (listyo-sigit-penyadapan)", "watch: Papua hoax suspects (kendari-papua-unrest)", "storyline searches: gibran-ijazah-mk, listyo-sigit-penyadapan, Yaqut haji"],
+  "events": [
+    {
+      "date": "2026-12-11",
+      "category": "POL",
+      "event": "The MPR will hold a plenary session on Friday 11 December to elect the new Vice President from two candidates nominated by Prabowo, Andi Amran Sulaiman and Sugiono; both will address the session and the MPR has prepared three scenarios (consensus or voting).",
+      "key_numbers": "Plenary 11 Dec 2026 (starts 09:00 WIB) · 2 candidates (Amran, Sugiono) · 3 scenarios prepared · earlier date 2 Dec then 9 Dec postponed",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1418",
+      "status": "partial",
+      "sources": [
+        {"label": "RRI", "url": "https://rri.co.id/nasional/2964208/mpr-siapkan-tiga-skenario-pemilihan-wakil-presiden-pada-11-desember-mendatang"},
+        {"label": "Detik", "url": "https://news.detik.com/berita/d-8789203/dimulai-pukul-09-00-ini-susunan-acara-sidang-paripurna-pemilihan-wapres-di-mpr"},
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5907475/ketua-mpr-sugiono-dan-amran-dihadirkan-sejak-awal-sidang-paripurna"}
+      ],
+      "why_it_matters": "Indonesia gets a new Vice President in two days, chosen by MPR members rather than by voters.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "CNN Indonesia politik page dominated by VP election items on 8 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "POL",
+      "event": "Ahead of the VP vote, PKB signalled support for Sugiono, Puan Maharani said Megawati will meet Prabowo, and SBY said the MPR election is about member sovereignty, not parties; the ad hoc team secretary said consensus is prioritised over voting.",
+      "key_numbers": "PKB leans Sugiono · Megawati-Prabowo meeting planned before vote · consensus (musyawarah mufakat) first, voting as fallback",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1481",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261208162801-32-1436392/pkb-beri-sinyal-dukung-sugiono-sebagai-wakil-presiden"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261208133335-32-1436295/puan-ungkap-megawati-akan-bertemu-prabowo-jelang-pemilihan-wapres"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261208114559-32-1436220/sby-pemilihan-wapres-di-mpr-kedaulatan-anggota-bukan-partai"}
+      ],
+      "why_it_matters": "Party deals, not a public vote, decide who is one step from the presidency.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Top of CNN Indonesia politik list 8 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "POL",
+      "event": "Bareskrim said in the makar (treason) case against ex-Kapolri Listyo Sigit and others that investigators found two schemes for replacing the president (presidential death, impeachment) plus a request for a presidential-election survey (question 'what if a pilpres were held now'), with a survey institute involved on 14-24 July 2026.",
+      "key_numbers": "2 replacement schemes · survey window 14-24 Jul 2026 · survey question seized as evidence",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1454",
+      "status": "partial",
+      "sources": [
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5905307/kasus-makar-polri-temukan-skema-pergantian-presiden-survei-pilpres"},
+        {"label": "Republika", "url": "https://news.republika.co.id/berita/tppf27487/kasus-makar-pertanyaan-survei-bagaimana-bila-dilakukan-pilpres-saat-ini-jadi-bukti-yang-disita"},
+        {"label": "Katadata", "url": "https://katadata.co.id/berita/nasional/6b17aa883a23c/temuan-baru-kasus-makar-listyo-dkk-dugaan-intai-istana-dan-penggantian-presiden"}
+      ],
+      "why_it_matters": "Police describe how an alleged plot to change the president was planned; none of this is proven in court.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Antara hukum top item; covered by Suara, Katadata, Republika, RRI",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "POL",
+      "event": "Former Religious Affairs Minister Yaqut Cholil Qoumas, prosecuted over the haji quota corruption case and facing a 7.5-year prison demand, delivered his defence plea (pledoi), denied receiving money including the alleged USD 271,500, and claimed an 'invisible hand' made him a defendant.",
+      "key_numbers": "Prosecution demand 7.5 years · alleged USD 271,500 denied",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5904547/dituntut-75-tahun-bui-yaqut-cholil-sampaikan-pembelaan-hari-ini"},
+        {"label": "Suara", "url": "https://www.suara.com/news/2026/12/08/084314/yaqut-sebut-ada-invisible-hand-di-balik-penetapan-dirinya-sebagai-tersangka-kasus-kuota-haji"},
+        {"label": "Literasi Hukum", "url": "https://literasihukum.com/berita/yaqut-sebut-dakwaan-usd-271500-fitnah-pleidoi-kuota-haji"}
+      ],
+      "why_it_matters": "Verdict in the haji quota case will test how far the corruption cases around hajj go; the allegations are contested.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Antara hukum top items, several outlets",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "POL",
+      "event": "Police named 8 suspects for spreading hoaxes blamed for triggering the Papua unrest and said one fugitive is in Papua New Guinea; police also said activity in Wamena has been normal since 4 December.",
+      "key_numbers": "8 suspects · 1 fugitive in Papua New Guinea · Wamena normal since 4 Dec",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1455",
+      "status": "partial",
+      "sources": [
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5904603/polri-tetapkan-8-tersangka-penyebar-hoaks-penyebab-kericuhan-papua"},
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5904835/polri-ungkap-satu-buron-penyebar-hoaks-berada-di-papua-nugini"}
+      ],
+      "why_it_matters": "Police point to online hoaxes as a trigger of deadly unrest; the claim is the police's own account.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Antara hukum, three items",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "POL",
+      "event": "The DPR plenary passed the Statistics Bill into law, approved a list of 62 priority bills for the 2027 Prolegnas, and scheduled passing the Death Penalty Implementation Bill (RUU Pelaksanaan Pidana Mati) for 7 January 2027.",
+      "key_numbers": "62 priority bills 2027 · Death penalty bill vote 7 Jan 2027 · 327 members present",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261208133924-32-1436314/paripurna-dpr-resmi-sahkan-daftar-62-ruu-prolegnas-prioritas-2027"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261208142353-32-1436321/dpr-dijadwalkan-ketok-ruu-pelaksanaan-pidana-mati-7-januari-2027"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261208150004-32-1436347/dpr-sahkan-ruu-statistik-jadi-undang-undang"}
+      ],
+      "why_it_matters": "The DPR sets next year's lawmaking agenda and a date for a death-penalty procedure law.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "POL",
+      "event": "9 December is World Anti-Corruption Day (Hakordia), a likely date for KPK and government statements on corruption cases.",
+      "key_numbers": "9 Dec 2026 Hakordia",
+      "storyline": "corruption-cases",
+      "update_of": "E1427",
+      "status": "upcoming",
+      "sources": [{"label": "Events DB", "url": "https://www.kpk.go.id"}],
+      "why_it_matters": "Hook for a corruption-numbers explainer.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": ["WebFetch blocked after first unanswered permission prompt (PROVENANCE_REQUIRED): article bodies not opened, numbers rest on titles/snippets; see blocked-domains.txt", "Tempo robots-disallowed; Detik tag page stale (13 Nov)", "VP plenary: exact vote counts, party seat positions and whether Megawati-Prabowo meeting happened not verified", "Makar case: suspect list, charges and survey institute details not verified", "No confirmed new reshuffle, KPK or MK items beyond headlines"]
+}

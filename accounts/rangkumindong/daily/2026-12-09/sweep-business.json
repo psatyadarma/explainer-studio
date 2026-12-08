@@ -1,0 +1,274 @@
+{
+ "area": "business",
+ "run_date": "2026-12-09",
+ "checked": [
+  "inet.detik.com",
+  "cnbcindonesia.com/tech",
+  "katadata.co.id/digital",
+  "watch list found: Nvidia/AI chips, data centres, cyberattack (LG), pinjol/scams, WhatsApp eSIM, Harbolnas, Xiaomi 18 Pro launch, Papua signal, Meta account removals",
+  "storylines: telco-ai-tokens, anthropic-ipo, chip-ram-prices, online-scams, crypto-hacks, google-youtube-channels, nvidia-huang-probe",
+  "teknologi.bisnis.com, cnnindonesia teknologi, dailysocial not fetched"
+ ],
+ "events": [
+  {
+   "date": "2026-12-07",
+   "category": "TECH",
+   "event": "The UK government announced a ban on social media for under-16s from 26 May 2027, requiring age verification on every platform; Indonesia already has PP TUNAS in force since 28 March 2026.",
+   "key_numbers": "UK ban effective 26 May 2027 · Ofcom list of banned services early May 2027 · Ofcom +£20 M (~Rp477 B) · Indonesia PP 17/2025 enforced via Permenkomdigi 9/2026 since 28 Mar 2026 · Australia first, Dec 2025",
+   "storyline": "social-media-age-limit",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261208112912-37-791921/inggris-resmi-ikut-aturan-ri-ramai-ramai-dunia-berubah-total"
+    }
+   ],
+   "why_it_matters": "Kids' social media access is being cut off worldwide; Indonesia's own under-age rule is already in force.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech page 8 Dec, headline #10",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "MKT",
+   "event": "Tesla and SpaceX called off their planned merger after special committees could not agree on valuation; Tesla shares fell 10.36% and SpaceX 2.89% on 7 Dec (US time).",
+   "key_numbers": "Tesla -10.36%, SpaceX -2.89% on 7 Dec · Tesla below US$370 · talks on 10-30% premium · analyst: needs >US$475/share · deal once talked of as Rp64.400 T (Katadata)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261208115025-37-791927/kerajaan-bisnis-elon-musk-tumbang-serempak-setelah-batal-merger"
+    },
+    {
+     "label": "Media Indonesia",
+     "url": "https://mediaindonesia.com/ekonomi/964928/batal-merger-dengan-spacex-saham-tesla-langsung-anjlok-118-persen"
+    }
+   ],
+   "why_it_matters": "A giant Musk deal collapsed; Tesla holders lost about a tenth of value in one day.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by CNBC, Katadata, Kontan, Media Indonesia, Telset on 8 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "category": "TECH",
+   "event": "A shareholder sued Nvidia's board in Delaware Chancery Court, alleging breach of fiduciary duty for reinstating Jensen Huang as CEO while he was in a relationship with Alice Huang, a former Megaspeed executive suspected of ties to Chinese intelligence.",
+   "key_numbers": "Suit filed 4 Dec · Nvidia shares ~-40% since scandal, ~US$130 on 7 Dec · seeks losses incl. US$290 B buyback · board reinstated Jensen 11 days after he stepped down · parallel probes: SEC, DOJ, state AGs, Congress",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1432",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia (Reuters)",
+     "url": "https://www.cnbcindonesia.com/tech/20261208123731-37-791967/kejayaan-nvidia-runtuh-kini-digugat-usai-jensen-huang-balik-jadi-ceo"
+    }
+   ],
+   "why_it_matters": "The world's most valuable chip firm is now being sued by its own shareholders.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech headline #11; detikInet also reports FBI probe of Alice Huang (page blocked, headline only)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "TECH",
+   "event": "After the LG Energy Solution cyberattack on 6 Dec, the PT HLI Green Power battery plant in Karawang (Hyundai-LG joint venture) was still not producing on 7 Dec, awaiting a security inspection.",
+   "key_numbers": "Attack detected Sunday 6 Dec · 7 of 15 plants (all US) restarted after ~32 h · 8 incl. Karawang still down · Karawang 10 GWh/yr, ~150.000 EVs · loss estimate ~Rp490 B/day for energy-storage output · LGES -2.7%",
+   "storyline": "cyber-threats-gov",
+   "update_of": "E1485",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/security/d-8787537/efek-serangan-siber-lg-pabrik-baterai-karawang-dilaporkan-setop-produksi"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261207212511-37-791811/pabrik-baterai-lg-lumpuh-sedunia-produksi-di-ri-masih-disetop"
+    }
+   ],
+   "why_it_matters": "A hack abroad froze an EV battery plant in Karawang.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet front page and CNBC tech page 7-8 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-03",
+   "category": "TECH",
+   "event": "Bitcoin briefly fell to about US$51,000 on 3 Dec amid rumours that AI had broken cryptography after Anthropic published four cryptography papers on 30 Nov and the NSA urged faster post-quantum migration; FT and UK NCSC said RSA-2048 was not broken.",
+   "key_numbers": "BTC ~US$51.000 on 3 Dec · 4 Anthropic papers 30 Nov · NSA statement 2 Dec · 8 tech firms joint statement · Bitcoin uses secp256k1 ECDSA/Schnorr, not RSA · no public evidence Bitcoin compromised",
+   "storyline": "ai-crypto-scare",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "KuCoin/Odaily",
+     "url": "https://www.kucoin.com/news/flash/ai-driven-cryptographic-breakthrough-sparks-crypto-market-panic-in-december-2026"
+    }
+   ],
+   "why_it_matters": "Crypto holders were rattled by a claim that AI could break the locks protecting coins; experts say no proof yet.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "Widely circulated in crypto outlets; no Indonesian outlet confirmed in my scan",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "MKT",
+   "event": "Anthropic (ANT) closed at US$115.68 on 7 Dec, down 8.19% on the day but about 40% above the US$83 IPO price, market cap about US$1.55 T on public shares; Russell inclusion on 14 Dec and first major lock-up expiry (reported 15 Dec) approach.",
+   "key_numbers": "Close US$115,68 (-8,19%, -US$10,32) · +40% vs IPO US$83 · 52-wk range US$73,85-128,27 · Russell inclusion 14 Dec · first lock-up reported 15 Dec",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1435",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/08/anthropic-stock-up-40-since-ipo-what-happens-next/"
+    },
+    {
+     "label": "KuCoin",
+     "url": "https://www.kucoin.com/news/flash/anthropic-s-first-major-share-unlock-set-for-december-15-2026"
+    }
+   ],
+   "why_it_matters": "A follow-up on the stock our earlier video compared with BEI; lock-up expiry can move the price.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Fool article 8 Dec; lock-up dates not independently verified",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "TECH",
+   "event": "Digital Realty Bersama began building phase 2 of its CGK11 data centre in Jakarta, adding 32 MW capacity.",
+   "key_numbers": "CGK11 phase 2 · 32 MW",
+   "storyline": "ai-data-centres",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261207153738-37-791722/digital-realty-bersama-mulai-bangun-cgk11-fase-2-uber-kapasitas-32mw"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b17c4684d1bd/digital-realty-perbesar-data-center-jakarta-antisipasi-lonjakan-kebutuhan-ai"
+    }
+   ],
+   "why_it_matters": "AI demand is driving new data-centre capacity in Jakarta.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Headline only; article not opened",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-05",
+   "category": "TECH",
+   "event": "Telkomsel said its network in Papua is gradually recovering after unrest, denying it limited signal at riot locations; recovery was not yet 100% as of 4 Dec.",
+   "key_numbers": "Recovery not 100% (4 Dec) · gradual recovery (5 Dec)",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b13baa0c8ec7/jaringan-telkomsel-di-papua-berangsur-pulih"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b12cf037142e/telkomsel-bantah-batasi-sinyal-di-lokasi-kerusuhan-papua-masih-belum-pulih-100"
+    }
+   ],
+   "why_it_matters": "Connectivity in unrest areas and who controls it.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Katadata digital page headlines; Menkomdigi also commented (detikInet, headline only)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-05",
+   "category": "TECH",
+   "event": "DPR members proposed halting all online lending (pinjol), with Cak Imin referring to a Prabowo instruction; KPPU separately fined Rp772.7 B, mostly in pinjol cases.",
+   "key_numbers": "KPPU fine Rp772,7 B (mostly pinjol) · DPR proposal to halt all pinjol (details not read)",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/fintech/6b1365f11d274/dpr-usul-seluruh-pinjol-dihentikan-cak-imin-singgung-instruksi-prabowo"
+    }
+   ],
+   "why_it_matters": "Millions of borrowers could lose pinjol access, and unwanted pinjol offers are in the news.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Katadata headline; CNBC tech 8 Dec runs a how-to on blocking pinjol offers (headline #4); page unreadable",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "detikInet article on FBI probe of Alice Huang and Katadata pinjol article blocked (logged in blocked-domains.txt)",
+  "No new development found for google-youtube-channels or chip-ram-prices beyond the Xiaomi 18 Pro launch today (E1347, price not confirmed)",
+  "WhatsApp travel eSIM/ATSI (E1429) and IASC 780.706 reports (E1431) already known; nothing new",
+  "Digital Realty and pinjol items rest on headlines only"
+ ]
+}

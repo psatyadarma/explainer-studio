@@ -1,0 +1,328 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-09",
+ "checked": [
+  "detikFinance bursa-dan-valas page",
+  "CNBC Indonesia market (IHSG 8 Dec close, Nov foreign selling)",
+  "IHSG/rupiah close 8 Dec",
+  "BI reserves Nov",
+  "BPS (inflation 1 Dec already known E1324)",
+  "APBN deficit Nov",
+  "OJK free float / BEI IPO ban (E1357 known)",
+  "IPO queue",
+  "Fed/FOMC",
+  "BI RDG date and BI-Rate",
+  "Bitcoin",
+  "fuel prices (unchanged Dec)",
+  "storylines msci-reclassification, rupiah, crypto-hacks, chip-ram-prices"
+ ],
+ "events": [
+  {
+   "date": "2026-12-08",
+   "category": "MKT",
+   "event": "The IHSG closed down 0.10% at 5,352.62 on 8 December, its fifth straight losing session, while the rupiah closed at Rp18,402 per dollar, with analysts citing Middle East tensions and uncertainty over the MPR vice-president election.",
+   "key_numbers": "IHSG 5,352.62 (-5.38 pts, -0.10%) · open 5,366.01, high 5,394.83, low 5,328.10 · 5 sessions down total -2.26% · volume 154.89 mn lots, Rp5.54 T · rupiah Rp18,402 (-0.02%, prev Rp18,398) · analyst range 9 Dec Rp18,400-18,450, one week Rp18,350-18,550",
+   "storyline": "msci-reclassification",
+   "update_of": "E1471",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261208154130-17-792102/ihsg-ditutup-melemah-010-ke-level-535262"
+    },
+    {
+     "label": "IDX Channel",
+     "url": "https://www.idxchannel.com/market-news/rupiah-ditutup-melemah-ke-rp18402-dibayangi-gejolak-timur-tengah-hingga-ketidakpastian-politik"
+    },
+    {
+     "label": "Investor.id",
+     "url": "https://investor.id/market/464943/awan-gelap-kembali-selimuti-nasib-rupiah"
+    }
+   ],
+   "why_it_matters": "Rupiah stays near record weakness, which pushes up prices of imported goods and fuel.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC/detik daily close headlines; several outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "MKT",
+   "event": "Bank Indonesia's November Consumer Confidence Index edged down to 119.7 from 119.9 in October, still in the optimistic zone.",
+   "key_numbers": "IKK Nov 119.7 · Oct 119.9 · optimistic zone above 100 · concerns: staple food prices, purchasing power",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Investor.id",
+     "url": "https://investor.id/market/464943/awan-gelap-kembali-selimuti-nasib-rupiah"
+    }
+   ],
+   "why_it_matters": "Shows whether households feel safe enough to keep spending.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "ECO",
+   "event": "Bank Indonesia reported foreign exchange reserves rose US$1.1 billion to US$147.9 billion at end-November 2026, helped by global sukuk and bond issuance and tax receipts, despite BI's rupiah defence.",
+   "key_numbers": "Reserves US$147.9 B (Oct US$146.8 B, +US$1.1 B) · 5.2 months of imports (5.1 incl. government debt service) · benchmark ~3 months",
+   "storyline": "rupiah",
+   "update_of": "E1416",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261207100044-4-791582/breaking-cadangan-devisa-naik-us-11-m-jadi-us-1479-m-di-november"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261207104727-78-1435765/cadangan-devisa-ri-naik-jadi-us-1479-m-pada-november-2026"
+    }
+   ],
+   "why_it_matters": "Reserves are BI's ammunition to hold the rupiah; the rise looks reassuring but part came from new government debt.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by many outlets 7 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "ECO",
+   "event": "The Finance Ministry reported the 2026 state budget (APBN) deficit at Rp464.7 trillion, 1.80% of GDP, through end-November, with Minister Suahasil saying it is on track and spending will rise in December.",
+   "key_numbers": "Deficit Rp464.7 T = 1.80% of GDP · revenue Rp2,919 T (92.6% of Rp3,153.6 T target) · spending Rp3,383.7 T (88.1% of Rp3,842.7 T ceiling) · full-year outlook 2.68% of GDP (another reported figure 2.85%) · legal cap 3%",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://nasional.kontan.co.id/news/menkeu-defisit-apbn-2026-capai-rp-4647-triliun-per-november-2026-setara-180-pdb"
+    },
+    {
+     "label": "Investortrust",
+     "url": "https://investortrust.id/macro/124789/menkeu-ungkap-posisi-apbn-november-2026-defisit-1-8-dari-pdb"
+    },
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/ekonomi/2612070218/defisit-apbn-tembus-rp-4647-triliun-per-november-2026-menkeu-masih-on-track?page=all"
+    }
+   ],
+   "why_it_matters": "Shows how close the government is to the 3% deficit ceiling while the rupiah weakens.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "widely reported 7 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "MKT",
+   "event": "CNBC Indonesia reported foreign net selling on the Indonesian stock exchange fell to about Rp2.76 trillion in November from about Rp16.88 trillion in October, as the IHSG ended November up 6.67% month on month at 5,394.",
+   "key_numbers": "Foreign net sell Nov ~Rp2.76 T vs Oct ~Rp16.88 T (drop Rp14.12 T) · IHSG end-Nov 5,394 (+6.67% m/m) · OJK cites steady trading, bigger domestic investor base",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261208130513-17-791992/tekanan-mereda-aksi-jual-di-bursa-ri-november-2026-susut-rp1412-t"
+    }
+   ],
+   "why_it_matters": "Foreign selling has eased since the MSCI shock, though the index is still far below its October level.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "MKT",
+   "event": "OJK said 325 listed companies had not met the 15% minimum free float as of 30 September 2026: 241 small ones (market cap under Rp5 trillion) have until 31 March 2029 and 84 larger ones until 31 March 2027, while BEI set up a task force and help desk.",
+   "key_numbers": "325 emiten below 15% free float (30 Sep 2026) · 241 with market cap <Rp5 T, deadline 31 Mar 2029 · 84 with >Rp5 T, deadline 31 Mar 2027 · reported separately: 63 firms interim 12.5%, 15% by 31 Mar 2028 (does not fit 325 total)",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8350827/ojk-ungkap-325-emiten-belum-penuhi-free-float-15-ini-batas-waktunya"
+    },
+    {
+     "label": "Periskop",
+     "url": "https://periskop.id/pasar-modal/20261203/free-float-15-belum-tercapai-ojk-ungkap-langkah-yang-sudah-disiapkan"
+    }
+   ],
+   "why_it_matters": "Free float is one of MSCI's core complaints; the number of firms short of it shows how big the fix is.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "several outlets 3-8 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "MKT",
+   "event": "BEI said seven companies are queuing for IPOs at end-2026, three with assets above Rp250 billion, after BEI cut its 2026 IPO target to 15 from 50 and expects 25 IPOs in 2027.",
+   "key_numbers": "7 in queue (3 basic materials, 1 energy, 1 financial, 2 healthcare) · 3 jumbo >Rp250 B, 4 mid Rp50-250 B · 7 IPOs listed YTD to 4 Dec raising Rp2.16 T · 2026 target cut 50 -> 15 · 2027 target 25",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261207054816-17-791533/akhir-tahun-ada-7-perusahaan-antre-ipo-3-calon-emiten-beraset-jumbo"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8784540/bocoran-7-perusahaan-antre-ipo"
+    }
+   ],
+   "why_it_matters": "IPO activity is a gauge of confidence; 7 listings this year versus a target of 50 shows how weak it has been.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "detik headline 5 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-05",
+   "category": "MKT",
+   "event": "Bitcoin rebounded to about US$47,600 on 8 December after falling about 12% in 24 hours to around US$44,000 (low US$41,000) on 5 December, with quantum-computing fears and about US$987 million in liquidations cited.",
+   "key_numbers": "BTC ~US$47,610 on 8 Dec (+2.24%) per JournalArta · 5 Dec: ~US$44,000, -12% in 24h, -25% over the week, low US$41,000 · liquidations ~US$987 M (US$678 M longs) · futures net selling ~US$8.3 B",
+   "storyline": "crypto-hacks",
+   "update_of": "E1448",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/fintech/d-8785356/harga-bitcoin-anjlok-ini-biang-keroknya"
+    },
+    {
+     "label": "JournalArta",
+     "url": "https://journalarta.com/news/2026/12/08/btc-usd-hari-ini-selasa-8-desember-2026/"
+    }
+   ],
+   "why_it_matters": "About 22 million Indonesian crypto accounts are exposed to the swing.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik/Okezone/Suara 5-6 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "GLB",
+   "event": "The US Fed concludes its 8-9 December meeting with a 25 bp rate hike widely expected; the decision lands at about 02:00 WIB on 10 December, and Indonesian analysts warn it could press the IHSG and rupiah.",
+   "key_numbers": "FOMC 8-9 Dec, announcement 10 Dec ~02:00 WIB · 25 bp hike expected · rupiah Rp18,402 · analyst week range Rp18,350-18,550 · BI RDG next 15-16 Dec, BI-Rate now 6.00% (raised 25 bp on 18 Nov)",
+   "storyline": "rupiah",
+   "update_of": "E1450",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Pintu News",
+     "url": "https://pintu.co.id/news/306962-investasi-dollar-pekan-keputusan-the-fed-suku-bunga-desember-2026"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://money.kompas.com/read/2026/11/19/163957026/pejabat-the-fed-dorong-kenaikan-suku-bunga-pada-desember-2026"
+    }
+   ],
+   "why_it_matters": "A Fed hike strengthens the dollar and can push the rupiah and your imported-goods prices further.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "every outlet's Fed-week preview",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "MKT",
+   "event": "Bank Indonesia holds its December Board of Governors meeting (RDG) on 15-16 December, after raising the BI-Rate by 25 bp to 6.00% on 18 November.",
+   "key_numbers": "RDG 15-16 Dec 2026 · BI-Rate 6.00% · deposit facility 5.25% · lending facility 6.75% · Nov hike +25 bp (earlier 5.75%)",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://finansial.bisnis.com/read/20261118/11/2022401/breaking-bank-indonesia-kerek-bi-rate-jadi-6-pada-november-2026"
+    },
+    {
+     "label": "Bloomberg Technoz",
+     "url": "https://www.bloombergtechnoz.com/detail-news/128231/rangkuman-keputusan-bi-november-2026-bi-rate-naik-jadi-6"
+    }
+   ],
+   "why_it_matters": "The BI-Rate sets loan and deposit rates, including mortgages and vehicle loans.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 0,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Net foreign flow for 8 Dec not found",
+  "Names of the 7 IPO candidates not published in sources opened",
+  "Free float figures inconsistent (325 vs 63 firms at 12.5%)",
+  "Storyline rupiah file still shows BI-Rate 5.75%; BI raised to 6.00% on 18 Nov (update needed)",
+  "Did not read Bisnis/Antara section pages (not reachable via search-returned URLs)"
+ ]
+}
