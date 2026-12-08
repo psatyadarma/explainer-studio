@@ -19,10 +19,19 @@ Status: **ACTIVE** · Category: tech/markets (Nvidia leadership, AI chips) · Re
 | 23 Nov 2026 | Board unanimously reinstates Huang after consulting senior US officials; close US$165,05, +31,48%, best day since May 2003, nearly US$1 T added | 8-K, Fortune, Yahoo Finance |
 | 24 Nov 2026 | Close US$155,38, -5,86% as US tech rally fades | Yahoo Finance, Kontan |
 | 25 Nov 2026 | PART 2 live 19:00: "Pria ini mundur, lalu dipanggil balik jadi bos." (person_collage, block subs, standard 88.4 s) | IG DgKX32HhCdH, YT hy4ITpC3o6w |
+| 8 Dec 2026 | PART 3 live 19:00: "Pria ini bilang \"tidak ingat\" 138 kali." (person_collage, block subs, standard 87.17 s) | IG https://www.instagram.com/reel/Dgr2M1qSF9V/ , YT https://www.youtube.com/watch?v=XH3RnfgQo6M |
 
 ## Video history
 - PART 1 (10 Nov, kamu_stakes, 88.0 s): IG 118 / YT 153 at 72 h.
 - PART 2 (25 Nov): scale (>4x APBN 2026) + next-day turn. User feedback ~15:35: focus on his effect (one man's return moving ~US$1 T), not the backstory.
+
+- PART 3 (8 Dec, Pratama, hook person_collage, hook-critic 12/14, rubric 9/12, 87.17 s): House transcript count (138x "I do not recall", 122x "I don't know", 253 pages, 1 Dec interview ~12 h under oath, released 4 Dec). Turn: "lupa bukan bukti" (AG Blanche, CBS 6 Dec: no conclusion that Huang/Nvidia broke the law, "untuk saat ini"; Megaspeed probe continues; Megaspeed and Huang deny). Small Indonesia link: ~US$340 juta Megaspeed project (Reuters, not confirmed fulfilled). Affair and ex-Megaspeed exec left out on purpose. Metrics not yet pulled (24 h due 9 Dec 19:00).
+
+## PART 4 leads (18:00 news check 8 Dec; UNVERIFIED, headlines only)
+- Nvidia lawyer reportedly contradicted Huang on when he learnt of the Megaspeed sales halt (Malay Mail, 8 Dec): https://www.malaymail.com/news/world/2026/12/08/nvidia-lawyer-contradicts-jensen-huang-over-when-he-learnt-of-megaspeed-sales-halt/246396
+- DOJ reportedly views Nvidia as cooperative while probing ex-Megaspeed exec Alice Huang Le as a possible foreign agent (Caproasia, 8 Dec).
+- Nvidia filed an NT 10-Q (late quarterly report notice) with the SEC: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm
+- Verify all three from primary or wire sources before use.
 
 ## What to watch next
 - Outcome of the independent-director committee probe on the foreign-intelligence reports (8-K); any US congressional or official follow-up.
