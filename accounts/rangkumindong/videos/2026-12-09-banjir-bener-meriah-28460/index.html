@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Banjir Bener Meriah 4.489 → 28.460 — Rangkumin Dong</title>
+<link rel="stylesheet" href="../../../../styles/sticker/sticker.css">
+<script src="../../../../styles/sticker/sticker.js"></script>
+<script>window.SUB_MODE = "word"; window.SUB_LEAD = 0.0; /* last word-mode QA (7 Des) passed at lead 0 */</script>
+<script src="build/timing.js"></script>
+<style>
+  .zone { position: absolute; width: 1080px; height: 1920px; }
+  .big { font-weight: 900; letter-spacing: -6px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 26px 18px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; font-variant-numeric: tabular-nums; }
+  .chip small { display: block; font-weight: 700; font-size: 26px; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 28px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stampx small { display: block; font-size: .42em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .stampx.g { color: #2E9E5B; border-color: #2E9E5B; }
+  .stampx.s { color: var(--slate); border-color: var(--slate); }
+  .lbar { background: var(--ink); color: var(--hi); font-weight: 900; font-size: 44px; letter-spacing: 3px; padding: 8px 22px 12px; border-radius: 8px; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 26px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 26px; padding: 4px 14px 7px; border-radius: 10px; letter-spacing: .5px; white-space: nowrap; }
+  .tc { font-weight: 900; font-size: 74px; letter-spacing: -1px; line-height: 1; padding: 14px 34px 24px; border-radius: 26px; white-space: nowrap; }
+  .tc.k { background: var(--ink); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  .tc.a { background: var(--accent); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  .name { background: #fff; border-radius: 16px; padding: 12px 22px; font-weight: 900; font-size: 40px; line-height: 1.1;
+          box-shadow: 0 0 0 7px #fff, 0 14px 24px rgba(27,36,48,.2); white-space: nowrap; text-align: center; }
+  .name small { display: block; font-weight: 700; font-size: 25px; color: var(--slate); }
+  .qcard { width: 880px; background: #fff; border-radius: 30px; padding: 34px 40px 40px; text-align: center; border: 8px solid #1B2430;
+           box-shadow: 0 18px 26px rgba(27,36,48,.2); }
+  .qcard .q { font-weight: 900; font-size: 76px; letter-spacing: -2px; line-height: 1.05; }
+  .qcard .q span { color: var(--accent); }
+  .qcard .s { font-weight: 800; font-size: 32px; color: var(--slate); margin-top: 14px; }
+  .bar { position: absolute; width: 230px; bottom: 0; border-radius: 18px 18px 6px 6px; box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.2); }
+  .card { width: 390px; background: #fff; border-radius: 28px; box-shadow: 0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.2);
+          display: flex; flex-direction: column; align-items: center; overflow: hidden; padding-bottom: 26px; }
+  .card .hd { width: 100%; text-align: center; color: #fff; font-weight: 900; font-size: 38px; letter-spacing: -1px; padding: 14px 10px 18px; line-height: 1.05; }
+  .card .n { font-weight: 900; font-size: 190px; letter-spacing: -6px; line-height: 1; margin-top: 18px; font-variant-numeric: tabular-nums; }
+  .card .u { font-weight: 900; font-size: 44px; letter-spacing: -1px; }
+  .card .tx { font-weight: 900; font-size: 46px; text-align: center; line-height: 1.08; letter-spacing: -1px; margin-top: 26px; }
+  .card .tx small { display: block; font-size: 26px; color: var(--slate); font-weight: 700; letter-spacing: 0; margin-top: 6px; }
+  .dot { position: absolute; width: 64px; height: 64px; }
+  .arrowR { position: absolute; height: 0; border-top: 14px solid var(--ink); }
+  .arrowR::after { content: ''; position: absolute; right: -8px; top: -27px; border-left: 34px solid var(--ink); border-top: 20px solid transparent; border-bottom: 20px solid transparent; }
+  #endcard { position: absolute; inset: 0; z-index: 8; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 22px; background: var(--paper); opacity: 0; }
+  #endcard .logo { background: var(--accent); color: #fff; font-weight: 900; font-size: 116px; letter-spacing: -4px;
+                   padding: 30px 58px 40px; border-radius: 44px; line-height: .95; text-align: center; transform: rotate(-3deg); }
+  #endcard .tl2 { font-weight: 800; font-size: 54px; color: var(--slate); }
+  #endcard .h { font-weight: 900; font-size: 50px; background: var(--ink); color: #fff; padding: 12px 26px; border-radius: 16px; }
+  #endcard .src { font-weight: 700; font-size: 30px; color: var(--slate); margin-top: 6px; text-align: center; line-height: 1.4; max-width: 900px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- z0 (0,0): hook, shock_number. Title card is the cover from frame 0 -->
+    <div id="z0" class="zone" style="left:0; top:0;">
+      <div id="hT1" class="abs tc a" style="left:540px; top:360px; font-size:104px;">JADI 6× LIPAT</div>
+      <div id="hT2" class="abs tc k" style="left:540px; top:500px; font-size:86px;">DALAM SEHARI</div>
+      <div id="hPl" class="abs tag light sticker" style="left:540px; top:628px; font-size:38px;">Banjir · Bener Meriah, Aceh</div>
+      <div id="hC1" class="abs chip" style="left:285px; top:805px; font-size:84px;">4.489<small>warga · Senin 09.30 WIB</small></div>
+      <div id="hAr" class="abs" style="left:540px; top:790px; width:110px; height:60px;"><div class="arrowR" style="left:0; top:24px; width:96px;"></div></div>
+      <div id="hC2" class="abs chip" style="left:800px; top:805px; font-size:84px; color:var(--accent);"><span id="hC2v">4.489</span><small>jiwa · Senin 23.55 WIB</small></div>
+      <div id="hNt" class="abs ill" style="left:540px; top:935px; font-size:26px;">data BNPB · "6×" = hitungan kami: 28.460 ÷ 4.489 ≈ 6,3</div>
+      <div id="hCl" class="abs sticker-svg" style="left:255px; top:1085px;"></div>
+      <div id="hClL" class="abs chip" style="left:255px; top:1215px; font-size:40px;">nambah?</div>
+      <div id="hQ" class="abs big" style="left:540px; top:1110px; font-size:190px; color:var(--accent);">?</div>
+      <div id="hCb" class="abs sticker-svg" style="left:825px; top:1080px;"></div>
+      <div id="hCbL" class="abs chip" style="left:825px; top:1215px; font-size:40px;">baru ketahuan?</div>
+    </div>
+
+    <!-- zT: tagline -->
+    <div id="zT" class="zone" style="left:1240px; top:0;">
+      <div id="stamp" class="abs stamp sticker" style="left:540px; top:860px; font-size:110px;">Rangkumin dong!</div>
+    </div>
+
+    <!-- zA: l1 map Indonesia -> Aceh -> Bener Meriah; banjir bandang + longsor -->
+    <div id="zA" class="zone" style="left:2480px; top:0;">
+      <div id="aDy" class="abs day" style="left:540px; top:330px;">SEJAK SABTU · <b>5 DES</b></div>
+      <div id="aMapW" class="abs" style="left:540px; top:690px; width:880px; height:411px; border-radius:30px; background:#CFE3EE; box-shadow:0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.2); overflow:hidden;">
+        <svg id="aMap" width="880" height="411" viewBox="0 0 900 420"></svg></div>
+      <div id="aPinL" class="abs lbar" style="left:540px; top:940px; font-size:46px;">BENER MERIAH, ACEH</div>
+      <div id="aRn" class="abs sticker-svg" style="left:280px; top:1090px;"></div>
+      <div id="aRnL" class="abs chip" style="left:280px; top:1220px; font-size:38px;">banjir bandang</div>
+      <div id="aLs" class="abs sticker-svg" style="left:800px; top:1090px;"></div>
+      <div id="aLsL" class="abs chip" style="left:800px; top:1220px; font-size:38px;">longsor</div>
+    </div>
+
+    <!-- zB: l2-l3 two bars at exact scale (4.489 vs 28.460) -->
+    <div id="zB" class="zone" style="left:3720px; top:0;">
+      <div id="bNm" class="abs name" style="left:470px; top:330px;">BNPB<small>Badan Nasional Penanggulangan Bencana</small></div>
+      <div id="bClk" class="abs sticker-svg" style="left:540px; top:340px;"></div>
+      <div id="bBars" class="abs" style="left:540px; top:860px; width:760px; height:600px;">
+        <div id="bB1" class="bar" style="left:35px; height:0; background:var(--slate);"></div>
+        <div id="bB2" class="bar" style="left:495px; height:0; background:var(--accent);"></div>
+      </div>
+      <div id="bN1" class="abs big" style="left:265px; top:1050px; font-size:80px; letter-spacing:-3px;">0</div>
+      <div id="bN2" class="abs big" style="left:725px; top:1050px; font-size:80px; letter-spacing:-3px; color:var(--accent);">0</div>
+      <div id="bL1" class="abs chip" style="left:265px; top:1225px; font-size:34px;">Senin pagi<small>09.30 WIB</small></div>
+      <div id="bL2" class="abs chip" style="left:725px; top:1225px; font-size:34px;">Senin malam<small>23.55 WIB</small></div>
+      <div id="bPpl" class="abs sticker-svg" style="left:725px; top:720px;"></div>
+      <div id="bPplL" class="abs chip" style="left:725px; top:910px; font-size:40px;"><span id="bPplV">0</span> warga<small>terdampak · data BNPB</small></div>
+      <div id="bCb" class="abs sticker-svg" style="left:860px; top:330px;"></div>
+      <div id="bS1" class="abs stampx" style="left:265px; top:600px; font-size:64px;">DI.</div>
+      <div id="bS2" class="abs stampx" style="left:265px; top:720px; font-size:64px;">HARI.</div>
+      <div id="bS3" class="abs stampx" style="left:265px; top:840px; font-size:64px;">YANG SAMA.</div>
+    </div>
+
+    <!-- zC: l4 38 desa, 20 terisolasi (illustrative dots) -->
+    <div id="zC" class="zone" style="left:0; top:2400px;">
+      <div id="cHd" class="abs lbar" style="left:540px; top:330px;">DI LAPANGAN</div>
+      <div id="cIl" class="abs ill" style="left:540px; top:425px;">1 titik = 1 desa · ilustrasi, bukan lokasi asli</div>
+      <div id="cDots" class="abs" style="left:540px; top:705px; width:760px; height:420px;"></div>
+      <div id="cN" class="abs chip" style="left:300px; top:1030px; font-size:60px;"><span id="cNv">0</span> desa<small>terdampak</small></div>
+      <div id="cI" class="abs stampx" style="left:760px; top:1030px; font-size:60px;"><span id="cIv">0</span> desa<small>terisolasi</small></div>
+      <div id="cSrc" class="abs ill" style="left:540px; top:1165px; font-size:24px;">data BPBD Bener Meriah</div>
+    </div>
+
+    <!-- zD: l5 jalan nasional Bireuen–Takengon putus; 22 ruas jalan -->
+    <div id="zD" class="zone" style="left:1240px; top:2400px;">
+      <div id="dHd" class="abs lbar" style="left:540px; top:410px;">JALAN NASIONAL</div>
+      <div id="dRd" class="abs" style="left:500px; top:740px; width:820px; height:440px;"></div>
+      <div id="dB" class="abs name" style="left:170px; top:575px; font-size:36px;">Bireuen</div>
+      <div id="dT" class="abs name" style="left:690px; top:1000px; font-size:36px;">Takengon</div>
+      <div id="dX" class="abs stampx" style="left:520px; top:660px; font-size:56px; transform:rotate(-8deg)">PUTUS</div>
+      <div id="dN" class="abs stampx" style="left:540px; top:1140px; font-size:72px;"><span id="dNv">0</span> RUAS JALAN<small>terputus</small></div>
+    </div>
+
+    <!-- zE: l6 tidak ada korban jiwa, 5 luka -->
+    <div id="zE" class="zone" style="left:2480px; top:2400px;">
+      <div id="eCk" class="abs sticker-svg" style="left:540px; top:560px;"></div>
+      <div id="eSt" class="abs stampx g" style="left:540px; top:830px; font-size:72px;">TIDAK ADA<br>KORBAN JIWA</div>
+      <div id="eL" class="abs chip" style="left:540px; top:1060px; font-size:56px;">5 orang luka-luka</div>
+      <div id="eSrc" class="abs ill" style="left:540px; top:1170px; font-size:24px;">data BPBD Bener Meriah</div>
+    </div>
+
+    <!-- zF: l7 TAPI, kenapa angkanya lompat? -->
+    <div id="zF" class="zone" style="left:3720px; top:2400px;">
+      <div id="fHd" class="abs headline" style="left:540px; top:400px; font-size:150px;"><span class="acc">TAPI,</span></div>
+      <div id="fJ" class="abs sticker-svg" style="left:540px; top:800px;"></div>
+      <div id="fQ" class="abs chip" style="left:540px; top:1120px; font-size:58px;">kenapa bisa <span style="color:var(--accent)">lompat?</span></div>
+    </div>
+
+    <!-- zG: l8 kata BNPB: hasil pembaruan data -->
+    <div id="zG" class="zone" style="left:0; top:4800px;">
+      <div id="gNm" class="abs name" style="left:540px; top:350px;">kata BNPB<small>soal angka 28.460 jiwa</small></div>
+      <div id="gQ" class="abs qcard" style="left:540px; top:650px;"><div class="q">hasil<br><span>"pembaruan data"</span></div></div>
+      <div id="gCb" class="abs sticker-svg" style="left:540px; top:1040px;"></div>
+    </div>
+
+    <!-- zH: l9 7 kecamatan -> 10 kecamatan, 70 titik -->
+    <div id="zH" class="zone" style="left:1240px; top:4800px;">
+      <div id="hK1" class="abs card" style="left:285px; top:690px;"><div class="hd" style="background:var(--slate)">Data Senin pagi<br><small style="font-size:26px; font-weight:800;">BNPB · 09.30 WIB</small></div>
+        <div class="n" id="hK1v" style="color:var(--slate)">7</div><div class="u">kecamatan</div></div>
+      <div id="hKa" class="abs" style="left:540px; top:690px; width:90px; height:60px;"><div class="arrowR" style="left:0; top:24px; width:76px;"></div></div>
+      <div id="hK2" class="abs card" style="left:775px; top:690px;"><div class="hd" style="background:var(--accent)">Laporan BPBD<br><small style="font-size:26px; font-weight:800;">berikutnya</small></div>
+        <div class="n" id="hK2v" style="color:var(--accent)">10</div><div class="u">kecamatan</div></div>
+      <div id="hT" class="abs stampx" style="left:540px; top:1110px; font-size:72px;"><span id="hTv">0</span> TITIK BENCANA</div>
+    </div>
+
+    <!-- zI: l10 banjir susulan terjadi vs belum ada keterangan resmi -->
+    <div id="zI" class="zone" style="left:2480px; top:4800px;">
+      <div id="iL" class="abs card" style="left:285px; top:700px; height:600px;"><div class="hd" style="background:#2E9E5B">Banjir susulan</div>
+        <div id="iLk" style="margin-top:40px;"></div>
+        <div class="tx">memang<br>terjadi</div></div>
+      <div id="iR" class="abs card" style="left:775px; top:700px; height:600px;"><div class="hd" style="background:var(--slate)">Lonjakan karena<br>banjir baru?</div>
+        <div class="n" style="color:var(--slate); font-size:150px; margin-top:20px;">?</div>
+        <div class="tx" style="margin-top:6px;">belum ada<br>keterangan<br>resmi</div></div>
+      <div id="iDt" class="abs ill" style="left:775px; top:1045px; font-size:24px;">per 9 Des 2026</div>
+    </div>
+
+    <!-- zJ: l11 bencana kedua dalam setahun: Nov 2025 -> Des 2026 -->
+    <div id="zJ" class="zone" style="left:3720px; top:4800px;">
+      <div id="jHs" class="abs sticker-svg" style="left:540px; top:760px;"></div>
+      <div id="jHsL" class="abs chip" style="left:540px; top:960px; font-size:42px;">warga Bener Meriah</div>
+      <div id="jHd" class="abs lbar" style="left:540px; top:340px; font-size:46px;">BENCANA KEDUA DALAM SETAHUN</div>
+      <div id="jC1" class="abs sticker-svg" style="left:280px; top:760px;"></div>
+      <div id="jC1L" class="abs chip" style="left:280px; top:1010px; font-size:38px;">banjir besar</div>
+      <div id="jAr" class="abs" style="left:540px; top:740px; width:110px; height:60px;"><div class="arrowR" style="left:0; top:24px; width:96px;"></div></div>
+      <div id="jC2" class="abs sticker-svg" style="left:800px; top:760px;"></div>
+      <div id="jC2L" class="abs chip" style="left:800px; top:1010px; font-size:38px; color:var(--accent);">banjir bandang lagi</div>
+    </div>
+
+    <!-- zK: l12 tanggap darurat s.d. 19 Des; 1.100 prajurit TNI -->
+    <div id="zK" class="zone" style="left:0; top:7200px;">
+      <div id="kHd" class="abs lbar" style="left:540px; top:340px; font-size:46px;">TANGGAP DARURAT</div>
+      <div id="kCal" class="abs sticker-svg" style="left:290px; top:690px;"></div>
+      <div id="kSd" class="abs chip" style="left:290px; top:900px; font-size:38px; background:#FFD23F;">berlaku s.d. 19 Des</div>
+      <div id="kHm" class="abs sticker-svg" style="left:790px; top:690px;"></div>
+      <div id="kN" class="abs stampx" style="left:540px; top:1080px; font-size:76px;"><span id="kNv">0</span> PRAJURIT TNI<small>dikerahkan</small></div>
+      <div id="kSrc" class="abs ill" style="left:540px; top:1210px; font-size:24px;">kata Pangdam Iskandar Muda</div>
+    </div>
+
+    <!-- zL: l13 angka pertama vs angka akhir? 20 desa masih terputus -->
+    <div id="zL" class="zone" style="left:1240px; top:7200px;">
+      <div id="lA" class="abs card" style="left:285px; top:640px;"><div class="hd" style="background:var(--slate)">angka pertama</div>
+        <div class="n" style="color:var(--slate); font-size:120px; margin-top:30px;">4.489</div><div class="u" style="font-size:32px; color:var(--slate)">Senin pagi</div></div>
+      <div id="lNe" class="abs big" style="left:540px; top:640px; font-size:110px; color:var(--ink);">≠</div>
+      <div id="lB" class="abs card" style="left:775px; top:640px;"><div class="hd" style="background:var(--accent)">angka akhir?</div>
+        <div class="n" style="color:var(--accent); font-size:120px; margin-top:30px;">???</div><div class="u" style="font-size:32px; color:var(--slate)">masih didata</div></div>
+      <div id="lPc" class="abs sticker-svg" style="left:900px; top:860px;"></div>
+      <div id="lD" class="abs stampx" style="left:540px; top:1080px; font-size:64px;">20 DESA<small>masih terputus</small></div>
+    </div>
+
+    <!-- zQ: CTA -->
+    <div id="zQ" class="zone" style="left:2480px; top:7200px;">
+      <div id="qHd" class="abs headline" style="left:540px; top:430px; font-size:84px; white-space:nowrap;">Apa yang paling<br><span class="acc">dibutuhkan?</span></div>
+      <div id="qW" class="abs chip" style="left:540px; top:690px; font-size:48px;">warga di desa yang terisolasi</div>
+      <div id="qCm" class="abs sticker-svg" style="left:380px; top:930px;"></div>
+      <div id="qKm" class="abs chip" style="left:680px; top:930px; font-size:72px; background:#FFD23F;">Komen!</div>
+    </div>
+  </div>
+
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="endcard">
+    <div class="logo">RANGKUMIN<br>DONG</div>
+    <div class="tl2">Berita ribet? Rangkumin dong.</div>
+    <div class="h">Follow @rangkumindong</div>
+    <div class="src">Sumber: BNPB & BPBD Bener Meriah via Antara, iNews, Liputan6, tvOnenews, CNN Indonesia</div>
+    <div class="h" style="background:var(--accent);">Sumber di komentar</div>
+    <div class="src" style="font-size:26px; margin-top:0; color:var(--ink);">"6× lipat" = hitungan kami: 28.460 ÷ 4.489 ≈ 6,3<br>Angka bisa berubah seiring pendataan</div>
+  </div>
+  <div id="progress"></div>
+</div>
+
+<script>
+const MAP = {"W":900,"H":420,"target":"M845.4,212.3L845.7,268.9L846,325.8L830.6,311.4L813.0,307.9L808.7,312.9L786.7,313.5L794.1,299.2L805.0,294.4L800.5,275.4L792.2,260.8L758.6,246.1L744.3,244.6L718.3,228.6L713.2,237.0L706.6,238.5L702.6,232.2L702.6,224.7L689.4,216.1L708.0,209.9L720.3,210.2L718.9,205.6L693.5,205.6L686.7,195.3L671.2,192.1L663.9,183.5L687.2,179.3L696.1,173.7L723.9,180.8L726.6,187.2L731.5,215.2L749.4,225.6L763.9,207.2L783.7,196.8L799.1,196.8L814.0,202.8L826.8,209.0ZM567.8,321.9L569.5,325.3L569.9,330.7L558.6,343.8L543.7,347.6L541.7,345.5L543.2,339.6L550.7,328.8ZM727.8,287.0L726.1,273.8L729.2,267.6L732.8,261.7L736.7,266.8L736.7,275.1ZM445.1,95.6L435.2,111.2L447.9,127.7L444.9,135.6L464.4,151.6L443.9,153.7L438.1,165.5L438.8,181.2L422.2,193.0L421.7,210.3L415.1,236.8L412.5,230.6L392.8,238.5L386.0,227.9L373.6,226.9L365.0,221.3L344.4,227.5L338.1,219.2L326.7,220.1L312.5,218.1L309.8,194.9L301.2,190.0L292.8,175.2L290.5,160.1L292.5,144.0L302.7,132.5L305.7,144.1L317.5,153.9L328.7,150.4L339.7,151.6L349.8,142.9L358.1,141.3L374.5,146.2L388.6,142.5L397.5,118.4L404.2,112.4L410.1,92.6L430.0,92.6ZM644.0,215.8L663.1,220.9L669.3,234.1L654.8,227.0L640.3,225.5L630.5,226.7L618.5,226.1L622.6,216.5ZM600.8,233.0L588.8,229.8L585.4,222.3L603.0,221.5L607.3,227.2ZM619.1,129.6L620.4,139.1L630.6,140.6L632.2,147.7L631.3,162.8L622.3,161.1L619.7,171.6L626.8,180.8L622.0,182.9L615.0,171.9L609.9,149.8L613.4,135.9ZM532.5,152.1L552.3,151.4L569.5,138.8L572.5,142.7L558.6,159.9L545.5,163.2L528.9,159.8L500.0,160.7L484.9,163.2L482.5,176.3L497.9,191.7L507.3,183.8L539.6,177.9L538.2,185.9L530.6,183.4L523.1,193.6L507.8,200.3L524.2,222.5L521.1,228.4L536.6,248.5L536.5,259.9L527.3,265.0L520.5,258.9L528.8,244.7L511.8,251.4L507.5,246.6L509.8,239.9L497.3,229.7L498.6,212.8L487.0,218.1L488.5,238.3L489.2,263.2L478.2,265.7L470.8,260.6L475.7,244.6L473.0,227.8L465.8,227.7L460.4,215.8L467.6,204.5L470.1,190.7L478.7,164.6L482.3,157.5L497.1,144.6L510.6,149.7ZM486.8,345.9L463.9,333.5L480.0,330.1L489.1,335.4L495.2,340.8L494.1,345.5ZM505.0,315.6L516.5,314.3L532.0,307.9L529.5,317.6L503.5,322.6L480.4,320.5L480.4,314.0L494.1,310.4ZM451.6,312.6L462.3,311.2L466.6,318.6L446.6,322.1L434.6,324.5L425.3,324.3L431.2,314.3L440.8,314.1L445.4,307.9ZM282.4,278.7L284.7,284.9L318,286.7L321.8,279.5L353.9,287.8L360.2,299.2L386.1,302.4L407.4,312.7L387.6,319.4L368.6,312.4L352.9,312.8L335.0,311.5L318.8,308.4L298.7,301.7L286.0,300.0L278.7,302.2L247.2,295.0L244.2,287.5L228.3,286.2L240.2,269.6L261.2,270.6L275.2,277.4ZM211.1,186.1L214.0,198.1L220.1,207.8L232.8,209.3L241.2,220.3L236.8,241.9L236.2,268.8L217.0,269.1L202.4,254.6L180.2,240.4L172.8,229.9L159.7,215.8L151.1,202.8L137.9,178.6L122.6,164.1L117.6,149.2L111.2,135.7L95.6,124.8L86.6,109.9L73.5,100.2L55.4,81.1L54,72.3L65.0,73.0L91.9,76.3L107.2,93.3L120.6,105.1L130.1,112.3L146.5,130.9L164.2,131.2L178.7,143.1L188.7,157.6L201.9,165.5L195.0,179.6L204.9,185.6Z","others":"M845.4,212.3L875.4,224.3L907.4,234.2L919.4,243.1L929.0,251.8L931.7,262.1L960.5,272.8L964.7,282.1L948.7,283.9L952.6,295.6L968.1,307.0L979.3,325.6L989.2,325.0L988.5,332.8L1001.9,335.8L996.7,339.1L1015.1,346.5L1013.2,351.6L1001.7,352.8L997.4,348.2L982.6,346.3L965.1,343.6L951.6,332.4L941.8,322.8L932.8,307.4L910.2,299.8L895.6,304.8L885.0,310.6L887.2,323.5L873.6,329.5L863.9,326.6L846,325.8L845.7,268.9ZM1046.9,230.7L1053.5,236.3L1055.6,245.3L1050.2,249.9L1046.9,239.7L1042.9,232.9L1035.0,227.3L1025.2,219.9L1012.7,214.8L1017.5,210.6L1026.9,215.4L1032.7,219.3L1040.0,223.4ZM1023.7,268.6L1014.3,272.8L1005.4,276.9L996.2,276.9L982.0,271.8L972.1,267.0L973.6,261.6L989.1,264.1L998.6,262.8L1001.2,254.4L1003.7,254.0L1005.3,263.2L1015.2,261.9L1020.1,256.0L1029.7,249.7L1027.9,239.5L1038.2,239.2L1041.7,242.0L1041.4,251.7L1035.6,262.3L1026.5,263.7ZM1083.6,259.9L1088.9,263.8L1097.3,274.9L1105.5,280.8L1103.0,285.7L1098.2,287.4L1090.7,280.7L1083.1,269.6L1079.4,256.4L1081.8,254.7Z M567.8,321.9L569.8,317.8L584.7,313.8L596.8,313.2L602.2,311.0L608.8,313.2L602.4,318.0L584.4,325.6L569.9,330.7L569.5,325.3Z M225.8,-82.4L209.5,-84.9L187.2,-81.5L176.1,-66.7L180.2,-45.3L164.7,-53.4L149.8,-53.1L152.4,-67.0L137.1,-66.9L135.7,-47.4L126.4,-21.6L120.8,-6.0L122.0,6.6L133.2,7.1L140.3,23.1L143.4,38.3L153.1,48.3L163.5,50.3L172.5,59.3L166.8,66.5L155.4,68.6L154.1,59.6L139.9,52.0L136.9,55.1L130.1,48.4L127.1,39.8L117.9,29.9L109.5,21.6L106.7,31.9L103.4,22.2L105.3,11.2L110.4,-5.5L118.8,-23.6L128.3,-40.0L121.5,-56.2L121.8,-64.5L119.8,-74.4L108.2,-88.6L104.1,-97.6L110.1,-100.9L116.4,-116.6L109.4,-128.5L98.3,-141.7L90.0,-157.7L97.3,-161.0L105.2,-180.8L117.4,-181.6L127.5,-189.6L137.4,-193.9L144.9,-188.2L145.9,-177.2L157.6,-176.3L153.4,-157.0L153.8,-140.7L172.0,-151.6L177.2,-148.4L187.4,-148.9L190.8,-155.2L203.9,-154.0L217.1,-139.2L218.2,-121.3L232.2,-105.6L231.4,-90.4Z M210.5,-15.2L225.4,-22.3L243.6,-23.6L236.0,-34.3L265.2,-47.9L267.3,-69.2L263.3,-81.1L266.4,-99.0L262.0,-111.7L248.9,-124.3L238.0,-140.2L223.6,-161.7L202.9,-172.7L207.9,-179.3L219.0,-184.1L212.2,-200.2L190.9,-200.4L183.1,-217.2L173.0,-232.0L182.3,-236.6L196.1,-236.5L213.0,-238.6L227.7,-248.7L236.0,-241.6L251.9,-238.2L249.1,-227.4L257.4,-219.8L274.8,-214.9L251.7,-199.1L237.3,-181.6L233.5,-168.9L246.7,-149.6L262.9,-125.9L278.6,-114.8L289.2,-100.3L297.1,-67.3L294.8,-36.1L280.3,-24.4L260.5,-13.1L246.3,1.5L224.8,17.8L218.5,6.6L223.3,-5.2Z M89.2,-343.1L90.4,-335.7L84.4,-332.1L85.8,-320.1L73.4,-323.6L51.0,-310.2L51.5,-299.2L42.0,-283.0L41.1,-273.7L33.4,-258.1L19.9,-262.4L19.2,-242.8L15.2,-236.5L17.1,-228.5L8.6,-224.1L-0.5,-253.9L-5.2,-253.8L-8.1,-241.8L-17.6,-251.5L-12.2,-262.3L-4.5,-263.4L3.4,-279.5L-6.5,-282.8L-22.5,-282.5L-39.0,-285.1L-40.5,-298.4L-48.8,-299.4L-62.5,-307.8L-68.6,-294.7L-56.2,-284.5L-66.9,-277.4L-70.8,-270.5L-60.2,-265.3L-63.1,-253.9L-57.1,-239.8L-54.4,-224.3L-56.8,-217.5L-68.6,-217.7L-90.0,-213.9L-89.0,-199.9L-98.2,-189.0L-123.2,-176.6L-142.6,-155.1L-155.6,-143.6L-172.8,-131.7L-172.9,-123.4L-181.5,-118.9L-197.1,-112.5L-205.2,-111.5L-210.4,-97.8L-206.8,-74.6L-205.8,-59.8L-213.2,-43.0L-213.3,-13.0L-222.2,-12.1L-230.1,1.2L-224.8,7.0L-240.6,12.0L-246.4,23.9L-253.4,28.9L-269.8,12.5L-277.8,-11.9L-284.4,-29.7L-290.5,-38.1L-299.7,-55.1L-304.0,-77.4L-307.0,-88.5L-322.8,-113.2L-330,-148.3L-335.1,-171.6L-335.1,-193.9L-338.4,-211.3L-363.6,-200.2L-375.8,-202.4L-398.4,-224.9L-390.1,-231.7L-395.2,-239.1L-415.5,-255.1L-404.0,-267.7L-365.9,-267.7L-369.3,-284.1L-379.1,-293.8L-381.0,-308.6L-392.4,-317.3L-373.3,-337.8L-353.1,-336.3L-335.1,-357.0L-324.2,-377.1L-307.4,-397.3L-307.6,-411.7L-292.9,-423.5L-306.9,-433.7L-312.9,-447.7L-319.0,-465.9L-310.5,-475.0L-284.3,-469.9L-264.9,-473.0L-248.2,-490.8L-229.6,-466.1L-231.4,-449.0L-224.5,-438.4L-225.0,-427.9L-237.5,-430.7L-232.6,-408.2L-215.6,-395.3L-191.6,-381.3L-202.5,-372.2L-209.3,-353.6L-192.5,-346.2L-176.2,-336.6L-153.6,-325.6L-129.8,-323.1L-119.9,-313.2L-106.5,-311.3L-85.6,-306.8L-71.2,-307.1L-69.3,-314.8L-71.5,-327.2L-70.2,-335.6L-59.6,-339.7L-58.2,-324.3L-57.8,-320.4L-42.1,-313.0L-31.2,-316.1L-16.6,-314.8L-2.4,-315.3L-1.2,-327.3L-8.2,-333.5L5.6,-336.0L21.3,-350.6L41.4,-363.2L55.9,-358.3L68.2,-366.7L76.3,-354.4L70.5,-346.1Z M961.2,942.6L971.6,944.1L972.8,971.5L966.9,979.6L965.1,998.6L959.0,992.1L947.0,1008.7L943.4,1007.4L932.8,1006.6L922.1,986.3L919.8,970.9L909.8,950.7L910.2,940.2L921.5,942.2L938.3,950.1L947.7,947.0ZM588.2,757.1L569.9,767.6L554.8,772.4L551.5,783.2L545.1,791.7L530.4,792.2L519.6,794.0L504.2,790.2L491.8,792.5L479.9,793.5L469.6,804.6L464.6,803.7L455.8,809.6L447.6,816.3L434.9,815.5L423.3,815.5L404.9,802.1L395.6,798.1L396.0,786.1L404.6,783.3L407.5,778.6L406.9,771.2L409.0,756.9L407.1,744.8L397.9,724.3L395.1,712.9L395.9,701.5L389.0,688.6L388.5,682.8L380.8,675.0L378.7,659.6L368.8,644.3L366.4,636.0L374.0,644.4L368.2,626.5L376.7,632.1L381.9,639.5L381.6,629.7L373.0,614.6L371.4,608.6L367.3,602.9L369.3,591.9L372.7,587.2L375.1,577.8L373.3,566.8L380.4,553.4L381.7,567.6L389.1,554.8L403.1,548.5L411.6,540.6L424.8,533.8L432.7,532.4L437.5,534.6L451.1,527.8L461.6,525.7L464.2,521.7L468.8,520.0L478.3,520.4L496.5,515.0L506.0,506.9L510.4,497.1L520.5,487.8L521.4,480.6L521.8,470.7L533.9,455.3L541.2,470.9L548.6,467.3L542.4,458.8L547.9,450.0L555.5,453.9L557.6,440.2L567.1,431.4L571.2,424.3L580.0,421.3L580.2,416.3L587.8,418.4L588.1,413.9L595.7,411.3L604.1,408.9L616.9,417.1L626.5,427.7L637.3,427.8L648.3,429.5L644.7,419.7L653.0,405.4L660.8,400.7L658.1,396.3L665.6,386.1L676.1,379.9L684.9,382.0L699.5,378.6L699.2,369.6L686.5,363.8L695.7,361.2L707.2,365.6L716.4,372.8L731.0,377.3L735.9,375.5L746.6,381.0L756.7,375.9L763.3,377.5L767.3,374.1L775.3,382.8L770.6,392.3L764.1,399.5L758.1,400.1L760.1,407.2L755.1,416.1L748.9,425L750.1,430.0L763.9,439.9L777.3,445.7L786.2,451.9L798.7,462.6L803.6,462.6L812.6,467.2L815.3,472.8L831.8,479.0L843.2,472.7L846.6,463.0L850.1,455.0L852.2,445.1L857.5,430.8L855.1,422.2L856.4,417.0L854.4,406.8L856.7,393.3L860.0,389.7L857.3,383.8L861.5,374.4L864.7,364.7L865.2,359.7L871.6,353.1L876.5,361.7L877.7,372.8L882.0,374.9L882.7,382.4L889.0,391.4L890.3,401.5L889.7,407.9L895.9,422.0L907.1,415.2L912.8,422.8L921.1,429.8L919.3,437.7L923.1,453.1L925.7,462.2L930.0,464.4L934.7,479.9L933.0,489.3L938.6,501.7L957.4,511.3L969.7,520.0L981.3,528.1L979.0,532.5L988.9,544.2L995.6,564.4L1002.5,560.2L1009.6,568.4L1013.8,565.5L1016.8,585.4L1029.1,597.0L1037.1,604.3L1050.7,619.7L1055.5,635.2L1056.0,646.2L1054.8,658.2L1063.0,674.8L1062.0,692.3L1059.0,701.5L1054.3,719.3L1054.7,730.8L1051.3,745.3L1043.6,763.9L1030.8,774.1L1024.5,790.1L1018.7,800.5L1013.6,818.7L1006.9,829.2L1002.5,845.3L1000.3,860.1L1001.2,867.0L991.3,874.6L971.9,875.4L955.9,884.4L947.9,893.0L937.5,902.6L923.1,892.7L912.5,888.8L915.2,877.3L905.7,881.5L890.6,897.5L875.6,891.5L865.8,888.0L855.9,886.4L839.1,880.0L827.9,866.6L824.7,850.1L820.7,839.2L812.2,830.5L795.5,828.0L801.2,817.7L797.0,802.0L788.5,816.6L773.1,820.5L782.2,808.8L784.9,796.7L791.5,786.5L790.2,771.1L776.1,788.8L765.2,795.9L758.6,812.6L745.1,804.0L745.6,792.9L734.8,777.8L725.6,770.1L728.9,765.3L706.7,752.9L694.5,752.3L677.9,742.4L646.8,744.3L624.5,751.6L604.7,758.4Z M496.2,-54.4L487.3,-68.0L502.2,-67.3L508.2,-60.9L503.6,-45.6ZM526.5,-6.3L530.9,-11.3L532.8,-22.2L542.3,-23.2L539.6,-11.4L552.3,-28.4L550.7,-11.6L544.5,-5.8L539.1,5.2L533.6,10.4L523.0,-1.6ZM592.2,21.1L593.9,32.7L594.9,42.5L589.1,58.4L582.7,40.6L574.6,49.5L580.1,62.3L575.2,70.5L554.8,60.4L550.0,47.8L555.2,39.5L544.2,31.2L538.8,38.5L530.6,37.8L517.9,47.5L515.0,42.4L521.8,27.7L532.7,22.8L542.1,16.2L548.2,24.1L561.4,19.3L564.2,11.5L576.5,11.0L575.5,-2.4L589.5,5.8L590.9,14.6ZM455.8,5.2L432.8,21.9L441.3,9.6L453.8,-1.1L464.2,-13.3L473.3,-30.8L476.4,-16.4L464.9,-6.7ZM522.2,-153.7L519.4,-146.1L525.3,-133.1L520.7,-118.1L510.5,-112.1L507.8,-97.6L511.7,-83.4L520.9,-81.4L528.5,-83.5L550.2,-73.6L548.5,-63.9L554.1,-59.6L552.3,-51.5L538.9,-60.2L532.5,-69.5L528.0,-63.0L517.0,-73.7L501.2,-71.0L492.6,-75.0L493.5,-82.3L498.9,-86.9L493.7,-91.0L491.5,-84.6L483.0,-94.9L480.4,-102.7L479.7,-119.9L486.7,-114.0L488.5,-142.3L494.1,-158.8L504.7,-158.7L515.3,-153.6L520.6,-158.3ZM517.1,-31.6L514.4,-40.0L524.7,-34.6L535.8,-34.6L535.4,-27.2L527.4,-19.7L516.4,-14.4L515.8,-22.6ZM577.0,-44.8L581.9,-25.1L568.5,-29.8L568.9,-23.8L573.1,-13.0L564.9,-9.0L564.2,-21.4L558.9,-22.3L556.3,-33.0L566.4,-31.6L566.2,-38.3L555.6,-51.8L572.2,-51.4Z M136.9,55.1L139.9,52.0L154.1,59.6L155.4,68.6L166.8,66.5L172.5,59.3L176.5,61.0L186.7,71.5L194.0,83.1L195.0,94.8L193.2,102.7L194.8,108.7L196.1,118.9L202.2,123.7L209.0,139.0L208.7,144.9L196.4,146.0L180.0,133.2L159.5,119.4L157.5,110.6L147.5,99.0L145.1,84.6L138.9,75.2L140.7,62.5ZM445.1,95.6L430.0,92.6L410.1,92.6L404.2,112.4L397.5,118.4L388.6,142.5L374.5,146.2L358.1,141.3L349.8,142.9L339.7,151.6L328.7,150.4L317.5,153.9L305.7,144.1L302.7,132.5L315.5,138.5L328.8,135.2L332.3,120.6L339.7,117.3L360.5,113.5L372.9,99.8L381.4,88.8L389.3,97.8L392.9,91.9L401.2,92.5L402.2,81.4L403.0,72.8L416.3,60.7L425.0,47.1L432.0,47.0L440.9,55.8L441.8,63.4L453.2,68.3L467.6,73.5L466.3,80.3L454.7,81.2L457.8,89.7Z M403.0,72.8L402.2,81.4L401.2,92.5L392.9,91.9L389.3,97.8L381.4,88.8L388.3,82.3Z","bm":[81.1,85.3],"bir":[78.3,77.2],"tkg":[80.9,87.1],"jkt":[254.1,274.9]};
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING;
+window.DURATION = T.duration;
+const at = K.at, W = K.word;
+const END = K.line('cta').end + 0.1;
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+
+// ---------- SVG stickers ----------
+const calSVG = (top, num, sub = '', w = 300) => { const fs = Math.min(150, Math.floor(300 / (num.length * 0.6)));
+  return `<svg width="${w}" height="${w * 0.95}" viewBox="0 0 380 360"><rect x="20" y="40" width="340" height="300" rx="24" fill="#fff" stroke="#1B2430" stroke-width="9"/>
+  <path d="M20 64 Q20 40 44 40 H336 Q360 40 360 64 V120 H20 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="9"/>
+  <text x="190" y="102" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${top.length > 9 ? 40 : 46}" fill="#fff">${top}</text>
+  <rect x="90" y="14" width="22" height="60" rx="10" fill="#1B2430"/><rect x="268" y="14" width="22" height="60" rx="10" fill="#1B2430"/>
+  <text x="190" y="${sub ? 250 : 270}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${sub ? Math.min(fs, 130) : fs}" fill="#1B2430">${num}</text>
+  ${sub ? `<text x="190" y="315" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#3E5568">${sub}</text>` : ''}</svg>`; };
+const rainSVG = (w = 260, ph = 0) => `<svg width="${w}" height="${w * 0.85}" viewBox="0 0 260 220" style="overflow:visible">
+  ${[50, 95, 140, 185].map((x, i) => { const y = 120 + ((ph * 90 + i * 37) % 90); return `<path d="M${x} ${y} l-10 26" stroke="#3B8FD9" stroke-width="10" stroke-linecap="round"/>`; }).join('')}
+  <path d="M50 120 Q14 120 16 88 Q18 58 52 58 Q60 18 104 18 Q144 18 156 50 Q170 36 194 42 Q236 52 234 88 Q232 120 196 120 Z" fill="#9FB0BF" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M60 64 Q70 44 96 40" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".7"/></svg>`;
+const clipSVG = (w = 220, k = 1) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 220 275"><rect x="16" y="30" width="188" height="236" rx="18" fill="#C98A4B" stroke="#1B2430" stroke-width="9"/>
+  <rect x="34" y="52" width="152" height="198" rx="8" fill="#fff" stroke="#1B2430" stroke-width="6"/>
+  <rect x="70" y="14" width="80" height="40" rx="10" fill="#9FB0BF" stroke="#1B2430" stroke-width="8"/>
+  ${[90, 132, 174, 216].map((y, i) => `<rect x="${86}" y="${y - 8}" width="${i % 2 ? 70 : 84}" height="14" rx="7" fill="#9FB0BF"/>` +
+    (i < Math.round(4 * k) ? `<path d="M50 ${y - 2} l10 10 l18 -20" stroke="#2E9E5B" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : `<rect x="50" y="${y - 12}" width="22" height="22" rx="4" fill="none" stroke="#9FB0BF" stroke-width="5"/>`)).join('')}</svg>`;
+const slideSVG = (w = 280, k = 1) => `<svg width="${w}" height="${w * 0.75}" viewBox="0 0 280 210" style="overflow:visible">
+  <path d="M10 200 L120 40 Q140 14 160 40 L270 200 Z" fill="#7DA96B" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M120 40 Q140 14 160 40 L200 98 Q170 110 150 150 Q130 120 104 66 Z" fill="#A9784C" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/>
+  ${[[150, 150, 18], [180, 168, 14], [128, 176, 12]].map(([x, y, r], i) => `<circle cx="${x + k * (20 + i * 14)}" cy="${y + k * (14 + i * 6)}" r="${r}" fill="#6E5A44" stroke="#1B2430" stroke-width="6"/>`).join('')}</svg>`;
+const checkSVG = (w = 260) => `<svg width="${w}" height="${w}" viewBox="0 0 260 260"><circle cx="130" cy="130" r="116" fill="#2E9E5B" stroke="#1B2430" stroke-width="10"/>
+  <path d="M74 134 L114 174 L190 92" stroke="#fff" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const smallCheck = (w = 120) => `<svg width="${w}" height="${w}" viewBox="0 0 260 260"><circle cx="130" cy="130" r="116" fill="#2E9E5B" stroke="#1B2430" stroke-width="12"/>
+  <path d="M74 134 L114 174 L190 92" stroke="#fff" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const helmetSVG = (w = 280) => `<svg width="${w}" height="${w * 0.8}" viewBox="0 0 280 224"><path d="M30 160 Q30 40 140 36 Q250 40 250 160 Z" fill="#5E6B3A" stroke="#1B2430" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M10 160 H270 Q270 190 240 190 H40 Q10 190 10 160 Z" fill="#4A552D" stroke="#1B2430" stroke-width="10" stroke-linejoin="round"/>
+  ${[[80, 90], [150, 70], [200, 120], [110, 130]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="22" ry="12" fill="#7C8A4E"/>`).join('')}
+  <path d="M70 70 Q100 46 140 44" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".35"/></svg>`;
+const houseSVG = (w = 260) => `<svg width="${w}" height="${w}" viewBox="0 0 260 260"><path d="M30 120 L130 30 L230 120" fill="#FF5A36" stroke="#1B2430" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M50 110 V230 H210 V110 L130 40 Z" fill="#fff" stroke="#1B2430" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="108" y="160" width="44" height="70" rx="6" fill="#C98A4B" stroke="#1B2430" stroke-width="8"/>
+  <rect x="70" y="128" width="30" height="30" rx="4" fill="#CFE3EE" stroke="#1B2430" stroke-width="7"/><rect x="160" y="128" width="30" height="30" rx="4" fill="#CFE3EE" stroke="#1B2430" stroke-width="7"/>
+  <path d="M10 232 Q40 214 70 232 T130 232 T190 232 T250 232" stroke="#3B8FD9" stroke-width="12" fill="none" stroke-linecap="round"/></svg>`;
+const pencilSVG = (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><g transform="rotate(45 100 100)"><rect x="80" y="10" width="40" height="130" fill="#FFD23F" stroke="#1B2430" stroke-width="8"/>
+  <rect x="80" y="2" width="40" height="22" rx="4" fill="#FF9DB0" stroke="#1B2430" stroke-width="8"/><path d="M80 140 L100 190 L120 140 Z" fill="#F2C9A0" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M93 172 L100 190 L107 172 Z" fill="#1B2430"/></g></svg>`;
+const jumpSVG = (k, w = 600) => { const h2 = 300 * k, h1 = 300 * 4489 / 28460;
+  return `<svg width="${w}" height="${w * 0.62}" viewBox="0 0 600 372" style="overflow:visible">
+  <rect x="80" y="${340 - h1}" width="150" height="${h1}" rx="12" fill="#3E5568" stroke="#1B2430" stroke-width="8"/>
+  <rect x="370" y="${340 - h2}" width="150" height="${Math.max(0.1, h2)}" rx="12" fill="#FF5A36" stroke="#1B2430" stroke-width="8"/>
+  <path d="M170 ${330 - h1 - 30} Q230 ${300 - 300 * k - 40} ${362} ${340 - h2 + 40}" stroke="#1B2430" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="${900 * k} 900"/>
+  <path d="M0 340 H600" stroke="#1B2430" stroke-width="10" stroke-linecap="round"/>
+  <text x="155" y="${326 - h1 - 20}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#3E5568">4.489</text>
+  ${k > 0.95 ? `<text x="445" y="${340 - h2 - 18}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#FF5A36">28.460</text>` : ''}</svg>`; };
+const clockSVG = (hrs, w = 200) => { const am = (hrs % 1) * Math.PI * 2, ah = hrs / 12 * Math.PI * 2;
+  return `<svg width="${w}" height="${w}" viewBox="0 0 240 240"><circle cx="120" cy="120" r="108" fill="#fff" stroke="#1B2430" stroke-width="10"/>
+  ${[...Array(12)].map((_, i) => { const b = i / 12 * Math.PI * 2; return `<line x1="${120 + 84 * Math.sin(b)}" y1="${120 - 84 * Math.cos(b)}" x2="${120 + 98 * Math.sin(b)}" y2="${120 - 98 * Math.cos(b)}" stroke="#1B2430" stroke-width="7" stroke-linecap="round"/>`; }).join('')}
+  <line x1="120" y1="120" x2="${(120 + 55 * Math.sin(ah)).toFixed(1)}" y2="${(120 - 55 * Math.cos(ah)).toFixed(1)}" stroke="#1B2430" stroke-width="14" stroke-linecap="round"/>
+  <line x1="120" y1="120" x2="${(120 + 86 * Math.sin(am)).toFixed(1)}" y2="${(120 - 86 * Math.cos(am)).toFixed(1)}" stroke="#FF5A36" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="120" cy="120" r="12" fill="#1B2430"/></svg>`; };
+const pplSVG = (n, w = 380) => `<svg width="${w}" height="${w * 0.62}" viewBox="0 0 380 236" style="overflow:visible">
+  ${[[60, 70, '#3E5568'], [130, 40, '#FF5A36'], [200, 64, '#9FB0BF'], [270, 36, '#3E5568'], [330, 72, '#FF5A36'], [100, 120, '#9FB0BF'], [180, 112, '#3E5568'], [260, 118, '#FF5A36']]
+    .slice(0, n).map(([x, y, c]) => `<g transform="translate(${x},${y})"><circle cx="0" cy="0" r="26" fill="#F2C9A0" stroke="#1B2430" stroke-width="7"/>
+    <path d="M-40 100 Q-40 36 0 36 Q40 36 40 100 Z" fill="${c}" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/></g>`).join('')}</svg>`;
+const commentSVG = () => `<svg width="190" height="168" viewBox="0 0 260 230"><path d="M20 30 Q20 10 40 10 H220 Q240 10 240 30 V150 Q240 170 220 170 H110 L60 214 L70 170 H40 Q20 170 20 150 Z" fill="#fff" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="80" cy="90" r="14" fill="#1B2430"/><circle cx="130" cy="90" r="14" fill="#1B2430"/><circle cx="180" cy="90" r="14" fill="#1B2430"/></svg>`;
+const pin = (s = 1) => `<g transform="scale(${s})"><path d="M0 0 C -10 -22, -34 -36, -34 -62 A34 34 0 1 1 34 -62 C 34 -36, 10 -22, 0 0 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="7"/><circle cx="0" cy="-62" r="13" fill="#fff"/></g>`;
+const roadSVG = (brk, flow) => `<svg width="820" height="440" viewBox="0 0 820 440" style="overflow:visible">
+  <path d="M60 60 C 260 60, 300 200, 420 220 S 640 380, 780 380" stroke="#1B2430" stroke-width="78" fill="none" stroke-linecap="round"/>
+  <path d="M60 60 C 260 60, 300 200, 420 220 S 640 380, 780 380" stroke="#6B7785" stroke-width="62" fill="none" stroke-linecap="round"/>
+  <path d="M60 60 C 260 60, 300 200, 420 220 S 640 380, 780 380" stroke="#fff" stroke-width="7" fill="none" stroke-dasharray="26 22"/>
+  ${brk > 0 ? `<g opacity="${brk}"><path d="M350 140 C 380 170, 420 190, 470 190 L 500 250 C 450 270, 400 280, 360 300 Z" fill="#CFE3EE" stroke="#1B2430" stroke-width="6"/>
+    ${[0, 1, 2].map((i) => { const o = ((flow * 60) + i * 40) % 120; return `<path d="M${340 + o} ${190 + i * 28} q15 -12 30 0 t30 0" stroke="#3B8FD9" stroke-width="9" fill="none" stroke-linecap="round"/>`; }).join('')}
+    <path d="M352 138 l18 22 l-10 14 l20 18 M468 186 l-12 24 l16 12 l-6 26" stroke="#1B2430" stroke-width="6" fill="none" stroke-linejoin="round"/></g>` : ''}</svg>`;
+
+// ---------- map (Natural Earth 110m via engine/map.mjs logic; Bener Meriah ≈ 4.73°N 96.86°E) ----------
+{ const M = MAP; $('aMap').innerHTML = `<path d="${M.others}" fill="#E7E2D6" stroke="#9FB0BF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+  <path id="aIdn" d="${M.target}" fill="#F7F3EA" stroke="#1B2430" stroke-width="3" vector-effect="non-scaling-stroke"/>
+  <circle id="aGlow" cx="${M.bm[0]}" cy="${M.bm[1]}" r="10" fill="#FF5A36" opacity="0"/>
+  <g id="aPin" transform="translate(${M.bm[0]},${M.bm[1]})"><g id="aPinS">${pin(1)}</g></g>`; }
+
+// ---------- village dots (38; 20 highlighted, fixed pseudo-random pick) ----------
+const DOTS = [];
+{ const rows = [8, 8, 8, 8, 6]; let k = 0;
+  rows.forEach((n, r) => { for (let i = 0; i < n; i++) { const x = 40 + i * 97 + (n < 8 ? 97 : 0) + (r % 2 ? 24 : -10), y = 10 + r * 84;
+    const d = document.createElement('div'); d.className = 'dot'; d.style.left = x + 'px'; d.style.top = y + 'px';
+    d.innerHTML = `<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 30 L32 8 L56 30 V58 H8 Z" fill="currentColor" stroke="#1B2430" stroke-width="6" stroke-linejoin="round"/></svg>`;
+    $('cDots').appendChild(d); DOTS.push(d); k++; } }); }
+const ISO = new Set([1, 3, 4, 6, 9, 10, 12, 15, 17, 18, 20, 22, 25, 27, 28, 30, 31, 33, 35, 37]);
+
+$('hCl').innerHTML = rainSVG(220); $('hCb').innerHTML = clipSVG(170, 0.5);
+$('aLs').innerHTML = slideSVG(240, 0);
+$('eCk').innerHTML = checkSVG(240);
+$('gCb').innerHTML = clipSVG(220, 1);
+$('iLk').innerHTML = smallCheck(130);
+$('jHs').innerHTML = houseSVG(260);
+$('jC1').innerHTML = calSVG('NOVEMBER', '2025', '', 300); $('jC2').innerHTML = calSVG('DESEMBER', '2026', '', 300);
+$('kCal').innerHTML = calSVG('DESEMBER', '19', '', 280); $('kHm').innerHTML = helmetSVG(300);
+$('lPc').innerHTML = pencilSVG(170);
+$('qCm').innerHTML = commentSVG();
+
+// ---------- helpers ----------
+const slam = (el, t, tIn, rot = 0, from = 2, tOut = Infinity) => { const s = K.spring(t - tIn, 320, 18), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) scale(${(from - (from - 1) * s) * (1 - 0.2 * o)}) rotate(${rot}deg)`; };
+const pulse = (el, t, tIn, amt = 0.1) => { if (t >= tIn) { const k = K.clamp((t - tIn) / 0.45); el.style.transform += ` scale(${1 + amt * Math.sin(Math.PI * k)})`; } };
+const show = (el, on = true) => { el.style.opacity = on ? 1 : 0; el.style.transform = 'translate(-50%,-50%)'; };
+const setTxt = (el, v) => { if (el.textContent !== v) el.textContent = v; };
+const setHTML = (el, key, f) => { if (el.dataset.k !== key) { el.dataset.k = key; el.innerHTML = f(); } };
+const cnt = (t, t0, dur, a, b) => a + (b - a) * K.easeOut(K.prog(t, t0, dur));
+
+const POS = { z0: [0, 0], zT: [1240, 0], zA: [2480, 0], zB: [3720, 0], zC: [0, 2400], zD: [1240, 2400], zE: [2480, 2400], zF: [3720, 2400],
+  zG: [0, 4800], zH: [1240, 4800], zI: [2480, 4800], zJ: [3720, 4800], zK: [0, 7200], zL: [1240, 7200], zQ: [2480, 7200] };
+const ZT = [['z0', 0], ['zT', at('rd', -0.05)], ['zA', at('l1', -0.3)], ['zB', at('l2', -0.25)], ['zC', at('l4', -0.2)], ['zD', at('l5', -0.2)],
+  ['zE', at('l6', -0.2)], ['zF', at('l7', -0.2)], ['zG', at('l8', -0.25)], ['zH', at('l9', -0.2)], ['zI', at('l10', -0.25)], ['zJ', at('l11', -0.2)],
+  ['zK', at('l12', -0.25)], ['zL', at('l13', -0.25)], ['zQ', at('cta', -0.2)]];
+
+function seek(t) {
+  const Z = (x, y, z = 1.0) => ({ x, y: y + 60 / z, z });
+  const zc = (id, z = 1, dx = 0, dy = 0) => Z(POS[id][0] + 540 + dx, POS[id][1] + 960 + dy, z);
+  const rd = at('rd', -0.05), h2 = at('h2', -0.1);
+  const keys = [{ t: 0, ...zc('z0', 1.0) },
+    { t: W('h1', 'jadi') - 0.1, ...zc('z0', 1.03, 0, 30), dur: 0.6 },
+    { t: h2, ...zc('z0', 1.0, 0, 50), dur: 0.5 }];
+  ZT.slice(1).forEach(([id, t0]) => keys.push({ t: t0, ...zc(id, id === 'zT' ? 1.08 : 1), dur: id === 'zT' ? 0.001 : 0.55 }));
+  keys.push({ t: W('l1', 'banjir') - 0.2, ...zc('zA', 1.02, 0, 60), dur: 0.6 },
+    { t: at('l3', -0.2), ...zc('zB', 1.02, 40, 30), dur: 0.6 },
+    { t: W('l3', 'di') - 0.2, ...zc('zB', 1.04, -30, 0), dur: 0.5 },
+    { t: W('l4', '20') - 0.2, ...zc('zC', 1.03, 0, 60), dur: 0.5 },
+    { t: W('l5', '22') - 0.2, ...zc('zD', 1.02, 0, 40), dur: 0.5 },
+    { t: W('l6', '5') - 0.2, ...zc('zE', 1.04, 0, 60), dur: 0.5 },
+    { t: W('l7', 'lompat') - 0.2, ...zc('zF', 1.04, 0, 40), dur: 0.5 },
+    { t: W('l9', 'laporan') - 0.2, ...zc('zH', 1.02, 0, 40), dur: 0.5 },
+    { t: W('l10', 'tapi') - 0.2, ...zc('zI', 1.03, 40, 20), dur: 0.5 },
+    { t: W('l11', 'november') - 0.2, ...zc('zJ', 1.03, 0, 40), dur: 0.5 },
+    { t: W('l12', '1100') - 0.2, ...zc('zK', 1.03, 0, 60), dur: 0.5 },
+    { t: W('l13', 'apalagi') - 0.2, ...zc('zL', 1.03, 0, 60), dur: 0.5 },
+    { t: W('cta', 'komen') - 0.25, ...zc('zQ', 1.04, 0, 40), dur: 0.45 });
+  keys.sort((a, b) => a.t - b.t);
+  K.camera($('world'), keys, t, 1080, 1920, 0.6);
+  { let ci = 0; ZT.forEach(([, t0], j) => { if (t >= t0) ci = j; });
+    ZT.forEach(([id], j) => { const o = j === ci ? 1 : j === ci - 1 ? 1 - K.prog(t, ZT[ci][1], 0.2) : 0;
+      const el = $(id); if (el.style.opacity !== String(o)) el.style.opacity = o; }); }
+
+  // ---------- hook (h1-h2): title card is the cover from frame 0, kept through h2 ----------
+  { const s1 = t < 0.02 ? 1 : K.spring(t + 0.25, 320, 18), off = K.clamp((t - rd) / 0.25);
+    [['hT1', -2], ['hT2', 1.5]].forEach(([id, r]) => { const el = $(id);
+      el.style.opacity = 1 - off; el.style.transform = `translate(-50%,-50%) scale(${(0.9 + 0.1 * s1) * (1 - 0.15 * off)}) rotate(${r}deg)`; });
+    pulse($('hT1'), t, W('h1', '6') - 0.05, 0.07);
+    pulse($('hT2'), t, W('h1', 'sehari') - 0.05, 0.07);
+    K.pop($('hPl'), t, W('h1', 'banjir') - 0.1, rd, -1);
+    // counter: 4.489 (Senin 09.30) -> 28.460 (Senin 23.55)
+    K.pop($('hC1'), t, W('h1', 'warga') - 0.1, rd, -2);
+    K.pop($('hAr'), t, W('h1', 'jadi') - 0.1, rd, 0);
+    if (t >= W('h1', 'jadi')) $('hAr').style.transform += ` translateX(${6 * Math.sin((t - W('h1', 'jadi')) * 10)}px)`;
+    slam($('hC2'), t, W('h1', 'jadi') - 0.05, 2, 1.5, rd);
+    { const t0 = W('h1', 'jadi'), t1 = W('h1', 'lipat') + 0.1; setTxt($('hC2v'), fmt(cnt(t, t0, t1 - t0, 4489, 28460))); }
+    pulse($('hC2'), t, W('h1', 'lipat') + 0.1, 0.08);
+    K.pop($('hNt'), t, W('h1', 'lipat'), rd, 0);
+    // h2: nambah (rain) vs baru ketahuan (clipboard)
+    K.pop($('hCl'), t, W('h2', 'banjirnya') - 0.1, rd, -4);
+    if (t >= W('h2', 'banjirnya')) setHTML($('hCl'), String(Math.floor(t * 15)), () => rainSVG(220, t));
+    K.pop($('hClL'), t, W('h2', 'nambah') - 0.08, rd, -3);
+    slam($('hQ'), t, W('h2', 'atau') - 0.08, -6, 2.2, rd);
+    if (t >= W('h2', 'atau')) $('hQ').style.transform += ` rotate(${8 * Math.sin((t - W('h2', 'atau')) * 6)}deg)`;
+    K.pop($('hCb'), t, W('h2', 'baru') - 0.1, rd, 5);
+    K.pop($('hCbL'), t, W('h2', 'ketahuan') - 0.08, rd, 3);
+  }
+
+  // ---------- tagline ----------
+  K.pop($('stamp'), t, at('rd', -0.1), at('l1', -0.2), -6);
+
+  // ---------- zA: l1 map ----------
+  K.pop($('aDy'), t, W('l1', 'sejak') - 0.1, Infinity, -1);
+  pulse($('aDy'), t, W('l1', '5') - 0.05, 0.06);
+  K.pop($('aMapW'), t, at('l1', -0.1), Infinity, 0);
+  { const M = MAP, z = 1 + 4 * K.easeInOut(K.prog(t, W('l1', 'desember') - 0.1, 1.4));
+    const cx = K.lerp(450, M.bm[0], K.easeInOut(K.prog(t, W('l1', 'desember') - 0.1, 1.4))), cy = K.lerp(210, M.bm[1] - 6, K.easeInOut(K.prog(t, W('l1', 'desember') - 0.1, 1.4)));
+    const vw = 900 / z, vh = 420 / z;
+    $('aMap').setAttribute('viewBox', `${(cx - vw / 2).toFixed(2)} ${(cy - vh / 2).toFixed(2)} ${vw.toFixed(2)} ${vh.toFixed(2)}`);
+    const tp = W('l1', 'bener') - 0.1, ps = K.spring(t - tp, 300, 14);
+    $('aPin').style.opacity = t >= tp ? 1 : 0;
+    $('aPinS').setAttribute('transform', `translate(0, ${((1 - ps) * -40 / z).toFixed(2)}) scale(${(0.9 / z).toFixed(3)})`);
+    const g = K.clamp((t - tp) / 0.3); $('aGlow').setAttribute('opacity', (0.35 * g).toFixed(2));
+    $('aGlow').setAttribute('r', ((26 + 6 * Math.sin(t * 4)) / z).toFixed(2));
+    $('aIdn').setAttribute('fill', t >= W('l1', 'aceh') - 0.1 ? '#FFE9E2' : '#F7F3EA');
+    K.pop($('aPinL'), t, tp + 0.05, Infinity, -1); }
+  K.pop($('aRn'), t, W('l1', 'banjir') - 0.1, Infinity, -4);
+  if (t >= W('l1', 'banjir')) setHTML($('aRn'), String(Math.floor(t * 15)), () => rainSVG(230, t));
+  K.pop($('aRnL'), t, W('l1', 'bandang') - 0.08, Infinity, -2);
+  K.pop($('aLs'), t, W('l1', 'longsor') - 0.1, Infinity, 3);
+  { const k = K.easeOut(K.prog(t, W('l1', 'longsor'), 0.8)); setHTML($('aLs'), k.toFixed(2), () => slideSVG(240, k)); }
+  K.pop($('aLsL'), t, W('l1', 'longsor') + 0.05, Infinity, 2);
+
+  // ---------- zB: l2-l3 bars at exact scale ----------
+  { const tO = at('l3', -0.15);
+    K.pop($('bNm'), t, W('l2', 'bnpb') - 0.1, tO, -1);
+    const tc = W('l3', 'hampir') - 0.1;
+    K.pop($('bClk'), t, tc, Infinity, 3);
+    { const hr = 9.5 + (11 + 55 / 60 + 12 - 9.5 - 12) * K.easeInOut(K.prog(t, tc, 1.0)); setHTML($('bClk'), hr.toFixed(3), () => clockSVG(hr, 190)); }
+    const H = 600;
+    K.pop($('bL1'), t, W('l2', 'senin') - 0.1, Infinity, -2);
+    const t1 = W('l2', '4489') - 0.05, k1 = K.easeOut(K.prog(t, t1, 1.6)), h1 = H * 4489 / 28460 * k1;
+    $('bB1').style.height = h1 + 'px'; $('bB1').style.opacity = t >= t1 ? 1 : 0;
+    show($('bN1'), t >= t1); setTxt($('bN1'), fmt(4489 * k1)); $('bN1').style.top = (1160 - h1 - 52) + 'px';
+    K.pop($('bL2'), t, W('l3', 'senin') - 0.1, Infinity, 2);
+    const t2 = W('l3', '28460') - 0.05, k2 = K.easeOut(K.prog(t, t2, 2.2)), h2b = H * k2;
+    $('bB2').style.height = h2b + 'px'; $('bB2').style.opacity = t >= t2 ? 1 : 0;
+    show($('bN2'), t >= t2); setTxt($('bN2'), fmt(4489 + (28460 - 4489) * k2)); $('bN2').style.top = (1160 - Math.max(h2b, H * 4489 / 28460) - 52) + 'px';
+    if (t >= t2) $('bN2').style.transform += ` scale(${1 + 0.08 * Math.sin(Math.PI * K.clamp((t - t2 - 2.2) / 0.45))})`;
+    { const tp = W('l2', 'mencatat') - 0.1, tq = W('l3', '28460') - 0.35, n = Math.round(8 * K.clamp((t - tp) / 0.6));
+      K.pop($('bPpl'), t, tp, tq, 0); setHTML($('bPpl'), String(n), () => pplSVG(Math.max(1, n), 380));
+      const tv = W('l2', '4489') - 0.05; K.pop($('bPplL'), t, tv, tq, -2); setTxt($('bPplV'), fmt(cnt(t, tv, 1.6, 0, 4489)));
+      K.pop($('bCb'), t, W('l2', 'mencatat') - 0.1, tO, 6);
+      if (t >= W('l2', 'mencatat')) setHTML($('bCb'), String(Math.round(4 * K.prog(t, W('l2', 'mencatat'), 1.8))), () => clipSVG(130, Math.round(4 * K.prog(t, W('l2', 'mencatat'), 1.8)) / 4)); }
+    slam($('bS1'), t, W('l3', 'di') - 0.08, -4, 1.8);
+    slam($('bS2'), t, W('l3', 'hari') - 0.08, 3, 1.8);
+    slam($('bS3'), t, W('l3', 'yang') - 0.08, -2, 1.8); }
+
+  // ---------- zC: l4 villages ----------
+  K.pop($('cHd'), t, at('l4', -0.1), Infinity, -1);
+  K.pop($('cIl'), t, at('l4', 0.3), Infinity, 0);
+  { const t38 = W('l4', '38') - 0.1, t20 = W('l4', '20') - 0.1;
+    DOTS.forEach((d, i) => { const ti = t38 + i * 0.022, s = K.spring(t - ti, 300, 16);
+      d.style.opacity = t >= ti ? 1 : 0; const iso = ISO.has(i), j = [...ISO].indexOf(i), tj = t20 + j * 0.03;
+      const on = iso && t >= tj; d.style.color = on ? '#FF5A36' : '#9FB0BF';
+      d.style.transform = `scale(${(0.3 + 0.7 * s) * (on ? 1 + 0.25 * Math.sin(Math.PI * K.clamp((t - tj) / 0.3)) : 1)})`; });
+    K.pop($('cN'), t, t38, Infinity, -2); setTxt($('cNv'), fmt(cnt(t, t38, 0.8, 0, 38)));
+    slam($('cI'), t, t20, 2, 1.7); setTxt($('cIv'), fmt(cnt(t, t20, 0.6, 0, 20)));
+    K.pop($('cSrc'), t, W('l4', 'terisolasi'), Infinity, 0); }
+
+  // ---------- zD: l5 road ----------
+  { const tr = at('l5', -0.1), tb = W('l5', 'memutus') - 0.05;
+    K.pop($('dRd'), t, tr, Infinity, 0);
+    const brk = K.clamp((t - tb) / 0.2); setHTML($('dRd'), brk.toFixed(2) + '|' + Math.floor(t * 12), () => roadSVG(brk, t));
+    if (t >= tb && t < tb + 0.4) $('dRd').style.transform += ` translateX(${10 * Math.sin((t - tb) * 60)}px)`;
+    slam($('dX'), t, tb + 0.1, -8, 2);
+    K.pop($('dHd'), t, W('l5', 'jalan') - 0.1, Infinity, -1);
+    K.pop($('dB'), t, W('l5', 'bireuentakengon') - 0.1, Infinity, -3);
+    K.pop($('dT'), t, W('l5', 'bireuentakengon') + 0.35, Infinity, 3);
+    const t22 = W('l5', '22') - 0.1; slam($('dN'), t, t22, -2, 1.6); setTxt($('dNv'), fmt(cnt(t, t22, 0.7, 0, 22))); }
+
+  // ---------- zE: l6 ----------
+  K.pop($('eCk'), t, at('l6', -0.1), Infinity, -4);
+  slam($('eSt'), t, W('l6', 'tidak') - 0.08, -2, 1.6);
+  K.pop($('eL'), t, W('l6', '5') - 0.08, Infinity, 1);
+  K.pop($('eSrc'), t, W('l6', 'luka') + 0.1, Infinity, 0);
+
+  // ---------- zF: l7 ----------
+  slam($('fHd'), t, at('l7', -0.05), -3, 1.8);
+  { const tj = W('l7', 'angkanya') - 0.1, k = K.easeOut(K.prog(t, W('l7', 'lompat') - 0.1, 0.6));
+    K.pop($('fJ'), t, tj, Infinity, 0); setHTML($('fJ'), k.toFixed(3), () => jumpSVG(k, 600)); }
+  K.pop($('fQ'), t, W('l7', 'lompat') - 0.1, Infinity, -1);
+  pulse($('fQ'), t, W('l7', 'begitu') - 0.05, 0.06);
+
+  // ---------- zG: l8 ----------
+  K.pop($('gNm'), t, W('l8', 'bnpb') - 0.1, Infinity, -1);
+  slam($('gQ'), t, W('l8', 'hasil') - 0.12, -2, 1.5);
+  pulse($('gQ'), t, W('l8', 'pembaruan') - 0.05, 0.05);
+  { const tc = W('l8', 'pembaruan') - 0.1; K.pop($('gCb'), t, tc, Infinity, 4);
+    const k = K.prog(t, tc + 0.2, 0.9); setHTML($('gCb'), String(Math.round(4 * k)), () => clipSVG(220, Math.round(4 * k) / 4)); }
+
+  // ---------- zH: l9 ----------
+  { K.pop($('hK1'), t, W('l9', 'data') - 0.1, Infinity, -2);
+    const t7 = W('l9', '7') - 0.05; $('hK1v').style.opacity = t >= t7 ? 1 : 0.12; pulse($('hK1'), t, t7, 0.06);
+    K.pop($('hKa'), t, W('l9', 'berikutnya') - 0.1, Infinity, 0);
+    K.pop($('hK2'), t, W('l9', 'laporan') - 0.1, Infinity, 2);
+    const t10 = W('l9', '10') - 0.05; $('hK2v').style.opacity = t >= t10 ? 1 : 0.12; pulse($('hK2'), t, t10, 0.06);
+    const t70 = W('l9', '70') - 0.1; slam($('hT'), t, t70, -2, 1.6); setTxt($('hTv'), fmt(cnt(t, t70, 0.7, 0, 70))); }
+
+  // ---------- zI: l10 ----------
+  K.pop($('iL'), t, at('l10', -0.1), Infinity, -2);
+  { const tk = W('l10', 'terjadi') - 0.1; $('iLk').style.opacity = t >= tk ? 1 : 0;
+    $('iLk').style.transform = `scale(${0.4 + 0.6 * K.spring(t - tk)})`; }
+  K.pop($('iR'), t, W('l10', 'tapi') - 0.1, Infinity, 2);
+  pulse($('iR'), t, W('l10', 'belum') - 0.05, 0.05);
+  K.pop($('iDt'), t, W('l10', 'resmi'), Infinity, 0);
+
+  // ---------- zJ: l11 ----------
+  { const tOut = W('l11', 'november') - 0.25;
+    K.pop($('jHs'), t, W('l11', 'warga') - 0.1, tOut, -3); K.pop($('jHsL'), t, W('l11', 'warga') + 0.1, tOut, 1); }
+  K.pop($('jHd'), t, W('l11', 'bencana') - 0.1, Infinity, -1);
+  slam($('jC1'), t, W('l11', 'november') - 0.1, -4, 1.6);
+  K.pop($('jC1L'), t, W('l11', '2025') + 0.1, Infinity, -2);
+  K.pop($('jAr'), t, W('l11', 'bener') - 0.2, Infinity, 0);
+  slam($('jC2'), t, W('l11', 'bener') - 0.05, 3, 1.6);
+  K.pop($('jC2L'), t, W('l11', 'banjir') - 0.1, Infinity, 2);
+
+  // ---------- zK: l12 ----------
+  K.pop($('kHd'), t, W('l12', 'tanggap') - 0.1, Infinity, -1);
+  slam($('kCal'), t, W('l12', '19') - 0.1, -4, 1.6);
+  K.pop($('kSd'), t, W('l12', 'desember') - 0.05, Infinity, 2);
+  { const tn = W('l12', '1100') - 0.1; K.pop($('kHm'), t, tn, Infinity, 4);
+    slam($('kN'), t, tn + 0.05, -2, 1.5); setTxt($('kNv'), fmt(cnt(t, tn, 0.8, 0, 1100))); }
+  K.pop($('kSrc'), t, W('l12', 'tni') - 0.05, Infinity, 0);
+
+  // ---------- zL: l13 ----------
+  K.pop($('lA'), t, W('l13', 'angka') - 0.1, Infinity, -3);
+  K.pop($('lNe'), t, W('l13', 'belum') - 0.1, Infinity, 0);
+  K.pop($('lB'), t, W('l13', 'akhir') - 0.15, Infinity, 3);
+  { const tp = W('l13', 'akhir') - 0.05; K.pop($('lPc'), t, tp, Infinity, 0);
+    if (t >= tp) $('lPc').style.transform += ` translate(${14 * Math.sin((t - tp) * 9)}px, ${8 * Math.cos((t - tp) * 13)}px)`; }
+  slam($('lD'), t, W('l13', '20') - 0.1, -2, 1.6);
+
+  // ---------- CTA ----------
+  const qOut = END - 0.3;
+  K.pop($('qHd'), t, at('cta', -0.1), qOut, -1);
+  pulse($('qHd'), t, W('cta', 'dibutuhkan') - 0.05, 0.05);
+  K.pop($('qW'), t, W('cta', 'warga') - 0.1, qOut, 1);
+  K.pop($('qCm'), t, W('cta', 'komen') - 0.15, qOut, -4);
+  slam($('qKm'), t, W('cta', 'komen') - 0.08, 3, 1.7, qOut);
+
+  // ---------- overlays ----------
+  const en = K.prog(t, END, 0.3);
+  $('endcard').style.opacity = en;
+  $('endcard').querySelector('.logo').style.transform = `rotate(-3deg) scale(${0.6 + 0.4 * K.spring(t - END)})`;
+  K.subtitles($('subs'), t);
+  $('subs').style.visibility = en > 0.5 ? 'hidden' : 'visible';
+  if (en > 0) $('subs').style.opacity = Math.max(0, 1 - 3 * en);
+  $('progress').style.width = (100 * t / window.DURATION) + '%';
+  return true;
+}
+window.seek = seek; seek(0);
+</script>
+</body>
+</html>
