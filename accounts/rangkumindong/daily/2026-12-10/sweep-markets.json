@@ -1,0 +1,329 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-10",
+ "checked": [
+  "CNBC Indonesia market (via search snippets + IHSG close article)",
+  "detik finance bursa-valas (stale 6 Dec copy)",
+  "Kontan rupiah close 9 Dec",
+  "Bisnis ekonomi (search snippets)",
+  "watch list: IHSG close, foreign flows, rupiah, Fed, MSCI/OJK, World Bank, IKK, PHK, Danantara, BBM/Brent",
+  "storylines: rupiah, msci-reclassification, anthropic-ipo, survival-mode"
+ ],
+ "events": [
+  {
+   "date": "2026-12-09",
+   "category": "MKT",
+   "event": "The IHSG closed down 1.68% at 5,262.60 on 9 December, its sixth straight losing session, with energy (-3.15%) and basic materials (-2.46%) the weakest sectors ahead of the Fed decision.",
+   "key_numbers": "Close 5,262.60 (-90.02 pts, -1.68%) · turnover Rp5.89 trillion, 203.65 million lots · energy -3.15% · basic materials -2.46% · drags BBCA, ASII, TPIA, BRMS, ADRO · morning foreign net sell ~Rp150.24 billion",
+   "storyline": "msci-reclassification",
+   "update_of": "E1495",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261209154729-17-792467/ihsg-ditutup-anjlok-168-ke-level-526260"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-rp-18396-per-dolar-as-hari-ini-912-asia-turun"
+    }
+   ],
+   "why_it_matters": "Deepest daily drop in over a week hits investors' portfolios and pension/mutual funds.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC Indonesia: several IHSG headlines on 9 Dec; 'Breaking! IHSG turun 1%'",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "MKT",
+   "event": "BCA (BBCA) shares fell 2.89% to Rp5,875 on 9 December and were the biggest drag on the IHSG, with the heaviest foreign net selling of any stock.",
+   "key_numbers": "BBCA close Rp5,875 (-175, -2.89%) from Rp6,050 · closed at daily low · foreign net sell Rp55.55 billion (9.35 million shares) · index drag ~17.5 pts (~0.33%) · value Rp592.34 billion",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261209162627-17-792482/saham-bca-anjlok-nyaris-3-ada-apa"
+    }
+   ],
+   "why_it_matters": "BCA is Indonesia's biggest private bank and in millions of people's accounts and portfolios; its slide moves the whole index.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia market headline 9 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "MKT",
+   "event": "The rupiah closed slightly stronger at Rp18,396 per US dollar on 9 December, holding near its record-low zone while most Asian currencies fell ahead of the Fed decision.",
+   "key_numbers": "Close Rp18,396 (+0.03% from Rp18,402) · record-low zone ~Rp18,400-18,433 since 2-3 Dec · yen -0.28%, baht -0.24%, ringgit -0.18%",
+   "storyline": "rupiah",
+   "update_of": "E1472",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-rp-18396-per-dolar-as-hari-ini-912-asia-turun"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261209/93/2027910/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-rabu-9-desember-2026"
+    }
+   ],
+   "why_it_matters": "A rupiah near Rp18,400 raises prices of imports, fuel, gadgets and overseas travel.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "Covered by all outlets' daily close",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "ECO",
+   "event": "The World Bank projected Indonesia's economy to grow 5.3% in 2026, 0.1 point below the 5.4% state-budget target, then 5.2% in 2027 and 5.3% in 2028, in its report on Indonesia's food system.",
+   "key_numbers": "2026 5.3% (vs APBN target 5.4%, 2025 actual 5.1%) · 2027 5.2% · 2028 5.3% · investment +7.6% in 2027-28 · Danantara-backed infrastructure ~2.5% of GDP · exports +5.2% avg 2027-28",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261208180405-17-792172/bank-dunia-ramal-ekonomi-indonesia-bisa-tumbuh-53-pada-2026"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261209/9/2028259/daftar-proyeksi-pertumbuhan-ekonomi-ri-2026-dan-2027-dari-bank-dunia-oecd"
+    }
+   ],
+   "why_it_matters": "Shows whether the government's growth promise is on track while the rupiah and stocks slide.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Reported by CNBC, Bisnis, Kontan, Bloomberg Technoz",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "ECO",
+   "event": "Bank Indonesia's November Consumer Confidence Index stood at 119.7, slightly down from the prior month and still in optimistic territory.",
+   "key_numbers": "IKK Nov 2026 119.7 (slightly lower m/m, above 100 = optimistic)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261208114141-78-1436218/survei-bi-keyakinan-konsumen-ri-november-2026-stabil"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/finansial/makro/6b17863c956ca/survei-bi-optimisme-konsumen-melandai-tipis-ke-119-7"
+    }
+   ],
+   "why_it_matters": "Consumers stay optimistic even as layoffs rise and the rupiah weakens, a contrast worth checking.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "ECO",
+   "event": "KSPI said about 89,000 workers have been laid off in 2026 as of 7 December and expects nearly 100,000 by 25 December, while backing a forest task force's takeover of RAPP assets that involves about 41,000 workers.",
+   "key_numbers": "KSPI ~89,000 PHK in 2026, forecast ~100,000 by 25 Dec · Kemnaker 80,801 Jan-Nov · RAPP-linked workers ~41,000 (unverified, not all laid off)",
+   "storyline": "survival-mode",
+   "update_of": "E1490",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/07/153126/kspi-sebut-phk-2026-89-ribu-tapi-dukung-satgas-tertibkan-aset-rapp-padahal-punya-41000-pekerja"
+    },
+    {
+     "label": "Viva",
+     "url": "https://www.viva.co.id/bisnis/1949059-kspi-prediksi-hampir-100-ribu-buruh-kena-phk-sepanjang-2026-ini-rinciannya"
+    }
+   ],
+   "why_it_matters": "Close to 100,000 jobs lost this year; RAPP could add tens of thousands.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Many outlets 7-9 Dec; Tempo 'PHK massal industri padat karya'",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "MKT",
+   "event": "An Antara opinion by Sucor Sekuritas' chief economist summarised Indonesia's rule overhaul to keep MSCI emerging-market status: 15% minimum free float, 1% ownership disclosure, and compliance deadlines from March 2027 to 2029; Bloomberg estimates up to US$13 billion of outflow if downgraded.",
+   "key_numbers": "Free float min 7.5% -> 15% · disclosure threshold 5% -> 1% · 328 companies below 15% (Oct) · ~Rp203 trillion new shares needed (OJK est.) · outflow up to US$13 billion (~Rp230 trillion, Bloomberg) · MSCI feedback to 30 Apr 2027, decision by 30 Jun 2027 · deadlines 31 Mar 2027 / 2028 / 2029",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Antara (opinion)",
+     "url": "https://en.antaranews.com/news/448803/indonesia-overhauls-stock-market-rules-to-save-emerging-market-status"
+    }
+   ],
+   "why_it_matters": "A downgrade could pull billions out of Indonesian stocks and weaken the rupiah.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Opinion piece, background for the IHSG slide",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "MKT",
+   "event": "President Prabowo contacted MSCI director Henry Fernandez directly over the threat of Indonesia being downgraded to Standalone Market, per Jawa Pos; economists welcomed the move.",
+   "key_numbers": "Standalone category ~11 countries (Zimbabwe, Jamaica, Panama, Lebanon, Palestine) · five MSCI escalation steps over about one year · Bloomberg outflow estimate up to US$13 billion",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Jawa Pos",
+     "url": "https://www.jawapos.com/finance/2612070258/ancaman-status-standalone-market-ekonom-apresiasi-langkah-prabowo-hubungi-msci?page=all"
+    }
+   ],
+   "why_it_matters": "A president personally lobbying a global index provider shows how serious the downgrade risk is.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "Jawa Pos, Headtopics; single outlet, details unverified",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "GLB",
+   "event": "Anthropic (ANT) is added to the Russell 1000 index effective 14 December and the first lock-up expires on 15 December, when up to about 303 million shares become tradable; ANT closed at US$116.80 on 8 December against the US$83 IPO price.",
+   "key_numbers": "Close US$116.80 on 8 Dec (+0.97%) vs IPO US$83 (+~41%) · Russell inclusion after close 11 Dec, effective 14 Dec · up to 303 million shares tradable 15 Dec · another ~706 million Jan-early Feb 2027 · valuation at IPO US$1.5 trillion · proceeds ~US$81 billion",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1516",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "HeyGoTrade",
+     "url": "https://www.heygotrade.com/id/news/ipo-anthropic-303-juta-saham-lepas-lock-up/"
+    }
+   ],
+   "why_it_matters": "A lock-up expiry can swing the price of the most talked-about AI stock; Indonesian retail investors buy US stocks.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Pluang, HeyGoTrade coverage; lock-up totals do not add up in source, verify",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "MKT",
+   "event": "Indonesian fuel prices were unchanged on 9 December, with Pertamax at Rp15,950 per litre, while Brent crude rose to about US$90.67 a barrel.",
+   "key_numbers": "Pertamax Rp15,950/litre · Brent ~US$90.67 (about US$93.80 on 3 Dec) · BP 92 Rp16,130",
+   "storyline": "survival-mode",
+   "update_of": "E1361",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Industry.co.id",
+     "url": "https://www.industry.co.id/read/160511/harga-bbm-hari-ini-9-desember-2026-pertamax-rp15950-brent-naik-ke-us9067"
+    }
+   ],
+   "why_it_matters": "Fuel prices at the pump depend on oil and the weak rupiah.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "Daily fuel price roundups, snippet only (headline-level)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "GLB",
+   "event": "The US Fed concludes its 8-9 December meeting with a 25 basis-point hike widely expected; the decision lands at 02:00 WIB on 10 December and Indonesian markets, already down, are waiting on it.",
+   "key_numbers": "Decision 10 Dec 02:00 WIB · 25 bp hike priced · IHSG -1.68% and rupiah near Rp18,400 on the eve · outcome not confirmed at time of sweep",
+   "storyline": "rupiah",
+   "update_of": "E1502",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/jelang-keputusan-the-fed-rupiah-spot-menguat-tipis"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://cnbcindonesia.com/market/20261209082112-17-792251/ihsg-loyo-jelang-keputusan-the-fed-cek-5-saham-pilihan-hari-ini"
+    }
+   ],
+   "why_it_matters": "A US rate hike strengthens the dollar and can push the rupiah past Rp18,400.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC and Kontan pre-Fed coverage",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Fed decision outcome (10 Dec 02:00 WIB) not available in cached pages",
+  "Bisnis/Tempo/Invezz pages could not be fetched; BI RDG 15-16 Dec already known (E1503)",
+  "Danantara and chip/RAM, telco-AI-token storylines not re-searched (no headline hit); RAPP takeover (Satgas PKH) deserves a politics/business check"
+ ]
+}
