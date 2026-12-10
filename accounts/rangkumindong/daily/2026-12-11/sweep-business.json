@@ -1,0 +1,298 @@
+{
+ "area": "business",
+ "run_date": "2026-12-11",
+ "checked": [
+  "detik inet",
+  "CNBC Indonesia tech",
+  "katadata/bisnis/CNN/dailysocial not fetched (no search-returned URL)",
+  "storyline: telco-ai-tokens (WhatsApp eSIM)",
+  "storyline: Harbolnas",
+  "Perlinsos Digital",
+  "scam/OJK/Bareskrim",
+  "data center",
+  "Micron/chip",
+  "Nvidia Huang",
+  "Changi",
+  "YouTube AI music"
+ ],
+ "events": [
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Social Minister Gus Ipul and DEN chair Luhut Pandjaitan reported to President Prabowo that nearly 125 million people have registered on the Perlinsos Digital social-aid portal, with direct bank transfers of aid planned from 2027.",
+   "key_numbers": "~125 juta terdaftar · 154 kabupaten (mulai Banyuwangi, +43 kab 2026) · 2 juta+ agen bantu data · proses 9 tahap 75-200 hari jadi 3 tahap 1-10 menit (klaim pemerintah) · pencairan 3-6 bulan jadi <48 jam (klaim) · NIK + verifikasi wajah, cek 8 basis data · bansos langsung ke rekening mulai 2027",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261210191009-37-793069/125-juta-warga-terdaftar-perlinsos-digital-bansos-langsung-transfer"
+    }
+   ],
+   "why_it_matters": "Cara orang miskin didaftar dan menerima bansos akan berubah: lewat NIK, wajah dan transfer langsung ke rekening.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNBC tech list, 125 juta number",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "OJK chair Friderica Widyasari Dewi said scam losses in Indonesia are in the trillions of rupiah and that fraudulent phone numbers identified rose about 41% in four months.",
+   "key_numbers": "Kerugian potensial Rp15,1 triliun di isi artikel (judul CNBC tulis Rp5,1 triliun: perlu dicek) · global US$358 miliar · 1,48 juta rekening penerima dana korban · nomor telepon penipu 145.503 (31 Jul) jadi 204.946 (30 Nov) = +41% · 780.706 laporan IASC sejak 22 Nov 2024",
+   "storyline": "online-scams",
+   "update_of": "E1431",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261210141104-37-792922/duit-warga-ri-rp51-triliun-hilang-akibat-scam-ojk-beberkan-modusnya"
+    }
+   ],
+   "why_it_matters": "Penipuan online makin kencang dan uang korban cepat dipecah ke banyak rekening.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC tech list (scam items several)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Bareskrim Polri's economic crime director Brigjen Suhasto named six main modes of financial cybercrime at OJK's FOSTRA forum.",
+   "key_numbers": "6 modus: penipuan online · pinjol/investasi ilegal · pengambilalihan akun · rekening penampung · judi online · jaringan lintas negara; tidak ada angka kasus",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261210153740-37-792976/bareskrim-ungkap-6-modus-penipu-kuras-rekening-warga-ri-waspada"
+    },
+    {
+     "label": "CNBC Indonesia (BSSN)",
+     "url": "https://www.cnbcindonesia.com/tech/20261210130950-37-792899/peringatan-bssn-6-modus-penipuan-online-mengintai-warga-ri-di-2026"
+    }
+   ],
+   "why_it_matters": "Daftar modus yang perlu dikenali warga supaya rekening tidak terkuras.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "two CNBC items, BSSN also lists 6 modus",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Komdigi's digital infrastructure director Denny Setiawan said the government is drafting a data center roadmap 2027-2030 and a presidential regulation on data centers and subsea cables.",
+   "key_numbers": "Roadmap 2027-2030 (2027 regulasi, 2028 percepatan daerah, 2029 target RPJMN, 2030 ekosistem ASEAN) · data center kini terkonsentrasi di Jakarta dan Batam · perpres SKKL+data center masih naskah akademik, 20+ kementerian, belum uji publik · pendaratan kabel laut: Batam, Jayapura, Manado, Kupang",
+   "storyline": "ai-data-centres",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261210175816-37-793036/pemerintah-siapkan-aturan-baru-data-center-di-ri-begini-bocorannya"
+    }
+   ],
+   "why_it_matters": "Aturan ini menentukan di mana data center AI dibangun dan siapa yang mengendalikan data.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Micron CEO Sanjay Mehrotra confirmed the company is effectively halting NAND flash supply to smartphone and mobile device makers to focus on data center products.",
+   "key_numbers": "Micron keluar dari pasokan NAND ponsel (pergeseran sejak Des 2025) · tetap pasok DRAM ponsel jangka dekat · IDC: pengiriman ponsel dan PC turun dua digit minimal 2 tahun · TrendForce: harga kontrak NAND bisa turun 20-25% akhir 2027 · sumber CNBC mengutip TechSpot",
+   "storyline": "chip-ram-prices",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia (via TechSpot)",
+     "url": "https://www.cnbcindonesia.com/tech/20261210104225-37-792839/krisis-chip-hp-makin-parah-pabrik-raksasa-setop-produksi"
+    }
+   ],
+   "why_it_matters": "Kenapa HP, laptop dan SSD makin mahal: memori diserap data center AI.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC tech list; also 'Komputer tidak laku' piece",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-09",
+   "category": "TECH",
+   "event": "Nvidia disclosed that CEO Jensen Huang's base salary was cut to US$1 a year after his return as CEO, and for the first time acknowledged that AI data center partners struggle to find funding, land and power.",
+   "key_numbers": "Gaji pokok US$1 (~Rp18.384) vs target US$1,5 juta · lepas saham belum vest US$189 juta (~Rp3,4 T) · tanpa bonus tunai sampai FY2028 · risk disclosure 14 halaman, 2x lipat · komitmen ekuitas tambahan US$11 M di atas US$114 M · saham turun ~39% sejak laporan NYT Oktober, +2% after-hours",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1432",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia (via Reuters)",
+     "url": "https://www.cnbcindonesia.com/tech/20261210112219-37-792855/balik-jadi-ceo-nvidia-terungkap-gaji-baru-jensen-huang-rp18000-tahun"
+    },
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/business/d-8792169/nvidia-pangkas-gaji-jensen-huang-jadi-rp-18-300-per-tahun"
+    }
+   ],
+   "why_it_matters": "Kabar ini ikut menggerakkan saham AI dan menyangkut risiko gelembung infrastruktur AI.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC and detik both ran it; Huang items several on CNBC tech list",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Singapore's Changi Airport said an attacker accessed personal data of about 1.7 million passengers through a cloud environment supporting airport services.",
+   "key_numbers": "~1,7 juta penumpang · nomor paspor dan data pemesanan tiket · tidak ada data kartu/bank · terdeteksi 6 Des, diumumkan 10 Des · operasi bandara normal · terpisah: UOB Kay Hian ~85.000 klien",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia (via Reuters)",
+     "url": "https://www.cnbcindonesia.com/tech/20261210190115-37-793067/bandara-changi-bobol-data-paspor-tiket-17-juta-penumpang-bocor"
+    }
+   ],
+   "why_it_matters": "Data paspor bocor bisa dipakai penipu; relevan bagi WNI yang sering transit Changi.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC tech list",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Reuters reported disruptions to unemployment benefit systems in at least 17 US states after a suspected cyberattack, while Australia's NAB mobile and internet banking went down in a DDoS attack on 9 December.",
+   "key_numbers": "AS: 17+ negara bagian terganggu, 7 offline total, 8 masih terganggu (Texas, Maryland, NJ, Wisconsin, Kansas, Pennsylvania, South Carolina, South Dakota) · belum ada pelaku · CISA 30 Nov peringatkan serangan 'agentic offensive framework' · NAB Australia: DDoS 9 Des, m-banking dan internet banking lumpuh, tanpa indikasi data dicuri; CBA NetBank dan Westpac NZ juga terganggu",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia (bansos AS)",
+     "url": "https://www.cnbcindonesia.com/tech/20261210132626-37-792901/jutaan-warga-tak-bisa-akses-dana-bansos-sistem-lumpuh-total"
+    },
+    {
+     "label": "CNBC Indonesia (NAB)",
+     "url": "https://www.cnbcindonesia.com/tech/20261210114531-37-792865/bank-besar-diserang-m-banking-lumpuh-total-nasabah-tak-bisa-transaksi"
+    }
+   ],
+   "why_it_matters": "Gelombang serangan siber ke sistem bansos dan bank luar negeri; pembanding untuk kesiapan sistem digital Indonesia.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "two CNBC tech items same day",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-05",
+   "category": "TECH",
+   "event": "YouTube announced it will stop paying YouTube Music and Premium subscription royalties for fully AI-generated music.",
+   "key_numbers": "Royalti YouTube ke industri musik US$8 M+ (tahun s.d. Jun 2025) · Spotify cabut 50 juta lagu AI dari rekomendasi (Okt 2026) · Tidal berhenti bayar royalti lagu AI penuh sejak Jul dan larang mulai 9 Des · Universal dan Sony masih menggugat Suno",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia (via FT)",
+     "url": "https://www.cnbcindonesia.com/tech/20261210103951-37-792832/youtube-setop-bayar-royalti-lagu-buatan-ai-demi-manusia"
+    }
+   ],
+   "why_it_matters": "Menyangkut kreator dan pendengar musik: lagu AI murni tak lagi dapat bagi hasil.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC tech list; CNBC says announced 'Jumat lalu' (date approx.)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Harbolnas 2026 runs 10-16 December with the 12.12 peak, with a government transaction target of about Rp40 trillion.",
+   "key_numbers": "10-16 Des 2026 · puncak 12.12 · target transaksi Rp37-40 T (sumber beda) · ~2.000 pelaku usaha · fokus produk lokal",
+   "storyline": "ecommerce-seller-rules",
+   "update_of": "E0843",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Republika",
+     "url": "https://ekonomi.republika.co.id/berita/tp70o9370/transaksi-harbolnas-2026-ditargetkan-rp-3739-triliun-libatkan-2000-pelaku-usaha"
+    }
+   ],
+   "why_it_matters": "Diskon akhir tahun, padahal seller bilang penjualan tahun ini sepi.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Katadata, Bisnis, CNN Indonesia, DailySocial section pages not read",
+  "OJK scam headline says Rp5,1 T but body says Rp15,1 T: verify before use",
+  "No fresh WhatsApp eSIM/ATSI development found after E1429",
+  "Harbolnas day-1 results not found"
+ ]
+}

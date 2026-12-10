@@ -1,0 +1,98 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-11",
+  "checked": ["CNBC Indonesia market (IHSG close 10 Dec article)", "Kontan foreign flow article", "detikFinance bursa-dan-valas (stale cache, 9 Dec)", "bisnis.com/antaranews (search only, no fetchable page)", "watch list found: IHSG close, foreign net sell, rupiah, Fed, BI rate, BSU/APBN, OJK IPO, Danantara, MSCI, PHK, Anthropic ANT", "storylines: rupiah, msci-reclassification, survival-mode, anthropic-ipo", "Kompas and Tempo blocked by robots"],
+  "events": [
+    {
+      "date": "2026-12-10",
+      "category": "GLB",
+      "event": "The US Federal Reserve raised its policy rate by 25 bp to 4.00-4.25% in a unanimous 12-0 vote, its second hike of 2026, and its dot plot now shows a median 4.6% for end-2027.",
+      "key_numbers": "Fed funds 4.00-4.25% (from 3.75-4.00%) · vote 12-0 · US PCE inflation 3.8% (Oct), core 3.3% · dot plot end-2027 median 4.6% (from 4.1%) · 9 of 18 officials see two more hikes in 2027, 8 see three · BI-Rate 6.00% since 18 Nov 2026 · next FOMC 26-27 Jan 2027",
+      "storyline": "rupiah",
+      "update_of": "E1538",
+      "status": "partial",
+      "sources": [{"label": "Journal Arta", "url": "https://journalarta.com/news/2026/12/10/the-fed-naikkan-suku-bunga-desember-2026/"}, {"label": "Infobank News", "url": "https://infobanknews.com/the-fed-naikkan-bunga-mengapa-rupiah-justru-menguat"}],
+      "why_it_matters": "Higher US rates pull money out of emerging markets and raise pressure on BI to lift rates, which can push up mortgage and loan costs in Indonesia.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Covered by Kompas, Kontan, Bareksa, CNBC and Detik on 10 Dec; Detik headline 'Bunga The Fed Naik, Rupiah Bisa Menguat atau Malah Tertekan?'",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "MKT",
+      "event": "The IHSG rebounded 0.95% to 5,312.36 on 10 December, ending a six-day losing streak, even as foreign investors stayed net sellers of about Rp262 billion.",
+      "key_numbers": "IHSG 5,312.36 (+49.76 pts, +0.95%) · prior close 5,262.60 (9 Dec, -1.68%) · intraday low 5,237.88 · value Rp5.38 trillion (CNBC) / Rp6.37 trillion (Kontan) · foreign net sell Rp261.84 billion · top net sells BMRI Rp213.39 billion, BBRI Rp60.97 billion, BREN Rp58.43 billion · 232 stocks up, 114 down · industrials +1.98%",
+      "storyline": "msci-reclassification",
+      "update_of": "E1528",
+      "status": "verified",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261210154933-17-792986/ihsg-ditutup-menguat-095-ke-level-531236"}, {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/asing-net-sell-rp-261-miliar-saat-ihsg-rebound-cermati-saham-yang-banyak-dijual"}],
+      "why_it_matters": "The index bounced, but foreigners kept selling, mainly Bank Mandiri, so the rebound is not yet a turnaround.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Multiple CNBC Indonesia, Kontan, Detik IHSG headlines on 10 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "MKT",
+      "event": "The rupiah closed 0.04% stronger at Rp18,389 per US dollar on 10 December after the Fed hike, holding near record lows, with investors watching the MPR vice-presidential vote on 11 December.",
+      "key_numbers": "Rupiah Rp18,389 per USD (from Rp18,396, +7 pts, +0.04%) · JISDOR Rp18,387 (from Rp18,391) · pre-Fed level about Rp18,433 · analyst range Rp18,300-18,500 · BI-Rate 6.00%, analysts see possible 6.25% · BI RDG 15-16 Dec",
+      "storyline": "rupiah",
+      "update_of": "E1530",
+      "status": "verified",
+      "sources": [{"label": "Okezone Economy", "url": "https://economy.okezone.com/read/2026/12/10/320/3259106/rupiah-ditutup-menguat-ke-rp18-389-per-dolar-as"}, {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-ke-rp-18389-per-dolar-as-hari-ini-1012-asia-mixed"}, {"label": "Infobank News", "url": "https://infobanknews.com/the-fed-naikkan-bunga-mengapa-rupiah-justru-menguat"}],
+      "why_it_matters": "A weak rupiah makes imported goods, fuel and electronics pricier and keeps pressure on BI to raise rates.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Closing reports on Okezone, Kontan, Suara, iNews on 10 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ECO",
+      "event": "Finance Minister Suahasil Nazara said he signed the budget for the wage subsidy (BSU) at Rp600,000 per worker, down from the earlier Rp900,000, and Airlangga said part of the payout may slip to 2027.",
+      "key_numbers": "BSU Rp600,000 one-time (was Rp900,000 = Rp300,000 x 3 months) · Rp300,000 per month in 2026 · Permenaker 18/2026 issued 4 Dec (replaces Permenaker 16/2026) · recipients and total budget not stated",
+      "storyline": "survival-mode",
+      "update_of": "E1184",
+      "status": "partial",
+      "sources": [{"label": "IDN Times", "url": "https://www.idntimes.com/business/economy/menkeu-suahasil-sudah-teken-kebijakan-pencairan-bsu-rp600-ribu-00-bvq5c-r0zz57"}, {"label": "detikJabar", "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8789579/bsu-2026-rp-600-ribu-disetujui-menkeu-kapan-cair"}],
+      "why_it_matters": "Millions of workers were promised Rp900,000 but the signed number is Rp600,000, and the timing may move into 2027.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 2, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "Detik finance headline 'Suahasil Sudah Teken Anggaran BSU Rp 600 Ribu'; several outlets on 8-9 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "MKT",
+      "event": "OJK said 32 capital-market filings worth a potential Rp40.75 trillion were delayed, cancelled or rejected in 2026 under tighter quality screening, while Rp238.63 trillion was raised against a Rp250 trillion target.",
+      "key_numbers": "32 filings delayed/cancelled/rejected · potential Rp40.75 trillion · Rp238.63 trillion raised from 138 effective filings · target Rp250 trillion · data to 7 Dec 2026",
+      "storyline": "msci-reclassification",
+      "update_of": "E1500",
+      "status": "verified",
+      "sources": [{"label": "Warta Ekonomi", "url": "https://wartaekonomi.co.id/read653249/32-pengajuan-pasar-modal-tertahan-nilai-emisi-yang-terdampak-capai-rp4075-triliun"}, {"label": "detikFinance (headline)", "url": "https://finance.detik.com/bursa-dan-valas"}],
+      "why_it_matters": "Companies that wanted to list are being turned away as OJK and BEI clean up the market to avoid an MSCI downgrade.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "Detik finance and 10+ outlets 8-9 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "MKT",
+      "event": "Anthropic (ANT) closed at US$118.47 on 9 December, about 43% above its US$83 IPO price, ahead of Russell inclusion, a 15 December lock-up release of up to 303 million shares and Nasdaq-100 entry on 21 December.",
+      "key_numbers": "ANT US$118.47 (9 Dec) · IPO price US$83 · +43% · lock-up release 15 Dec up to 303 million shares (about US$35.9 billion) · Nasdaq-100 inclusion 21 Dec, JPMorgan est. US$12.7 billion index-fund buying · targets Evercore US$160, Rosenblatt US$145",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1435",
+      "status": "partial",
+      "sources": [{"label": "Invezz", "url": "https://invezz.com/news/2026/12/10/anthropic-stock-price-prediction-analysts-35-percent-rally/"}],
+      "why_it_matters": "A single AI stock listing is now big enough to move global index funds, a theme Indonesian retail investors follow.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Russell inclusion date conflict: Invezz implies Friday 11 Dec close, existing E1435 says 14 Dec; verify before use.",
+    "Detik headlines (stale cache) mention OJK fines of Rp2.6 trillion on capital-market violators, foreign net sell Rp2.76 trillion in November, 3 stock-manipulation suspects handed to prosecutors, PAM Jaya and Bank Jakarta IPO in 2027: only headlines, not opened.",
+    "Search snippets say 38 Indonesian stocks removed by MSCI as of 1 Dec rebalancing: unverified.",
+    "Danantara/BUMN restructuring (1,074 entities, 360 streamlined, IPO candidates Pegadaian, Pupuk, Pelindo, InJourney) reported 3 Dec; outside 48h window, not added.",
+    "Kompas and Tempo blocked by robots; no section pages fetched from bisnis.com or antaranews; 11 Dec morning IHSG not yet available."
+  ]
+}
