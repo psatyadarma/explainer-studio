@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<!-- ../../../../../../ is replaced by engine/weekly.py init with the path back to the repo root -->
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* chapter 02 — Hoaks Papua: siapa penyebarnya */
+  /* lower thirds sit top-left here: at the template's bottom position they collide with 3-line subtitles (p2) */
+  .lower { bottom: auto; top: 132px; }
+  .card { background: #fff; border-radius: 30px; padding: 34px 40px; }
+  .big { font-weight: 900; letter-spacing: -6px; line-height: .9; color: var(--ink); }
+  .big.acc { color: var(--accent); }
+  .lbl { font-weight: 800; font-size: 40px; color: var(--slate); letter-spacing: -.5px; white-space: nowrap; }
+  .post-head { display: flex; gap: 18px; align-items: center; margin-bottom: 22px; }
+  .avatar { width: 64px; height: 64px; border-radius: 50%; background: var(--slate); }
+  .ph1 { width: 220px; height: 18px; border-radius: 9px; background: var(--paper-2); }
+  .ph2 { width: 140px; height: 14px; border-radius: 7px; background: var(--paper-2); margin-top: 10px; }
+  .post-text { font-weight: 900; font-size: 64px; letter-spacing: -2px; line-height: 1.05; }
+  .stampx { background: var(--accent); color: #fff; font-weight: 900; font-size: 96px; letter-spacing: -2px;
+    padding: 14px 40px 20px; border-radius: 26px; white-space: nowrap; }
+  .pin { width: 64px; height: 64px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--accent); margin: 0 auto; }
+  .pin.ink { background: var(--ink); }
+  .pinwrap { text-align: center; }
+  .pinwrap .tag { margin-top: 26px; display: inline-block; }
+  /* people & accounts */
+  .people { display: grid; grid-template-columns: repeat(4, 96px); gap: 22px 26px; }
+  .person { position: relative; width: 96px; height: 120px; }
+  .person::before { content: ''; position: absolute; left: 26px; top: 0; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); }
+  .person::after { content: ''; position: absolute; left: 6px; top: 52px; width: 84px; height: 68px; border-radius: 42px 42px 12px 12px; background: var(--ink); }
+  .person.slate::before, .person.slate::after { background: var(--slate); }
+  .person.acc::before, .person.acc::after { background: var(--accent); }
+  .person.big2 { transform-origin: 50% 100%; }
+  .accts { display: grid; grid-template-columns: repeat(7, 46px); gap: 8px; }
+  .acct { width: 46px; height: 46px; border-radius: 12px; background: var(--slate); color: #fff; font-weight: 900; font-size: 26px;
+    display: flex; align-items: center; justify-content: center; }
+  .grp { text-align: center; }
+  .grp .num { font-weight: 900; font-size: 120px; letter-spacing: -4px; line-height: 1; }
+  .grp .lbl { margin-top: 6px; }
+  .divider { position: absolute; width: 8px; height: 420px; border-radius: 4px; background: repeating-linear-gradient(var(--slate) 0 18px, transparent 18px 34px); transform: translate(-50%,-50%); }
+  .dicari { background: var(--accent); color: #fff; font-weight: 900; font-size: 44px; padding: 8px 20px 12px; border-radius: 14px; white-space: nowrap; }
+  /* heart */
+  .heart { width: 120px; height: 120px; position: relative; transform: rotate(-45deg); }
+  .heart i { position: absolute; background: var(--accent); }
+  .heart i:nth-child(1) { left: 20px; top: 40px; width: 80px; height: 80px; border-radius: 0 0 8px 0; }
+  .heart i:nth-child(2) { left: 20px; top: 0; width: 80px; height: 80px; border-radius: 50%; }
+  .heart i:nth-child(3) { left: 60px; top: 40px; width: 80px; height: 80px; border-radius: 50%; }
+  /* stat tiles */
+  .tile { background: #fff; border-radius: 34px; padding: 30px 50px 36px; text-align: center; min-width: 560px; }
+  .tile .big { font-size: 200px; }
+  .chips { display: flex; gap: 26px; }
+  .chip { background: var(--ink); color: #fff; font-weight: 800; font-size: 44px; padding: 14px 28px; border-radius: 18px; white-space: nowrap; }
+  /* stacked bar */
+  .sbar { position: absolute; height: 110px; border-radius: 22px; overflow: visible; background: rgba(62,85,104,.14); transform: translate(-50%,-50%); }
+  .seg { position: absolute; top: 0; height: 110px; }
+  .seg.a { left: 0; background: var(--ink); border-radius: 22px 0 0 22px; }
+  .seg.b { background: var(--accent); border-radius: 0 22px 22px 0; }
+  .arrow-up { width: 0; height: 0; border-left: 46px solid transparent; border-right: 46px solid transparent; border-bottom: 64px solid var(--accent); margin: 0 auto 10px; }
+  .vs { font-weight: 900; font-size: 120px; color: var(--slate); }
+  .yr { background: #fff; border-radius: 30px; padding: 26px 44px; text-align: center; }
+  .yr b { display: block; font-weight: 900; letter-spacing: -4px; line-height: 1; }
+  .rem { background: #fff; border-radius: 30px; padding: 30px 46px; display: flex; gap: 30px; align-items: center; white-space: nowrap; }
+  .rem .ic { width: 84px; height: 84px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 900; font-size: 60px;
+    display: flex; align-items: center; justify-content: center; flex: none; }
+  .rem b { font-weight: 900; font-size: 62px; letter-spacing: -2px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960,540) p1: the hoax spreads Kendari -> Papua -->
+    <div id="aPost" class="abs card sticker" style="left:560px; top:430px; width:640px;">
+      <div class="post-head"><div class="avatar"></div><div><div class="ph1"></div><div class="ph2"></div></div></div>
+      <div class="post-text">“18 mahasiswa tewas”</div>
+    </div>
+    <div id="aStamp" class="abs stampx sticker" style="left:600px; top:610px;">HOAKS</div>
+    <svg id="aArcSvg" class="abs" style="left:1400px; top:430px;" width="620" height="320" viewBox="0 0 620 320">
+      <defs><clipPath id="aClip"><rect id="aClipR" x="0" y="0" width="0" height="320"/></clipPath></defs>
+      <path d="M60 250 C 200 30, 420 20, 560 120" fill="none" stroke="#3E5568" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 24" clip-path="url(#aClip)"/>
+    </svg>
+    <div id="aKdi" class="abs pinwrap" style="left:1160px; top:640px;"><div class="pin ink"></div><div class="tag light sticker">Kendari</div></div>
+    <div id="aPap" class="abs pinwrap" style="left:1660px; top:510px;"><div class="pin"></div><div class="tag accent sticker">Papua</div></div>
+    <div id="aWho" class="abs tag sticker" style="left:1400px; top:200px; font-size:52px;">Siapa penyebarnya?</div>
+
+    <!-- ZONE B (2960,540) p2: 8 suspects, 41 accounts, 2 still wanted -->
+    <div id="bHead" class="abs tag sticker" style="left:2960px; top:178px;">Senin · kata Polri</div>
+    <div id="bG8" class="abs grp" style="left:2390px; top:500px;">
+      <div class="people" id="bPeople"></div>
+      <div class="num" id="bN8" style="margin-top:20px;">8</div><div class="lbl">tersangka penyebar hoaks</div>
+    </div>
+    <div id="bG41" class="abs grp" style="left:3000px; top:510px;">
+      <div class="accts" id="bAccts"></div>
+      <div class="num" id="bN41" style="margin-top:20px;">41</div><div class="lbl">akun media sosial</div>
+    </div>
+    <div id="bDiv" class="divider" style="left:3330px; top:470px;"></div>
+    <div id="bG2" class="abs grp" style="left:3610px; top:480px;">
+      <div style="display:flex; gap:40px; justify-content:center;"><div class="person slate" id="bD1"></div><div class="person slate" id="bD2"></div></div>
+      <div class="num" style="margin-top:20px;">2</div><div class="lbl">pemilik akun lain</div>
+    </div>
+    <div id="bDicari" class="abs dicari sticker" style="left:3610px; top:290px; transform: rotate(-4deg);">MASIH DICARI</div>
+    <div id="bPng" class="abs tag accent sticker" style="left:3610px; top:740px;">1 di Papua Nugini</div>
+
+    <!-- ZONE C (4960,540) p3: one post, >44 ribu likes -->
+    <div id="cPost" class="abs card sticker" style="left:4860px; top:490px; width:780px;">
+      <div class="post-head"><div class="avatar"></div><div><div class="ph1"></div><div class="ph2"></div></div></div>
+      <div class="ph1" style="width:100%; height:24px;"></div><div class="ph1" style="width:84%; height:24px; margin-top:14px;"></div><div class="ph1" style="width:62%; height:24px; margin-top:14px;"></div>
+      <div style="display:flex; align-items:center; gap:36px; margin-top:34px;">
+        <div class="heart" id="cHeart" style="margin:20px 10px 0 30px;"><i></i><i></i><i></i></div>
+        <div><div class="lbl">lebih dari</div><div class="big acc" id="cNum" style="font-size:124px; white-space:nowrap;">44 ribu</div><div class="lbl">suka</div></div>
+      </div>
+    </div>
+    <div id="cSrc" class="abs tag light sticker" style="left:5520px; top:380px; transform: rotate(3deg);">menurut polisi</div>
+    <div id="cOne" class="abs tag sticker" style="left:5480px; top:230px;">1 unggahan hoaks</div>
+
+    <!-- ZONE D (4960,1740) p4: riots — 78 reports, 17 suspects, 3 provinces -->
+    <div id="dHead" class="abs tag accent sticker" style="left:4960px; top:1400px;">Kerusuhannya sendiri</div>
+    <div id="d78" class="abs tile sticker" style="left:4580px; top:1660px;"><div class="big" id="d78n">78</div><div class="lbl">laporan polisi</div></div>
+    <div id="d17" class="abs tile sticker" style="left:5340px; top:1660px;"><div class="big acc" id="d17n">17</div><div class="lbl">tersangka</div></div>
+    <div id="dChips" class="abs chips" style="left:4960px; top:1950px;">
+      <div class="chip" id="dc1">Papua</div><div class="chip" id="dc2">Papua Barat Daya</div><div class="chip" id="dc3">Sulawesi Tenggara</div>
+    </div>
+
+    <!-- ZONE E (2960,1740) p5: toll 64 = 62 Papua + 2 Kendari -->
+    <div id="eHead" class="abs tag sticker" style="left:2760px; top:1390px;">Korban versi Polri</div>
+    <div id="eSince" class="abs tag light sticker" style="left:3320px; top:1390px; transform: rotate(2deg);">sejak 4 Desember</div>
+    <div id="e64" class="abs" style="left:2960px; top:1610px; text-align:center;"><div class="big" id="e64n" style="font-size:210px;">64</div><div class="lbl">orang meninggal</div></div>
+    <div id="eBar" class="sbar" style="left:2960px; top:1850px; width:1300px;">
+      <div class="seg a" id="eSegA"></div><div class="seg b" id="eSegB"></div>
+    </div>
+    <div id="eLabA" class="abs tag sticker" style="left:2900px; top:1965px;">62 di Papua</div>
+    <div id="eLabB" class="abs tag accent sticker" style="left:3440px; top:1965px;">2 di Kendari</div>
+
+    <!-- ZONE F (960,1740) p6-p7: displaced ~12.400 -->
+    <div id="fHead" class="abs tag accent sticker" style="left:980px; top:1390px; font-size:56px;">Belum selesai: pengungsi</div>
+    <div id="fRabu" class="abs tag light sticker" style="left:1500px; top:1390px; transform: rotate(3deg);">Rabu</div>
+    <div id="fNum" class="abs" style="left:860px; top:1640px; text-align:center;">
+      <div class="big acc" id="fNumN" style="font-size:220px;">±12.400</div><div class="lbl" id="fNumL">warga masih mengungsi</div>
+    </div>
+    <div id="fTanah" class="abs tag sticker" style="left:860px; top:1880px;">di Tanah Papua</div>
+    <div id="fUp" class="abs" style="left:1560px; top:1640px; text-align:center;"><div class="arrow-up"></div><div class="tag accent sticker">bisa bertambah</div></div>
+    <div id="fAsk" class="abs tag light sticker" style="left:1180px; top:1880px; font-size:40px;">Minta pusat ikut biayai pemulihan</div>
+
+    <!-- ZONE G (960,2940) p8: Komnas HAM — worse than 2019 -->
+    <div id="gHead" class="abs tag sticker" style="left:960px; top:2600px;">Komnas HAM menilai</div>
+    <div id="gNow" class="abs yr sticker" style="left:560px; top:2890px;"><b style="font-size:110px; color:var(--accent); white-space:nowrap;">Tahun ini</b><div class="lbl">kerusuhan Papua</div></div>
+    <div id="gVs" class="abs" style="left:1060px; top:2890px; text-align:center;"><div class="vs">&gt;</div><div class="lbl" style="color:var(--ink);">lebih buruk dari</div></div>
+    <div id="g2019" class="abs yr sticker" style="left:1500px; top:2890px;"><b style="font-size:120px;">2019</b><div class="lbl">peristiwa</div></div>
+
+    <!-- ZONE H (2960,2940) p9: reminders -->
+    <div id="h1" class="abs rem sticker" style="left:2960px; top:2790px;"><div class="ic">!</div><b>Tersangka belum tentu bersalah</b></div>
+    <div id="h2" class="abs rem sticker" style="left:2960px; top:3010px;"><div class="ic">~</div><b>Angka korban &amp; pengungsi bisa berubah</b></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="lower1">Sumber: Polri<small>keterangan polisi, pekan ini</small></div>
+  <div class="lower" id="lower2">Mathius Fakhiri<small>Gubernur Papua</small></div>
+  <div class="lower" id="lower3">Komnas HAM<small>dikutip Kompas</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+// ---- chapter data (every number is spoken in the script and verified in claims.json / factcheck.md) ----
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+const DATA = {
+  suspects: 8, accounts: 41, wanted: 2,            // Polri, Senin (Katadata, Gebrak)
+  likes: 44000,                                      // "lebih dari 44 ribu" (Detik, per polisi)
+  reports: 78, riotSuspects: 17,                     // CNN Indonesia, Viva
+  dead: 64, deadPapua: 62, deadKendari: 2,           // Polri since 4 Des (CNN Indonesia, Viva)
+  displaced: 12400,                                  // Gubernur Fakhiri, Rabu (Antara, Suara)
+};
+// -----------------------------------------------------------------------------------------------
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+
+// build people / account grids
+const people = []; for (let i = 0; i < DATA.suspects; i++) { const e = document.createElement('div'); e.className = 'person'; $('bPeople').appendChild(e); people.push(e); }
+const accts = []; for (let i = 0; i < DATA.accounts; i++) { const e = document.createElement('div'); e.className = 'acct'; e.textContent = '@'; $('bAccts').appendChild(e); accts.push(e); }
+
+// pop for flow (non-.abs) elements
+const popS = (e, t, tIn, tOut = Infinity) => {
+  const s = K.spring(t - tIn), o = K.clamp((t - tOut) / 0.25);
+  e.style.opacity = t < tIn ? 0 : (1 - o) * K.clamp((t - tIn) / 0.08);
+  e.style.transform = `scale(${(0.4 + 0.6 * s) * (1 - 0.2 * o)})`;
+};
+const popR = (e, t, tIn, rot) => { K.pop(e, t, tIn, Infinity, rot); };
+const count = (t, tIn, v, dur = 0.9) => Math.round(v * K.easeOut(K.prog(t, tIn, dur)));
+const W = (id, w, n) => K.word(id, w, n);
+
+// key times (from word timings)
+const tA = { post: 2.15, stamp: W('p1', 'tewas'), kdi: W('p1', 'kendari'), pap: W('p1', 'papua'), who: W('p1', 'polisi') };
+const tB = { head: W('p2', 'senin'), n8: W('p2', '8'), n41: W('p2', '41'), dpo: W('p2', 'dua'), dicari: W('p2', 'dicari'), png: W('p2', 'papua') };
+const tC = { post: K.at('p3'), src: W('p3', 'menurut'), heart: W('p3', 'disukai'), num: W('p3', '44') };
+const tD = { head: K.at('p4'), n78: W('p4', '78'), n17: W('p4', '17'), c1: W('p4', 'papua'), c2: W('p4', 'papua', 1), c3: W('p4', 'sulawesi') };
+const tE = { head: K.at('p5'), since: W('p5', '4'), n64: W('p5', '64'), a: W('p5', '62'), b: W('p5', '2') };
+const tF = { head: W('p6', 'pengungsi'), rabu: W('p6', 'rabu'), num: W('p6', '12'), tanah: W('p6', 'tanah'), up: W('p7', 'bertambah'), ask: W('p7', 'meminta') };
+const tG = { head: K.at('p8'), now: W('p8', 'kerusuhan'), vs: W('p8', 'buruk'), y19: W('p8', '2019') };
+const tH = { a: W('p9', 'tersangka'), b: W('p9', 'angka') };
+
+const cam = [
+  { t: 0, x: 960, y: 540, z: 1 },
+  { t: K.at('p2') - 0.35, x: 2960, y: 540, z: 1 },
+  { t: K.at('p3') - 0.3, x: 4960, y: 540, z: 1 },
+  { t: K.at('p4') - 0.25, x: 4960, y: 1740, z: 1 },
+  { t: K.at('p5') - 0.25, x: 2960, y: 1740, z: 1 },
+  { t: K.at('p6') - 0.25, x: 960, y: 1740, z: 1 },
+  { t: tF.num - 0.2, x: 1000, y: 1720, z: 1.05, dur: 1.4 },
+  { t: K.at('p8') - 0.25, x: 960, y: 2940, z: 1 },
+  { t: K.at('p9') - 0.25, x: 2960, y: 2940, z: 1 },
+];
+
+function seek(t) {
+  K.cam16($('world'), cam, t);
+  K.titleCard($('card'), t, 2.0);
+
+  // A
+  K.pop($('aPost'), t, tA.post, Infinity, -2);
+  K.pop($('aStamp'), t, Math.max(tA.post + 0.35, tA.stamp), Infinity, -8);
+  K.pop($('aKdi'), t, tA.kdi);
+  K.pop($('aPap'), t, tA.pap);
+  $('aArcSvg').style.opacity = t >= tA.kdi ? 1 : 0;
+  $('aClipR').setAttribute('width', 620 * K.easeInOut(K.prog(t, tA.kdi + 0.1, tA.pap - tA.kdi + 0.2)));
+  K.pop($('aWho'), t, tA.who, Infinity, -2);
+
+  // B
+  K.pop($('bHead'), t, tB.head);
+  $('bG8').style.opacity = t >= tB.n8 ? 1 : 0;
+  people.forEach((e, i) => popS(e, t, tB.n8 + i * 0.05));
+  popS($('bN8'), t, tB.n8);
+  $('bG41').style.opacity = t >= tB.n41 ? 1 : 0;
+  accts.forEach((e, i) => popS(e, t, tB.n41 + i * 0.018));
+  popS($('bN41'), t, tB.n41);
+  $('bDiv').style.opacity = K.clamp((t - tB.dpo) / 0.3);
+  K.pop($('bG2'), t, tB.dpo);
+  K.pop($('bDicari'), t, tB.dicari, Infinity, -5);
+  $('bD1').classList.toggle('acc', t >= W('p2', 'satu'));
+  K.pop($('bPng'), t, W('p2', 'satu'));
+
+  // C
+  K.pop($('cPost'), t, tC.post, Infinity, 1.5);
+  K.pop($('cOne'), t, tC.post + 0.25, Infinity, -2);
+  K.pop($('cSrc'), t, tC.src, Infinity, 4);
+  const hs = K.spring(t - tC.heart, 300, 12);
+  $('cHeart').style.transform = `rotate(-45deg) scale(${t < tC.heart ? 0 : 0.5 + 0.5 * hs})`;
+  const lk = count(t, tC.num - 0.6, DATA.likes, 0.8);
+  $('cNum').textContent = t < tC.num - 0.6 ? '0' : (lk >= DATA.likes ? '44 ribu' : lk.toLocaleString('id-ID'));
+
+  // D
+  K.pop($('dHead'), t, tD.head);
+  K.pop($('d78'), t, tD.n78 - 0.15, Infinity, -1.5); $('d78n').textContent = count(t, tD.n78 - 0.15, DATA.reports, 0.6);
+  K.pop($('d17'), t, tD.n17 - 0.15, Infinity, 1.5); $('d17n').textContent = count(t, tD.n17 - 0.15, DATA.riotSuspects, 0.5);
+  $('dChips').style.opacity = 1;
+  popS($('dc1'), t, tD.c1); popS($('dc2'), t, tD.c2); popS($('dc3'), t, tD.c3);
+
+  // E
+  K.pop($('eHead'), t, tE.head);
+  K.pop($('eSince'), t, tE.since - 0.1, Infinity, 2);
+  K.pop($('e64'), t, tE.n64 - 0.2); $('e64n').textContent = count(t, tE.n64 - 0.2, DATA.dead, 0.7);
+  $('eBar').style.opacity = K.clamp((t - (tE.a - 0.4)) / 0.2);
+  const BW = 1300, wa = BW * DATA.deadPapua / DATA.dead, wb = BW * DATA.deadKendari / DATA.dead;
+  $('eSegA').style.width = wa * K.clamp(K.spring(t - tE.a + 0.1, 160, 20), 0, 1.02) + 'px';
+  $('eSegB').style.left = wa + 'px';
+  $('eSegB').style.width = wb * K.clamp(K.spring(t - tE.b + 0.1, 200, 18), 0, 1.3) + 'px';
+  K.pop($('eLabA'), t, tE.a);
+  K.pop($('eLabB'), t, tE.b, Infinity, 3);
+
+  // F
+  K.pop($('fHead'), t, tF.head - 0.2, Infinity, -1.5);
+  K.pop($('fRabu'), t, tF.rabu, Infinity, 3);
+  K.pop($('fNum'), t, tF.num - 0.3);
+  const dv = count(t, tF.num - 0.3, DATA.displaced, 1.0);
+  $('fNumN').textContent = '±' + dv.toLocaleString('id-ID');
+  K.pop($('fTanah'), t, tF.tanah, tF.ask - 0.1);
+  K.pop($('fUp'), t, tF.up - 0.2, Infinity, 2);
+  K.pop($('fAsk'), t, tF.ask, Infinity, -1);
+
+  // G
+  K.pop($('gHead'), t, tG.head);
+  K.pop($('gNow'), t, tG.now, Infinity, -2);
+  K.pop($('gVs'), t, tG.vs);
+  K.pop($('g2019'), t, tG.y19 - 0.15, Infinity, 2);
+
+  // H
+  K.pop($('h1'), t, tH.a - 0.1, Infinity, -1);
+  K.pop($('h2'), t, tH.b, Infinity, 1);
+
+  K.lower($('lower1'), t, tB.head + 0.3, K.at('p6') - 0.4);
+  K.lower($('lower2'), t, W('p6', 'gubernur'), K.at('p8') - 0.3);
+  K.lower($('lower3'), t, tG.head + 0.3, K.at('p9') - 0.2);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

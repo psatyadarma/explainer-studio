@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  .it { position:absolute; transform:translate(-50%,-50%); opacity:0; width:max-content; max-width:1600px; box-sizing:border-box; }
+  .big { font-weight:900; font-size:116px; letter-spacing:-4px; line-height:1.02; text-align:center; white-space:nowrap; }
+  .big .acc, .hd .acc, .card .acc { color:var(--accent); }
+  .hd { font-weight:900; font-size:66px; letter-spacing:-1.5px; text-align:center; white-space:nowrap; }
+  .card { background:#fff; border-radius:28px; padding:26px 38px; text-align:center; font-weight:900; font-size:54px; line-height:1.12;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card small { display:block; font-weight:700; font-size:32px; color:var(--slate); margin-top:8px; line-height:1.25; }
+  .card.ink { background:var(--ink); color:#fff; }
+  .card.ink small { color:#c9d3dc; }
+  .card .ico { display:block; margin:0 auto 10px; }
+  .chip { background:var(--ink); color:#fff; font-weight:800; font-size:48px; padding:16px 30px; border-radius:18px; white-space:nowrap;
+          box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .chip.acc { background:var(--accent); } .chip.light { background:#fff; color:var(--ink); }
+  .stamp { background:var(--accent); color:#fff; font-weight:900; font-size:96px; letter-spacing:-2px; padding:12px 38px 18px; border-radius:20px;
+           white-space:nowrap; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .stamp.ink { background:var(--ink); }
+  .cal { width:300px; background:#fff; border-radius:26px; overflow:hidden; text-align:center; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .cal .d { background:var(--accent); color:#fff; font-weight:900; font-size:40px; padding:12px 0; letter-spacing:2px; }
+  .cal.ink .d { background:var(--ink); }
+  .cal .n { font-weight:900; font-size:150px; letter-spacing:-6px; line-height:1.05; padding-top:6px; }
+  .cal .m { font-weight:800; font-size:40px; color:var(--slate); padding-bottom:18px; letter-spacing:2px; }
+  .seat { width:320px; height:280px; border-radius:26px; border:8px dashed var(--accent); color:var(--accent); font-weight:900; font-size:52px;
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; }
+  .seat small { font-size:30px; font-weight:800; }
+</style>
+</head>
+<body>
+<!-- ch00. intro (story hook). Numbers spoken: tiga hari, 8 tersangka, 138 kali, 5 sampai 11 Desember, satu rapat. -->
+<div id="stage">
+  <div id="world">
+    <!-- ZONE 1 (x 960): Selasa pagi, cold tofu stoves in West Java -->
+    <div class="it hd" id="a1" style="left:960px;top:215px;">Selasa pagi</div>
+    <div class="it sticker-svg" id="a2" style="left:700px;top:520px;">
+      <svg width="560" height="420" viewBox="0 0 560 420">
+        <!-- brick stove (tungku) -->
+        <rect x="40" y="200" width="480" height="200" rx="22" fill="#9C5A3C"/>
+        <path d="M40 260H520M40 330H520M160 200V260M320 200V260M240 260V330M400 260V330M120 330V400M300 330V400M450 330V400" stroke="#7E4529" stroke-width="7"/>
+        <rect x="120" y="300" width="130" height="100" rx="60" fill="#2A2F36"/>
+        <rect x="310" y="300" width="130" height="100" rx="60" fill="#2A2F36"/>
+        <!-- grey cold ash, no flame -->
+        <ellipse cx="185" cy="385" rx="48" ry="12" fill="#8A8F96"/>
+        <ellipse cx="375" cy="385" rx="48" ry="12" fill="#8A8F96"/>
+        <!-- big tofu pots -->
+        <path d="M95 200 Q95 120 185 120 Q275 120 275 200Z" fill="#B9C2CB"/>
+        <rect x="80" y="110" width="210" height="22" rx="11" fill="#8C97A3"/>
+        <path d="M285 200 Q285 120 375 120 Q465 120 465 200Z" fill="#B9C2CB"/>
+        <rect x="270" y="110" width="210" height="22" rx="11" fill="#8C97A3"/>
+      </svg>
+    </div>
+    <div class="it chip light" id="a3" style="left:700px;top:790px;font-size:42px;">dapur tahu · Jawa Barat</div>
+    <div class="it big" id="a4" style="left:1330px;top:430px;">Tungku<br><span class="acc">dingin</span></div>
+    <div class="it sticker-svg" id="a5" style="left:1330px;top:640px;">
+      <svg width="300" height="150" viewBox="0 0 300 150">
+        <!-- empty stacked wooden tofu molds -->
+        <rect x="20" y="96" width="260" height="44" rx="8" fill="#C89B62"/><rect x="38" y="106" width="224" height="24" rx="4" fill="#A87C46"/>
+        <rect x="30" y="50" width="240" height="44" rx="8" fill="#D4A86E"/><rect x="48" y="60" width="204" height="24" rx="4" fill="#A87C46"/>
+        <rect x="40" y="6" width="220" height="42" rx="8" fill="#C89B62"/><rect x="58" y="15" width="184" height="24" rx="4" fill="#A87C46"/>
+      </svg>
+    </div>
+
+    <!-- ZONE 2 (x 2880): strike 3 days, soy too expensive -->
+    <div class="it chip" id="b1" style="left:2880px;top:215px;">Perajin tahu-tempe</div>
+    <div class="it stamp" id="b2" style="left:2560px;top:420px;font-size:120px;">MOGOK</div>
+    <div class="it cal ink" id="b3" style="left:2560px;top:710px;width:330px;"><div class="d">MOGOK</div><div class="n" style="font-size:120px;">3</div><div class="m">HARI</div></div>
+    <div class="it sticker-svg" id="b4" style="left:3240px;top:470px;">
+      <svg width="360" height="380" viewBox="0 0 360 380">
+        <!-- soy sack -->
+        <path d="M70 70 Q60 40 100 36 L260 36 Q300 40 290 70 Q340 200 310 330 Q300 366 260 366 L100 366 Q60 366 50 330 Q20 200 70 70Z" fill="#D9C08E"/>
+        <path d="M95 36 Q180 80 265 36" stroke="#B89C64" stroke-width="10" fill="none"/>
+        <rect x="70" y="150" width="220" height="70" rx="12" fill="#fff"/>
+        <text x="180" y="200" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="44" fill="#1B2430">KEDELAI</text>
+        <g fill="#F2C94C" stroke="#C9A227" stroke-width="3">
+          <ellipse cx="120" cy="280" rx="20" ry="16"/><ellipse cx="170" cy="300" rx="20" ry="16"/><ellipse cx="220" cy="275" rx="20" ry="16"/>
+          <ellipse cx="250" cy="315" rx="20" ry="16"/><ellipse cx="140" cy="325" rx="20" ry="16"/>
+        </g>
+      </svg>
+    </div>
+    <div class="it chip acc" id="b5" style="left:3240px;top:735px;">terlalu mahal ↑</div>
+
+    <!-- ZONE 3 (x 4800): the pivot: Friday, MPR elects a new VP -->
+    <div class="it hd" id="c1" style="left:4800px;top:215px;">Kabar <span class="acc">terbesar</span> minggu ini</div>
+    <div class="it cal" id="c2" style="left:4290px;top:540px;"><div class="d">JUMAT</div><div class="n" style="font-size:96px;padding:22px 0 10px;">MPR</div><div class="m">SIDANG</div></div>
+    <div class="it sticker-svg" id="c3" style="left:4820px;top:520px;">
+      <svg width="460" height="300" viewBox="0 0 460 300">
+        <!-- split-dome parliament building (generic) -->
+        <path d="M40 200 Q40 60 225 60 L225 200Z" fill="#3C8F6E"/>
+        <path d="M235 200 L235 60 Q420 60 420 200Z" fill="#3C8F6E"/>
+        <path d="M70 200 Q75 95 225 85" stroke="#2C6E55" stroke-width="6" fill="none"/>
+        <path d="M390 200 Q385 95 235 85" stroke="#2C6E55" stroke-width="6" fill="none"/>
+        <rect x="20" y="196" width="420" height="30" rx="6" fill="#E8E2D6"/>
+        <g fill="#fff"><rect x="50" y="226" width="22" height="50"/><rect x="110" y="226" width="22" height="50"/><rect x="170" y="226" width="22" height="50"/>
+          <rect x="268" y="226" width="22" height="50"/><rect x="328" y="226" width="22" height="50"/><rect x="388" y="226" width="22" height="50"/></g>
+        <rect x="10" y="270" width="440" height="22" rx="6" fill="#B9B2A4"/>
+      </svg>
+    </div>
+    <div class="it card" id="c4" style="left:4820px;top:760px;font-size:50px;">memilih <span class="acc">wakil presiden</span> baru</div>
+    <div class="it seat" id="c5" style="left:5350px;top:520px;">WAPRES<small>kursi kosong</small></div>
+
+    <!-- ZONE 4 (x 6720): the menu -->
+    <div class="it chip acc" id="d0" style="left:6720px;top:170px;">Plus</div>
+    <div class="it card" id="d1" style="top:380px;left:6170px;width:500px;">
+      <svg class="ico" width="70" height="100" viewBox="0 0 70 100"><rect x="4" y="4" width="62" height="92" rx="12" fill="#1B2430"/><rect x="12" y="16" width="46" height="62" rx="4" fill="#E9E4DA"/><rect x="18" y="26" width="34" height="10" rx="5" fill="#FF5A36"/></svg>
+      <span class="acc">8</span> tersangka<small>hoaks Papua</small></div>
+    <div class="it card" id="d2" style="top:380px;left:6720px;width:500px;">
+      <svg class="ico" width="110" height="100" viewBox="0 0 110 100"><path d="M8 38 L55 14 L102 38 L102 92 L8 92Z" fill="#C89B62"/><path d="M8 38 L102 38" stroke="#A87C46" stroke-width="6"/><rect x="36" y="52" width="38" height="20" rx="4" fill="#fff"/></svg>
+      Isi sitaan<small>kasus makar</small></div>
+    <div class="it card" id="d3" style="top:380px;left:7270px;width:500px;">
+      <svg class="ico" width="90" height="100" viewBox="0 0 90 100"><rect x="6" y="4" width="78" height="92" rx="8" fill="#fff" stroke="#3E5568" stroke-width="6"/><path d="M20 28H70M20 46H70M20 64H52" stroke="#3E5568" stroke-width="6" stroke-linecap="round"/><circle cx="66" cy="76" r="12" fill="#FF5A36"/></svg>
+      PHK · BSU<small>kerja &amp; bantuan upah</small></div>
+    <div class="it card" id="d4" style="left:6445px;top:705px;width:500px;">
+      <svg class="ico" width="120" height="100" viewBox="0 0 120 100"><path d="M10 34 L60 8 L110 34Z" fill="#3E5568"/><g fill="#3E5568"><rect x="20" y="40" width="12" height="40"/><rect x="44" y="40" width="12" height="40"/><rect x="68" y="40" width="12" height="40"/><rect x="92" y="40" width="12" height="40"/></g><rect x="8" y="82" width="104" height="12" rx="3" fill="#3E5568"/></svg>
+      Fed <span class="acc">↑</span> bunga<small>bank sentral AS</small></div>
+    <div class="it card ink" id="d5" style="left:6995px;top:705px;width:500px;">
+      <span style="font-size:96px;letter-spacing:-3px;color:var(--hi);">138×</span><small>bos Nvidia: “tidak ingat”</small></div>
+
+    <!-- ZONE 5 (x 8640): tagline, show name, loop to next week -->
+    <div class="it stamp" id="e1" style="left:8640px;top:470px;font-size:130px;">Rangkumin dong!</div>
+    <div class="it big" id="e2" style="left:8640px;top:250px;">Rangkumin <span class="acc">Seminggu</span></div>
+    <div class="it chip" id="e3" style="left:8640px;top:410px;">5 – 11 Desember</div>
+    <div class="it hd" id="e4" style="left:8250px;top:560px;font-size:54px;">Di akhir video:</div>
+    <div class="it cal" id="e5" style="left:8250px;top:740px;width:330px;"><div class="d" style="font-size:32px;">MINGGU DEPAN</div><div class="n" style="font-size:110px;">1</div><div class="m">RAPAT</div></div>
+    <div class="it sticker-svg" id="e6" style="left:8950px;top:640px;">
+      <svg width="380" height="250" viewBox="0 0 380 250">
+        <rect x="10" y="10" width="360" height="230" rx="26" fill="#2F6E8F"/>
+        <rect x="10" y="56" width="360" height="40" fill="#1B2430"/>
+        <rect x="40" y="130" width="70" height="52" rx="10" fill="#FFD23F"/>
+        <rect x="140" y="140" width="190" height="14" rx="7" fill="#9EC3D6"/><rect x="140" y="168" width="130" height="14" rx="7" fill="#9EC3D6"/>
+      </svg>
+    </div>
+    <div class="it chip acc" id="e7" style="left:8950px;top:820px;">cicilanmu?</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+// ---- chapter 00 data: intro. No plotted numbers; spoken numbers on screen: 3 hari, 8 tersangka, 138×, 5–11 Desember, 1 rapat ----
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = 'Rangkumin Seminggu'; $('cTitle').textContent = ch.title || 'Minggu ini'; $('cSub').textContent = window.WEEK?.dates || '';
+window.FRAME_ZOOM = 0.88; window.FRAME_CY = 470;  // keep content clear of the subtitle block
+const T0 = 2.15;  // nothing pops under the 2 s title card
+const w = K.word, at = K.at;
+const IT = [
+  ['a1', at('i1'), 0], ['a2', at('i1') + 0.25, 0], ['a3', w('i1', 'jawa') + 0.2, -1], ['a4', w('i1', 'tungkunya'), -1.5], ['a5', w('i1', 'dingin'), 2],
+  ['b1', at('i2'), 0], ['b2', w('i2', 'mogok'), -4], ['b3', w('i2', 'tiga'), 2], ['b4', w('i2', 'kedelai'), 0], ['b5', w('i2', 'mahal'), -2],
+  ['c1', w('i2', 'kabar'), 0], ['c2', w('i2', 'jumat'), -3], ['c3', w('i2', 'mpr'), 0], ['c4', w('i2', 'memilih'), 0], ['c5', w('i2', 'wakil'), 2],
+  ['d0', at('i3'), 0], ['d1', w('i3', '8'), -1.5], ['d2', w('i3', 'isi'), 1], ['d3', w('i3', 'phk'), -1], ['d4', w('i3', 'fed'), 1.5], ['d5', w('i3', '138'), -1.5],
+  ['e1', at('rd'), -3, at('i4') - 0.15], ['e2', at('i4'), 0], ['e3', w('i4', '5'), 0], ['e4', w('i4', 'akhir'), 0], ['e5', w('i4', 'satu'), -3],
+  ['e6', w('i4', 'cicilanmu') - 0.35, 3], ['e7', w('i4', 'cicilanmu'), -2],
+].map(([id, tin, rot, tout = Infinity]) => ({ el: $(id), tin: Math.max(T0, tin), rot, tout }));
+const mv = (t) => t - 0.35;
+const CAM = [
+  { t: 0, x: 960, y: 540, z: 1 },
+  { t: mv(at('i2')), x: 2880, y: 540, z: 1 },
+  { t: mv(w('i2', 'tapi')), x: 4800, y: 540, z: 1 },
+  { t: mv(at('i3')), x: 6720, y: 540, z: 1 },
+  { t: mv(at('rd')), x: 8640, y: 540, z: 1 },
+];
+function seek(t) {
+  K.cam16($('world'), CAM, t);
+  K.titleCard($('card'), t, 2.0);
+  IT.forEach((o) => K.pop(o.el, t, o.tin, o.tout, o.rot));
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<!-- ../../../../../../ is replaced by engine/weekly.py init with the path back to the repo root -->
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  .it { position:absolute; transform:translate(-50%,-50%); opacity:0; width:max-content; max-width:1600px; box-sizing:border-box; }
+  .hd { font-weight:900; font-size:66px; letter-spacing:-1.5px; text-align:center; white-space:nowrap; }
+  .hd .acc, .card .acc, .big .acc { color:var(--accent); }
+  .big { font-weight:900; font-size:200px; letter-spacing:-8px; line-height:1; white-space:nowrap; color:var(--accent); }
+  .big.ink { color:var(--ink); } .big.slate { color:var(--slate); }
+  .lab { font-weight:800; font-size:40px; color:var(--slate); text-align:center; white-space:nowrap; }
+  .card { background:#fff; border-radius:28px; padding:26px 40px; text-align:center; font-weight:900; font-size:54px; line-height:1.15;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card small { display:block; font-weight:700; font-size:32px; color:var(--slate); margin-top:10px; line-height:1.25; }
+  .card .q { font-weight:800; font-size:30px; color:var(--slate); margin-bottom:10px; text-align:left; }
+  .card.quote { text-align:left; border-left:16px solid var(--accent); }
+  .card.ink { background:var(--ink); color:#fff; } .card.ink small { color:#c9d3dc; }
+  .chip { background:var(--ink); color:#fff; font-weight:800; font-size:46px; padding:16px 30px; border-radius:18px; white-space:nowrap;
+          box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .chip.acc { background:var(--accent); } .chip.light { background:#fff; color:var(--ink); } .chip.hi { background:var(--hi); color:var(--ink); }
+  .chip.green { background:#2E8B57; }
+  .stamp { background:var(--accent); color:#fff; font-weight:900; font-size:80px; letter-spacing:-2px; padding:12px 34px; border-radius:18px;
+           white-space:nowrap; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .stamp.ink { background:var(--ink); } .stamp.green { background:#2E8B57; }
+  .arrow { font-weight:900; font-size:130px; color:var(--accent); line-height:1; }
+  .arrow.ink { color:var(--ink); } .arrow.green { color:#2E8B57; }
+  .downs { display:flex; gap:16px; }
+  .downs i { display:flex; width:70px; height:70px; border-radius:16px; background:var(--accent); color:#fff; font-style:normal; font-weight:900;
+             font-size:46px; align-items:center; justify-content:center; box-shadow:0 0 0 6px #fff,0 10px 16px rgba(27,36,48,.2); opacity:0; }
+  .months { display:flex; gap:14px; }
+  .months i { display:block; width:110px; height:130px; border-radius:16px; background:rgba(62,85,104,.18); position:relative; overflow:hidden;
+              box-shadow:0 0 0 6px #fff,0 10px 16px rgba(27,36,48,.16); }
+  .months i b { position:absolute; left:0; bottom:0; top:0; width:0; background:#2E8B57; }
+  .shield { width:240px; height:280px; }
+  .gauge { width:760px; height:60px; border-radius:30px; background:linear-gradient(90deg, #2E8B57, #FFD23F 55%, #FF5A36); position:relative;
+           box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .gauge .needle { position:absolute; top:-30px; width:14px; height:120px; border-radius:7px; background:var(--ink); left:0; }
+  .gauge .ends { position:absolute; top:84px; left:0; right:0; display:flex; justify-content:space-between; font-weight:800; font-size:30px; color:var(--slate); }
+  .lower { bottom:auto; top:132px; }
+</style>
+</head>
+<body>
+<!-- ch05. Fed naik, rupiah diam. Numbers spoken: 0,25 · 4–4,25% · kedua · Rp18.389 · Rp18.433 · 2027 · 4,6% · 5.262 · enam hari · 0,95% · 5.312 · Rp262 miliar · 147,9 miliar dolar · 5,2 bulan. -->
+<div id="stage">
+  <div id="world">
+    <!-- Z1 x=960: Fed hike -->
+    <div class="it chip" id="a1" style="left:960px;top:250px;">The Fed · bank sentral AS</div>
+    <div class="it stamp" id="a2" style="left:600px;top:500px;">+0,25 poin</div>
+    <div class="it card" id="a3" style="left:1340px;top:500px;width:620px;">suku bunga jadi<br><span class="acc" style="font-size:100px">4–4,25%</span></div>
+    <div class="it chip hi" id="a4" style="left:960px;top:780px;">kenaikan ke-2 tahun ini</div>
+    <!-- Z2 x=2880: rupiah unexpectedly firm -->
+    <div class="it card dim" id="b1" style="left:2880px;top:280px;font-size:46px;">Biasanya: bunga AS naik <span class="acc">→</span> rupiah tertekan</div>
+    <div class="it chip" id="b2" style="left:2880px;top:420px;">Kamis sore · rupiah ditutup</div>
+    <div class="it big ink" id="b3" style="left:2880px;top:600px;">Rp18.389</div>
+    <div class="it lab" id="b3l" style="left:2880px;top:720px;">per dolar AS</div>
+    <div class="it stamp green" id="b4" style="left:2880px;top:820px;font-size:62px;">menguat tipis</div>
+    <!-- Z3 x=4800: priced in -->
+    <div class="it hd" id="c1" style="left:4800px;top:230px;">Kenapa?</div>
+    <div class="it card quote" id="c2" style="left:4800px;top:410px;font-size:50px;white-space:nowrap;"><div class="q">Menurut analis</div>kenaikan ini sudah ditebak pasar jauh&#8209;jauh hari</div>
+    <div class="it chip acc" id="c3" style="left:4800px;top:590px;">tekanannya datang duluan</div>
+    <div class="it card" id="c4" style="left:4400px;top:740px;width:520px;">Rp18.433<small>minggu lalu · ditutup</small></div>
+    <div class="it arrow ink" id="c5" style="left:4800px;top:740px;font-size:100px;">→</div>
+    <div class="it card" id="c6" style="left:5200px;top:740px;width:520px;">Rp18.389<small>Kamis · ditutup</small></div>
+    <div class="it lab" id="c7" style="left:4800px;top:850px;font-size:30px;">angka lebih besar = rupiah lebih lemah</div>
+    <!-- Z4 x=6720: still near record low + Fed projection -->
+    <div class="it hd" id="d1" style="left:6720px;top:240px;">Tapi rupiah masih di dekat <span class="acc">rekor terlemah</span></div>
+    <div class="it x" id="d2" style="left:6720px;top:400px;"><div class="gauge"><div class="needle" id="needle"></div><div class="ends"><span>kuat</span><span>rekor terlemah</span></div></div></div>
+    <div class="it chip" id="d3" style="left:6720px;top:600px;">proyeksi tengah pejabat Fed</div>
+    <div class="it card" id="d4" style="left:6420px;top:780px;width:440px;">akhir 2027</div>
+    <div class="it arrow" id="d5" style="left:6770px;top:780px;font-size:100px;">→</div>
+    <div class="it stamp" id="d6" style="left:7120px;top:780px;font-size:110px;">4,6%</div>
+    <!-- Z5 x=8640: IHSG -->
+    <div class="it chip" id="e1" style="left:8640px;top:240px;">Saham · IHSG</div>
+    <div class="it card" id="e2" style="left:8240px;top:470px;width:560px;">Rabu<br><span class="acc" style="font-size:110px">5.262</span><small>ditutup</small></div>
+    <div class="it x" id="e3" style="left:8240px;top:720px;"><div class="downs" id="downs"><i>↓</i><i>↓</i><i>↓</i><i>↓</i><i>↓</i><i>↓</i></div></div>
+    <div class="it lab" id="e3l" style="left:8240px;top:830px;">turun 6 hari beruntun</div>
+    <div class="it card" id="e4" style="left:9040px;top:470px;width:560px;">Kamis<br><span style="font-size:110px;color:#2E8B57">5.312</span><small>ditutup</small></div>
+    <div class="it chip green" id="e5" style="left:9040px;top:720px;">naik 0,95%</div>
+    <!-- Z6 x=10560: foreign net sell -->
+    <div class="it chip light" id="f1" style="left:10560px;top:240px;">Kamis, hari yang sama</div>
+    <div class="it chip" id="f2" style="left:10560px;top:400px;">investor asing</div>
+    <div class="it stamp ink" id="f3" style="left:10560px;top:560px;font-size:64px;">masih jual bersih</div>
+    <div class="it big" id="f4" style="left:10560px;top:760px;font-size:150px;letter-spacing:-5px;">±Rp262 miliar</div>
+    <!-- Z7 x=12480: FX reserves -->
+    <div class="it hd" id="g1" style="left:12480px;top:250px;">Bantalannya</div>
+    <div class="it x" id="g2" style="left:11900px;top:560px;"><svg class="shield" viewBox="0 0 120 140"><path d="M60 6 L110 24 V66 C110 100 88 124 60 134 C32 124 10 100 10 66 V24 Z" fill="#2E8B57" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M38 70 L54 86 L84 54" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="it card" id="g3" style="left:12740px;top:480px;font-size:46px;white-space:nowrap;">cadangan devisa · akhir November<br><span class="acc" style="font-size:88px;letter-spacing:-2px">147,9 miliar dolar</span><small>kata Bank Indonesia (BI)</small></div>
+    <div class="it lab" id="g4" style="left:12740px;top:705px;">cukup untuk <b style="color:var(--ink)">5,2 bulan</b> impor</div>
+    <div class="it x" id="g5" style="left:12740px;top:825px;"><div class="months" id="months"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div></div>
+    <!-- Z8 x=14400: disclaimer -->
+    <div class="it card ink" id="h1" style="left:14400px;top:500px;width:1100px;font-size:62px;">Bukan ajakan jual beli<br>saham atau valas<small>ringkasan berita, bukan saran investasi</small></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="low1">Sumber: Kontan, Chase<small>keputusan rapat The Fed bulan Desember</small></div>
+  <div class="lower" id="low2">Sumber: Kontan, Bisnis.com<small>kurs penutupan rupiah per dolar AS</small></div>
+  <div class="lower" id="low3">Sumber: CNBC Indonesia, Kontan<small>penutupan IHSG Rabu dan Kamis</small></div>
+  <div class="lower" id="low4">Sumber: Bank Indonesia<small>via CNBC Indonesia, CNN Indonesia</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+// ---- chapter data: every number here is spoken in script.json m1–m7 and verified in claims.json / factcheck.md ----
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+const DATA = { reserveMonths: 5.2, downDays: 6 };
+// -----------------------------------------------------------------------------------------------
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+window.FRAME_ZOOM = 0.8; window.FRAME_CY = 530;   // keep content clear of the subtitle block
+const T0 = 2.15;                                    // nothing pops under the 2 s title card
+const W = K.word, A = K.at;
+const IT = [
+  ['a1', T0, -1], ['a2', W('m1','025'), -3], ['a3', W('m1','4'), 2], ['a4', W('m1','kenaikan'), -2],
+  ['b1', A('m2'), 0], ['b2', W('m2','tapi'), 0], ['b3', W('m2','rp18389'), 0], ['b3l', W('m2','rp18389') + 0.3, 0], ['b4', W('m2','malah'), -3],
+  ['c1', A('m3'), 0], ['c2', W('m3','menurut'), -1], ['c3', W('m3','tekanannya'), 2], ['c4', W('m3','minggu'), -2], ['c5', W('m3','rp18433'), 0], ['c6', W('m3','rp18433') + 0.25, 2], ['c7', W('m3','rp18433') + 0.8, 0],
+  ['d1', A('m4'), 0], ['d2', W('m4','rekor'), 0], ['d3', W('m4','proyeksi'), 0], ['d4', W('m4','2027'), -2], ['d5', W('m4','naik'), 0], ['d6', W('m4','46'), 3],
+  ['e1', A('m5'), 0], ['e2', W('m5','5262'), -2], ['e3', W('m5','turun'), 0], ['e3l', W('m5','beruntun'), 0], ['e4', W('m5','kamis'), 2], ['e5', W('m5','095'), -2],
+  ['f1', A('m6'), 0], ['f2', W('m6','investor'), -2], ['f3', W('m6','jual'), 2], ['f4', W('m6','rp262'), 0],
+  ['g1', A('m7'), 0], ['g2', W('m7','cadangan'), -4], ['g3', W('m7','cadangan') + 0.2, 0], ['g4', W('m7','cukup'), 0], ['g5', W('m7','cukup') + 0.2, 0],
+  ['h1', A('m8'), 0],
+].map(([id, tin, rot]) => ({ id, tin: Math.max(T0, tin), rot, el: $(id) }));
+const LOW = [['low1', W('m1','025') + 0.4, A('m2') - 0.4], ['low2', W('m2','rp18389') + 0.6, A('m4') - 0.4],
+             ['low3', W('m5','5262') + 0.6, A('m7') - 0.4], ['low4', W('m7','kata') + 0.4, A('m8') - 0.4]]
+  .map(([id, a, b]) => [$(id), Math.max(T0 + 0.6, a), b]);
+const CAM = [{t:0,x:960,y:540,z:1}, ...['m2','m3','m4','m5','m6','m7','m8'].map((id, i) => ({ t: A(id) - 0.35, x: 2880 + i * 1920, y: 540, z: 1 }))];
+const downs = [...$('downs').children], tDown = W('m5','turun'), tDownEnd = W('m5','beruntun');
+const months = [...$('months').querySelectorAll('b')], tMon = W('m7','cukup') + 0.3;
+const needle = $('needle'), tNeedle = W('m4','rekor');
+
+function seek(t) {
+  K.cam16($('world'), CAM, t);
+  K.titleCard($('card'), t, 2.0);
+  IT.forEach((o) => K.pop(o.el, t, o.tin, Infinity, o.rot));
+  LOW.forEach(([el, a, b]) => K.lower(el, t, a, b));
+  // six down-days pop one by one while "turun enam hari beruntun" is spoken
+  downs.forEach((e, i) => { const ti = tDown + i * (tDownEnd - tDown + 0.3) / downs.length; const s = K.spring(t - ti);
+    e.style.opacity = t >= ti ? 1 : 0; e.style.transform = `scale(${0.4 + 0.6 * s})`; });
+  // needle slides toward the "record weak" end
+  needle.style.left = (40 + 650 * K.easeOut(K.prog(t, tNeedle + 0.2, 1.2))) + 'px';
+  // 5.2 months of imports: fill month blocks in sequence
+  const filled = DATA.reserveMonths * K.easeInOut(K.prog(t, tMon, 1.4));
+  months.forEach((b, i) => { b.style.width = (K.clamp(filled - i) * 100) + '%'; });
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

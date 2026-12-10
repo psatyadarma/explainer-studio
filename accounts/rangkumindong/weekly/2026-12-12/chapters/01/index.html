@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<!-- ../../../../../../ is replaced by engine/weekly.py init with the path back to the repo root -->
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  .it { position:absolute; transform:translate(-50%,-50%); opacity:0; width:max-content; max-width:1600px; box-sizing:border-box; }
+  .big { font-weight:900; font-size:110px; letter-spacing:-4px; line-height:1.02; text-align:center; white-space:nowrap; }
+  .acc { color:var(--accent); }
+  .hd { font-weight:900; font-size:66px; letter-spacing:-1.5px; text-align:center; white-space:nowrap; }
+  .stat { font-weight:900; font-size:220px; letter-spacing:-8px; color:var(--accent); line-height:1; white-space:nowrap; }
+  .stat.ink { color:var(--ink); }
+  .lab { font-weight:800; font-size:44px; color:var(--slate); text-align:center; white-space:nowrap; }
+  .card { background:#fff; border-radius:28px; padding:28px 42px; text-align:center; font-weight:900; font-size:56px; line-height:1.15;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card small { display:block; font-weight:700; font-size:34px; color:var(--slate); margin-top:10px; line-height:1.25; }
+  .card .q { font-weight:800; font-size:32px; color:var(--slate); margin-bottom:10px; text-align:left; }
+  .card.quote { text-align:left; border-left:16px solid var(--accent); }
+  .card.ink { background:var(--ink); color:#fff; } .card.ink small { color:#c9d3dc; }
+  .card .no { display:inline-block; background:var(--accent); color:#fff; border-radius:50%; width:110px; height:110px; line-height:110px;
+              font-size:72px; margin-bottom:14px; }
+  .card .no.ink { background:var(--ink); }
+  .chip { background:var(--ink); color:#fff; font-weight:800; font-size:48px; padding:16px 30px; border-radius:18px; white-space:nowrap;
+          box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .chip.acc { background:var(--accent); } .chip.light { background:#fff; color:var(--ink); } .chip.hi { background:var(--hi); color:var(--ink); }
+  .stamp { background:var(--accent); color:#fff; font-weight:900; font-size:84px; letter-spacing:-2px; padding:12px 34px; border-radius:18px;
+           white-space:nowrap; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .stamp.ink { background:var(--ink); }
+  .arrow { font-weight:900; font-size:120px; color:var(--accent); line-height:1; }
+  .cal { width:320px; background:#fff; border-radius:26px; overflow:hidden; text-align:center; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .cal .d { background:var(--accent); color:#fff; font-weight:900; font-size:36px; padding:12px 0; letter-spacing:2px; }
+  .cal.ink .d { background:var(--ink); }
+  .cal .n { font-weight:900; font-size:150px; letter-spacing:-6px; line-height:1.05; padding-top:6px; }
+  .cal .m { font-weight:800; font-size:38px; color:var(--slate); padding-bottom:18px; letter-spacing:2px; }
+  .seat { width:300px; height:300px; border-radius:30px; border:10px dashed var(--accent); color:var(--accent); font-weight:900; font-size:52px;
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; box-sizing:border-box; }
+  .seat small { font-size:30px; font-weight:800; }
+  .dots { display:grid; grid-template-columns:repeat(12, 26px); gap:12px; }
+  .dots i { display:block; width:26px; height:26px; border-radius:50%; background:var(--slate); }
+  .lower { bottom:auto; top:132px; }
+  /* w9–w10 end card: content comes from END below (re-voiced after the MPR result) */
+  #endCard { width:1300px; padding:44px 60px; }
+  #endCard .eh { font-weight:800; font-size:40px; color:var(--slate); }
+  #endCard .eb { font-weight:900; font-size:96px; letter-spacing:-3px; line-height:1.05; margin-top:10px; }
+  #endCard .ef { display:inline-block; margin-top:30px; background:var(--hi); border-radius:16px; padding:12px 26px; font-weight:800; font-size:44px; }
+</style>
+</head>
+<body>
+<!-- ch01. MPR memilih wapres. Numbers spoken: 12 November, 11 Desember, Nomor 1/2, 5 partai (named), 132, 10–30 menit, 732, 1.464, 2 putaran, 23.30 WIB, 2001.
+     w9–w10 are placeholders until the MPR result: edit END only (text + which line ids), then re-voice. -->
+<div id="stage">
+  <div id="world">
+    <!-- Z1 w1 (x 960) -->
+    <div class="it seat" id="e1" style="left:420px;top:510px;">KOSONG<small>kursi wapres</small></div>
+    <div class="it cal" id="e2" style="left:960px;top:510px;"><div class="d">GIBRAN MUNDUR</div><div class="n">12</div><div class="m">NOVEMBER</div></div>
+    <div class="it arrow" id="e3" style="left:1250px;top:510px;">→</div>
+    <div class="it cal ink" id="e4" style="left:1540px;top:510px;"><div class="d">JUMAT</div><div class="n">11</div><div class="m">DESEMBER</div></div>
+    <div class="it chip acc" id="e5" style="left:1180px;top:790px;">Sidang MPR · pilih pengganti</div>
+    <!-- Z2 w2 (x 2880) -->
+    <div class="it hd" id="e6" style="left:2880px;top:290px;">Dua calon dari <span class="acc">Presiden Prabowo</span></div>
+    <div class="it card" id="e7" style="left:2440px;top:580px;width:760px;"><span class="no">1</span><br>Andi Amran Sulaiman<small>Menteri Pertanian</small></div>
+    <div class="it card" id="e8" style="left:3320px;top:580px;width:760px;"><span class="no ink">2</span><br>Sugiono<small>&nbsp;</small></div>
+    <!-- Z3 w3 (x 4800) -->
+    <div class="it hd" id="e9" style="left:4800px;top:290px;">Menjelang sidang</div>
+    <div class="it lab" id="e10" style="left:4800px;top:370px;">menurut laporan media</div>
+    <div class="it chip light" id="p0" style="left:4130px;top:540px;">Gerindra</div>
+    <div class="it chip light" id="p1" style="left:4470px;top:540px;">Golkar</div>
+    <div class="it chip light" id="p2" style="left:4800px;top:540px;">NasDem</div>
+    <div class="it chip light" id="p3" style="left:5110px;top:540px;">PAN</div>
+    <div class="it chip light" id="p4" style="left:5400px;top:540px;">PKB</div>
+    <div class="it stamp" id="e11" style="left:4800px;top:750px;">sinyal → Sugiono</div>
+    <!-- Z4 w4 (x 6720) -->
+    <div class="it hd" id="e12" style="left:6720px;top:290px;">Di sisi lain</div>
+    <div class="it card" id="e13" style="left:6080px;top:540px;width:640px;">Tamsil Linrung<small>Wakil Ketua DPD</small></div>
+    <div class="it stat ink" id="e14" style="left:7180px;top:470px;">132</div>
+    <div class="it lab" id="e15" style="left:7180px;top:620px;">anggota DPD → <span class="acc">Amran</span></div>
+    <div class="it chip hi" id="e16" style="left:6720px;top:790px;">klaim Tamsil</div>
+    <!-- Z5 w5 (x 8640) -->
+    <div class="it big" id="e17" style="left:8640px;top:420px;">Bukan cuma <span class="acc">siapa</span>.</div>
+    <div class="it stamp ink" id="e18" style="left:8640px;top:640px;font-size:110px;">Tapi caranya</div>
+    <!-- Z6 w6a (x 10560) -->
+    <div class="it hd" id="e19" style="left:10560px;top:290px;">Kata MPR</div>
+    <div class="it card" id="e20" style="left:10100px;top:550px;width:640px;font-size:50px;">1 · Musyawarah dulu<small>10–30 menit</small></div>
+    <div class="it arrow" id="e21" style="left:10560px;top:550px;">→</div>
+    <div class="it card ink" id="e22" style="left:11020px;top:550px;width:640px;font-size:50px;">2 · Voting tertutup<small>kalau buntu</small></div>
+    <!-- Z7 w6b (x 12480) -->
+    <div class="it stat ink" id="e23" style="left:12000px;top:470px;">732</div>
+    <div class="it lab" id="e24" style="left:12000px;top:620px;">anggota MPR</div>
+    <div class="it stat" id="e25" style="left:12960px;top:470px;">1.464</div>
+    <div class="it lab" id="e26" style="left:12960px;top:620px;">surat suara · 2 putaran</div>
+    <!-- Z8 w7a (x 14400) -->
+    <div class="it card" id="e27" style="left:13960px;top:540px;width:640px;">Masih seri<small>setelah putaran kedua</small></div>
+    <div class="it arrow" id="e28" style="left:14400px;top:540px;">→</div>
+    <div class="it card ink" id="e29" style="left:14840px;top:540px;width:640px;">Presiden<br>yang memutuskan</div>
+    <!-- Z9 w7b (x 16320) -->
+    <div class="it" id="e30" style="left:15900px;top:520px;"><svg width="380" height="380" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="90" fill="#fff" stroke="#1B2430" stroke-width="10"/>
+      <g stroke="#1B2430" stroke-width="5" stroke-linecap="round">
+        <line x1="100" y1="18" x2="100" y2="30"/><line x1="182" y1="100" x2="170" y2="100"/><line x1="100" y1="182" x2="100" y2="170"/><line x1="18" y1="100" x2="30" y2="100"/></g>
+      <line id="hh" x1="100" y1="100" x2="100" y2="52" stroke="#1B2430" stroke-width="12" stroke-linecap="round"/>
+      <line id="mh" x1="100" y1="100" x2="100" y2="34" stroke="#FF5A36" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="100" cy="100" r="9" fill="#1B2430"/></svg></div>
+    <div class="it lab" id="e31" style="left:16720px;top:350px;">skenario terpanjang · kata MPR</div>
+    <div class="it stat" id="e32" style="left:16720px;top:520px;">± 23.30</div>
+    <div class="it chip" id="e33" style="left:16720px;top:690px;">WIB</div>
+    <!-- Z10 w8 (x 18240) -->
+    <div class="it card quote" id="e34" style="left:18240px;top:400px;width:1250px;"><div class="q">Seorang pakar hukum menilai</div>jalur musyawarah <span class="acc">rawan digugat</span></div>
+    <div class="it lab" id="e35" style="left:17900px;top:700px;">terakhir kali MPR memilih wapres</div>
+    <div class="it stamp ink" id="e36" style="left:18740px;top:700px;font-size:110px;">2001</div>
+    <!-- Z11 w9–w10 (x 20160): one text card from END -->
+    <div class="it card" id="endCard" style="left:20160px;top:520px;"><div class="eh" id="endH"></div><div class="eb" id="endB"></div><div class="ef" id="endF"></div></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="l0">Sidang paripurna MPR · 11 Desember<small>sumber: MPR, detik, CNN Indonesia, Tirto, Antara</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+// ---- chapter data ----
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+// END = the w9–w10 card. After the MPR result: change the text (and line ids if they change), re-voice, re-render. Nothing else.
+const END = {
+  head: { line: 'w9', text: 'Saat naskah ini ditulis' },
+  body: { line: 'w9', word: 'hasil', text: 'Hasil sidang <span class="acc">belum diumumkan</span>' },
+  foot: { line: 'w10', text: 'Hasil resmi → di komentar' },
+};
+// ----------------------
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+window.FRAME_ZOOM = 0.88; window.FRAME_CY = 490;   // keep content clear of the subtitle block
+const T0 = 2.15;                                    // nothing pops under the 2 s title card
+const has = (id) => T.lines.some((l) => l.id === id);
+const endAt = (o) => (o && has(o.line) ? (o.word ? K.word(o.line, o.word) : K.at(o.line)) : Infinity);
+$('endH').textContent = END.head?.text || ''; $('endB').innerHTML = END.body?.text || ''; $('endF').textContent = END.foot?.text || '';
+const tEnd = Math.min(endAt(END.head), endAt(END.body), endAt(END.foot));
+const W = K.word, A = K.at;
+const IT = [
+  ['e1', W('w1','kosong'), -2], ['e2', W('w1','12')], ['e3', W('w1','jumat')], ['e4', W('w1','11')], ['e5', W('w1','mpr'), -1],
+  ['e6', A('w2')], ['e7', W('w2','nomor',0), -1.5], ['e8', W('w2','nomor',1), 1.5],
+  ['e9', A('w3')], ['e10', W('w3','menurut')],
+  ['p0', W('w3','gerindra'), -2], ['p1', W('w3','golkar'), 1.5], ['p2', W('w3','nasdem'), -1], ['p3', W('w3','pan'), 2], ['p4', W('w3','pkb'), -1.5],
+  ['e11', W('w3','sinyal'), -2],
+  ['e12', A('w4')], ['e13', W('w4','tamsil'), -1.5], ['e14', W('w4','132')], ['e15', W('w4','anggota')], ['e16', W('w4','mengklaim'), -3],
+  ['e17', A('w5')], ['e18', W('w5','melainkan'), -3],
+  ['e19', A('w6')], ['e20', W('w6','musyawarah'), -1], ['e21', W('w6','kalau')], ['e22', W('w6','voting'), 1],
+  ['e23', W('w6','732')], ['e24', W('w6','anggota')], ['e25', W('w6','1464')], ['e26', W('w6','surat')],
+  ['e27', A('w7'), -1], ['e28', W('w7','presiden')], ['e29', W('w7','presiden'), 1.5],
+  ['e30', W('w7','skenario')], ['e31', W('w7','skenario')], ['e32', W('w7','2330')], ['e33', W('w7','wib')],
+  ['e34', A('w8')], ['e35', W('w8','terakhir')], ['e36', W('w8','2001'), -3],
+  ['endCard', tEnd],
+].map(([id, tin, rot = 0]) => ({ el: $(id), tin: Math.max(T0, tin), rot }));
+const tF = endAt(END.foot);
+const zone = (id, x, off = -0.35) => ({ t: id + off, x, y: 540, z: 1 });
+const CAM = [{ t: 0, x: 960, y: 540, z: 1 },
+  zone(A('w2'), 2880), zone(A('w3'), 4800), zone(A('w4'), 6720), zone(A('w5'), 8640), zone(A('w6'), 10560),
+  zone(W('w6','732'), 12480, -0.45), zone(A('w7'), 14400), zone(W('w7','skenario'), 16320), zone(A('w8'), 18240), zone(tEnd, 20160)];
+function seek(t) {
+  K.cam16($('world'), CAM, t);
+  K.titleCard($('card'), t, 2.0);
+  IT.forEach((o) => K.pop(o.el, t, o.tin, Infinity, o.rot));
+  // clock hands sweep to 23.30 as the time is spoken
+  const k = K.easeInOut(K.prog(t, W('w7','skenario'), 2.2));
+  $('hh').setAttribute('transform', `rotate(${345 * k} 100 100)`); $('mh').setAttribute('transform', `rotate(${(360 * 11 + 180) * k} 100 100)`);
+  const f = $('endF'), fs = K.spring(t - tF);
+  f.style.opacity = t >= tF ? 1 : 0; f.style.transform = `scale(${0.6 + 0.4 * fs})`;
+  K.lower($('l0'), t, T0 + 0.8, A('w2') - 0.4);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+[
+ {
+  "lines": "i1, i2, d1, g3",
+  "claim": "West Java tofu/tempeh makers halted production Tue-Thu 8-10 Dec 2026 (3 days); Jakarta makers (Puskopti DKI) plan a halt 14-16 Dec.",
+  "numbers": "8-10 Dec Jabar · 14-16 Dec DKI (planned)",
+  "sensitivity": "low",
+  "status": "FIXED per factcheck #1-2 (Jakarta not 8-10 Dec)",
+  "sources": [
+   "https://rctiplus.com/news/detail/nasional/5533216/ratusan-perajin-tahu-tempe-di-bandung-mogok-produksi-harga-naik-mulai-jumat",
+   "https://rmol.id/read/2026/12/08/731065/siap-siap-pengrajin-tahu-tempe-di-jakarta-bakal-setop-produksi-3-hari",
+   "https://insight.kontan.co.id/news/biaya-produksi-naik-pengrajin-tahu-tempe-di-jakarta-mogok"
+  ]
+ },
+ {
+  "lines": "i2, w1",
+  "claim": "MPR plenary on Fri 11 Dec 2026 to elect the replacement for VP Gibran, who resigned 12 Nov 2026.",
+  "numbers": "11 Dec · 12 Nov",
+  "sensitivity": "high",
+  "status": "verified schedule (E1330, E1570); RECHECK that the plenary convened",
+  "sources": [
+   "https://news.detik.com/berita/d-8765608/pernyataan-lengkap-mpr-sidang-paripurna-pemilihan-wapres-jadi-11-desember",
+   "https://www.cnnindonesia.com/nasional/20261210091054-32-1437055/susunan-lengkap-acara-pemilihan-wapres-di-sidang-paripurna-mpr"
+  ]
+ },
+ {
+  "lines": "w2",
+  "claim": "Two candidates nominated by President Prabowo: No. 1 Agriculture Minister Andi Amran Sulaiman, No. 2 Sugiono.",
+  "numbers": "No. 1 · No. 2",
+  "sensitivity": "high",
+  "status": "verified (E1330)",
+  "sources": [
+   "https://news.detik.com/berita/d-8780437/mpr-tetapkan-amran-dan-sugiono-sebagai-calon-wapres-untuk-sidang-paripurna",
+   "https://www.cnnindonesia.com/nasional/20261201173726-12-1433779/mpr-resmi-tetapkan-amran-dan-sugiono-lolos-verifikasi-calon-wapres"
+  ]
+ },
+ {
+  "lines": "w3",
+  "claim": "Per media reports, Gerindra, Golkar, NasDem, PAN and PKB signalled support for Sugiono before the plenary.",
+  "numbers": "5 parties",
+  "sensitivity": "high",
+  "status": "partial (E1570, E1540, E1505, E1399) — signals, not formal decisions; keep 'menurut laporan media', 'memberi sinyal'",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261208162801-32-1436392/pkb-beri-sinyal-dukung-sugiono-sebagai-wakil-presiden",
+   "https://www.cnnindonesia.com/nasional/20261209174457-32-1436885/prabowo-dikabarkan-kumpulkan-ketum-partai-koalisi-hari-ini",
+   "https://tirto.id/sugiono-vs-amran-adu-strategi-untuk-menuju-kursi-wapres-ieuc",
+   "https://news.detik.com/berita/d-8782706/pan-beri-sinyal-dukung-sugiono-ungkit-sudah-3-pilpres-bersama-gerindra"
+  ]
+ },
+ {
+  "lines": "w4",
+  "claim": "DPD deputy chair Tamsil Linrung claimed 132 DPD members back Amran.",
+  "numbers": "132",
+  "sensitivity": "high",
+  "status": "partial (E1571) — a claim, attributed",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261210103726-32-1437109/tamsil-linrung-klaim-132-anggota-dpd-dukung-amran-jadi-wapres",
+   "https://news.detik.com/berita/d-8790830/tamsil-linrung-pernah-kumpul-bareng-132-anggota-dpd-usai-amran-diumumkan-cawapres"
+  ]
+ },
+ {
+  "lines": "w6, w7",
+  "claim": "MPR procedure: musyawarah 10-30 min first; if no consensus, closed ballot; 732 members; 1,464 ballots for 2 rounds; tie after round 2 → President decides; longest scenario to ~23.30 WIB.",
+  "numbers": "10-30 min · 732 · 1.464 · 2 rounds · 23.30 WIB",
+  "sensitivity": "high",
+  "status": "verified (E1539, E1480)",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261209193524-32-1436940/mpr-jelaskan-mekanisme-voting-wapres-jika-musyawarah-tak-capai-mufakat",
+   "https://www.liputan6.com/news/read/8351452/antisipasi-pemilihan-wapres-dua-putaran-mpr-siapkan-1464-surat-suara",
+   "https://antaranews.com/berita/5905259/mpr-siapkan-3-skenario-pemilihan-wapres-yang-bisa-hingga-tengah-malam"
+  ]
+ },
+ {
+  "lines": "w8",
+  "claim": "A legal expert said the musyawarah route is open to legal challenge (CNN Indonesia). Last time the MPR elected a VP: 2001 (Hamzah Haz).",
+  "numbers": "2001",
+  "sensitivity": "high",
+  "status": "verified (factcheck: Hamzah Haz, MPR 2001)",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261210062627-32-1437022/pakar-sebut-mekanisme-musyawarah-pilih-wapres-di-mpr-rawan-digugat",
+   "https://en.wikipedia.org/wiki/Hamzah_Haz"
+  ]
+ },
+ {
+  "lines": "w9, w10",
+  "claim": "RESULT of the 11 Dec plenary (placeholder: 'belum diumumkan'). Replace with the variant in draft.md once the MPR announces.",
+  "numbers": "TBD",
+  "sensitivity": "high",
+  "status": "UPDATE AFTER RESULT — needs 2 sources (MPR/ANTARA + detik/CNN/Kompas)",
+  "sources": []
+ },
+ {
+  "lines": "p1, p2",
+  "claim": "Polri (Mon 7 Dec) named 8 suspects for spreading the hoax blamed for the Papua unrest, 41 accounts; 2 other account owners on the wanted list (DPO), one of them in Papua New Guinea (not one of the 8).",
+  "numbers": "8 · 41 · 2 DPO · 1 PNG",
+  "sensitivity": "very high",
+  "status": "FIXED per factcheck #4",
+  "sources": [
+   "https://katadata.co.id/berita/nasional/6b16985ea9be0/polri-tangkap-8-penyebar-hoaks-pemicu-kerusuhan-papua",
+   "https://www.gebrak.id/2026/12/polri-tetapkan-8-tersangka-penyebar-hoaks-pemicu-kerusuhan-papua-dua-orang-masuk-dpo.html",
+   "https://www.tempo.co/hukum/polisi-tetapkan-8-tersangka-baru-kerusuhan-di-kendari-2308816"
+  ]
+ },
+ {
+  "lines": "p3",
+  "claim": "Per police, one hoax post (suspect JF) got ~44.1k likes.",
+  "numbers": "44 ribu",
+  "sensitivity": "high",
+  "status": "verified single source (E1405 detik)",
+  "sources": [
+   "https://news.detik.com/berita/d-8783192/2-penyebar-hoaks-18-mahasiswa-papua-meninggal-di-kendari-jadi-tersangka"
+  ]
+ },
+ {
+  "lines": "p4",
+  "claim": "Polri: 78 police reports, 17 suspects in the riots (Papua 6, Papua Barat Daya 8, Sultra 3).",
+  "numbers": "78 · 17",
+  "sensitivity": "very high",
+  "status": "verified (E1491, E1520)",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261208125209-12-1436250/polisi-tetapkan-17-tersangka-terkait-kerusuhan-di-kendari-dan-papua",
+   "https://www.viva.co.id/berita/nasional/1949121-buntut-kerusuhan-di-papua-dan-kendari-17-orang-jadi-tersangka"
+  ]
+ },
+ {
+  "lines": "p5",
+  "claim": "Polri toll unchanged since 4 Dec: 64 dead (62 Papua, 2 Kendari).",
+  "numbers": "64 · 62 · 2",
+  "sensitivity": "very high",
+  "status": "verified (E1423, E1436); RECHECK for newer official figure",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261204190653-12-1435168/fakta-terbaru-kerusuhan-berdarah-di-kendari-dan-papua",
+   "https://www.viva.co.id/berita/nasional/1948601-update-data-kericuhan-di-papua-polri-62-orang-meninggal-69-luka-luka-277-bangunan-alami-kerusakan"
+  ]
+ },
+ {
+  "lines": "p6, p7",
+  "claim": "Papua Governor Mathius Fakhiri (Wed 9 Dec): ~12,400 still displaced across Tanah Papua, may rise; asked central government to help fund recovery.",
+  "numbers": "12.400",
+  "sensitivity": "high",
+  "status": "verified (E1558, E1545)",
+  "sources": [
+   "https://www.antaranews.com/berita/5910743/gubernur-papua-minta-pemerintah-pusat-bantu-pemulihan-pascakerusuhan",
+   "https://www.suara.com/news/2026/12/09/190936/12400-warga-masih-mengungsi-akibat-kerusuhan-papua-jumlahnya-diprediksi-bertambah"
+  ]
+ },
+ {
+  "lines": "p8",
+  "claim": "Komnas HAM said the 2026 Papua unrest is worse than 2019.",
+  "numbers": "2019",
+  "sensitivity": "high",
+  "status": "partial, single source (E1527 Kompas) — find a 2nd source or keep 'Komnas HAM menilai'",
+  "sources": [
+   "https://regional.kompas.com/read/2026/12/06/165633978/komnas-ham-sebut-kerusuhan-papua-2026-lebih-buruk-dibandingkan-peristiwa"
+  ]
+ },
+ {
+  "lines": "l2, l3",
+  "claim": "Bareskrim seizure list (makar case): 42 locations, 86 firearms, >21k live rounds, 119 phones, 23 laptops, 14 vehicles, 3 Cellebrite sets.",
+  "numbers": "42 · 86 · 21.832/21.932 · 119 · 23 · 14 · 3",
+  "sensitivity": "high",
+  "status": "verified (E1542, E1573) — rounds differ by source (21.832 Katadata vs 21.932 detik), so script says 'lebih dari 21 ribu'",
+  "sources": [
+   "https://katadata.co.id/digital/teknologi/6b18dfcfe7b4c/polisi-sita-3-set-cellebrite-di-kasus-listyo-sigit-bisa-akses-data-dan-pesan-hp",
+   "https://news.detik.com/berita/d-8789535/polisi-sita-3-set-cellebrite-di-kasus-makar-listyo-sigit-dkk",
+   "https://suara.com/tekno/2026/12/09/112942/mengenal-cellebrite-alat-forensik-digital-dari-israel-disita-dalam-kasus-makar-listyo-sigit"
+  ]
+ },
+ {
+  "lines": "l4",
+  "claim": "Per police, 19 of the firearms are attributed to Listyo.",
+  "numbers": "19",
+  "sensitivity": "high",
+  "status": "verified (detik + Metro TV, Kabareskrim 7 Dec)",
+  "sources": [
+   "https://news.detik.com/berita/d-8789527/yang-terbaru-di-kasus-makar-listyo-dkk-soal-survei-pesanan-hingga-senpi",
+   "https://www.metrotvnews.com/read/bw6CAj0e-bareskrim-sita-19-pucuk-senjata-api-dari-listyo-sigit"
+  ]
+ },
+ {
+  "lines": "l5, l6",
+  "claim": "Bareskrim: document on a witness's laptop with 2 schemes for replacing the president (death in office / impeachment); a commissioned survey 14-24 Jul 2026 asking 'bagaimana bila pilpres dilakukan saat ini'.",
+  "numbers": "2 skema · 14-24 Jul",
+  "sensitivity": "high",
+  "status": "verified (E1521, E1506) — investigators' statements, not a court finding",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261207214710-12-1436064/polri-ungkap-klaster-baru-kasus-makar-intip-lokasi-kondisi-prabowo",
+   "https://www.antaranews.com/berita/5905307/kasus-makar-polri-temukan-skema-pergantian-presiden-survei-pilpres",
+   "https://news.republika.co.id/berita/tppf27487/kasus-makar-pertanyaan-survei-bagaimana-bila-dilakukan-pilpres-saat-ini-jadi-bukti-yang-disita"
+  ]
+ },
+ {
+  "lines": "l7",
+  "claim": "ANTARA fact-check: claim that Bareskrim cleared Listyo and will release him is a hoax.",
+  "numbers": "—",
+  "sensitivity": "high",
+  "status": "verified (E1422)",
+  "sources": [
+   "https://www.antaranews.com/berita/5901235/hoaks-bareskrim-nyatakan-listyo-sigit-tidak-bersalah-dan-akan-dibebaskan"
+  ]
+ },
+ {
+  "lines": "l8",
+  "claim": "Listyo's lawyer Soesilo Aribowo (Tue 8 Dec): investigators had not confirmed the seized guns with his client; 'Senjata LSP semua di Mako Brimob.'",
+  "numbers": "8 Des",
+  "sensitivity": "high",
+  "status": "FIXED per factcheck #6",
+  "sources": [
+   "https://www.rctiplus.com/news/detail/sindonews/5533524/soal-penyitaan-senpi-di-kasus-makar--ini-kata-kuasa-hukum-listyo-sigit-prabowo"
+  ]
+ },
+ {
+  "lines": "d2",
+  "claim": "Soy price at producers ~Rp12,000/kg vs ~Rp8,000 before; ~95% of soy imported.",
+  "numbers": "12.000 · 8.000 · 95%",
+  "sensitivity": "low",
+  "status": "verified (E1445 Liputan6); iNews: Rp12.400",
+  "sources": [
+   "https://www.liputan6.com/bisnis/read/8348750/perajin-tahu-tempe-terhimpit-lonjakan-harga-kedelai-hingga-plastik",
+   "https://www.rctiplus.com/news/detail/inews/5533457/harga-kedelai-tembus-rp12-400--3-351-perajin-tahu-tempe-dki-siap-mogok-produksi"
+  ]
+ },
+ {
+  "lines": "d3",
+  "claim": "Gakoptindo: tofu/tempeh prices could rise 10-20% after the strike.",
+  "numbers": "10-20%",
+  "sensitivity": "low",
+  "status": "verified (E1445; Bisnis 'hingga 20%')",
+  "sources": [
+   "https://ekonomi.bisnis.com/read/20261206/12/2027173/dolar-as-bikin-kedelai-makin-mahal-harga-tahu-tempe-terancam-naik-20",
+   "https://www.liputan6.com/bisnis/read/8348750/perajin-tahu-tempe-terhimpit-lonjakan-harga-kedelai-hingga-plastik"
+  ]
+ },
+ {
+  "lines": "d4",
+  "claim": "Kemnaker: 80,801 workers laid off Jan-Nov 2026; West Java highest 16,764.",
+  "numbers": "80.801 · 16.764",
+  "sensitivity": "normal",
+  "status": "verified (E1446)",
+  "sources": [
+   "https://www.inews.id/news/nasional/80801-pekerja-jadi-korban-phk-sepanjang-tahun-ini-paling-banyak-di-jabar",
+   "https://radarsolo.jawapos.com/nasional/2612050032/daftar-10-provinsi-dengan-korban-phk-terbanyak-jawa-tengah-di-urutan-ketiga"
+  ]
+ },
+ {
+  "lines": "d5",
+  "claim": "KSPI: ~89,000 layoffs as of 7 Dec, could near 100,000 by year end.",
+  "numbers": "89.000 · 100.000",
+  "sensitivity": "normal",
+  "status": "verified (E1490)",
+  "sources": [
+   "https://finance.detik.com/berita-ekonomi-bisnis/d-8786749/said-iqbal-prediksi-100-ribu-buruh-kena-phk-sepanjang-2026",
+   "https://www.viva.co.id/bisnis/1949059-kspi-prediksi-hampir-100-ribu-buruh-kena-phk-sepanjang-2026-ini-rinciannya"
+  ]
+ },
+ {
+  "lines": "d6, d7, o1",
+  "claim": "BSU paid this year is Rp600,000 one-time (Permenaker 18/2026; original plan Rp900,000). Airlangga (8 Dec): not a cut, still Rp300,000/month, the rest carried over to (Jan) 2027; recipients not stated.",
+  "numbers": "600.000 · 900.000 · 300.000 · 2027",
+  "sensitivity": "normal",
+  "status": "FIXED per factcheck #3 (balance)",
+  "sources": [
+   "https://www.idntimes.com/business/economy/menkeu-suahasil-sudah-teken-kebijakan-pencairan-bsu-rp600-ribu-00-bvq5c-r0zz57",
+   "https://www.detik.com/jabar/jabar-gaskeun/d-8789579/bsu-2026-rp-600-ribu-disetujui-menkeu-kapan-cair",
+   "https://rmol.id/read/2026/12/08/731112/menko-airlangga-bantah-bsu-dipangkas-rp300-ribu",
+   "https://www.fortuneidn.com/news/airlangga-tegaskan-bsu-2026-tetap-rp900-ribu-rp300-ribu-cair-januari-2027-00-6cmtl-d8skl8"
+  ]
+ },
+ {
+  "lines": "d8",
+  "claim": "World Bank: Indonesia growth 5.3% in 2026 vs APBN target 5.4%.",
+  "numbers": "5,3% · 5,4%",
+  "sensitivity": "low",
+  "status": "verified (E1531)",
+  "sources": [
+   "https://www.cnbcindonesia.com/market/20261208180405-17-792172/bank-dunia-ramal-ekonomi-indonesia-bisa-tumbuh-53-pada-2026",
+   "https://ekonomi.bisnis.com/read/20261209/9/2028259/daftar-proyeksi-pertumbuhan-ekonomi-ri-2026-dan-2027-dari-bank-dunia-oecd"
+  ]
+ },
+ {
+  "lines": "m1, m4, g0",
+  "claim": "Fed raised rates 25 bp to 4.00-4.25% (decision 10 Dec ~02:00 WIB), second hike of 2026; dot-plot median end-2027 4.6%.",
+  "numbers": "0,25 · 4-4,25% · 4,6%",
+  "sensitivity": "low",
+  "status": "verified (factcheck: Chase, Kontan)",
+  "sources": [
+   "https://journalarta.com/news/2026/12/10/the-fed-naikkan-suku-bunga-desember-2026/",
+   "https://infobanknews.com/the-fed-naikkan-bunga-mengapa-rupiah-justru-menguat",
+   "https://insight.kontan.co.id/news/the-fed-naikkan-suku-bunga-25-bps-rupiah-dan-ihsg-dibayangi-tekanan",
+   "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+  ]
+ },
+ {
+  "lines": "m2, m3",
+  "claim": "Rupiah closed Rp18,389 on Thu 10 Dec (+0.04%); analysts: hike was priced in; prior record close Rp18,433 (3 Dec).",
+  "numbers": "18.389 · 18.433",
+  "sensitivity": "low",
+  "status": "verified (E1566; 18.433 from weekly #7 claim d3)",
+  "sources": [
+   "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-ke-rp-18389-per-dolar-as-hari-ini-1012-asia-mixed",
+   "https://economy.okezone.com/read/2026/12/10/320/3259106/rupiah-ditutup-menguat-ke-rp18-389-per-dolar-as",
+   "https://infobanknews.com/the-fed-naikkan-bunga-mengapa-rupiah-justru-menguat"
+  ]
+ },
+ {
+  "lines": "m5, m6",
+  "claim": "IHSG closed 5,262.60 Wed 9 Dec (6th straight loss); Thu 10 Dec +0.95% to 5,312.36; foreign net sell ~Rp262 bn.",
+  "numbers": "5.262 · 6 hari · 0,95% · 5.312 · 262 M",
+  "sensitivity": "low",
+  "status": "verified (E1528, E1565)",
+  "sources": [
+   "https://www.cnbcindonesia.com/market/20261209154729-17-792467/ihsg-ditutup-anjlok-168-ke-level-526260",
+   "https://www.cnbcindonesia.com/market/20261210154933-17-792986/ihsg-ditutup-menguat-095-ke-level-531236",
+   "https://investasi.kontan.co.id/news/asing-net-sell-rp-261-miliar-saat-ihsg-rebound-cermati-saham-yang-banyak-dijual"
+  ]
+ },
+ {
+  "lines": "m7",
+  "claim": "BI: FX reserves end-Nov US$147.9 bn, 5.2 months of imports.",
+  "numbers": "147,9 · 5,2",
+  "sensitivity": "low",
+  "status": "verified (E1496)",
+  "sources": [
+   "https://www.cnbcindonesia.com/news/20261207100044-4-791582/breaking-cadangan-devisa-naik-us-11-m-jadi-us-1479-m-di-november",
+   "https://www.cnnindonesia.com/ekonomi/20261207104727-78-1435765/cadangan-devisa-ri-naik-jadi-us-1479-m-pada-november-2026"
+  ]
+ },
+ {
+  "lines": "n1, n2",
+  "claim": "House committees released 253-page transcript (Fri 4 Dec); Huang said 'I do not recall' 138 times, 'I don't know' 122 times (per committees).",
+  "numbers": "253 · 138 · 122",
+  "sensitivity": "normal",
+  "status": "verified (E1432)",
+  "sources": [
+   "https://www.foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks",
+   "https://www.cnnindonesia.com/teknologi/20261205145032-185-1435335/diperiksa-dpr-as-jensen-huang-ngaku-tak-tahu-dan-lupa-260-kali"
+  ]
+ },
+ {
+  "lines": "n3",
+  "claim": "AG Todd Blanche (CBS Face the Nation, Sun 6 Dec): no evidence so far of a crime by Huang or Nvidia; the probe into servers that reached China continues.",
+  "numbers": "—",
+  "sensitivity": "normal",
+  "status": "FIXED per factcheck #7 (2nd source Fortune)",
+  "sources": [
+   "https://jawapos.com/internasional/2612070441/doj-belum-temukan-bukti-pidana-jensen-huang-penyelidikan-cip-nvidia-ke-tiongkok-masih-berlanjut",
+   "https://fortune.com/2026/12/06/attorney-general-todd-blanche-nvidia-jensen-huang-china-spy-scandal-charges-criminal-evidence/"
+  ]
+ },
+ {
+  "lines": "n4",
+  "claim": "Nvidia: Huang's base salary cut to US$1/yr; forfeited unvested shares worth US$189 m.",
+  "numbers": "1 dolar · 189 juta",
+  "sensitivity": "normal",
+  "status": "verified (E1584)",
+  "sources": [
+   "https://www.cnbcindonesia.com/tech/20261210112219-37-792855/balik-jadi-ceo-nvidia-terungkap-gaji-baru-jensen-huang-rp18000-tahun",
+   "https://inet.detik.com/business/d-8792169/nvidia-pangkas-gaji-jensen-huang-jadi-rp-18-300-per-tahun"
+  ]
+ },
+ {
+  "lines": "n5, n6, n7",
+  "claim": "Late Nov: US Commerce added Megaspeed + 6 affiliates (MY, SG, TH) to the Entity List (Mon 23 Nov); FT (26 Nov) reported Nvidia told partners like Dell/Supermicro to hold AI server shipments to MY, SG, TH, ID (Reuters could not verify); Airlangga (25 Nov): Indonesia relatively safe.",
+  "numbers": "7 entitas · 4 negara · 23-26 Nov",
+  "sensitivity": "normal",
+  "status": "FIXED per factcheck #5 (timing: late Nov, not this week)",
+  "sources": [
+   "https://aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list",
+   "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia",
+   "https://katadata.co.id/digital/gadget/6b08e61cebc4d/nvidia-setop-pengiriman-server-cip-ke-ri-airlangga-bantah-ada-re-ekspor-ke-cina"
+  ]
+ },
+ {
+  "lines": "g2",
+  "claim": "Harbolnas 10-16 Dec, peak 12.12, government target ~Rp40 T (sources Rp37-40 T).",
+  "numbers": "12.12 · 16 Des · 40 T",
+  "sensitivity": "low",
+  "status": "partial (E1588) — say 'sekitar'",
+  "sources": [
+   "https://ekonomi.republika.co.id/berita/tp70o9370/transaksi-harbolnas-2026-ditargetkan-rp-3739-triliun-libatkan-2000-pelaku-usaha"
+  ]
+ },
+ {
+  "lines": "g4, g5, g6",
+  "claim": "BI RDG 15-16 Dec; BI-Rate 6.00%; some analysts see possible 6.25%; decision usually announced on day 2.",
+  "numbers": "15-16 Des · 6% · 6,25%",
+  "sensitivity": "low",
+  "status": "verified (E1503, E1566)",
+  "sources": [
+   "https://finansial.bisnis.com/read/20261118/11/2022401/breaking-bank-indonesia-kerek-bi-rate-jadi-6-pada-november-2026",
+   "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-ke-rp-18389-per-dolar-as-hari-ini-1012-asia-mixed"
+  ]
+ }
+]

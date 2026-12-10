@@ -1,0 +1,470 @@
+{
+  "title": "Rangkumin Seminggu",
+  "dates": "5–11 Des 2026",
+  "episode": 8,
+  "direction": "[clear, steady weekly recap; neutral, attributed]",
+  "voice": "male:Pratama",
+  "format": "weekly",
+  "hook_style": "story",
+  "update_after_result": {
+    "chapter": 1,
+    "lines": [
+      "w9",
+      "w10"
+    ],
+    "note": "MPR plenary Fri 11 Dec: replace w9/w10 text+say with the matching variant from draft.md 'UPDATE AFTER RESULT', then re-voice chapter 1 only. Also check g0 (chapter 7) wording."
+  },
+  "chapters": [
+    {
+      "n": 0,
+      "kicker": "INTRO",
+      "title": "Minggu ini",
+      "lines": [
+        {
+          "id": "i1",
+          "tag": "[quiet, storytelling]",
+          "text": "Selasa pagi. Di dapur-dapur tahu Jawa Barat, tungkunya dibiarkan dingin."
+        },
+        {
+          "id": "i2",
+          "tag": "[serious, building]",
+          "text": "Perajin mogok tiga hari: kedelai terlalu mahal. Tapi kabar terbesar minggu ini datang Jumat: MPR memilih wakil presiden baru.",
+          "say": "Perajin mogok tiga hari: kedelai terlalu mahal. Tapi kabar terbesar minggu ini datang Jumat: Em Pe Er memilih wakil presiden baru."
+        },
+        {
+          "id": "i3",
+          "tag": "[quick, brisk]",
+          "text": "Plus: 8 tersangka hoaks Papua, isi sitaan kasus makar, PHK dan BSU, Fed naikkan bunga, dan bos Nvidia yang 138 kali tidak ingat.",
+          "say": "Plus: delapan tersangka hoaks Papua, isi sitaan kasus makar, Pe Ha Ka dan Be Es U, Fed naikkan bunga, dan bos Nvidia yang seratus tiga puluh delapan kali tidak ingat."
+        },
+        {
+          "id": "rd",
+          "tag": "[bright, signature]",
+          "text": "Rangkumin dong!",
+          "tagline": true
+        },
+        {
+          "id": "i4",
+          "tag": "[friendly]",
+          "text": "Ini Rangkumin Seminggu, 5 sampai 11 Desember. Di akhir: satu rapat minggu depan yang bisa sampai ke cicilanmu.",
+          "say": "Ini Rangkumin Seminggu, lima sampai sebelas Desember. Di akhir: satu rapat minggu depan yang bisa sampai ke cicilanmu."
+        }
+      ]
+    },
+    {
+      "n": 1,
+      "kicker": "BAB 1",
+      "title": "MPR memilih wapres",
+      "badge": "PART 8",
+      "lines": [
+        {
+          "id": "w1",
+          "tag": "[clear]",
+          "text": "Kursi wakil presiden kosong sejak Gibran mundur, 12 November. Jumat, 11 Desember, MPR bersidang memilih penggantinya.",
+          "say": "Kursi wakil presiden kosong sejak Gibran mundur, dua belas November. Jumat, sebelas Desember, Em Pe Er bersidang memilih penggantinya."
+        },
+        {
+          "id": "w2",
+          "tag": "[clear]",
+          "text": "Dua calon dari Presiden Prabowo. Nomor 1, Menteri Pertanian Andi Amran Sulaiman. Nomor 2, Sugiono.",
+          "say": "Dua calon dari Presiden Prabowo. Nomor satu, Menteri Pertanian, Andi Amran Sulaiman. Nomor dua, Sugiono."
+        },
+        {
+          "id": "w3",
+          "tag": "[even]",
+          "text": "Menjelang sidang, menurut laporan media, Gerindra, Golkar, NasDem, PAN, dan PKB memberi sinyal untuk Sugiono.",
+          "say": "Menjelang sidang, menurut laporan media, Gerindra, Golkar, NasDem, Pan, dan Pe Ka Be memberi sinyal untuk Sugiono."
+        },
+        {
+          "id": "w4",
+          "tag": "[even]",
+          "text": "Di sisi lain, Wakil Ketua DPD Tamsil Linrung mengklaim 132 anggota DPD mendukung Amran.",
+          "say": "Di sisi lain, Wakil Ketua, De Pe De, Tamsil Linrung mengklaim seratus tiga puluh dua anggota, De Pe De, mendukung Amran."
+        },
+        {
+          "id": "w5",
+          "tag": "[turning point]",
+          "text": "Tapi yang ramai dibahas bukan cuma siapa. Melainkan caranya."
+        },
+        {
+          "id": "w6",
+          "tag": "[explaining]",
+          "text": "Kata MPR: musyawarah dulu, 10 sampai 30 menit. Kalau buntu, voting tertutup. 732 anggota, 1.464 surat suara untuk dua putaran.",
+          "say": "Kata, Em Pe Er: musyawarah dulu, sepuluh sampai tiga puluh menit. Kalau buntu, voting tertutup. Tujuh ratus tiga puluh dua anggota, seribu empat ratus enam puluh empat surat suara untuk dua putaran."
+        },
+        {
+          "id": "w7",
+          "tag": "[matter-of-fact]",
+          "text": "Kalau masih seri setelah putaran kedua, Presiden yang memutuskan. Skenario terpanjang, kata MPR, sampai sekitar pukul 23.30 WIB.",
+          "say": "Kalau masih seri setelah putaran kedua, Presiden yang memutuskan. Skenario terpanjang, kata, Em Pe Er, sampai sekitar pukul dua puluh tiga tiga puluh, We I Be."
+        },
+        {
+          "id": "w8",
+          "tag": "[even]",
+          "text": "Seorang pakar hukum menilai jalur musyawarah rawan digugat. Terakhir kali MPR memilih wapres: 2001.",
+          "say": "Seorang pakar hukum menilai jalur musyawarah rawan digugat. Terakhir kali, Em Pe Er memilih wapres: dua ribu satu."
+        },
+        {
+          "id": "w9",
+          "tag": "[clear, measured]",
+          "update_after_result": true,
+          "text": "Saat naskah ini ditulis, hasil sidangnya belum diumumkan.",
+          "say": "Saat naskah ini ditulis, hasil sidangnya belum diumumkan."
+        },
+        {
+          "id": "w10",
+          "tag": "[calm]",
+          "update_after_result": true,
+          "text": "Hasil resminya kami sematkan di komentar."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "BAB 2",
+      "title": "Hoaks Papua: siapa penyebarnya",
+      "badge": "PART 2",
+      "lines": [
+        {
+          "id": "p1",
+          "tag": "[serious, even]",
+          "text": "Minggu lalu, satu hoaks, 18 mahasiswa tewas, menyebar dari Kendari sampai Papua. Minggu ini, polisi menunjuk penyebarnya.",
+          "say": "Minggu lalu, satu hoaks, delapan belas mahasiswa tewas, menyebar dari Kendari sampai Papua. Minggu ini, polisi menunjuk penyebarnya."
+        },
+        {
+          "id": "p2",
+          "tag": "[clear]",
+          "text": "Senin, kata Polri: 8 tersangka penyebar hoaks, dan 41 akun media sosial. Dua pemilik akun lain masih dicari. Satu, kata polisi, ada di Papua Nugini.",
+          "say": "Senin, kata Polri: delapan tersangka penyebar hoaks, dan empat puluh satu akun media sosial. Dua pemilik akun lain masih dicari. Satu, kata polisi, ada di Papua Nugini."
+        },
+        {
+          "id": "p3",
+          "tag": "[matter-of-fact]",
+          "text": "Salah satu unggahan hoaksnya, menurut polisi, disukai lebih dari 44 ribu kali.",
+          "say": "Salah satu unggahan hoaksnya, menurut polisi, disukai lebih dari empat puluh empat ribu kali."
+        },
+        {
+          "id": "p4",
+          "tag": "[clear]",
+          "text": "Untuk kerusuhannya sendiri: 78 laporan polisi, 17 tersangka, di Papua, Papua Barat Daya, dan Sulawesi Tenggara.",
+          "say": "Untuk kerusuhannya sendiri: tujuh puluh delapan laporan polisi, tujuh belas tersangka, di Papua, Papua Barat Daya, dan Sulawesi Tenggara."
+        },
+        {
+          "id": "p5",
+          "tag": "[serious, measured]",
+          "text": "Angka korban dari Polri belum berubah sejak 4 Desember: 64 orang meninggal. 62 di Papua, 2 di Kendari.",
+          "say": "Angka korban dari Polri belum berubah sejak empat Desember: enam puluh empat orang meninggal. Enam puluh dua di Papua, dua di Kendari."
+        },
+        {
+          "id": "p6",
+          "tag": "[turning point, slow]",
+          "text": "Tapi yang belum selesai: pengungsi. Rabu, Gubernur Papua Mathius Fakhiri menyebut sekitar 12.400 warga masih mengungsi di Tanah Papua.",
+          "say": "Tapi yang belum selesai: pengungsi. Rabu, Gubernur Papua, Mathius Fakhiri, menyebut sekitar dua belas ribu empat ratus warga masih mengungsi di Tanah Papua."
+        },
+        {
+          "id": "p7",
+          "tag": "[serious]",
+          "text": "Menurut dia, jumlahnya bisa bertambah. Dia meminta pemerintah pusat ikut membiayai pemulihan."
+        },
+        {
+          "id": "p8",
+          "tag": "[even]",
+          "text": "Komnas HAM menilai, kerusuhan tahun ini lebih buruk dari peristiwa 2019.",
+          "say": "Komnas Ham menilai, kerusuhan tahun ini lebih buruk dari peristiwa dua ribu sembilan belas."
+        },
+        {
+          "id": "p9",
+          "tag": "[calm, careful]",
+          "text": "Ingat: tersangka belum tentu bersalah. Dan angka korban serta pengungsi masih bisa berubah."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kicker": "BAB 3",
+      "title": "Kasus makar: isi sitaan",
+      "badge": "PART 7",
+      "lines": [
+        {
+          "id": "l1",
+          "tag": "[serious]",
+          "text": "Listyo Sigit sudah diberhentikan dari Polri. Minggu ini, Bareskrim membuka daftar barang yang disita di kasus dugaan makar."
+        },
+        {
+          "id": "l2",
+          "tag": "[building]",
+          "text": "Dari 42 lokasi: 86 senjata api, lebih dari 21 ribu butir peluru, 119 ponsel, 23 laptop, dan 14 kendaraan.",
+          "say": "Dari empat puluh dua lokasi: delapan puluh enam senjata api, lebih dari dua puluh satu ribu butir peluru, seratus sembilan belas ponsel, dua puluh tiga laptop, dan empat belas kendaraan."
+        },
+        {
+          "id": "l3",
+          "tag": "[explaining]",
+          "text": "Plus 3 set Cellebrite, alat forensik digital yang bisa membuka data dan pesan di ponsel.",
+          "say": "Plus tiga set Selebrait, alat forensik digital yang bisa membuka data dan pesan di ponsel."
+        },
+        {
+          "id": "l4",
+          "tag": "[matter-of-fact]",
+          "text": "Menurut polisi, 19 dari senjata api itu dikaitkan dengan Listyo.",
+          "say": "Menurut polisi, sembilan belas dari senjata api itu dikaitkan dengan Listyo."
+        },
+        {
+          "id": "l5",
+          "tag": "[turning point]",
+          "text": "Tapi yang paling disorot justru satu dokumen. Kata Bareskrim, di laptop seorang saksi ada dua skema penggantian presiden: presiden mangkat, atau pemakzulan."
+        },
+        {
+          "id": "l6",
+          "tag": "[explaining]",
+          "text": "Polisi juga menyebut ada survei pesanan, 14 sampai 24 Juli, dengan pertanyaan: bagaimana kalau pilpres digelar sekarang?",
+          "say": "Polisi juga menyebut ada survei pesanan, empat belas sampai dua puluh empat Juli, dengan pertanyaan: bagaimana kalau pilpres digelar sekarang?"
+        },
+        {
+          "id": "l7",
+          "tag": "[matter-of-fact]",
+          "text": "Sementara itu, beredar kabar Listyo dinyatakan tidak bersalah dan akan dibebaskan. Cek fakta ANTARA: itu hoaks.",
+          "say": "Sementara itu, beredar kabar Listyo dinyatakan tidak bersalah dan akan dibebaskan. Cek fakta Antara: itu hoaks."
+        },
+        {
+          "id": "l8",
+          "tag": "[calm, careful]",
+          "text": "Dari pihak Listyo: Selasa, kuasa hukumnya bilang penyidik belum mengonfirmasi senjata sitaan itu ke kliennya. Menurut dia, senjata Listyo semua ada di Mako Brimob."
+        },
+        {
+          "id": "l9",
+          "tag": "[calm, careful]",
+          "text": "Ingat: semua ini keterangan penyidik, bukan putusan pengadilan. Tersangka belum tentu bersalah."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "BAB 4",
+      "title": "Tahu-tempe, PHK, BSU",
+      "lines": [
+        {
+          "id": "d1",
+          "tag": "[storytelling]",
+          "text": "Kembali ke dapur tahu tadi. Selasa sampai Kamis, 8 sampai 10 Desember, perajin tahu-tempe di Jawa Barat mogok produksi. Di Jakarta, perajin berencana menyusul, 14 sampai 16 Desember.",
+          "say": "Kembali ke dapur tahu tadi. Selasa sampai Kamis, delapan sampai sepuluh Desember, perajin tahu-tempe di Jawa Barat mogok produksi. Di Jakarta, perajin berencana menyusul, empat belas sampai enam belas Desember."
+        },
+        {
+          "id": "d2",
+          "tag": "[explaining]",
+          "text": "Pemicunya kedelai: sekitar Rp12 ribu per kilo di perajin. Sebelumnya sekitar Rp8 ribu. Dan sekitar 95 persen kedelai kita impor.",
+          "say": "Pemicunya kedelai: sekitar dua belas ribu rupiah per kilo di perajin. Sebelumnya sekitar delapan ribu. Dan sekitar sembilan puluh lima persen kedelai kita impor."
+        },
+        {
+          "id": "d3",
+          "tag": "[clear]",
+          "text": "Kata Gakoptindo, setelah mogok, harga tahu-tempe bisa naik 10 sampai 20 persen.",
+          "say": "Kata Gakoptindo, setelah mogok, harga tahu-tempe bisa naik sepuluh sampai dua puluh persen."
+        },
+        {
+          "id": "d4",
+          "tag": "[serious]",
+          "text": "Kabar kedua: PHK. Data Kemnaker: 80.801 pekerja kena PHK, Januari sampai November. Terbanyak di Jawa Barat: 16.764.",
+          "say": "Kabar kedua: Pe Ha Ka. Data Kemnaker: delapan puluh ribu delapan ratus satu pekerja kena, Pe Ha Ka, Januari sampai November. Terbanyak di Jawa Barat: enam belas ribu tujuh ratus enam puluh empat."
+        },
+        {
+          "id": "d5",
+          "tag": "[even]",
+          "text": "Hitungan serikat buruh KSPI lebih tinggi: sekitar 89 ribu, dan bisa mendekati 100 ribu sampai akhir tahun.",
+          "say": "Hitungan serikat buruh, Ka Es Pe I, lebih tinggi: sekitar delapan puluh sembilan ribu, dan bisa mendekati seratus ribu sampai akhir tahun."
+        },
+        {
+          "id": "d6",
+          "tag": "[turning point]",
+          "text": "Tapi bantuan yang cair tahun ini lebih kecil. Bantuan subsidi upah, BSU, kini Rp600 ribu sekali bayar. Rencana awalnya Rp900 ribu.",
+          "say": "Tapi bantuan yang cair tahun ini lebih kecil. Bantuan subsidi upah, Be Es U, kini enam ratus ribu rupiah sekali bayar. Rencana awalnya sembilan ratus ribu."
+        },
+        {
+          "id": "d7",
+          "tag": "[explaining]",
+          "text": "Kata Menko Airlangga, ini bukan pemotongan: tetap Rp300 ribu per bulan, sisanya digeser ke 2027. Jumlah penerimanya belum disebut.",
+          "say": "Kata Menko Airlangga, ini bukan pemotongan: tetap tiga ratus ribu rupiah per bulan, sisanya digeser ke dua ribu dua puluh tujuh. Jumlah penerimanya belum disebut."
+        },
+        {
+          "id": "d8",
+          "tag": "[thoughtful]",
+          "text": "Gambaran besarnya: Bank Dunia memperkirakan ekonomi kita tumbuh 5,3 persen tahun ini. Sedikit di bawah target APBN, 5,4.",
+          "say": "Gambaran besarnya: Bank Dunia memperkirakan ekonomi kita tumbuh lima koma tiga persen tahun ini. Sedikit di bawah target, A Pe Be En, lima koma empat."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "BAB 5",
+      "title": "Fed naik, rupiah diam",
+      "lines": [
+        {
+          "id": "m1",
+          "tag": "[clear]",
+          "text": "Kamis dini hari, waktu Indonesia, bank sentral AS menaikkan bunga 0,25 poin, jadi 4 sampai 4,25 persen. Kenaikan kedua tahun ini.",
+          "say": "Kamis dini hari, waktu Indonesia, bank sentral, A Es, menaikkan bunga nol koma dua lima poin, jadi empat sampai empat koma dua lima persen. Kenaikan kedua tahun ini."
+        },
+        {
+          "id": "m2",
+          "tag": "[curious]",
+          "text": "Biasanya, bunga AS naik bikin rupiah tertekan. Tapi Kamis sore, rupiah ditutup Rp18.389. Malah menguat tipis.",
+          "say": "Biasanya, bunga, A Es, naik bikin rupiah tertekan. Tapi Kamis sore, rupiah ditutup delapan belas ribu tiga ratus delapan puluh sembilan. Malah menguat tipis."
+        },
+        {
+          "id": "m3",
+          "tag": "[turning point, explaining]",
+          "text": "Kenapa? Menurut analis, kenaikan ini sudah ditebak pasar jauh-jauh hari. Tekanannya datang duluan: minggu lalu rupiah sempat ditutup Rp18.433.",
+          "say": "Kenapa? Menurut analis, kenaikan ini sudah ditebak pasar jauh-jauh hari. Tekanannya datang duluan: minggu lalu rupiah sempat ditutup delapan belas ribu empat ratus tiga puluh tiga."
+        },
+        {
+          "id": "m4",
+          "tag": "[serious]",
+          "text": "Tapi rupiah masih di dekat rekor terlemah. Dan proyeksi tengah pejabat Fed untuk akhir 2027 naik jadi 4,6 persen.",
+          "say": "Tapi rupiah masih di dekat rekor terlemah. Dan proyeksi tengah pejabat Fed untuk akhir dua ribu dua puluh tujuh naik jadi empat koma enam persen."
+        },
+        {
+          "id": "m5",
+          "tag": "[building]",
+          "text": "Saham? Rabu, IHSG ditutup 5.262, turun enam hari beruntun. Kamis, naik 0,95 persen ke 5.312.",
+          "say": "Saham? Rabu, I Ha Es Ge ditutup lima ribu dua ratus enam puluh dua, turun enam hari beruntun. Kamis, naik nol koma sembilan lima persen ke lima ribu tiga ratus dua belas."
+        },
+        {
+          "id": "m6",
+          "tag": "[matter-of-fact]",
+          "text": "Tapi hari itu investor asing masih jual bersih sekitar Rp262 miliar.",
+          "say": "Tapi hari itu investor asing masih jual bersih sekitar dua ratus enam puluh dua miliar rupiah."
+        },
+        {
+          "id": "m7",
+          "tag": "[reassuring]",
+          "text": "Bantalannya: kata BI, cadangan devisa akhir November naik jadi 147,9 miliar dolar. Cukup untuk 5,2 bulan impor.",
+          "say": "Bantalannya: kata, Be I, cadangan devisa akhir November naik jadi seratus empat puluh tujuh koma sembilan miliar dolar. Cukup untuk lima koma dua bulan impor."
+        },
+        {
+          "id": "m8",
+          "tag": "[calm]",
+          "text": "Bukan ajakan jual beli saham atau valas."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "BAB 6",
+      "title": "Nvidia: 138 kali tidak ingat",
+      "lines": [
+        {
+          "id": "n1",
+          "tag": "[storytelling]",
+          "text": "Minggu lalu, Jensen Huang di depan Kongres AS. Jumat lalu, transkripnya dibuka: 253 halaman.",
+          "say": "Minggu lalu, Jensen Huang di depan Kongres, A Es. Jumat lalu, transkripnya dibuka: dua ratus lima puluh tiga halaman."
+        },
+        {
+          "id": "n2",
+          "tag": "[explaining]",
+          "text": "Menurut dua komite DPR AS, Huang menjawab 'saya tidak ingat' 138 kali, dan 'saya tidak tahu' 122 kali.",
+          "say": "Menurut dua komite, De Pe Er, A Es, Huang menjawab 'saya tidak ingat' seratus tiga puluh delapan kali, dan 'saya tidak tahu' seratus dua puluh dua kali."
+        },
+        {
+          "id": "n3",
+          "tag": "[even]",
+          "text": "Minggu, Jaksa Agung AS Todd Blanche bilang: sejauh ini tidak ada bukti Huang atau Nvidia melakukan kejahatan. Penyelidikan soal server yang sampai ke China masih berjalan.",
+          "say": "Minggu, Jaksa Agung, A Es, Todd Blanche bilang: sejauh ini tidak ada bukti Huang atau Nvidia melakukan kejahatan. Penyelidikan soal server yang sampai ke China masih berjalan."
+        },
+        {
+          "id": "n4",
+          "tag": "[playful, surprised]",
+          "text": "Lalu Nvidia mengumumkan: gaji pokok Huang dipotong jadi 1 dolar setahun. Dan dia melepas saham yang belum cair, senilai 189 juta dolar.",
+          "say": "Lalu Nvidia mengumumkan: gaji pokok Huang dipotong jadi satu dolar setahun. Dan dia melepas saham yang belum cair, senilai seratus delapan puluh sembilan juta dolar."
+        },
+        {
+          "id": "n5",
+          "tag": "[turning point]",
+          "text": "Tapi ini yang nyambung ke kita. Akhir November, AS memasukkan distributor Singapura Megaspeed dan enam afiliasinya ke daftar hitam ekspor.",
+          "say": "Tapi ini yang nyambung ke kita. Akhir November, A Es memasukkan distributor Singapura, Mega-spid, dan enam afiliasinya ke daftar hitam ekspor."
+        },
+        {
+          "id": "n6",
+          "tag": "[explaining]",
+          "text": "Lalu, menurut Financial Times, Nvidia meminta mitra seperti Dell dan Supermicro menahan pengiriman server AI ke empat negara. Termasuk Indonesia.",
+          "say": "Lalu, menurut Financial Times, Nvidia meminta mitra seperti Dell dan Supermicro menahan pengiriman server, E I, ke empat negara. Termasuk Indonesia."
+        },
+        {
+          "id": "n7",
+          "tag": "[even]",
+          "text": "Waktu itu, kata Menko Airlangga, posisi Indonesia relatif aman. Nvidia belum berkomentar soal Indonesia."
+        },
+        {
+          "id": "n8",
+          "tag": "[calm]",
+          "text": "Bukan ajakan jual beli saham."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "MINGGU DEPAN",
+      "title": "Catat tanggalnya",
+      "lines": [
+        {
+          "id": "g0",
+          "tag": "[friendly]",
+          "text": "Cek janji minggu lalu. Fed? Naik 0,25 poin, sesuai perkiraan pasar. Paripurna MPR? Digelar Jumat. Hasilnya di Bab 1.",
+          "say": "Cek janji minggu lalu. Fed? Naik nol koma dua lima poin, sesuai perkiraan pasar. Paripurna, Em Pe Er? Digelar Jumat. Hasilnya di Bab satu."
+        },
+        {
+          "id": "g1",
+          "tag": "[friendly, brisk]",
+          "text": "Oke, minggu depan. Catat tanggalnya."
+        },
+        {
+          "id": "g2",
+          "tag": "[clear]",
+          "text": "Hari ini, 12.12: puncak Harbolnas, yang jalan sampai Rabu, 16 Desember. Target pemerintah sekitar Rp40 triliun.",
+          "say": "Hari ini, dua belas dua belas: puncak Harbolnas, yang jalan sampai Rabu, enam belas Desember. Target pemerintah sekitar empat puluh triliun rupiah."
+        },
+        {
+          "id": "g3",
+          "tag": "[clear]",
+          "text": "Senin sampai Rabu, 14 sampai 16 Desember: giliran perajin tahu-tempe Jakarta berencana berhenti produksi.",
+          "say": "Senin sampai Rabu, empat belas sampai enam belas Desember: giliran perajin tahu-tempe Jakarta berencana berhenti produksi."
+        },
+        {
+          "id": "g4",
+          "tag": "[building, payoff]",
+          "text": "Dan ini rapat yang kami janjikan. Selasa dan Rabu, 15 dan 16 Desember: Rapat Dewan Gubernur Bank Indonesia.",
+          "say": "Dan ini rapat yang kami janjikan. Selasa dan Rabu, lima belas dan enam belas Desember: Rapat Dewan Gubernur, Bank Indonesia."
+        },
+        {
+          "id": "g5",
+          "tag": "[explaining]",
+          "text": "BI-Rate sekarang 6 persen. Setelah Fed naik, sebagian analis melihat peluang naik ke 6,25.",
+          "say": "Be I Rate sekarang enam persen. Setelah Fed naik, sebagian analis melihat peluang naik ke enam koma dua lima."
+        },
+        {
+          "id": "g6",
+          "tag": "[clear, payoff]",
+          "text": "Kalau BI-Rate naik, bunga kredit dan cicilan bisa ikut naik. Hasilnya biasanya diumumkan di hari kedua.",
+          "say": "Kalau Be I Rate naik, bunga kredit dan cicilan bisa ikut naik. Hasilnya biasanya diumumkan di hari kedua."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "OUTRO",
+      "title": "Sampai Sabtu depan",
+      "tail": 1.2,
+      "lines": [
+        {
+          "id": "o1",
+          "tag": "[warm, asking the viewer]",
+          "text": "Minggu ini: tahu-tempe mogok, PHK bertambah, BSU yang cair tahun ini lebih kecil. Menurut kamu, bantuan apa yang paling dibutuhkan sekarang? Tulis di komentar.",
+          "say": "Minggu ini: tahu-tempe mogok, Pe Ha Ka bertambah, Be Es U yang cair tahun ini lebih kecil. Menurut kamu, bantuan apa yang paling dibutuhkan sekarang? Tulis di komentar."
+        },
+        {
+          "id": "o2",
+          "tag": "[friendly, upbeat]",
+          "text": "Subscribe Rangkumin Dong. Rangkumin Seminggu, tiap Sabtu pagi!"
+        }
+      ]
+    }
+  ]
+}

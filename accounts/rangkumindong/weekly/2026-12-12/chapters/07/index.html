@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  .it { position:absolute; transform:translate(-50%,-50%); opacity:0; width:max-content; max-width:1600px; box-sizing:border-box; }
+  .big { font-weight:900; font-size:130px; letter-spacing:-4px; line-height:1.02; text-align:center; white-space:nowrap; }
+  .hd { font-weight:900; font-size:66px; letter-spacing:-1.5px; text-align:center; white-space:nowrap; }
+  .hd .acc, .card .acc, .big .acc { color:var(--accent); }
+  .card { background:#fff; border-radius:28px; padding:28px 42px; text-align:center; font-weight:900; font-size:54px; line-height:1.15;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card small { display:block; font-weight:700; font-size:34px; color:var(--slate); margin-top:10px; line-height:1.25; }
+  .card.ink { background:var(--ink); color:#fff; }
+  .card.ink small { color:#c9d3dc; }
+  .card.dash { background:#fff; border:7px dashed var(--accent); box-shadow:0 18px 26px rgba(27,36,48,.18); }
+  .check { color:#2E8B57; }
+  .chip { background:var(--ink); color:#fff; font-weight:800; font-size:48px; padding:16px 30px; border-radius:18px; white-space:nowrap;
+          box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .chip.acc { background:var(--accent); } .chip.light { background:#fff; color:var(--ink); } .chip.hi { background:var(--hi); color:var(--ink); }
+  .stamp { background:var(--accent); color:#fff; font-weight:900; font-size:84px; letter-spacing:-2px; padding:12px 34px; border-radius:18px;
+           white-space:nowrap; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .stamp.sm { font-size:62px; }
+  .arrow { font-weight:900; font-size:120px; color:var(--accent); line-height:1; }
+  .cal { width:300px; background:#fff; border-radius:26px; overflow:hidden; text-align:center; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .cal .d { background:var(--accent); color:#fff; font-weight:900; font-size:40px; padding:12px 0; letter-spacing:2px; }
+  .cal.ink .d { background:var(--ink); }
+  .cal .n { font-weight:900; font-size:150px; letter-spacing:-6px; line-height:1.05; padding-top:6px; }
+  .cal .m { font-weight:800; font-size:40px; color:var(--slate); padding-bottom:18px; letter-spacing:2px; }
+  .cal.sm { width:240px; } .cal.sm .n { font-size:112px; } .cal.sm .d, .cal.sm .m { font-size:32px; }
+  .stat { font-weight:900; font-size:230px; letter-spacing:-9px; color:var(--ink); line-height:1; white-space:nowrap; }
+  .stat.acc { color:var(--accent); }
+  .lab { font-weight:800; font-size:40px; color:var(--slate); text-align:center; white-space:nowrap; }
+  /* tofu & tempeh tray */
+  .tray { width:420px; height:250px; border-radius:30px; background:#fff; border:10px solid var(--slate); display:grid;
+          grid-template-columns:repeat(3,1fr); gap:14px; padding:22px; box-sizing:border-box; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .tray i { display:block; border-radius:14px; background:#F4E7BE; box-shadow:inset 0 -8px 0 rgba(0,0,0,.06); }
+  .tray i.tp { background:radial-gradient(circle at 30% 30%, #fff8 6px, transparent 7px) 0 0/26px 26px, #C9A86A; }
+  .off { position:absolute; left:50%; top:50%; width:520px; height:16px; background:var(--accent); border-radius:8px; transform:translate(-50%,-50%) rotate(-18deg);
+         transform-origin:50% 50%; box-shadow:0 0 0 6px #fff; }
+  .up { color:var(--accent); font-size:90px; line-height:1; display:block; }
+  .lower { bottom:auto; top:132px; }
+</style>
+</head>
+<body>
+<!-- ch07. Minggu depan. Numbers on screen, all spoken: 0,25 · 1 · 12.12 · 16 · Rp40 triliun · 14 · 15 · 6% · 6,25% · ke-2 (kedua). -->
+<div id="stage">
+  <div id="world">
+    <!-- ZONE 1 (x 960): cek janji minggu lalu (g0) -->
+    <div class="it hd" id="e1" style="left:960px;top:260px;">Cek janji minggu lalu</div>
+    <div class="it card" id="e2" style="left:540px;top:520px;width:740px;"><span class="check">✓</span> Fed naik <span class="acc">0,25 poin</span><small>sesuai perkiraan pasar</small></div>
+    <div class="it card" id="e3" style="left:1380px;top:520px;width:740px;"><span class="check">✓</span> Paripurna MPR<small>digelar Jumat</small></div>
+    <div class="it chip hi" id="e4" style="left:960px;top:770px;">Hasilnya → Bab 1</div>
+
+    <!-- ZONE 2 (x 2880): minggu depan (g1) -->
+    <div class="it big" id="e5" style="left:3360px;top:420px;">Minggu depan.</div>
+    <div class="it stamp" id="e6" style="left:3360px;top:620px;">Catat tanggalnya</div>
+
+    <!-- ZONE 3 (x 4800): Harbolnas (g2) -->
+    <div class="it chip hi" id="e7" style="left:5140px;top:300px;font-size:40px;">HARI INI · 12.12</div>
+    <div class="it cal" id="e8" style="left:5140px;top:560px;"><div class="d">SABTU</div><div class="n">12</div><div class="m">DES</div></div>
+    <div class="it chip acc" id="e9" style="left:5140px;top:830px;font-size:40px;">puncak Harbolnas</div>
+    <div class="it arrow" id="e10" style="left:5430px;top:560px;">→</div>
+    <div class="it cal ink" id="e11" style="left:5720px;top:560px;"><div class="d">RABU</div><div class="n">16</div><div class="m">DES</div></div>
+    <div class="it card" id="e12" style="left:6360px;top:560px;width:700px;">Target pemerintah<small>transaksi Harbolnas · Kemendag</small><span class="acc" style="font-size:80px;white-space:nowrap;">±Rp40 triliun</span></div>
+
+    <!-- ZONE 4 (x 6720): tahu-tempe Jakarta (g3) -->
+    <div class="it cal sm" id="e13" style="left:7600px;top:500px;"><div class="d">SENIN</div><div class="n">14</div><div class="m">DES</div></div>
+    <div class="it arrow" id="e14" style="left:7820px;top:500px;">→</div>
+    <div class="it cal sm ink" id="e15" style="left:8040px;top:500px;"><div class="d">RABU</div><div class="n">16</div><div class="m">DES</div></div>
+    <div class="it" id="e16" style="left:8700px;top:440px;"><div class="tray"><i></i><i class="tp"></i><i></i><i class="tp"></i><i></i><i class="tp"></i></div></div>
+    <div class="it chip" id="e17" style="left:8700px;top:660px;font-size:44px;">Perajin tahu-tempe Jakarta</div>
+    <div class="it" id="e18" style="left:8700px;top:440px;"><div class="off" style="position:relative;left:0;top:0;transform:rotate(-18deg);"></div></div>
+    <div class="it stamp sm" id="e19" style="left:8160px;top:820px;">berencana berhenti produksi</div>
+
+    <!-- ZONE 5 (x 8640): RDG BI (g4) -->
+    <div class="it hd" id="e20" style="left:10560px;top:260px;">Rapat yang kami <span class="acc">janjikan</span></div>
+    <div class="it cal" id="e21" style="left:10010px;top:560px;"><div class="d">SELASA</div><div class="n">15</div><div class="m">DES</div></div>
+    <div class="it cal" id="e22" style="left:10380px;top:560px;"><div class="d">RABU</div><div class="n">16</div><div class="m">DES</div></div>
+    <div class="it card ink" id="e23" style="left:11120px;top:560px;width:640px;">Rapat Dewan Gubernur<small>Bank Indonesia</small></div>
+
+    <!-- ZONE 6 (x 10560): BI-Rate 6% -> 6,25%? (g5) -->
+    <div class="it card" id="e24" style="left:12420px;top:560px;width:560px;"><div class="stat">6%</div><small>BI-Rate sekarang</small></div>
+    <div class="it chip" id="e25" style="left:12960px;top:260px;">Setelah Fed naik…</div>
+    <div class="it arrow" id="e26" style="left:12960px;top:560px;">→</div>
+    <div class="it card dash" id="e27" style="left:13500px;top:560px;width:660px;height:350px;"><small style="margin:0 0 6px;">peluang naik, menurut sebagian analis</small></div>
+    <div class="it stat" id="e27q" style="left:13500px;top:610px;font-size:180px;color:rgba(62,85,104,.35);">?</div>
+    <div class="it stat acc" id="e28" style="left:13500px;top:600px;font-size:160px;letter-spacing:-6px;">6,25%</div>
+
+    <!-- ZONE 7 (x 12480): what it means (g6) -->
+    <div class="it hd" id="e29" style="left:15360px;top:260px;">Kalau BI-Rate <span class="acc">naik</span></div>
+    <div class="it card" id="e30" style="left:14840px;top:560px;width:420px;"><span class="up">↑</span>Bunga kredit</div>
+    <div class="it card" id="e31" style="left:15300px;top:560px;width:420px;"><span class="up">↑</span>Cicilan</div>
+    <div class="it cal ink" id="e32" style="left:15900px;top:560px;"><div class="d">HARI KE-2</div><div class="n">16</div><div class="m">DES</div></div>
+    <div class="it chip hi" id="e33" style="left:15900px;top:830px;font-size:38px;">hasil biasanya diumumkan</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="low2">Rencana berhenti produksi<small>Puskopti DKI Jakarta</small></div>
+  <div class="lower" id="low3">BI-Rate 6%<small>Bank Indonesia, RDG November</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+window.FRAME_ZOOM = 0.88; window.FRAME_CY = 490;  // keep content clear of the subtitle block
+const T0 = 2.15;  // nothing pops under the 2 s title card
+const W = (id, w, n = 0) => K.word(id, w, n);
+const IT = [
+  ['e1', T0], ['e2', T0 + 0.35, -1], ['e3', W('g0', 'paripurna'), 1], ['e4', W('g0', 'hasilnya'), -2],
+  ['e5', K.at('g1')], ['e6', W('g1', 'catat'), -3],
+  ['e7', W('g2', 'hari'), -2], ['e8', W('g2', '1212'), -2], ['e9', W('g2', 'puncak')], ['e10', W('g2', 'sampai')], ['e11', W('g2', 'rabu'), 2],
+  ['e12', W('g2', 'target')],
+  ['e13', K.at('g3'), -2], ['e14', W('g3', 'sampai', 1)], ['e15', W('g3', 'sampai', 1), 2], ['e16', W('g3', 'giliran')], ['e17', W('g3', 'perajin')],
+  ['e18', W('g3', 'berhenti')], ['e19', W('g3', 'berencana'), -1],
+  ['e20', K.at('g4')], ['e21', W('g4', 'selasa'), -2], ['e22', W('g4', '16'), 2], ['e23', W('g4', 'rapat', 1)],
+  ['e24', K.at('g5')], ['e25', W('g5', 'setelah'), -1], ['e26', W('g5', 'sebagian')], ['e27', W('g5', 'sebagian')], ['e27q', W('g5', 'peluang'), 0, W('g5', '625') - 0.2], ['e28', W('g5', '625')],
+  ['e29', K.at('g6')], ['e30', W('g6', 'bunga'), -1], ['e31', W('g6', 'cicilan'), 1], ['e32', W('g6', 'hasilnya'), -2], ['e33', W('g6', 'diumumkan')],
+].map(([id, tin, rot = 0, tout = Infinity]) => ({ el: $(id), tin: Math.max(T0, tin), rot, tout }));
+const LOW = [['low2', W('g3', 'perajin'), K.line('g3').end + 0.2], ['low3', K.at('g5') + 0.4, K.line('g5').end + 0.2]]
+  .map(([id, a, b]) => [$(id), Math.max(T0 + 0.6, a), b]);
+const zone = (i) => 960 + i * 2400;
+const CAM = [{ t: 0, x: zone(0), y: 540, z: 1 }].concat(['g1', 'g2', 'g3', 'g4', 'g5', 'g6'].map((id, i) => ({ t: K.at(id) - 0.35, x: zone(i + 1), y: 540, z: 1 })));
+function seek(t) {
+  K.cam16($('world'), CAM, t);
+  K.titleCard($('card'), t, 2.0);
+  IT.forEach((o) => K.pop(o.el, t, o.tin, o.tout, o.rot));
+  LOW.forEach(([el, a, b]) => K.lower(el, t, a, b));
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

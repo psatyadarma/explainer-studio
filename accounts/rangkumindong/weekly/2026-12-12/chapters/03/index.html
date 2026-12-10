@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<!-- ../../../../../../ is replaced by engine/weekly.py init with the path back to the repo root -->
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* BAB 3 · Kasus makar: isi sitaan (PART 7). Calm palette; every item is attributed to investigators / lawyer. */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .chip .a { color: var(--accent); }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 30px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .5px; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 46px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .hl { font-weight: 900; font-size: 92px; letter-spacing: -3px; line-height: 1.02; text-align: center; white-space: nowrap; }
+  .hl .a { color: var(--accent); }
+  /* evidence tiles */
+  .tile { width: 470px; height: 210px; background: #fff; border-radius: 28px; box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2);
+          display: flex; align-items: center; gap: 22px; padding: 0 30px; }
+  .tile .ic { flex: 0 0 120px; height: 120px; border-radius: 24px; background: var(--paper-2); display: flex; align-items: center; justify-content: center; }
+  .tile .tx { display: flex; flex-direction: column; }
+  .tile .n { font-weight: 900; font-size: 92px; letter-spacing: -4px; line-height: .95; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tile .n i { font-style: normal; font-size: 52px; letter-spacing: -1px; }
+  .tile .l { font-weight: 800; font-size: 32px; color: var(--slate); white-space: nowrap; margin-top: 4px; }
+  .tile.hot .n { color: var(--accent); }
+  /* box / folder */
+  .box { width: 520px; height: 300px; background: #C9A877; border-radius: 18px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.22); }
+  .box::before { content: ''; position: absolute; left: -16px; right: -16px; top: -26px; height: 70px; background: #B8935F; border-radius: 14px; }
+  .box .lbl { position: absolute; left: 50%; top: 58%; transform: translate(-50%,-50%); background: #fff; border-radius: 10px; padding: 10px 26px 14px;
+              font-weight: 900; font-size: 50px; letter-spacing: 1px; white-space: nowrap; border: 5px dashed var(--ink); }
+  .folder { width: 440px; height: 320px; background: #E9D9A8; border-radius: 0 22px 22px 22px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2); }
+  .folder::before { content: ''; position: absolute; left: 0; top: -44px; width: 180px; height: 50px; background: #E9D9A8; border-radius: 18px 18px 0 0; }
+  .folder .nm { position: absolute; left: 36px; top: 40px; font-weight: 900; font-size: 46px; letter-spacing: -1px; }
+  .folder .rl { position: absolute; left: 36px; top: 104px; font-weight: 700; font-size: 28px; color: var(--slate); }
+  /* dot grid */
+  .dg { position: absolute; width: 46px; height: 46px; border-radius: 50%; background: var(--slate); box-shadow: 0 0 0 5px #fff; transform: translate(-50%,-50%); }
+  .dg.on { background: var(--accent); }
+  /* laptop + document */
+  .lap { width: 640px; }
+  .scr { width: 560px; height: 360px; margin: 0 auto; background: var(--ink); border-radius: 22px 22px 6px 6px; padding: 22px; box-shadow: 0 0 0 9px #fff; }
+  .doc { width: 100%; height: 100%; background: #fff; border-radius: 8px; padding: 22px 26px; position: relative; overflow: hidden; }
+  .doc .t { font-weight: 900; font-size: 38px; letter-spacing: -1px; line-height: 1.05; }
+  .doc .ln { height: 14px; border-radius: 7px; background: var(--paper-2); margin-top: 16px; }
+  .base { width: 640px; height: 34px; background: #9AA6B2; border-radius: 0 0 24px 24px; box-shadow: 0 0 0 9px #fff, 0 16px 22px rgba(27,36,48,.2); }
+  .scheme { width: 560px; height: 150px; background: #fff; border-radius: 26px; display: flex; align-items: center; gap: 26px; padding: 0 30px;
+            box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2); }
+  .scheme i { font-style: normal; flex: 0 0 86px; height: 86px; border-radius: 50%; background: var(--ink); color: var(--hi); font-weight: 900; font-size: 52px;
+              display: flex; align-items: center; justify-content: center; }
+  .scheme.empty { background: rgba(255,255,255,.55); box-shadow: 0 0 0 9px #fff; }
+  .scheme b { display: inline-block; transform-origin: 0 50%;
+    font-weight: 900; font-size: 56px; letter-spacing: -1.5px; white-space: nowrap; }
+  /* survey clipboard */
+  .clip { width: 470px; height: 580px; background: #B8935F; border-radius: 28px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.22); }
+  .clip .pp { position: absolute; left: 30px; right: 30px; top: 60px; bottom: 30px; background: #fff; border-radius: 12px; padding: 40px 30px; }
+  .clip .cl { position: absolute; left: 50%; top: -18px; transform: translateX(-50%); width: 200px; height: 70px; background: #8A97A4; border-radius: 16px; }
+  .clip .h { font-weight: 900; font-size: 44px; letter-spacing: -1px; line-height: 1.05; }
+  .clip .row { display: flex; align-items: center; gap: 18px; margin-top: 30px; }
+  .clip .row s { width: 44px; height: 44px; border: 6px solid var(--slate); border-radius: 10px; flex: 0 0 44px; }
+  .clip .row u { height: 16px; border-radius: 8px; background: var(--paper-2); flex: 1; }
+  .bubble { background: var(--hi); border-radius: 34px; padding: 26px 38px 30px; font-weight: 900; font-size: 56px; letter-spacing: -1.5px; line-height: 1.08;
+            box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2); text-align: left; white-space: nowrap; }
+  .bubble small { display: block; font-weight: 800; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-bottom: 8px; }
+  /* rumour post card */
+  .post { width: 780px; background: #fff; border-radius: 30px; padding: 32px 38px 38px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2); }
+  .post .hd { display: flex; align-items: center; gap: 18px; }
+  .post .av { width: 70px; height: 70px; border-radius: 50%; background: #C8CFD6; }
+  .post .who { display: flex; flex-direction: column; gap: 10px; }
+  .post .who u { display: block; width: 240px; height: 18px; border-radius: 9px; background: #C8CFD6; }
+  .post .who u + u { width: 150px; background: var(--paper-2); }
+  .post .body { font-weight: 900; font-size: 54px; letter-spacing: -1.5px; line-height: 1.1; margin-top: 26px; }
+  .post .ft { display: flex; gap: 24px; margin-top: 26px; }
+  .post .ft u { width: 110px; height: 22px; border-radius: 11px; background: var(--paper-2); }
+  /* not-a-verdict cards */
+  .env { width: 560px; height: 290px; border-radius: 30px; background: #fff; box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2);
+         display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; }
+  .env b { font-weight: 900; font-size: 60px; letter-spacing: -1.5px; line-height: 1.02; }
+  .env span { font-weight: 800; font-size: 30px; color: var(--slate); }
+  .env.dim { background: #D9D4C8; } .env.dim b { color: #7D8790; }
+  .neq { font-weight: 900; font-size: 170px; color: var(--accent); line-height: 1; }
+  #stage .lower { bottom: 260px; }
+  #disc { position: absolute; left: 50%; top: 50px; transform: translateX(-50%); z-index: 6; background: rgba(255,255,255,.96); border-radius: 12px;
+          padding: 7px 18px 9px; font-weight: 800; font-size: 25px; color: var(--ink); white-space: nowrap; box-shadow: 0 6px 14px rgba(27,36,48,.12); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- Z0 (x 960): l1 — dismissed, Bareskrim opens the seizure list -->
+    <div id="aFold" class="abs folder" style="left:640px; top:420px;"><div class="nm">Listyo Sigit</div><div class="rl">mantan Kapolri</div></div>
+    <div id="aStamp" class="abs stampx" style="left:660px; top:530px; font-size:76px;">DIBERHENTIKAN<small>dari Polri</small></div>
+    <div id="aBox" class="abs box" style="left:1340px; top:480px;"><div class="lbl">SITAAN</div></div>
+    <div id="aTag" class="abs tag sticker" style="left:1340px; top:240px; font-size:42px;">daftar Bareskrim</div>
+    <div id="aCase" class="abs chip" style="left:1340px; top:720px; font-size:44px;">kasus dugaan <span class="a">makar</span></div>
+
+    <!-- Z1 (x 3160): l2 — evidence tiles -->
+    <div id="bTag" class="abs tag sticker" style="left:3160px; top:200px; font-size:40px;">daftar sitaan · kata Bareskrim</div>
+    <div id="bT0" class="abs tile" style="left:2620px; top:400px;"><div class="ic" data-ic="pin"></div><div class="tx"><div class="n" data-v="42">0</div><div class="l">lokasi</div></div></div>
+    <div id="bT1" class="abs tile hot" style="left:3160px; top:400px;"><div class="ic" data-ic="gun"></div><div class="tx"><div class="n" data-v="86">0</div><div class="l">senjata api</div></div></div>
+    <div id="bT2" class="abs tile" style="left:3700px; top:400px;"><div class="ic" data-ic="bullet"></div><div class="tx"><div class="n" data-v="21" data-suf="ribu+">0</div><div class="l">butir peluru</div></div></div>
+    <div id="bT3" class="abs tile" style="left:2620px; top:660px;"><div class="ic" data-ic="phone"></div><div class="tx"><div class="n" data-v="119">0</div><div class="l">ponsel</div></div></div>
+    <div id="bT4" class="abs tile" style="left:3160px; top:660px;"><div class="ic" data-ic="laptop"></div><div class="tx"><div class="n" data-v="23">0</div><div class="l">laptop</div></div></div>
+    <div id="bT5" class="abs tile" style="left:3700px; top:660px;"><div class="ic" data-ic="car"></div><div class="tx"><div class="n" data-v="14">0</div><div class="l">kendaraan</div></div></div>
+
+    <!-- Z2 (x 5360): l3 — Cellebrite x3, phone unlocked -->
+    <div id="cBox" class="abs" style="left:5000px; top:450px;"></div>
+    <div id="cLab" class="abs chip" style="left:5000px; top:720px; font-size:52px;">Cellebrite <span class="a">×3</span><small>alat forensik digital</small></div>
+    <div id="cPh" class="abs" style="left:5800px; top:450px;"></div>
+    <div id="cD1" class="abs chip" style="left:6080px; top:300px; font-size:40px;">data</div>
+    <div id="cD2" class="abs chip" style="left:6110px; top:560px; font-size:40px;">pesan</div>
+
+    <!-- Z3 (x 7560): l4 — 19 of 86 -->
+    <div id="dHd" class="abs ill" style="left:7200px; top:200px; font-size:34px;">86 senjata api yang disita</div>
+    <div id="dGrid" class="abs" style="left:7200px; top:500px; width:640px; height:520px; transform:translate(-50%,-50%);"></div>
+    <div id="dNum" class="abs" style="left:8020px; top:400px; font-weight:900; font-size:220px; letter-spacing:-8px; color:var(--accent); line-height:1;">0</div>
+    <div id="dCh" class="abs chip" style="left:8020px; top:620px; font-size:46px;">dikaitkan ke <span class="a">Listyo</span><small>menurut polisi</small></div>
+
+    <!-- Z4 (x 9760): l5 — the document (turn) -->
+    <div id="eHl" class="abs hl" style="left:9760px; top:470px;">yang paling disorot:<br><span class="a">1 dokumen</span></div>
+    <div id="eLap" class="abs lap" style="left:9340px; top:470px;">
+      <div class="scr"><div class="doc"><div class="t" id="eDocT">dokumen</div><div class="ln" style="width:92%"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:88%"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:84%"></div></div></div>
+      <div class="base"></div>
+    </div>
+    <div id="eSak" class="abs ill" style="left:9340px; top:755px;">laptop seorang saksi</div>
+    <div id="eKata" class="abs tag sticker" style="left:9340px; top:180px; font-size:38px;">kata Bareskrim</div>
+    <div id="eS1" class="abs scheme" style="left:10220px; top:360px;"><i>1</i><b>presiden <span style="color:var(--accent)">mangkat</span></b></div>
+    <div id="eS2" class="abs scheme" style="left:10220px; top:580px;"><i>2</i><b><span style="color:var(--accent)">pemakzulan</span></b></div>
+
+    <!-- Z5 (x 11960): l6 — commissioned survey -->
+    <div id="fClip" class="abs clip" style="left:11560px; top:480px;"><div class="cl"></div><div class="pp">
+      <div class="h">SURVEI<br>PESANAN</div>
+      <div class="row"><s></s><u></u></div><div class="row"><s></s><u></u></div><div class="row"><s></s><u></u></div><div class="row"><s></s><u></u></div>
+    </div></div>
+    <div id="fTag" class="abs tag sticker" style="left:12320px; top:385px; font-size:36px;">menurut polisi</div>
+    <div id="fDay" class="abs day" style="left:12320px; top:260px; font-size:60px;"><b>14–24</b> JULI</div>
+    <div id="fQ" class="abs bubble" style="left:12340px; top:600px;"><small>pertanyaannya:</small>bagaimana kalau pilpres<br>digelar <span style="color:var(--accent)">sekarang?</span></div>
+
+    <!-- Z6 (x 14160): l7 — rumour, ANTARA: hoax -->
+    <div id="gLbl" class="abs ill" style="left:14160px; top:180px;">kabar yang beredar</div>
+    <div id="gPost" class="abs post" style="left:14160px; top:470px;">
+      <div class="hd"><div class="av"></div><div class="who"><u></u><u></u></div></div>
+      <div class="body">Listyo dinyatakan tidak bersalah dan akan dibebaskan</div>
+      <div class="ft"><u></u><u></u><u></u></div>
+    </div>
+    <div id="gStamp" class="abs stampx" style="left:14380px; top:520px; font-size:150px;">HOAKS</div>
+    <div id="gCf" class="abs chip" style="left:14160px; top:775px; font-size:42px;">cek fakta <span class="a">ANTARA</span></div>
+
+    <!-- Z7 (x 16360): l8 — Listyo's side -->
+    <div id="hHd" class="abs hl" style="left:16360px; top:180px; font-size:64px;">dari pihak Listyo</div>
+    <div id="hDay" class="abs day" style="left:15860px; top:300px;">SELASA</div>
+    <div id="hKh" class="abs chip" style="left:15860px; top:420px; font-size:46px;">kuasa hukum Listyo</div>
+    <div id="hC1" class="abs chip" style="left:15860px; top:575px; font-size:44px;">senjata sitaan:<br><span class="a">belum dikonfirmasi</span> ke klien</div>
+    <div id="hBox" class="abs box" style="left:16820px; top:420px;"><div class="lbl">SITAAN <span style="color:var(--accent)">?</span></div></div>
+    <div id="hBld" class="abs" style="left:16820px; top:390px;"></div>
+    <div id="hC2" class="abs chip" style="left:16820px; top:640px; font-size:44px;">senjata Listyo:<br>semua di <span class="a">Mako Brimob</span><small>menurut kuasa hukum</small></div>
+
+    <!-- Z8 (x 18560): l9 — not a verdict -->
+    <div id="iHd" class="abs ill" style="left:18560px; top:190px; font-size:34px;">INGAT</div>
+    <div id="iE1" class="abs env" style="left:18110px; top:420px;"><b>keterangan<br>penyidik</b><span>yang dipaparkan minggu ini</span></div>
+    <div id="iNeq" class="abs neq" style="left:18560px; top:410px;">≠</div>
+    <div id="iE2" class="abs env dim" style="left:19010px; top:420px;"><b>putusan<br>pengadilan</b><span>belum ada</span></div>
+    <div id="iSt" class="abs stampx" style="left:18560px; top:700px; font-size:84px; color:var(--ink); border-color:var(--ink);">tersangka <span style="color:var(--accent)">belum tentu</span> bersalah</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="disc">keterangan penyidik · bukan putusan pengadilan</div>
+  <div class="lower" id="lower1">Bareskrim Polri<small>daftar sitaan · kasus dugaan makar</small></div>
+  <div class="lower" id="lower2">Soesilo Aribowo<small>kuasa hukum Listyo Sigit</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+// ---- chapter data (verified: claims.json BAB 3; every number below is spoken in the script) ----
+window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
+const DATA = {
+  // l2: Bareskrim seizure list (rounds 21.832 vs 21.932 by source -> "21 ribu+", as spoken "lebih dari 21 ribu")
+  tiles: [{ id: 'bT0', w: '42' }, { id: 'bT1', w: '86' }, { id: 'bT2', w: '21' }, { id: 'bT3', w: '119' }, { id: 'bT4', w: '23' }, { id: 'bT5', w: '14' }],
+  guns: 86, linked: 19,      // l4, menurut polisi
+  cellebrite: 3,             // l3
+};
+// -----------------------------------------------------------------------------------------------
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+
+// ---- icons (generic, no logos) ----
+const S = (vb, w, h, body) => `<svg width="${w}" height="${h}" viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+const INK = '#1B2430', SL = '#3E5568', AC = '#FF5A36';
+const IC = {
+  pin: S('0 0 100 120', 70, 84, `<path d="M50 6C27 6 12 23 12 45c0 30 38 68 38 68s38-38 38-68C88 23 73 6 50 6z" fill="${SL}"/><circle cx="50" cy="44" r="15" fill="#fff"/>`),
+  gun: S('0 0 130 90', 92, 64, `<path d="M8 14h112v24H62l-10 44H26l9-44H8z" fill="${AC}"/><rect x="60" y="38" width="20" height="14" rx="4" fill="none" stroke="${AC}" stroke-width="7"/>`),
+  bullet: S('0 0 100 110', 76, 84, [20, 50, 80].map((x) => `<path d="M${x - 11} 100V44q0-28 11-36q11 8 11 36v56z" fill="${SL}"/><rect x="${x - 11}" y="78" width="22" height="22" fill="#C9A877"/>`).join('')),
+  phone: S('0 0 70 110', 50, 80, `<rect x="4" y="4" width="62" height="102" rx="12" fill="${SL}"/><rect x="11" y="15" width="48" height="74" rx="4" fill="#fff"/>`),
+  laptop: S('0 0 120 90', 88, 66, `<rect x="16" y="8" width="88" height="58" rx="8" fill="${SL}"/><rect x="24" y="16" width="72" height="42" rx="3" fill="#fff"/><path d="M4 72h112l-8 12H12z" fill="${SL}"/>`),
+  car: S('0 0 130 80', 92, 58, `<path d="M10 52V40l16-4 14-22h52l16 22 12 4v12z" fill="${SL}"/><path d="M46 20h20v16H38zM72 20h16l10 16H72z" fill="#fff"/><circle cx="34" cy="56" r="14" fill="${INK}"/><circle cx="98" cy="56" r="14" fill="${INK}"/><circle cx="34" cy="56" r="5" fill="#fff"/><circle cx="98" cy="56" r="5" fill="#fff"/>`),
+};
+document.querySelectorAll('[data-ic]').forEach((e) => { e.innerHTML = IC[e.dataset.ic]; });
+// forensic kit: 3 identical cases
+$('cBox').innerHTML = S('0 0 600 300', 600, 300, [0, 1, 2].map((i) => {
+  const x = 20 + i * 190;
+  return `<g filter="url(#stk)"><rect x="${x}" y="70" width="170" height="200" rx="18" fill="${INK}"/><rect x="${x + 50}" y="44" width="70" height="36" rx="10" fill="none" stroke="${INK}" stroke-width="12"/>
+    <rect x="${x + 22}" y="110" width="126" height="70" rx="8" fill="#2E3B4B"/><circle cx="${x + 85}" cy="215" r="18" fill="${AC}"/></g>`;
+}).join(''));
+// phone being opened (lock drawn separately so it can swap)
+$('cPh').innerHTML = S('0 0 300 520', 300, 520, `<g filter="url(#stk)"><rect x="20" y="20" width="260" height="480" rx="40" fill="${INK}"/><rect x="38" y="70" width="224" height="380" rx="10" fill="#fff"/></g>
+  <g id="lockC"><rect x="105" y="220" width="90" height="74" rx="12" fill="${SL}"/><path d="M122 222v-26a28 28 0 0 1 56 0v26" fill="none" stroke="${SL}" stroke-width="14"/></g>
+  <g id="lockO"><rect x="105" y="220" width="90" height="74" rx="12" fill="${AC}"/><path d="M122 222v-26a28 28 0 0 1 56 0v-6" fill="none" stroke="${AC}" stroke-width="14" transform="translate(-30 -12) rotate(-14 150 196)"/></g>
+  <g id="rows">${[0, 1, 2, 3, 4].map((i) => `<rect class="rw" x="${i % 2 ? 110 : 56}" y="${100 + i * 66}" width="${i % 2 ? 136 : 150}" height="44" rx="20" fill="${i % 2 ? '#FFD23F' : '#E7E2D6'}"/>`).join('')}</g>`);
+// Mako Brimob: generic compound building with a flagpole (no insignia)
+$('hBld').innerHTML = S('0 0 420 300', 420, 300, `<g filter="url(#stk)"><rect x="30" y="110" width="360" height="170" rx="10" fill="#8A97A4"/><path d="M14 118L210 40l196 78z" fill="${SL}"/>
+  ${[0, 1, 2, 3, 4].map((i) => `<rect x="${62 + i * 64}" y="150" width="34" height="46" rx="4" fill="#fff"/>`).join('')}<rect x="180" y="212" width="60" height="68" rx="6" fill="${INK}"/>
+  <rect x="360" y="0" width="8" height="110" fill="${INK}"/><rect x="368" y="4" width="46" height="16" fill="${AC}"/><rect x="368" y="20" width="46" height="16" fill="#fff"/></g>`);
+// dot grid: 86 dots, 10 per row; the first 19 light up
+const grid = $('dGrid'), dots = [];
+for (let i = 0; i < DATA.guns; i++) {
+  const d = document.createElement('div'); d.className = 'dg';
+  d.style.left = (32 + (i % 10) * 64) + 'px'; d.style.top = (36 + Math.floor(i / 10) * 56) + 'px';
+  grid.appendChild(d); dots.push(d);
+}
+document.querySelectorAll('.rw').forEach((r) => r.setAttribute('opacity', 0));
+
+// ---- timing anchors (chapter-relative seconds) ----
+const W = K.word, L = (id) => K.line(id);
+const tl = {
+  stamp: 2.35, bar: W('l1', 'Bareskrim'), kasus: W('l1', 'kasus'),
+  tiles: DATA.tiles.map((x) => W('l2', x.w)),
+  c3: W('l3', '3'), open: W('l3', 'membuka'), data: W('l3', 'data'), pesan: W('l3', 'pesan'),
+  d19: W('l4', '19'), dik: W('l4', 'dikaitkan'),
+  hl: L('l5').start, kata: W('l5', 'kata'), lap: W('l5', 'laptop'), saksi: W('l5', 'saksi'), dua: W('l5', 'dua'), mangkat: W('l5', 'mangkat'), pemak: W('l5', 'pemakzulan'),
+  surv: W('l6', 'survei'), jul: W('l6', '14'), q: W('l6', 'bagaimana'),
+  kabar: W('l7', 'beredar'), cek: W('l7', 'cek'), hoaks: W('l7', 'hoaks'),
+  pihak: L('l8').start, sel: W('l8', 'selasa'), kuasa: W('l8', 'kuasa'), belum: W('l8', 'belum'), mako: W('l8', 'senjata', 1), brimob: W('l8', 'mako'),
+  ingat: L('l9').start, ket: W('l9', 'keterangan'), bukan: W('l9', 'bukan'), tsk: W('l9', 'tersangka'),
+};
+const Z = (i) => 960 + i * 2200;
+const cam = [
+  { t: 0, x: Z(0), y: 540, z: 1 },
+  { t: L('l2').start - 0.45, x: Z(1), y: 540, z: 1 },
+  { t: L('l3').start - 0.45, x: Z(2), y: 540, z: 1 },
+  { t: L('l4').start - 0.45, x: Z(3), y: 540, z: 1 },
+  { t: L('l5').start - 0.45, x: Z(4), y: 540, z: 1 },
+  { t: L('l6').start - 0.45, x: Z(5), y: 540, z: 1 },
+  { t: L('l7').start - 0.45, x: Z(6), y: 540, z: 1 },
+  { t: L('l8').start - 0.45, x: Z(7), y: 540, z: 1 },
+  { t: L('l9').start - 0.45, x: Z(8), y: 540, z: 1 },
+];
+const fadeIn = (el, t, tIn, d = 0.25) => { el.style.opacity = K.clamp((t - tIn) / d); };
+
+function seek(t) {
+  K.cam16($('world'), cam, t);
+  K.titleCard($('card'), t, 2.0);
+
+  // Z0
+  K.pop($('aFold'), t, tl.stamp - 0.1, Infinity, -3);
+  K.pop($('aStamp'), t, tl.stamp + 0.25, Infinity, -7);
+  K.pop($('aBox'), t, tl.bar);
+  K.pop($('aTag'), t, tl.bar + 0.35, Infinity, -2);
+  K.pop($('aCase'), t, tl.kasus);
+
+  // Z1: tiles pop and count up on their spoken number
+  K.pop($('bTag'), t, L('l2').start - 0.2);
+  DATA.tiles.forEach((x, i) => {
+    const el = $(x.id), n = el.querySelector('.n'), tIn = tl.tiles[i] - 0.1;
+    K.pop(el, t, tIn);
+    const v = Math.round(+n.dataset.v * K.easeOut(K.prog(t, tIn, 0.6)));
+    const txt = v.toLocaleString('id-ID') + (n.dataset.suf ? ` <i>${n.dataset.suf}</i>` : '');
+    if (n.dataset.txt !== txt) { n.dataset.txt = txt; n.innerHTML = txt; }
+  });
+
+  // Z2: Cellebrite
+  K.pop($('cBox'), t, tl.c3 - 0.1);
+  K.pop($('cLab'), t, tl.c3 + 0.4);
+  K.pop($('cPh'), t, tl.c3 + 1.0);
+  const op = t >= tl.open;
+  $('lockC').setAttribute('opacity', op ? 0 : 1);
+  $('lockO').setAttribute('opacity', op && t < tl.data ? 1 : 0);
+  document.querySelectorAll('.rw').forEach((r, i) => r.setAttribute('opacity', K.clamp((t - tl.data - i * 0.12) / 0.15)));
+  K.pop($('cD1'), t, tl.data, Infinity, 4);
+  K.pop($('cD2'), t, tl.pesan, Infinity, -4);
+
+  // Z3: 19 of 86
+  K.pop($('dHd'), t, L('l4').start - 0.3);
+  dots.forEach((d, i) => {
+    const s = K.spring(t - (L('l4').start - 0.3) - i * 0.006, 300, 20);
+    d.style.transform = `translate(-50%,-50%) scale(${s})`;
+    d.classList.toggle('on', i < DATA.linked && t >= tl.d19 + i * 0.03);
+  });
+  K.pop($('dNum'), t, tl.d19);
+  $('dNum').textContent = Math.round(DATA.linked * K.easeOut(K.prog(t, tl.d19, 0.57)));
+  K.pop($('dCh'), t, tl.dik);
+
+  // Z4: the document (turn)
+  K.pop($('eHl'), t, tl.hl, tl.lap - 0.45);
+  K.pop($('eKata'), t, tl.kata, Infinity, -2);
+  K.pop($('eLap'), t, tl.lap - 0.1);
+  K.pop($('eSak'), t, tl.saksi);
+  $('eDocT').innerHTML = t >= tl.dua ? '<span style="color:#FF5A36">2 skema</span><br>penggantian presiden' : 'dokumen';
+  // two empty slots on "dua skema", filled on their words
+  K.pop($('eS1'), t, tl.dua);
+  K.pop($('eS2'), t, tl.dua + 0.15);
+  [['eS1', tl.mangkat - 0.1], ['eS2', tl.pemak - 0.1]].forEach(([id, tw]) => {
+    const b = $(id).querySelector('b'), k = K.spring(t - tw, 320, 20);
+    b.style.opacity = K.clamp((t - tw) / 0.12); b.style.transform = `scale(${0.7 + 0.3 * k})`;
+    $(id).classList.toggle('empty', t < tw);
+  });
+
+  // Z5: survey
+  K.pop($('fTag'), t, L('l6').start, Infinity, -2);
+  K.pop($('fClip'), t, tl.surv - 0.1, Infinity, -3);
+  K.pop($('fDay'), t, tl.jul - 0.05, Infinity, 2);
+  K.pop($('fQ'), t, tl.q - 0.1);
+
+  // Z6: hoax
+  K.pop($('gLbl'), t, tl.kabar - 0.1);
+  K.pop($('gPost'), t, tl.kabar);
+  const hoax = t >= tl.hoaks - 0.1;
+  $('gPost').style.filter = hoax ? 'grayscale(1)' : '';
+  $('gPost').querySelector('.body').style.textDecoration = hoax ? 'line-through 6px rgba(27,36,48,.55)' : 'none';
+  K.pop($('gCf'), t, tl.cek);
+  K.pop($('gStamp'), t, tl.hoaks - 0.1, Infinity, -9);
+
+  // Z7: Listyo's side
+  K.pop($('hHd'), t, tl.pihak);
+  K.pop($('hDay'), t, tl.sel - 0.05);
+  K.pop($('hKh'), t, tl.kuasa);
+  K.pop($('hC1'), t, tl.belum);
+  K.pop($('hBox'), t, tl.belum + 0.25, tl.mako - 0.4, 3);
+  K.pop($('hBld'), t, tl.mako - 0.1);
+  K.pop($('hC2'), t, tl.brimob);
+
+  // Z8: not a verdict
+  K.pop($('iHd'), t, tl.ingat);
+  K.pop($('iE1'), t, tl.ingat + 0.35);
+  K.pop($('iNeq'), t, tl.bukan);
+  K.pop($('iE2'), t, tl.bukan + 0.15);
+  K.pop($('iSt'), t, tl.tsk, Infinity, -2);
+
+  // screen-space
+  const dIn = L('l2').start, dOut = tl.ingat - 0.3;
+  $('disc').style.opacity = K.clamp((t - dIn) / 0.3) * (1 - K.clamp((t - dOut) / 0.3));
+  K.lower($('lower1'), t, tl.bar + 0.2, L('l1').end + 0.1);
+  K.lower($('lower2'), t, tl.kuasa, tl.mako - 0.3);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>
