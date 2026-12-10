@@ -315,3 +315,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - #52 Banjir Bener Meriah (84.9 s; full FC 2 FIX: "pembaruan data" not "pemutakhiran", "jadi 6 kali lipat" not "naik 6 kali", baseline 4.489 BNPB 7 Des 09.30 vs 28.460 at 23.55, 2.177 unverifiable → dropped; QA 4 FIX: l10 transition overlap, empty l2 frame, road-scene labels out of safe zone, post.json wording → PASS). Scheduled 14:47 → live 19:00 (IG DgubA5yQfE9 · YT r-FA1gPEdpw). 18:00 re-check: no newer total than 28.460, no deaths.
 - Storyline aceh-banjir-bener-meriah created; E1522 tagged. rupiah.md corrected: BI-Rate 6,00% (+25 bp, 18 Nov), 5,75% is history only.
 - Analyst: Nvidia P3 24 h IG 173 / 44.7% / hold 76.7% (best recent hold), YT 300 (far below ~1.3k norm); Minggu Depan 72 h IG 162 / 24.6% / hold 71.6%, YT 1,358 flat. YT avg n/a (quota). health WARN: IG metrics missing 24 Nov + 2 Dec.
+
+## 2026-12-10 (Thu)
+- Sweeps 39 events (36 merged); 5 ideas, ⭐ HS Kebumen default-picked at 14:00 (user "K to post and add list" ~14:10; "add list" unclarified).
+- Draft→FC (3 FIX)→render 50.5 s→QA FIX length→44.4 s (1.10× speed)→QA PASS; sent ~14:25.
+- Scheduling at 14:22 and 18:40 default post both denied by safety check (early yes came before video was sent); held, user asked for "OK post".
