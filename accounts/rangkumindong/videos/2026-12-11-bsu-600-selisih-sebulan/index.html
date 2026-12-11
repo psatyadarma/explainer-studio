@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>BSU Rp600 ribu: selisih sebulan — Rangkumin Dong</title>
+<link rel="stylesheet" href="../../../../styles/sticker/sticker.css">
+<script src="../../../../styles/sticker/sticker.js"></script>
+<script src="../../../../styles/sticker/characters/budi.js"></script>
+<script>window.SUB_MODE = "word"; window.SUB_LEAD = 0.0; /* last word-mode QA (9 Des, Pratama) passed at lead 0 */</script>
+<script src="build/timing.js"></script>
+<style>
+  .zone { position: absolute; width: 1080px; height: 1920px; }
+  .big { font-weight: 900; letter-spacing: -6px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 26px 18px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; font-variant-numeric: tabular-nums; }
+  .chip small { display: block; font-weight: 700; font-size: 26px; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 28px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stampx small { display: block; font-size: .42em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .stampx.g { color: #2E9E5B; border-color: #2E9E5B; }
+  .stampx.s { color: var(--slate); border-color: var(--slate); }
+  .lbar { background: var(--ink); color: var(--hi); font-weight: 900; font-size: 44px; letter-spacing: 3px; padding: 8px 22px 12px; border-radius: 8px; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 26px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .day small { display: block; font-size: 24px; font-weight: 800; color: #C9D3DC; letter-spacing: 0; }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 26px; padding: 4px 14px 7px; border-radius: 10px; letter-spacing: .5px; white-space: nowrap; }
+  .tc { font-weight: 900; font-size: 74px; letter-spacing: -1px; line-height: 1; padding: 14px 34px 24px; border-radius: 26px; white-space: nowrap; }
+  .tc.k { background: var(--ink); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  .tc.a { background: var(--accent); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  .name { background: #fff; border-radius: 16px; padding: 12px 22px; font-weight: 900; font-size: 38px; line-height: 1.1;
+          box-shadow: 0 0 0 7px #fff, 0 14px 24px rgba(27,36,48,.2); white-space: nowrap; text-align: center; }
+  .name small { display: block; font-weight: 700; font-size: 25px; color: var(--slate); }
+  .qb { width: 900px; background: #fff; border-radius: 30px; padding: 28px 36px 32px; text-align: center; border: 8px solid #1B2430;
+        box-shadow: 0 18px 26px rgba(27,36,48,.2); }
+  .qb .q { font-weight: 900; font-size: 62px; letter-spacing: -2px; line-height: 1.06; }
+  .qb .q span { color: var(--accent); }
+  .qb .s { font-weight: 800; font-size: 28px; color: var(--slate); margin-top: 12px; }
+  .qb::after { content: ''; position: absolute; left: 170px; bottom: -46px; border-top: 46px solid #1B2430; border-right: 46px solid transparent; }
+  .note { position: absolute; width: 200px; height: 100px; border-radius: 12px; background: #E8576B; border: 6px solid #1B2430;
+          box-shadow: 0 0 0 5px #fff, 0 10px 16px rgba(27,36,48,.2); display: flex; align-items: center; justify-content: center;
+          font-weight: 900; font-size: 36px; color: #fff; letter-spacing: -1px; }
+  .note::before { content: ''; position: absolute; left: 12px; top: 12px; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.45); }
+  .mbox { width: 240px; height: 250px; background: #fff; border: 8px solid #1B2430; border-radius: 22px; overflow: hidden; text-align: center;
+          box-shadow: 0 0 0 7px #fff, 0 14px 24px rgba(27,36,48,.2); }
+  .mbox .hd { background: var(--ink); color: #fff; font-weight: 900; font-size: 34px; padding: 10px 0 14px; letter-spacing: 1px; }
+  .mbox .v { font-weight: 900; font-size: 60px; letter-spacing: -2px; margin-top: 34px; line-height: 1; }
+  .mbox .v small { display: block; font-size: 30px; color: var(--slate); letter-spacing: 0; margin-top: 8px; }
+  .ghost { width: 240px; height: 250px; border: 7px dashed #9FB0BF; border-radius: 22px; }
+  .dash { width: 330px; height: 330px; border: 9px dashed var(--accent); border-radius: 26px; background: rgba(255,255,255,.7); text-align: center; padding-top: 20px; }
+  .dash .hd { font-weight: 900; font-size: 44px; letter-spacing: 1px; }
+  .dash .r { font-weight: 900; font-size: 40px; margin-top: 18px; }
+  .dash .r b { color: var(--accent); }
+  .strip { width: 880px; background: #fff; border-radius: 6px; padding: 22px 30px 26px; box-shadow: 0 16px 26px rgba(27,36,48,.2); border-left: 16px solid #9FB0BF; }
+  .strip .k { font-weight: 800; font-size: 24px; color: var(--slate); letter-spacing: 2px; }
+  .strip .t { font-weight: 900; font-size: 52px; letter-spacing: -1.5px; line-height: 1.05; margin-top: 6px; }
+  .strip .t mark { background: transparent; color: var(--ink); }
+  .slip { width: 400px; background: #fff; border-radius: 26px; box-shadow: 0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.2); overflow: hidden; text-align: center; padding-bottom: 24px; }
+  .slip .hd { background: var(--slate); color: #fff; font-weight: 900; font-size: 36px; padding: 12px 0 16px; letter-spacing: 2px; }
+  .slip .l { font-weight: 800; font-size: 30px; color: var(--slate); margin-top: 18px; }
+  .slip .n { font-weight: 900; font-size: 92px; letter-spacing: -4px; line-height: 1; color: var(--accent); margin-top: 4px; }
+  .slip .o { font-weight: 800; font-size: 30px; margin-top: 14px; line-height: 1.15; }
+  .kartu { width: 420px; height: 250px; border-radius: 24px; background: #2E9E5B; border: 8px solid #1B2430; box-shadow: 0 0 0 7px #fff, 0 16px 26px rgba(27,36,48,.2);
+           color: #fff; padding: 20px 26px; }
+  .kartu .a { font-weight: 800; font-size: 24px; letter-spacing: 2px; opacity: .85; }
+  .kartu .b { font-weight: 900; font-size: 40px; line-height: 1.05; margin-top: 8px; letter-spacing: -1px; }
+  .kartu .c { position: absolute; left: 26px; bottom: 22px; width: 70px; height: 52px; border-radius: 10px; background: #FFD23F; border: 5px solid #1B2430; }
+  .kartu .d { position: absolute; right: 26px; bottom: 30px; font-weight: 800; font-size: 26px; letter-spacing: 3px; opacity: .9; }
+  .person { position: absolute; transform-origin: 50% 100%; filter: drop-shadow(0 14px 16px rgba(27,36,48,.28)); }
+  .person img { width: 100%; display: block; }
+  .ledge { position: absolute; height: 700px; background: var(--paper); border-top: 6px solid #fff; }
+  .spine { position: absolute; width: 12px; background: var(--ink); border-radius: 6px; transform-origin: 50% 0; }
+  .knot { position: absolute; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); border: 7px solid #1B2430; box-shadow: 0 0 0 6px #fff; }
+  #part { position: absolute; left: 60px; top: 204px; z-index: 5; background: var(--ink); color: #fff; font-weight: 900; font-size: 30px;
+          padding: 4px 16px 7px; border-radius: 12px; letter-spacing: 1px; }
+  #part b { color: var(--hi); }
+  #credit { position: absolute; left: 60px; top: 254px; z-index: 6; font-weight: 700; font-size: 22px; color: var(--slate); background: rgba(243,239,230,.92);
+            padding: 4px 10px 6px; border-radius: 8px; white-space: nowrap; opacity: 0; }
+  #endcard { position: absolute; inset: 0; z-index: 8; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 22px; background: var(--paper); opacity: 0; }
+  #endcard .logo { background: var(--accent); color: #fff; font-weight: 900; font-size: 116px; letter-spacing: -4px;
+                   padding: 30px 58px 40px; border-radius: 44px; line-height: .95; text-align: center; transform: rotate(-3deg); }
+  #endcard .tl2 { font-weight: 800; font-size: 54px; color: var(--slate); }
+  #endcard .h { font-weight: 900; font-size: 50px; background: var(--ink); color: #fff; padding: 12px 26px; border-radius: 16px; }
+  #endcard .src { font-weight: 700; font-size: 30px; color: var(--slate); margin-top: 6px; text-align: center; line-height: 1.4; max-width: 900px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- z0 (0,0): hook, question_reveal. Title card is the cover from frame 0 -->
+    <div id="z0" class="zone" style="left:0; top:0;">
+      <div id="hT1" class="abs tc a" style="left:540px; top:380px; font-size:96px;">SELISIH 300 RIBU</div>
+      <div id="hT2" class="abs tc k" style="left:540px; top:515px; font-size:84px;">= BERAPA BULAN?</div>
+      <div id="hNotes" class="abs" style="left:470px; top:860px; width:720px; height:300px;"></div>
+      <div id="hQ" class="abs big" style="left:840px; top:690px; font-size:150px; color:var(--accent);">?</div>
+      <div id="hCal" class="abs sticker-svg" style="left:840px; top:1010px;"></div>
+      <div id="hLab" class="abs ill" style="left:540px; top:1040px; font-size:30px;">rencana awal</div>
+      <div id="hCt" class="abs big" style="left:540px; top:1160px; font-size:120px; letter-spacing:-4px;">Rp<span id="hCtv">900.000</span></div>
+    </div>
+
+    <!-- zT: tagline -->
+    <div id="zT" class="zone" style="left:1240px; top:0;">
+      <div id="stamp" class="abs stamp sticker" style="left:540px; top:860px; font-size:110px;">Rangkumin dong!</div>
+    </div>
+
+    <!-- zA: l1-l2 siapa yang dapat -->
+    <div id="zA" class="zone" style="left:2480px; top:0;">
+      <div id="aB" class="abs headline" style="left:540px; top:420px; font-size:150px;"><span class="acc">BSU</span></div>
+      <div id="aL" class="abs lbar" style="left:540px; top:550px;">BANTUAN SUBSIDI UPAH</div>
+      <div id="aNo" class="abs ill" style="left:540px; top:635px;">bukan ASN / TNI / Polri</div>
+      <div id="aW" class="abs sticker-svg" style="left:270px; top:835px;"></div>
+      <div id="aWL" class="abs chip" style="left:270px; top:1000px; font-size:40px;">pekerja</div>
+      <div id="aS" class="abs slip" style="left:720px; top:860px;"><div class="hd">SLIP GAJI</div><div class="l">gaji maksimal</div>
+        <div class="n">Rp3,5 jt</div><div class="o" id="aSo" style="opacity:0">atau UMK,<br><small style="font-size:26px; color:var(--slate)">kalau lebih tinggi</small></div></div>
+      <div id="aK" class="abs kartu" style="left:300px; top:1205px;"><div class="a">KARTU PESERTA</div><div class="b">BPJS<br>Ketenagakerjaan</div><div class="c"></div><div class="d">• • • •</div></div>
+      <div id="aAk" class="abs stampx g" style="left:760px; top:1205px; font-size:56px;">AKTIF<small>sampai Agustus 2026</small></div>
+    </div>
+
+    <!-- zB: l3-l4 timeline 30 Sep -> 4 Des, Yassierli -->
+    <div id="zB" class="zone" style="left:3720px; top:0;">
+      <div id="bSp" class="spine" style="left:84px; top:400px; height:800px;"></div>
+      <div id="bK1" class="knot" style="left:68px; top:378px;"></div>
+      <div id="bK2" class="knot" style="left:68px; top:738px;"></div>
+      <div id="bD1" class="abs day" style="left:310px; top:400px;">AKHIR SEP<small>rencana awal</small></div>
+      <div id="bM1" class="abs chip" style="left:195px; top:560px; font-size:36px;">Rp300 rb<small>bulan 1</small></div>
+      <div id="bM2" class="abs chip" style="left:385px; top:560px; font-size:36px;">Rp300 rb<small>bulan 2</small></div>
+      <div id="bM3" class="abs chip" style="left:575px; top:560px; font-size:36px;">Rp300 rb<small>bulan 3</small></div>
+      <div id="bTot" class="abs stampx s" style="left:805px; top:560px; font-size:46px;">= Rp900<small>ribu</small></div>
+      <div id="bD2" class="abs day" style="left:290px; top:760px;"><b>4 DES</b> 2026<small>aturan baru berlaku</small></div>
+      <div id="bDoc" class="abs sticker-svg" style="left:200px; top:975px;"></div>
+      <div id="bDocL" class="abs name" style="left:330px; top:1030px; font-size:36px;">Permenaker 18/2026</div>
+      <div id="bNew" class="abs stampx" style="left:300px; top:1200px; font-size:62px;">Rp600 RIBU<small>sekaligus</small></div>
+      <div id="bP" class="person" data-r="1.3449" data-base="1300" style="left:770px; top:0; width:380px;"><img src="../../assets/people/yassierli.png" alt=""></div>
+      <div class="ledge" style="left:560px; width:420px; top:1240px; z-index:1;"></div>
+      <div id="bNm" class="abs name" style="left:770px; top:1250px; z-index:2;">Yassierli<small>Menteri Ketenagakerjaan</small></div>
+    </div>
+
+    <!-- zC: l5 judul berita -->
+    <div id="zC" class="zone" style="left:0; top:2400px;">
+      <div id="cIl" class="abs ill" style="left:540px; top:400px; font-size:30px;">contoh judul berita, 8 Des</div>
+      <div id="cS1" class="abs strip" style="left:530px; top:640px;"><div class="k">BERITA · EKONOMI</div><div class="t">BSU 2026 <mark id="cM1">Dipangkas</mark> Jadi Rp600 Ribu</div></div>
+      <div id="cS2" class="abs strip" style="left:550px; top:930px;"><div class="k">BERITA · NASIONAL</div><div class="t">Batal Rp900 Ribu, BSU Akhir Tahun <mark id="cM2">Turun</mark> Jadi Rp600 Ribu</div></div>
+    </div>
+
+    <!-- zD: l6 + l9 Airlangga -->
+    <div id="zD" class="zone" style="left:1240px; top:2400px;">
+      <div id="dDy" class="abs day" style="left:540px; top:385px;"><b>8 DES</b> 2026</div>
+      <div id="dAl" class="abs day" style="left:540px; top:385px; background:var(--accent);">Alasannya?</div>
+      <div id="dQ1" class="abs qb" style="left:540px; top:615px;"><div class="q">"Nggak dipotong, kan <span>Rp300 ribu per bulan.</span>"</div><div class="s">kata Menko Airlangga, 8 Des</div></div>
+      <div id="dQ2" class="abs qb" style="left:540px; top:615px;"><div class="q">uangnya ada, <span>"cuma tahun anggarannya udah tutup."</span></div><div class="s">kata Menko Airlangga</div></div>
+      <div id="dX" class="abs stampx s" style="left:740px; top:960px; font-size:56px; transform:rotate(-6deg)">MEMBANTAH</div>
+      <div id="dSk" class="abs sticker-svg" style="left:720px; top:900px;"></div>
+      <div id="dCl" class="abs sticker-svg" style="left:860px; top:1090px;"></div>
+      <div id="dP" class="person" data-r="1.1529" data-base="1300" style="left:300px; top:0; width:380px;"><img src="../../assets/people/airlangga-hartarto.png" alt=""></div>
+      <div class="ledge" style="left:-80px; width:1240px; top:1240px;"></div>
+      <div id="dNm" class="abs name" style="left:300px; top:1250px;">Airlangga Hartarto<small>Menko Perekonomian</small></div>
+    </div>
+
+    <!-- zE: l7-l8 + l14 three-month calendar -->
+    <div id="zE" class="zone" style="left:2480px; top:2400px;">
+      <div id="eHd" class="abs lbar" style="left:540px; top:385px;">BSU: Rp300 RIBU / BULAN</div>
+      <div id="eB1" class="abs mbox" style="left:205px; top:580px;"><div class="hd">BULAN 1</div><div class="v">Rp300<small>ribu</small></div></div>
+      <div id="eB2" class="abs mbox" style="left:470px; top:580px;"><div class="hd">BULAN 2</div><div class="v">Rp300<small>ribu</small></div></div>
+      <div id="eG3" class="abs ghost" style="left:735px; top:580px;"></div>
+      <div id="eAr" class="abs" style="left:735px; top:820px;"></div>
+      <div id="eB3" class="abs mbox" style="left:735px; top:580px;"><div class="hd" id="eB3h">BULAN 3</div><div class="v">Rp300<small>ribu</small></div></div>
+      <div id="eQ" class="abs big" style="left:820px; top:500px; font-size:120px; color:var(--accent);">?</div>
+      <div id="eBr" class="abs" style="left:337px; top:740px; width:520px; height:50px; border:10px solid var(--ink); border-top:none; border-radius:0 0 22px 22px;"></div>
+      <div id="eSum" class="abs chip" style="left:337px; top:850px; font-size:54px; background:var(--hi);">Rp600 rb = 2 bulan<small>cair tahun ini</small></div>
+      <div id="eNm" class="abs name" style="left:337px; top:1030px; font-size:36px;">kata Sesmenko Perekonomian<small>Susiwijono Moegiarso</small></div>
+      <div id="eCo" class="abs chip" style="left:320px; top:1080px; font-size:50px;">"di-carry over"<small>kata Airlangga · rencananya</small></div>
+      <div id="eJr" class="abs ill" style="left:870px; top:830px; font-size:28px;">rencana</div>
+      <div id="e1B" class="abs stampx" style="left:320px; top:1080px; font-size:96px;">1 BULAN</div>
+      <div id="e1Bs" class="abs ill" style="left:320px; top:1210px;">rencananya Januari 2027 · kata Airlangga</div>
+    </div>
+
+    <!-- zF: l10-l11 the turn -->
+    <div id="zF" class="zone" style="left:3720px; top:2400px;">
+      <div id="fHd" class="abs headline" style="left:540px; top:390px; font-size:150px;"><span class="acc">TAPI…</span></div>
+      <div id="fSub" class="abs chip" style="left:540px; top:540px; font-size:48px;">yang sering kelewat</div>
+      <div id="fMg" class="abs sticker-svg" style="left:880px; top:400px;"></div>
+      <div id="fDoc" class="abs sticker-svg" style="left:270px; top:850px;"></div>
+      <div id="fCk" class="abs sticker-svg" style="left:380px; top:960px;"></div>
+      <div id="fDocL" class="abs name" style="left:270px; top:1100px; font-size:36px;">Permenaker 18/2026<small>mengatur: Rp600 ribu</small></div>
+      <div id="fDs" class="abs dash" style="left:760px; top:870px;"><div class="hd">BULAN 3</div>
+        <div class="r" id="fR1">besaran: <b>?</b></div><div class="r" id="fR2">waktu: <b>?</b></div><div class="r" id="fR3" style="font-size:32px; color:var(--slate);">aturan: belum ada</div></div>
+      <div id="fSt" class="abs stampx" style="left:760px; top:1170px; font-size:58px; transform:rotate(-4deg)">MASIH DIBAHAS<small>kata Kemenko</small></div>
+    </div>
+
+    <!-- zG: l12-l13 practical -->
+    <div id="zG" class="zone" style="left:0; top:4800px;">
+      <div id="gHd" class="abs lbar" style="left:540px; top:375px;">YANG PASTI SEKARANG</div>
+      <div id="g600" class="abs stampx g" style="left:540px; top:515px; font-size:92px;">Rp600 RIBU<small>sekaligus</small></div>
+      <div id="gCal" class="abs sticker-svg" style="left:270px; top:775px;"></div>
+      <div id="gCh" class="abs chip" style="left:700px; top:775px; font-size:48px;">diharapkan cair<br>sesudah 14 Des<small>kata Airlangga</small></div>
+      <div id="gPh" class="abs sticker-svg" style="left:270px; top:1110px;"></div>
+      <div id="gSh" class="abs sticker-svg" style="left:690px; top:1025px;"></div>
+      <div id="gOtp" class="abs stampx" style="left:680px; top:1215px; font-size:48px;">OTP / PIN = RAHASIA<small>jangan kasih ke siapa pun</small></div>
+    </div>
+
+    <!-- zQ: CTA -->
+    <div id="zQ" class="zone" style="left:1240px; top:4800px;">
+      <div id="qHd" class="abs headline" style="left:540px; top:420px; font-size:84px; white-space:nowrap;">Rp600 ribu ini<br><span class="acc">buat apa duluan?</span></div>
+      <div id="qBd" class="abs sticker-svg" style="left:300px; top:930px; width:330px;"></div>
+      <div id="qCm" class="abs sticker-svg" style="left:740px; top:850px;"></div>
+      <div id="qKm" class="abs chip" style="left:740px; top:1040px; font-size:72px; background:#FFD23F;">Komen!</div>
+    </div>
+  </div>
+
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="part">PART 3 · <b>MODE SURVIVAL</b></div>
+  <div id="credit"></div>
+  <div id="subs"></div>
+  <div id="endcard">
+    <div class="logo">RANGKUMIN<br>DONG</div>
+    <div class="tl2">Berita ribet? Rangkumin dong.</div>
+    <div class="h">Follow @rangkumindong</div>
+    <div class="src">Sumber: RMOL, Fortune IDN, Katadata, IDN Times, iNews/RCTI+, Bisnis, Okezone</div>
+    <div class="h" style="background:var(--accent);">Sumber di komentar</div>
+    <div class="src" style="font-size:24px; margin-top:0;">Foto Airlangga: Ministry of Industry · Foto Yassierli: Kementerian Perdagangan RI<br>Public domain, via Wikimedia Commons</div>
+  </div>
+  <div id="progress"></div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING;
+window.DURATION = T.duration;
+const at = K.at, W = K.word;
+const END = K.line('o1').end + 0.05; /* end card full ~0.3 s later; video runs >=1.2 s past END */
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const CREDIT = { zB: 'Foto: Kementerian Perdagangan Republik Indonesia, Public domain, via Wikimedia Commons',
+  zD: 'Foto: Ministry of Industry, Public domain, via Wikimedia Commons' };
+
+// ---------- SVG stickers (generic, no logos) ----------
+const calSVG = (top, num, w = 240) => { const fs = Math.min(150, Math.floor(300 / (num.length * 0.6)));
+  return `<svg width="${w}" height="${w * 0.95}" viewBox="0 0 380 360"><rect x="20" y="40" width="340" height="300" rx="24" fill="#fff" stroke="#1B2430" stroke-width="9"/>
+  <path d="M20 64 Q20 40 44 40 H336 Q360 40 360 64 V120 H20 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="9"/>
+  <text x="190" y="102" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${top.length > 9 ? 40 : 46}" fill="#fff">${top}</text>
+  <rect x="90" y="14" width="22" height="60" rx="10" fill="#1B2430"/><rect x="268" y="14" width="22" height="60" rx="10" fill="#1B2430"/>
+  <text x="190" y="270" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${fs}" fill="#1B2430">${num}</text></svg>`; };
+const workerSVG = (w = 300) => `<svg width="${w}" height="${w}" viewBox="0 0 300 300">
+  <path d="M40 300 Q40 190 150 190 Q260 190 260 300 Z" fill="#3E5568" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M120 192 L150 240 L180 192" fill="#FFD23F" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="172" y="228" width="58" height="44" rx="8" fill="#fff" stroke="#1B2430" stroke-width="6"/><rect x="182" y="240" width="20" height="20" rx="4" fill="#9FB0BF"/>
+  <circle cx="150" cy="120" r="62" fill="#C98E62" stroke="#1B2430" stroke-width="9"/>
+  <circle cx="128" cy="124" r="7" fill="#1B2430"/><circle cx="172" cy="124" r="7" fill="#1B2430"/><path d="M134 150 q16 10 32 0" stroke="#1B2430" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M80 100 Q84 40 150 38 Q216 40 220 100 Z" fill="#FFD23F" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M66 100 H234" stroke="#1B2430" stroke-width="12" stroke-linecap="round"/><path d="M150 40 V96" stroke="#1B2430" stroke-width="7"/></svg>`;
+const docSVG = (w = 220, txt = '') => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 260 312"><path d="M20 14 H190 L240 64 V298 H20 Z" fill="#fff" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M190 14 V64 H240" fill="#E3DED3" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  ${txt ? `<text x="120" y="118" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#FF5A36">${txt}</text>` : ''}
+  ${[150, 190, 230].map((y, i) => `<rect x="50" y="${y}" width="${i % 2 ? 120 : 160}" height="16" rx="8" fill="#9FB0BF"/>`).join('')}</svg>`;
+const checkSVG = (w = 120) => `<svg width="${w}" height="${w}" viewBox="0 0 260 260"><circle cx="130" cy="130" r="116" fill="#2E9E5B" stroke="#1B2430" stroke-width="12"/>
+  <path d="M74 134 L114 174 L190 92" stroke="#fff" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const sackSVG = (w = 180) => `<svg width="${w}" height="${w * 1.05}" viewBox="0 0 200 210"><path d="M70 40 L60 14 H140 L130 40 Z" fill="#C9A46A" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M70 44 Q10 100 22 160 Q32 200 100 200 Q168 200 178 160 Q190 100 130 44 Z" fill="#E0BE82" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M64 44 H136" stroke="#1B2430" stroke-width="10" stroke-linecap="round"/>
+  <text x="100" y="150" text-anchor="middle" font-family="Inter" font-weight="900" font-size="58" fill="#1B2430">Rp</text></svg>`;
+const lockSVG = (w = 110) => `<svg width="${w}" height="${w}" viewBox="0 0 110 110"><path d="M30 52 V36 a25 25 0 0 1 50 0 V52" fill="none" stroke="#1B2430" stroke-width="11"/>
+  <rect x="16" y="48" width="78" height="56" rx="12" fill="#FF5A36" stroke="#1B2430" stroke-width="8"/><circle cx="55" cy="74" r="9" fill="#fff"/></svg>`;
+const magSVG = (w = 170) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><circle cx="84" cy="84" r="60" fill="#CFE3EE" fill-opacity=".7" stroke="#1B2430" stroke-width="12"/>
+  <path d="M128 128 L184 184" stroke="#1B2430" stroke-width="24" stroke-linecap="round"/><path d="M56 60 Q64 46 82 44" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/></svg>`;
+const phoneSVG = (w = 210, typed = 1) => { const url = 'bsu.kemnaker.go.id'.slice(0, Math.round(18 * typed));
+  return `<svg width="${w}" height="${w * 1.6}" viewBox="0 0 250 400"><rect x="10" y="10" width="230" height="380" rx="34" fill="#1B2430"/>
+  <rect x="24" y="44" width="202" height="314" rx="16" fill="#F7F3EA"/><rect x="95" y="22" width="60" height="10" rx="5" fill="#3E5568"/>
+  <rect x="34" y="62" width="182" height="40" rx="20" fill="#fff" stroke="#9FB0BF" stroke-width="4"/>
+  <text x="125" y="89" text-anchor="middle" font-family="Inter" font-weight="800" font-size="17" fill="#1B2430">${url}</text>
+  <rect x="44" y="130" width="162" height="34" rx="8" fill="#fff" stroke="#1B2430" stroke-width="4"/><text x="58" y="154" font-family="Inter" font-weight="700" font-size="18" fill="#9FB0BF">NIK</text>
+  <rect x="44" y="180" width="162" height="50" rx="12" fill="#2E9E5B" stroke="#1B2430" stroke-width="5"/>
+  <text x="125" y="213" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#fff">CEK</text>
+  <text x="125" y="290" text-anchor="middle" font-family="Inter" font-weight="800" font-size="20" fill="#3E5568">situs resmi</text></svg>`; };
+const shieldSVG = (w = 180) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 200 220"><path d="M100 10 L184 40 V104 Q184 172 100 210 Q16 172 16 104 V40 Z" fill="#3E5568" stroke="#1B2430" stroke-width="10" stroke-linejoin="round"/>
+  <g transform="translate(45,58)">${'<path d="M30 52 V36 a25 25 0 0 1 50 0 V52" fill="none" stroke="#fff" stroke-width="11"/><rect x="16" y="48" width="78" height="56" rx="12" fill="#FFD23F" stroke="#1B2430" stroke-width="7"/>'}</g></svg>`;
+const commentSVG = () => `<svg width="190" height="168" viewBox="0 0 260 230"><path d="M20 30 Q20 10 40 10 H220 Q240 10 240 30 V150 Q240 170 220 170 H110 L60 214 L70 170 H40 Q20 170 20 150 Z" fill="#fff" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="80" cy="90" r="14" fill="#1B2430"/><circle cx="130" cy="90" r="14" fill="#1B2430"/><circle cx="180" cy="90" r="14" fill="#1B2430"/></svg>`;
+const arrowDown = (k) => `<svg width="80" height="120" viewBox="0 0 80 120" style="overflow:visible"><path d="M40 0 V${(86 * k).toFixed(1)}" stroke="#1B2430" stroke-width="12" stroke-linecap="round" stroke-dasharray="16 14"/>
+  ${k > 0.9 ? '<path d="M14 82 L40 116 L66 82 Z" fill="#1B2430"/>' : ''}</svg>`;
+
+// ---------- money notes (9 x Rp100 ribu in 3 stacks) ----------
+const NOTES = [];
+for (let c = 0; c < 3; c++) for (let i = 0; i < 3; i++) {
+  const d = document.createElement('div'); d.className = 'note'; d.textContent = '100.000';
+  d.dataset.c = c; d.dataset.i = i; $('hNotes').appendChild(d); NOTES.push(d); }
+
+$('hCal').innerHTML = calSVG('BULAN', '?', 200);
+$('aW').innerHTML = workerSVG(300);
+$('bDoc').innerHTML = docSVG(170, '18');
+$('dSk').innerHTML = sackSVG(170); $('dCl').innerHTML = calSVG('DES 2026', 'TUTUP', 210);
+$('fMg').innerHTML = magSVG(150); $('fDoc').innerHTML = docSVG(220, '18'); $('fCk').innerHTML = checkSVG(110);
+$('gCal').innerHTML = calSVG('DESEMBER', '14', 250);
+$('gSh').innerHTML = shieldSVG(170);
+$('qCm').innerHTML = commentSVG();
+
+// ---------- helpers ----------
+const slam = (el, t, tIn, rot = 0, from = 2, tOut = Infinity) => { const s = K.spring(t - tIn, 320, 18), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) scale(${(from - (from - 1) * s) * (1 - 0.2 * o)}) rotate(${rot}deg)`; };
+const pulse = (el, t, tIn, amt = 0.1) => { if (t >= tIn) { const k = K.clamp((t - tIn) / 0.45); el.style.transform += ` scale(${1 + amt * Math.sin(Math.PI * k)})`; } };
+const setTxt = (el, v) => { if (el.textContent !== v) el.textContent = v; };
+const setHTML = (el, key, f) => { if (el.dataset.k !== key) { el.dataset.k = key; el.innerHTML = f(); } };
+const rise = (el, t, tIn) => { const ps = K.spring(t - tIn, 140, 15), h = parseFloat(el.style.width) * parseFloat(el.dataset.r), base = parseFloat(el.dataset.base);
+  el.style.opacity = t >= tIn ? 1 : 0;
+  el.style.transform = `translate(-50%, ${base - h + (1 - ps) * 700}px) scale(${0.92 + 0.08 * ps})`; };
+const moveTo = (el, x, y, rot = 0, s = 1) => { el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.transform = `translate(-50%,-50%) scale(${s}) rotate(${rot}deg)`; };
+
+const POS = { z0: [0, 0], zT: [1240, 0], zA: [2480, 0], zB: [3720, 0], zC: [0, 2400], zD: [1240, 2400], zE: [2480, 2400], zF: [3720, 2400],
+  zG: [0, 4800], zQ: [1240, 4800] };
+const ZT = [['z0', 0], ['zT', at('rd', -0.05)], ['zA', at('l1', -0.3)], ['zB', at('l3', -0.25)], ['zC', at('l5', -0.2)], ['zD', at('l6', -0.2)],
+  ['zE', at('l7', -0.2)], ['zD', at('l9', -0.2)], ['zF', at('l10', -0.2)], ['zG', at('l12', -0.25)], ['zE', at('l14', -0.25)], ['zQ', at('o1', -0.2)]];
+
+function seek(t) {
+  const Z = (x, y, z = 1.0) => ({ x, y: y + 60 / z, z });
+  const zc = (id, z = 1, dx = 0, dy = 0) => Z(POS[id][0] + 540 + dx, POS[id][1] + 960 + dy, z);
+  const rd = at('rd', -0.05);
+  const keys = [{ t: 0, ...zc('z0', 1.0) },
+    { t: W('h1', '300') - 0.1, ...zc('z0', 1.03, 40, 20), dur: 0.6 },
+    { t: at('h2', -0.1), ...zc('z0', 1.0, 0, 40), dur: 0.5 }];
+  ZT.slice(1).forEach(([id, t0]) => keys.push({ t: t0, ...zc(id, id === 'zT' ? 1.08 : 1), dur: id === 'zT' ? 0.001 : 0.55 }));
+  keys.push({ t: W('l1', 'pekerja') - 0.2, ...zc('zA', 1.02, 0, 40), dur: 0.6 },
+    { t: at('l2', -0.15), ...zc('zA', 1.03, 0, 100), dur: 0.6 },
+    { t: at('l4', -0.15), ...zc('zB', 1.02, 0, 0), dur: 0.6 },
+    { t: W('l5', 'dipangkas') - 0.2, ...zc('zC', 1.04, 0, 20), dur: 0.5 },
+    { t: W('l6', 'nggak') - 0.2, ...zc('zD', 1.02, 0, 30), dur: 0.5 },
+    { t: at('l8', -0.15), ...zc('zE', 1.03, 60, 40), dur: 0.6 },
+    { t: W('l8', 'kata') - 0.2, ...zc('zE', 1.02, 0, 40), dur: 0.6 },
+    { t: W('l9', 'uangnya') - 0.2, ...zc('zD', 1.03, 40, 30), dur: 0.5 },
+    { t: at('l11', -0.15), ...zc('zF', 1.02, 0, 60), dur: 0.5 },
+    { t: W('l13', 'cek') - 0.2, ...zc('zG', 1.03, 0, 40), dur: 0.6 },
+    { t: W('l14', 'satu') - 0.2, ...zc('zE', 1.05, -40, 40), dur: 0.5 },
+    { t: W('l14', 'januari') - 0.2, ...zc('zE', 1.04, 40, 40), dur: 0.6 },
+    { t: W('o1', 'tulis') - 0.25, ...zc('zQ', 1.04, 0, 40), dur: 0.45 });
+  keys.sort((a, b) => a.t - b.t);
+  K.camera($('world'), keys, t, 1080, 1920, 0.6);
+  let ci = 0; ZT.forEach(([, t0], j) => { if (t >= t0) ci = j; });
+  const cur = ZT[ci][0], prev = ci > 0 ? ZT[ci - 1][0] : null, fade = 1 - K.prog(t, ZT[ci][1], 0.2);
+  Object.keys(POS).forEach((id) => { const o = id === cur ? 1 : id === prev ? fade : 0; const el = $(id); if (el.style.opacity !== String(o)) el.style.opacity = o; });
+
+  // ---------- hook (h1-h2): title card is the cover from frame 0, kept through h2 ----------
+  { const s1 = t < 0.02 ? 1 : K.spring(t + 0.25, 320, 18), off = K.clamp((t - rd) / 0.25);
+    [['hT1', -2], ['hT2', 1.5]].forEach(([id, r]) => { const el = $(id);
+      el.style.opacity = 1 - off; el.style.transform = `translate(-50%,-50%) scale(${(0.9 + 0.1 * s1) * (1 - 0.15 * off)}) rotate(${r}deg)`; });
+    pulse($('hT1'), t, W('h1', '300') - 0.05, 0.07);
+    pulse($('hT2'), t, W('h1', 'bulan') - 0.05, 0.07);
+    // 9 notes pop in (0.3-1.1 s) as 3 stacks; stack 3 (= the Rp300 ribu difference) slides off on "300 ribu"
+    const tOff = W('h1', '300') - 0.05, tBack = W('h2', 'rp900') - 0.1, tGone = W('h2', 'rp600') - 0.1;
+    NOTES.forEach((d, k) => { const c = +d.dataset.c, i = +d.dataset.i, ti = 0.3 + k * 0.09, s = K.spring(t - ti, 300, 16);
+      let x = 30 + c * 240 + i * 10, y = 150 - i * 34, rot = (c - 1) * 3 + (i - 1) * 2, op = t >= ti ? 1 : 0;
+      if (c === 2) { const a = K.easeInOut(K.prog(t, tOff + i * 0.05, 0.45)) * (1 - K.easeInOut(K.prog(t, tBack, 0.4)));
+        x += 120 * a; y -= 150 * a; rot += 10 * a;
+        const g = K.easeInOut(K.prog(t, tGone, 0.45)); x += 140 * g; y += 40 * g; rot += 18 * g; op *= 1 - 0.85 * g; }
+      d.style.left = x + 'px'; d.style.top = y + 'px'; d.style.opacity = op; d.style.zIndex = i;
+      d.style.transform = `scale(${0.4 + 0.6 * s}) rotate(${rot}deg)`; });
+    { const tq = W('h1', 'ribu') - 0.05, qo = K.clamp((t - tBack) / 0.2); slam($('hQ'), t, tq, 8, 2.2, tBack);
+      if (t >= tq && t < tBack) $('hQ').style.transform += ` rotate(${7 * Math.sin((t - tq) * 6)}deg)`; }
+    K.pop($('hCal'), t, W('h1', 'jatah') - 0.1, tBack, 4);
+    pulse($('hCal'), t, W('h1', 'bulan') - 0.05, 0.1);
+    K.pop($('hLab'), t, W('h2', 'rencana') - 0.1, rd, -2);
+    setTxt($('hLab'), t >= W('h2', 'aturan') - 0.1 ? 'aturan baru' : 'rencana awal');
+    $('hLab').style.background = t >= W('h2', 'aturan') - 0.1 ? 'var(--accent)' : 'var(--slate)';
+    pulse($('hLab'), t, W('h2', 'aturan') - 0.1, 0.12);
+    slam($('hCt'), t, tBack, -1, 1.6, rd);
+    { const tr = W('h2', 'rp600') - 0.08; setTxt($('hCtv'), fmt(900000 - 300000 * K.easeOut(K.prog(t, tr, 0.5))));
+      $('hCt').style.color = t >= tr ? 'var(--accent)' : 'var(--ink)'; pulse($('hCt'), t, tr + 0.45, 0.08); }
+  }
+
+  // ---------- tagline ----------
+  K.pop($('stamp'), t, at('rd', -0.1), at('l1', -0.2), -6);
+
+  // ---------- zA: l1-l2 who gets BSU ----------
+  slam($('aB'), t, W('l1', 'bsu') - 0.08, -2, 1.8);
+  K.pop($('aL'), t, W('l1', 'bantuan') - 0.1, Infinity, -1);
+  K.pop($('aW'), t, W('l1', 'pekerja') - 0.12, Infinity, -3);
+  K.pop($('aWL'), t, W('l1', 'pekerja') + 0.05, Infinity, 2);
+  K.pop($('aS'), t, W('l1', 'bergaji') - 0.1, Infinity, 2);
+  pulse($('aS'), t, W('l1', 'rp35') - 0.05, 0.06);
+  { const tu = W('l1', 'umk') - 0.1; $('aSo').style.opacity = K.clamp((t - tu) / 0.15); }
+  K.pop($('aNo'), t, W('l2', 'syaratnya') - 0.05, Infinity, 0);
+  K.pop($('aK'), t, W('l2', 'bpjs') - 0.15, Infinity, -3);
+  slam($('aAk'), t, W('l2', 'sampai') - 0.08, 3, 1.7);
+  pulse($('aAk'), t, W('l2', 'agustus') - 0.05, 0.07);
+
+  // ---------- zB: l3-l4 timeline ----------
+  { const sp = K.easeOut(K.prog(t, at('l3', -0.1), 1.0)); $('bSp').style.transform = `scaleY(${sp})`; $('bSp').style.opacity = sp > 0 ? 1 : 0;
+    K.pop($('bK1'), t, at('l3', -0.05)); $('bK1').style.transform = $('bK1').style.transform.replace('translate(-50%,-50%) ', '');
+    K.pop($('bD1'), t, W('l3', 'akhir') - 0.05, Infinity, -1);
+    K.pop($('bM1'), t, W('l3', 'rp300') - 0.1, Infinity, -2);
+    K.pop($('bM2'), t, W('l3', 'tiga') - 0.1, Infinity, 1);
+    K.pop($('bM3'), t, W('l3', 'tiga') + 0.08, Infinity, -1);
+    slam($('bTot'), t, W('l3', 'rp900') - 0.08, -3, 1.7);
+    K.pop($('bK2'), t, W('l4', '4') - 0.1); $('bK2').style.transform = $('bK2').style.transform.replace('translate(-50%,-50%) ', '');
+    K.pop($('bD2'), t, W('l4', '4') - 0.1, Infinity, 1);
+    K.pop($('bDoc'), t, W('l4', 'permenaker') - 0.12, Infinity, -5);
+    K.pop($('bDocL'), t, W('l4', '18') - 0.08, Infinity, -1);
+    rise($('bP'), t, W('l4', 'permenaker') - 0.05);
+    K.pop($('bNm'), t, W('l4', 'permenaker') + 0.3, Infinity, 0);
+    slam($('bNew'), t, W('l4', 'rp600') - 0.08, -2, 1.7);
+    pulse($('bNew'), t, W('l4', 'sekaligus') - 0.05, 0.08); }
+
+  // ---------- zC: l5 headlines ----------
+  K.pop($('cIl'), t, W('l5', 'judul') - 0.1, Infinity, 0);
+  K.pop($('cS1'), t, W('l5', 'banyak') - 0.05, Infinity, -3);
+  K.pop($('cS2'), t, W('l5', 'langsung') - 0.1, Infinity, 2);
+  { const tm = W('l5', 'dipangkas') - 0.05, on = t >= tm;
+    ['cM1', 'cM2'].forEach((id, i) => { const m = $(id), o = on && (i === 0 || t >= tm + 0.15);
+      m.style.background = o ? 'var(--hi)' : 'transparent'; m.style.borderRadius = '6px'; m.style.padding = '0 6px'; });
+    pulse($('cS1'), t, tm, 0.05); }
+
+  // ---------- zD: l6 + l9 Airlangga ----------
+  { const t9 = at('l9', -0.2);
+    rise($('dP'), t, at('l6', -0.15));
+    K.pop($('dNm'), t, W('l6', 'airlangga') - 0.1, Infinity, 0);
+    K.pop($('dDy'), t, W('l6', '8') - 0.1, t9, -1);
+    slam($('dX'), t, W('l6', 'membantah') - 0.05, -6, 1.8, t9);
+    K.pop($('dQ1'), t, W('l6', 'nggak') - 0.1, t9, -1);
+    pulse($('dQ1'), t, W('l6', 'rp300') - 0.05, 0.04);
+    K.pop($('dAl'), t, W('l9', 'alasannya') - 0.05, Infinity, -2);
+    K.pop($('dQ2'), t, W('l9', 'uangnya') - 0.1, Infinity, 1);
+    K.pop($('dSk'), t, W('l9', 'uangnya') - 0.05, Infinity, -4);
+    K.pop($('dCl'), t, W('l9', 'tahun') - 0.1, Infinity, 5);
+    pulse($('dCl'), t, W('l9', 'tutup') - 0.05, 0.1); }
+
+  // ---------- zE: l7-l8 calendar, l14 payoff ----------
+  { const t14 = at('l14', -0.3);
+    K.pop($('eHd'), t, at('l7', -0.1), Infinity, -1);
+    K.pop($('eB1'), t, at('l7', -0.05), Infinity, -2); K.pop($('eB2'), t, at('l7', 0.05), Infinity, 1); K.pop($('eG3'), t, at('l7', 0.15), Infinity, 0);
+    const tf = W('l7', 'rp600') - 0.1;
+    [['eB1', 0], ['eB2', 0.15]].forEach(([id, d]) => { const on = t >= tf + d; $(id).style.background = on ? '#FFD23F' : '#fff'; pulse($(id), t, tf + d, 0.08); });
+    K.pop($('eNm'), t, W('l7', 'sesmenko') - 0.1, at('l8', -0.1), -1);
+    { const tb = W('l7', 'rp600') + 0.1; $('eBr').style.opacity = K.clamp((t - tb) / 0.2);
+      $('eBr').style.transform = `translate(-50%,-50%) scaleX(${0.3 + 0.7 * K.easeOut(K.prog(t, tb, 0.35))})`; }
+    K.pop($('eSum'), t, W('l7', 'dua') - 0.1, Infinity, -1);
+    // box 3: pops with the other boxes, "?" on "ketiganya", then slides down to Januari 2027 on "di-carry over"
+    { const tm = W('l8', 'dicarry') - 0.05, m = K.easeInOut(K.prog(t, tm, 0.8)), y = 580 + 470 * m;
+      K.pop($('eB3'), t, at('l7', 0.15), Infinity, 2 * m);
+      $('eB3').style.top = y + 'px';
+      pulse($('eB3'), t, W('l8', 'ketiganya') - 0.05, 0.08);
+      const tj = W('l8', 'januari') - 0.08, jan = t >= tj;
+      setTxt($('eB3h'), jan ? 'JAN 2027' : 'BULAN 3'); $('eB3h').style.background = jan ? 'var(--accent)' : 'var(--ink)';
+      pulse($('eB3'), t, tj, 0.1);
+      if (t >= W('l14', 'januari') - 0.05) { const g = 0.5 + 0.5 * Math.sin((t - W('l14', 'januari')) * 7);
+        $('eB3').style.boxShadow = `0 0 0 7px #fff, 0 0 0 ${16 + 10 * g}px rgba(255,210,63,.75), 0 14px 24px rgba(27,36,48,.2)`; }
+      else $('eB3').style.boxShadow = '';
+      pulse($('eB3'), t, W('l14', 'januari') - 0.05, 0.1);
+      const tq = W('l8', 'ketiganya') - 0.05; slam($('eQ'), t, tq, 10, 2, tm);
+      $('eAr').style.opacity = t >= tm ? 1 : 0; $('eAr').style.transform = 'translate(-50%,0)';
+      setHTML($('eAr'), K.prog(t, tm, 0.6).toFixed(2), () => arrowDown(K.prog(t, tm, 0.6)));
+      K.pop($('eCo'), t, W('l8', 'dicarry') - 0.1, t14, -2);
+      K.pop($('eJr'), t, W('l8', 'rencananya') - 0.05, Infinity, 0); }
+    // l14 payoff
+    pulse($('eB3'), t, W('l14', '300') - 0.05, 0.08);
+    slam($('e1B'), t, W('l14', 'satu') - 0.08, -3, 2.2);
+    pulse($('e1B'), t, W('l14', 'bulan', 1) - 0.05, 0.1);
+    K.pop($('e1Bs'), t, W('l14', 'rencananya') - 0.05, Infinity, 0); }
+
+  // ---------- zF: l10-l11 the turn ----------
+  slam($('fHd'), t, at('l10', -0.05), -3, 1.8);
+  K.pop($('fSub'), t, W('l10', 'sering') - 0.1, Infinity, 1);
+  K.pop($('fMg'), t, W('l10', 'kelewat') - 0.1, Infinity, -8);
+  if (t >= W('l10', 'kelewat')) $('fMg').style.transform += ` translate(${10 * Math.sin((t - W('l10', 'kelewat')) * 5)}px, ${6 * Math.cos((t - W('l10', 'kelewat')) * 7)}px)`;
+  K.pop($('fDoc'), t, W('l11', 'aturan') - 0.1, Infinity, -4);
+  K.pop($('fDocL'), t, W('l11', 'mengatur') - 0.1, Infinity, -1);
+  slam($('fCk'), t, W('l11', 'rp600') - 0.05, 0, 1.8);
+  K.pop($('fDs'), t, W('l11', 'besaran') - 0.12, Infinity, 2);
+  $('fR1').style.opacity = t >= W('l11', 'besaran') - 0.05 ? 1 : 0.15;
+  $('fR2').style.opacity = t >= W('l11', 'waktu') - 0.05 ? 1 : 0.15;
+  $('fR3').style.opacity = t >= W('l11', 'kata') - 0.05 ? 1 : 0;
+  slam($('fSt'), t, W('l11', 'masih') - 0.08, -4, 1.8);
+  pulse($('fSt'), t, W('l11', 'dibahas') - 0.05, 0.07);
+
+  // ---------- zG: l12-l13 practical ----------
+  K.pop($('gHd'), t, W('l12', 'yang') - 0.1, Infinity, -1);
+  slam($('g600'), t, W('l12', 'rp600') - 0.08, -2, 1.7);
+  K.pop($('gCh'), t, W('l12', 'diharapkan') - 0.1, Infinity, 2);
+  slam($('gCal'), t, W('l12', '14') - 0.1, -4, 1.6);
+  { const tp = W('l13', 'cek') - 0.1; K.pop($('gPh'), t, tp, Infinity, -3);
+    const ty = K.prog(t, W('l13', 'situs') - 0.05, 0.6); setHTML($('gPh'), ty.toFixed(2), () => phoneSVG(200, ty)); }
+  K.pop($('gSh'), t, W('l13', 'jangan') - 0.1, Infinity, 4);
+  slam($('gOtp'), t, W('l13', 'otp') - 0.08, -2, 1.6);
+  pulse($('gOtp'), t, W('l13', 'pin') - 0.05, 0.06);
+
+  // ---------- CTA ----------
+  const qOut = END - 0.3;
+  K.pop($('qHd'), t, at('o1', -0.1), qOut, -1);
+  pulse($('qHd'), t, W('o1', 'buat') - 0.05, 0.05);
+  { const tb = W('o1', 'kalau') - 0.1; K.pop($('qBd'), t, tb, qOut, -3);
+    const ex = t >= W('o1', '600') - 0.05 ? 'happy' : 'neutral'; setHTML($('qBd'), ex, () => K.budi(ex));
+    if (t >= tb) $('qBd').style.transform += ` translateY(${-8 * Math.abs(Math.sin((t - tb) * 4))}px)`; }
+  K.pop($('qCm'), t, W('o1', 'tulis') - 0.15, qOut, -4);
+  slam($('qKm'), t, W('o1', 'komentar') - 0.08, 3, 1.7, qOut);
+
+  // ---------- overlays ----------
+  const en = K.prog(t, END, 0.3);
+  $('part').style.opacity = 1 - en;
+  const photoZ = (cur === 'zB' && t >= W('l4', 'permenaker') - 0.05) ? 'zB' : cur === 'zD' ? 'zD' : null;
+  if (photoZ) setTxt($('credit'), CREDIT[photoZ]);
+  $('credit').style.opacity = photoZ ? 1 - en : 0;
+  $('endcard').style.opacity = en;
+  $('endcard').querySelector('.logo').style.transform = `rotate(-3deg) scale(${0.6 + 0.4 * K.spring(t - END)})`;
+  K.subtitles($('subs'), t);
+  $('subs').style.visibility = en > 0.5 ? 'hidden' : 'visible';
+  if (en > 0) $('subs').style.opacity = Math.max(0, 1 - 3 * en);
+  $('progress').style.width = (100 * t / window.DURATION) + '%';
+  return true;
+}
+window.seek = seek; seek(0);
+</script>
+</body>
+</html>
