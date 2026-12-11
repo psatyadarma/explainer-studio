@@ -54,3 +54,24 @@ Fact-check MODE=full · Rangkumin Seminggu #8 (5–11 Des 2026) · checked Fri 1
 - Political chapters keep the attribution and neutral framing. Both VP candidates are named in the official order.
 - Thumbnail note "MOGOK 3 HARI" stays true for Jawa Barat.
 - Blocked/unread pages: https://www.cnbcindonesia.com/tech/20261208161503-37-792114/singapura-masuk-daftar-hitam-as-malaysia-thailand-ri-kena-dampaknya and https://www.antaranews.com/berita/5904835/polri-ungkap-satu-buron-penyebar-hoaks-berada-di-papua-nugini (permission timeout). Other outlets covered both.
+
+## 11 Dec MPR update
+Scope: w9, w10, END card (chapters/01/index.html), result wording in post.json (caption, title, description, pinned comment). MODE=full.
+
+VERDICT (this section): PASS (0 blocking), 1 FIX suggestion (non-blocking)
+
+| Claim | Verdict | What the source says | Source |
+|---|---|---|---|
+| Sugiono withdrew mid-session | OK | Sugiono (No. 2) withdrew during the MPR plenary in Senayan, 11 Dec. | https://www.suara.com/news/2026/12/11/150815/sugiono-mundur-dari-pencalonan-wapres-amran-terpilih-aklamasi-secara-mufakat |
+| Amran chosen by mufakat, no voting | OK | MPR leaders declared Amran elected through musyawarah mufakat; no vote held, voting was only a contingency. Also jateng.jpnn.com, suaramerdeka. | same + https://jateng.jpnn.com/politik/21904/tanpa-voting-amran-sulaiman-terpilih-jadi-wapres-melalui-musyawarah-mufakat-mpr |
+| Serves to 2029 | OK | Tap MPR 5/MPR/2026: term runs to 20 Oct 2029 (rest of Prabowo's 2024-2029 term). | https://www.antaranews.com/berita/5915195/mpr-tetapkan-pelantikan-amran-sebagai-wapres-hingga-2029 |
+| Installation scheduled at the same session (Tap MPR 5/MPR/2026) | OK as "dijadwalkan" | The Tap names the 11 Dec plenary as the installation date. | same (ANTARA) |
+| Post.json caption/title/description/pinned comment wording | OK | Consistent with w9-w10 and END; attributed ("kata MPR", "Menurut Ketetapan MPR"). | n/a |
+
+### FIX suggestion (not blocking): oath already happened today
+Amran took the oath on Fri 11 Dec 2026 before MPR Chair Ahmad Muzani, in front of Prabowo, at the same plenary (Suara posted 16:41 WIB; Kompas headline "Amran langsung dilantik MPR hari ini"; Tempo, JawaPos, CNN Indonesia also report the swearing-in). "Dijadwalkan dilantik" is true but stale if the video publishes after today.
+- w10: "Kata MPR, Amran menjabat sampai 2029. Di sidang yang sama, hari itu juga, ia dilantik." (needs re-voice)
+- END foot: "Menjabat s.d. 2029 · dilantik di sidang yang sama" 
+- Caption/description: replace "pelantikan dijadwalkan di sidang yang sama" with "dilantik di sidang yang sama (Muzani memimpin sumpah jabatan)".
+Sources: https://www.suara.com/news/2026/12/11/164130/gantikan-gibran-andi-amran-sulaiman-resmi-ucapkan-sumpah-jabatan-sebagai-wakil-presiden-ri , https://nasional.kompas.com/read/2026/12/11/15100501/terpilih-lewat-musyawarah-mufakat-amran-langsung-dilantik-mpr-hari-ini , https://www.jawapos.com/nasional/2612110213/gantikan-gibran-amran-sulaiman-resmi-dilantik-sebagai-wapres-ri
+Note: a CNN Indonesia URL dated 10 Dec ("MPR resmi lantik...") was seen in search results; the date looks like a URL/ID quirk, not verified.

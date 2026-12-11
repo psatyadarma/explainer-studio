@@ -4,7 +4,9 @@
 **Files:** `script.json` (9 chapters: intro, 6 bab, minggu depan, outro; no `hook_b`, per the 9 Nov rule; top-level `update_after_result` names the lines to swap) · `claims.json` (35 claims, sources, status) · `post.json` (platforms ["youtube"]) · `thumbnail-idea.md`
 **Written Fri 11 Dec, ~05:30 WITA,** before the MPR plenary (starts 09:00 WIB). Markets end Thursday 10 Dec.
 
-## ⚠️ UPDATE AFTER RESULT (chapter 1 only: lines w9, w10)
+## ✅ RESULT APPLIED (11 Dec): variant A, musyawarah mufakat. Sugiono withdrew mid-session; MPR chose Amran without a vote. Oath confirmed (Suara 16:41 WIB, Kompas, JawaPos): w10 now "hari itu juga, ia dilantik"; captions updated; w10 re-voiced again. Ch01 re-voiced (w9–w10 only, +7,7 s), re-rendered, assembled: 500,4 s. Captions + pinned comment filled; title now "Amran Jadi Wapres".
+
+## (original plan) UPDATE AFTER RESULT (chapter 1 only: lines w9, w10)
 The plenary result is not known yet. Everything in BAB 1 up to w8 is true either way. **Only w9–w10 change**, then re-voice chapter 1 only (`weekly.py voice` for ch01), and replace "[UPDATE AFTER RESULT]" in `post.json` (caption, youtube_description, tiktok_caption, pinned_comment). Use the MPR's own announcement + one major outlet (ANTARA / detik / CNN Indonesia / Kompas). Keep both candidates' names equal size on screen in every variant; no party colours.
 
 Default now in script.json (safe if nothing is known): w9 "Saat naskah ini ditulis, hasil sidangnya belum diumumkan." · w10 "Hasil resminya kami sematkan di komentar."
@@ -59,8 +61,8 @@ Also check: g0 "Hasilnya di Bab 1." still fits; the thumbnail (no candidate face
 - `w6` Kata MPR: musyawarah dulu, 10 sampai 30 menit. Kalau buntu, voting tertutup. 732 anggota, 1.464 surat suara untuk dua putaran.
 - `w7` Kalau masih seri setelah putaran kedua, Presiden yang memutuskan. Skenario terpanjang, kata MPR, sampai sekitar pukul 23.30 WIB.
 - `w8` Seorang pakar hukum menilai jalur musyawarah rawan digugat. Terakhir kali MPR memilih wapres: 2001.
-- `w9` Saat naskah ini ditulis, hasil sidangnya belum diumumkan. **⟵ UPDATE AFTER RESULT**
-- `w10` Hasil resminya kami sematkan di komentar. **⟵ UPDATE AFTER RESULT**
+- `w9` Hasilnya: Sugiono mundur di tengah sidang. Lewat mufakat, tanpa voting, MPR memilih Amran. **(updated 11 Dec, re-voiced)**
+- `w10` Kata MPR, Amran menjabat sampai 2029. Di sidang yang sama, hari itu juga, ia dilantik. **(updated 11 Dec evening, re-voiced: oath confirmed)**
 
 ### BAB 2 · Hoaks Papua: siapa penyebarnya (PART 2)
 - `p1` Minggu lalu, satu hoaks, 18 mahasiswa tewas, menyebar dari Kendari sampai Papua. Minggu ini, polisi menunjuk penyebarnya.
@@ -164,7 +166,7 @@ Also check: g0 "Hasilnya di Bab 1." still fits; the thumbnail (no candidate face
 **Real people:** name tags only (equal size) for all political, police and business figures; no faces of victims or crowds; no candidate faces on the VP chapter. Huang cut-out optional (licensed, credited). No party colours, no company logos.
 
 ## Captions
-Exactly as in `post.json` (YouTube only: title, description, tags, pinned sources comment; `caption` = description, `tiktok_caption` kept for schema parity). **Contains "[UPDATE AFTER RESULT]" in the Wapres bullet and pinned comment: replace before posting.**
+Exactly as in `post.json` (YouTube only: title, description, tags, pinned sources comment; `caption` = description, `tiktok_caption` kept for schema parity). Result placeholders filled 11 Dec.
 - YouTube title: "Rangkumin Seminggu 5–11 Des 2026: MPR Pilih Wapres, Tahu-Tempe Mogok, Tersangka Hoaks Papua" (91 chars). After the result, consider "…: [Nama] Jadi Wapres, Tahu-Tempe Mogok, Hoaks Papua" (keep ≤100 chars, neutral wording "terpilih"/"jadi").
 - Hashtags: #rangkumanberita #beritamingguini #wapres #MPR #Papua #tahutempe #PHK #rupiah #Nvidia #rangkumindong
 - `weekly.py assemble` appends the chapter list to the YouTube description.
@@ -184,3 +186,6 @@ Not applicable (weekly, YouTube only; no B since 9 Nov).
 6. l8: lawyer Soesilo Aribowo, Tue 8 Dec: guns not confirmed with his client; "senjata Listyo semua di Mako Brimob".
 7. n3: "Penyelidikan soal server yang sampai ke China masih berjalan."
 Durations after fixes: all bab 68–83 s (ch 4 longest, ~83 s); total ~8:30.
+
+## Open: d7 wording (not changed, would need re-voice of ch04)
+d7 says "sisanya digeser ke 2027" as firm. Coordinator notes sources say "rencananya / mungkin sebagian tahun depan". Suggested: "…tetap Rp300 ribu per bulan, sisanya rencananya cair 2027." Spoken-word change, so left as is.
