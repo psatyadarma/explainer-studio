@@ -25,3 +25,5 @@ Status: **ACTIVE** · Category: economy/energy · Started: 21 Oct 2026 (cabinet 
 - Any change to Pertalite/Biosolar prices before end-2026.
 - Per-programme split of the Rp31,8 T; Nataru discount dates; first BSU/rice payouts.
 - Energy-only split of subsidi Rp222,5 T; Q4 2026 electricity tariff decision; APBN 2026 outlook (Rp526 T projection unverified).
+- **11 Dec 2026** PART 3 (BSU Rp600rb vs Rp900rb): BSU reported as Rp600 ribu vs the Rp900 ribu implied by 3 x Rp300 ribu; Airlangga's 8 Des denial "nggak dipotong"; third month carried over; "rencananya" Jan 2027 · IG https://www.instagram.com/reel/DgzklVlBMZ1/ · YT https://www.youtube.com/watch?v=bnwNV56gxJg
+- Open thread (11 Dec): rule for the rest of the BSU not yet issued; payouts expected after 14 Dec.

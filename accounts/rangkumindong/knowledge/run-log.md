@@ -320,3 +320,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 39 events (36 merged); 5 ideas, ⭐ HS Kebumen default-picked at 14:00 (user "K to post and add list" ~14:10; "add list" unclarified).
 - Draft→FC (3 FIX)→render 50.5 s→QA FIX length→44.4 s (1.10× speed)→QA PASS; sent ~14:25.
 - Scheduling at 14:22 and 18:40 denied (likely: my clarifying question on "add list" left the early yes looking open); user re-confirmed ~20:13 → posted now ~20:15 (IG DgxIQlZhwHN, YT xV2dLP1M4qk). Added journalarta.com, wartaekonomi.co.id to allowlist. Analyst: Bener Meriah 24 h IG 68.8%, Bitcoin 72 h IG 16.6%.
+
+## 2026-12-11 (Fri, wildcard: BSU PART 3 "Selisih BSU 300 ribu" (default pick); Pratama, question_reveal, word subs, standard, no B) + weekly #8
+- Sweeps 32 events (30 merged). Ideas: ⭐ BSU 10/12, Nvidia P4 10, Perlinsos 9,5, 2G 9,5, Fed/rupiah 9; light FC 4 FIX. User early "Ok to post and add to list" (cnnindonesia.com was already allowlisted → blocks are the provenance check). No pick by 14:00 → default #1.
+- #54 BSU PART 3 (87.1 s; hook-critic = writer #1; full FC 2 FIX: "Januari 2027" hedged to "rencananya", "tahun anggaran tutup" attributed; QA PASS first try) scheduled 14:23 → live 19:00 (IG DgzklVlBMZ1 · YT bnwNV56gxJg). Light FC missed Airlangga's 8 Dec denial; the weekly FC caught it.
+- Weekly #8 (5–11 Des, 8:21, YouTube only): writer → FC 7 FIX → 9 chapter-builders → render (3×3 parallel) → editor 3 FIX. MPR result (Sugiono mundur, Amran by mufakat, dilantik same session) found at 18:00 → ch01 w9–w10 re-voiced twice (oath already happened). Sent ~18:20; awaiting "OK weekly" (07:40 Sat default-post wake-up set).
+- Analyst: Nvidia P3 72 h IG 175 / 44.1% / hold 75.7%, YT 1,197; Kebumen 23 h IG 119 / 26.7% / hold 60.0%, YT 882.

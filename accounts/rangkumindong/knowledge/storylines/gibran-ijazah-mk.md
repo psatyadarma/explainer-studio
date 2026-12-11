@@ -45,3 +45,4 @@ Status: **ACTIVE** · Category: politics/law · Sensitivity: **HIGH** (sitting V
 - Prabowo's 2 names expected Wed 25 Nov (MPR deadline); sitting 9 Des (unchanged as of 21 Nov).
 - Possible PART 6: outcome of the 23 Nov meeting / the 25 Nov names. Keep neutral (kata Mahfud vs kata MPR), no ruling on who is right.
 - 2026-11-29 · Minggu Depan 30 Nov–6 Des (#42) flags health test of Sugiono & Amran on 1 Des and the MPR vice-presidential vote on 9 Des (teaser). Still watch: Prabowo's 2 names, MPR sitting 9 Des.
+- 2026-12-11 OUTCOME: MPR plenary, Sugiono withdrew mid-session; MPR chose Andi Amran Sulaiman as Wapres for the rest of 2024–2029 by musyawarah mufakat, no voting; sworn in at the same session (Tap MPR 5/MPR/2026). Sources: Antara Jogja (875083), Suara (2026/12/11/150815). Weekly #8 (5–11 Des) BAB 1 covers it. Storyline essentially closed; only follow-ups (Amran's first moves, Gibran aftermath) remain.
