@@ -1,0 +1,147 @@
+{
+  "area": "national",
+  "run_date": "2026-12-12",
+  "checked": ["detik terpopuler (stored copy, 11 Dec 04:45 WIB)", "CNN Indonesia nasional (11 Dec)", "Antara cegah-hoax page (stale copy, 4 Dec)", "BNPB daily report via HarianHaluan (10-11 Dec)", "storyline searches: gibran-ijazah-mk (already in DB, E1594), kendari-papua-unrest, aceh-banjir-bener-meriah, karhutla, mbg-food-safety, online-scams, tentara-bayaran-rusia", "watch list: disasters/floods, viral incidents, crime, public services (PPPK)"],
+  "events": [
+    {
+      "date": "2026-12-11",
+      "category": "NEWS",
+      "event": "Polri's ethics commission (KKEP) dismissed Kombes Fahrurozi, former Kasubdit I of the Bareskrim narcotics directorate, dishonourably (PTDH) over an alleged gold-mining investment fraud against a Malaysian investor.",
+      "key_numbers": "Rp58.5 billion alleged investment (CNN body; headline summary says Rp59.5bn) · invested in stages May-Oct 2025 · only Rp4 billion returned Feb 2026 · KKEP sanction 10 Dec 2026 · criminal report filed Aug 2026, now at investigation stage",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261211142016-12-1437699/kombes-fahrurozi-dipecat-buntut-kasus-penipuan-investasi-emas"},
+        {"label": "IDN Times", "url": "https://www.idntimes.com/news/indonesia/polri-pecat-kombes-fahrurozi-terkait-penipuan-investasi-00-vdzm7-76vq9m"}
+      ],
+      "why_it_matters": "A senior narcotics police officer fired over a Rp58 billion investment scam shows how even insiders run 'investasi tambang emas' schemes people are lured into.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "CNN Indonesia nasional list 11 Dec 14:20; covered by IDN Times, Suara, Kaltim Post",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "NEWS",
+      "event": "Fifteen police officers were injured when a Papuan student protest outside the UN office at Menara Thamrin, Central Jakarta, turned violent; the protest was in its fourth day.",
+      "key_numbers": "15 officers injured · 14 treated as outpatients, 1 referred to RS Polri · stones, punches, kicks · 4th day of protest · 11 Dec 2026",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1558",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261211125710-20-1437647/15-polisi-luka-luka-imbas-demo-di-kantor-perwakilan-pbb-di-jakarta"},
+        {"label": "Kompas.com", "url": "https://megapolitan.kompas.com/read/2026/12/11/12455171/15-polisi-terluka-saat-kawal-demo-mahasiswa-papua-di-kantor-pbb-jakpus-1"}
+      ],
+      "why_it_matters": "The Papua and Kendari unrest has moved to Jakarta and to the UN's doorstep, raising its profile internationally.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional list 11 Dec 12:57; Kompas, Kumparan, Antara all covered",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ENV",
+      "event": "Prabowo told a plenary cabinet meeting that the 2026 forest and land fires were likely worsened by human action and asked Polri to keep investigating whether business greed or an attempt to destabilise the nation was behind them.",
+      "key_numbers": "Cabinet meeting 11 Dec 2026 (evening) · as of 2 Dec: 411 hotspots, 60 fire points, 790 ha still burning (IDN Times; its quote says 2,032.5 ha, unreconciled) · 264 individual + 93 corporate SPDP issued (as of 26 Nov) · Kalteng total burned 459,174 ha (Koran Manado, unverified)",
+      "storyline": "karhutla",
+      "update_of": "E1561",
+      "status": "partial",
+      "sources": [
+        {"label": "Okezone", "url": "https://news.okezone.com/read/2026/12/11/337/3259392/prabowo-minta-polri-selidiki-karhutla-sindir-keserakahan-bisnis"},
+        {"label": "IDN Times", "url": "https://www.idntimes.com/news/indonesia/790-hektare-lahan-masih-terbakar-di-desember-menko-dudung-perintahkan-ini-00-bbwlv-qypj1n"}
+      ],
+      "why_it_matters": "The president publicly hints the haze fires may have been deliberate, which could lead to corporate prosecutions.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ENV",
+      "event": "BNPB said the Bener Meriah (Aceh) flash floods and landslides that began 6 December have affected about 51,000 people, with 17 villages still isolated; BNPB head Kristomei Sianturi visited the area.",
+      "key_numbers": "~51,000 people affected · ~338 houses damaged (BPBD earlier: 311) · 17 villages isolated (down from 20) · 22 access roads and 39 bridges heavily damaged · 15 education facilities affected · 67 families self-evacuated · no deaths reported in article",
+      "storyline": "aceh-banjir-bener-meriah",
+      "update_of": "E1559",
+      "status": "verified",
+      "sources": [
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5915631/bnpb-lakukan-penanganan-serius-dampak-bencana-di-bener-meriah"},
+        {"label": "ANTARA (earlier toll)", "url": "https://www.antaranews.com/berita/5907331/bnpb-jumlah-penyintas-banjir-bener-meriah-bertambah-jadi-28460-jiwa"}
+      ],
+      "why_it_matters": "Affected people rose from 28,460 to about 51,000 in days, with bridges and roads down, so relief access is the problem.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ENV",
+      "event": "The Cimanceuri River overflowed, fed by water from upstream Bogor, flooding hundreds of homes in Pagedangan and Tigaraksa, Kabupaten Tangerang.",
+      "key_numbers": "~450 houses/families in Desa Karang Tengah, Pagedangan · 42 homes in Kampung Kadu Agung, Tigaraksa · depth 30 cm to 2 m · RRI: 492 families evacuated (not opened) · Tigaraksa flooded yearly since 2019 per resident",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi"},
+        {"label": "CNN Indonesia (Tigaraksa)", "url": "https://www.cnnindonesia.com/nasional/20261211215021-20-1437946/banjir-rendam-puluhan-rumah-di-tigaraksa-tangerang-capai-2-meter"}
+      ],
+      "why_it_matters": "Greater Jakarta residents face repeat flooding at the start of the peak rainy season (Dec-Feb), and BNPB mapped 142 districts at risk for December.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional list 11 Dec 14:14",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ENV",
+      "event": "BNPB's 10-11 December report listed river floods in Parung Panjang (Bogor) and Dompu, wind damage in Sleman and Pasuruan, and a landslide on a main road in Tapanuli Utara, with no deaths reported.",
+      "key_numbers": "Parung Panjang: 1,330 people and 343 houses affected, 80 cm water · Dompu: 115 houses, 10-30 cm · Sleman: 27 houses damaged, 30 trees down · Tapanuli Utara landslide cut road, no casualties",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "HarianHaluan (BNPB report)", "url": "https://harianhaluan.id/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-per-11-desember-2026-193592"}
+      ],
+      "why_it_matters": "Shows the scale of the early wet-season disasters across several provinces at once.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "NEWS",
+      "event": "About 30,000 part-time technical PPPK workers called off their 11 December protest at Istana Negara after Kemendagri told them their main demand, moving them onto the APBN, was granted; part-time education-support (tendik) PPPK workers still joined the 11 December action.",
+      "key_numbers": "~30,000 technical PPPK paruh waktu · meeting with Kemendagri 8 Dec 2026 · protest planned 11 Dec · no written terms or timeline given · only Satpol PP and Damkar technical staff currently on APBN",
+      "storyline": "",
+      "update_of": "E1575",
+      "status": "partial",
+      "sources": [
+        {"label": "JPNN", "url": "https://m.jpnn.com/news/aksi-30-ribu-pppk-teknis-11-desember-ditunda-kemendagri-beri-kabar-gembira"},
+        {"label": "JPNN (tendik)", "url": "https://www.jpnn.com/news/pppk-paruh-waktu-tendik-ikut-aksi-11-desember-bawa-tiga-tuntutan-utama"}
+      ],
+      "why_it_matters": "Tens of thousands of honorary-turned-part-time civil servants want the same pay status and security as full PPPK.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 0, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "JPNN 5 Berita Terpopuler",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "NEWS",
+      "event": "The Indonesian Futsal Federation (FFI) holds its extraordinary congress on 12 December after it was moved from 11 December.",
+      "key_numbers": "12 Dec 2026 (moved from 11 Dec)",
+      "storyline": "",
+      "update_of": "E1443",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Known event E1443 (not re-checked)", "url": "https://www.antaranews.com/terkini"}
+      ],
+      "why_it_matters": "Niche sports governance, low video value.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Detik terpopuler and Antara hoax pages were stored copies (11 Dec 04:45 WIB and 4 Dec), so today's most-read list and current hoaxes are not confirmed; no hoax events added.",
+    "Protesters' demands and arrests at the UN office Jakarta protest were not stated in the CNN article; Kompas/CNN 'Kami tak akan pulang' follow-up unread.",
+    "Karhutla hectare figures conflict (790 ha vs 2,032.5 ha; Kalteng 459,174 ha only from a snippet); the Sugiono/Amran VP election is already in the DB (E1594) and the 12:22 MPR ratification of Gibran's removal was not re-reported.",
+    "MBG, online-scams and tentara-bayaran-rusia searches returned no new 10-11 Dec developments."
+  ]
+}

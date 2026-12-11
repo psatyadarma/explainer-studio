@@ -1,0 +1,107 @@
+{
+  "area": "business",
+  "run_date": "2026-12-12",
+  "checked": ["detikInet front page + most popular", "CNBC Indonesia tech front page (stored copy 11 Dec)", "Harbolnas 12.12 (known E0843/E1588, no new development found)", "storyline searches: anthropic-ipo, chip-ram-prices (nothing new beyond E1583), online-scams, crypto-hacks, nvidia-huang-probe, telco-ai-tokens, google-youtube-channels", "watch-list found: data leaks (Toyota, Changi), AI data centres (Sea), scams (Komdigi holiday), telco AI tokens"],
+  "events": [
+    {
+      "date": "2026-12-11",
+      "category": "TECH",
+      "event": "Sea Limited, parent of Shopee, announced it will build its first self-designed AI data centre on Jurong Island, Singapore.",
+      "key_numbers": "More than S$1.2 billion (about Rp17 trillion) over 10 years · 40 MW IT capacity · groundbreaking early 2027, operations 2029 · park of 20 hectares designed for up to 700 MW · 90+ new jobs",
+      "storyline": "ai-data-centres",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261211130119-37-793285/induk-shopee-siapkan-rp-17-triliun-buat-proyek-data-center-ai"},
+        {"label": "The Jakarta Post", "url": "https://www.thejakartapost.com/business/2026/12/11/shopee-parent-sea-to-build-12b-ai-data-center-on-jurong-island"}
+      ],
+      "why_it_matters": "Shopee's owner is putting Rp17 triliun into AI infrastructure, but in Singapore, not Indonesia.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech headline #8, 3 hrs old at capture; Jakarta Post",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "TECH",
+      "event": "Nvidia CEO Jensen Huang testified in a closed-door session before the US House Intelligence Committee about chip diversion to China and his past relationship with a former Megaspeed executive.",
+      "key_numbers": "Almost 3 hours of testimony · 10 Dec 2026 · apologised for not protecting personal devices · confirmed for the first time he holds a US security clearance · DOJ found no criminal evidence against him as of 7 Dec, chip probe continues",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1584",
+      "status": "partial",
+      "sources": [
+        {"label": "JawaPos", "url": "https://www.jawapos.com/internasional/2612110399/jensen-huang-sampaikan-penyesalan-di-hadapan-komite-intelijen-as-akses-rahasia-negara-dipertanyakan"}
+      ],
+      "why_it_matters": "The head of the world's biggest AI chip maker is now under congressional scrutiny, which affects Nvidia's stock and chip exports.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech headline 'Jensen Huang's former salary vs current pay'; detikInet #4 most popular on Anthropic CEO vs Huang",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "TECH",
+      "event": "Kemkomdigi said it is tightening oversight of online fraud during the Christmas and New Year holiday period and urged people to report suspicious accounts and numbers.",
+      "key_numbers": "Channels: CekRekening.id (bank/e-wallet accounts) and AduanNomor.id (phone numbers) · accounts and numbers are not blocked on a single report, each is verified first",
+      "storyline": "online-scams",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5915739/kemkomdigi-perkuat-pengawasan-cegah-penipuan-daring-selama-masa-libur"}
+      ],
+      "why_it_matters": "Harbolnas and holiday travel promos are peak season for fake-discount scams, and this explains where to report and what happens next.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Two Antara pieces plus regional repeats on 11 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "TECH",
+      "event": "Singapore's Changi Airport hack, in which data of about 1.7 million passengers including passport details was stolen, was widely covered in Indonesian media.",
+      "key_numbers": "About 1.7 million passengers · passport and reservation data",
+      "storyline": "crypto-hacks",
+      "update_of": "E1585",
+      "status": "partial",
+      "sources": [
+        {"label": "detikInet", "url": "https://inet.detik.com/"},
+        {"label": "Media Kampung", "url": "https://mediakampung.com/keamanan-siber/meka-20261211230966/bandara-changi-singapura-dihack-17-juta-data-paspor-dan-reservasi-penumpang-dicuri/"}
+      ],
+      "why_it_matters": "Indonesians are among the biggest groups of travellers through Changi, so their passport data may be exposed.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "detikInet latest headline #10; several regional outlets",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "TECH",
+      "event": "PT Toyota Motor Manufacturing Indonesia confirmed an intrusion after the hacking group Everest claimed to have stolen internal data, while saying no crucial or personal consumer data leaked.",
+      "key_numbers": "Claimed 1.8 TB of internal data (unverified) · claim posted 4 Dec by FalconFeeds.io · Everest reportedly threatened to publish within 5-6 days (about 9-10 Dec)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "JawaPos", "url": "https://www.jawapos.com/otomotif/2612070159/toyota-indonesia-diretas-hacker-klaim-curi-18-tb-data-internal"},
+        {"label": "TV One News", "url": "https://www.tvonenews.com/lifestyle/otomotif/482362-toyota-indonesia-diretas-hacker-klaim-kuasai-18-tb-data-internal"}
+      ],
+      "why_it_matters": "A major carmaker's supplier, financial and engine data may be published, and the leak deadline has already passed.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 0, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "TECH",
+      "event": "Anthropic (ANT) joins the Russell 1000 and Russell Top 200 on 14 December, and its first lock-up expiry on 15 December frees up to about 303 million shares to trade.",
+      "key_numbers": "IPO price US$83 on 18 Nov · 980 million Class A shares offered · about US$81 billion raised · 303 million shares unlock 15 Dec · further 706 million from January to early February 2027",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1435",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Gotrade", "url": "https://www.heygotrade.com/id/news/ipo-anthropic-303-juta-saham-lepas-lock-up/"}
+      ],
+      "why_it_matters": "A big unlock can push the share price of the most-watched AI IPO, which affects Indonesian retail investors who buy US stocks.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet #4 most popular: Anthropic CEO on Huang and Zuckerberg",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": ["Sea data centre: CNBC says S$1.2 billion, Jakarta Post headline says US$1.2 billion; confirm currency", "CNBC tech headline 'Google employee of 14 years resigns and criticises company' not opened", "No new RAM/phone price development found beyond E1583", "Toyota: whether Everest actually published the data after the deadline is unconfirmed", "Harbolnas 12.12 peak sales results not yet reported"]
+}

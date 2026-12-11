@@ -1,0 +1,317 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-12",
+ "checked": [
+  "CNBC Indonesia market (search snippets + IHSG article)",
+  "detikFinance front page",
+  "Bisnis market page",
+  "Katadata Databoks IHSG",
+  "Kontan rupiah",
+  "Antara ekonomi (not reached; no search result)",
+  "watch list found: IHSG close/foreign flow, rupiah, BI RDG, OJK free float, MSCI standalone, SBN yield, fuel price, Danantara/PMN, PHK (already known E1490/E1533), oil",
+  "storylines searched: msci-reclassification, rupiah, survival-mode, pengadaan-480t (no new item), anthropic-ipo (nothing new beyond upcoming E1536)"
+ ],
+ "events": [
+  {
+   "date": "2026-12-11",
+   "category": "MKT",
+   "event": "The IHSG fell 2.22% to 5,194.49 on 11 December, with all 11 sectors down, as the MPR chose Andi Amran Sulaiman to replace Gibran as vice president and regional markets also sold off.",
+   "key_numbers": "IHSG 5,194.49 (-2.22%) · 554 stocks fell, 128 rose, 150 unchanged · volume 27.93 bn shares, Rp9.56 T value · energy -2.66%, tech -2.36%, basic materials -2.29% · Nikkei -3.76%, Straits Times -2.69%, Hang Seng -0.88% · lowest close since the 9 Dec 5,262.60",
+   "storyline": "msci-reclassification",
+   "update_of": "E1565",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Databoks Katadata",
+     "url": "https://databoks.katadata.co.id/pasar/statistik/6b1bc56234975/ihsg-melemah-usai-pemilihan-wapres-baru-jumat-11-desember-2026"
+    },
+    {
+     "label": "RRI",
+     "url": "https://rri.co.id/keuangan/2972757/ihsg-anjlok-222-persen-ditutup-ke-level-519449"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261211/7/2028781/ihsg-sesi-i-turun-174-saat-skors-sidang-mpr-pemilihan-wapres-ri"
+    }
+   ],
+   "why_it_matters": "Anyone with stocks, mutual funds or retirement savings in equities saw the index drop again right after a short rebound.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Multiple outlets reported the close; widely covered same-day",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "MKT",
+   "event": "The rupiah closed weaker at Rp18,408 per US dollar on 11 December, moving against most Asian currencies that rose.",
+   "key_numbers": "Rp18,408/USD (-19 points, -0.10%) from Rp18,389 · ringgit -0.49% weakest, won +0.48% strongest · Mirae Asset outlook Rp19,500 in 2027 · a businessperson projects Rp18,700 in 2027 (detik)",
+   "storyline": "rupiah",
+   "update_of": "E1566",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-melemah-ke-rp-18408-per-dolar-as-hari-ini-1112-asia-menguat"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/11/320/3259331/rupiah-ditutup-melemah-ke-rp18-408-per-dolar-as-usai-mpr-sepakat-pilih-amran-jadi-wapres"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261211/93/2028665/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-jumat-11-desember-2026"
+    }
+   ],
+   "why_it_matters": "A weaker rupiah raises prices of imported goods, fuel and overseas tuition or travel.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "Daily close covered by several outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "MKT",
+   "event": "Government 10-year bond (SBN) yield closed at 7.975% on 9 December, the highest since May 2020, and the Finance Ministry said it is still under control.",
+   "key_numbers": "10Y SBN yield 7.975% (9 Dec, Refinitiv) · 2.5 bp below 8% · highest since May 2020 · Herman (DJ Stabilitas Sektor Keuangan): Fed hike 'sudah diantisipasi oleh pasar' · weaker bond auction demand after MSCI announcement, bid-to-cover recovered",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261210142656-17-792933/yield-surat-utang-pemerintah-nyaris-8-kemenkeu-masih-terkendali"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://insight.kontan.co.id/news/tekanan-bunga-mendorong-yield-sbn-10-tahun-tembus-8"
+    }
+   ],
+   "why_it_matters": "Higher government bond yields mean higher state interest costs and push up loan and mortgage rates.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "Bisnis and CNBC market pages 10 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "MKT",
+   "event": "OJK and BEI said they are preparing rules to relax the 15% minimum free-float requirement, including a private placement scheme, with compliance due from March 2027.",
+   "key_numbers": "Min free float 15% · initial compliance deadline March 2027 · BEI suspended 5 companies since 27 Nov for misreporting free float, 3 have corrected (per CNN Indonesia; check original) · speakers Khoirul Muttaqin (OJK), Jeffrey Hendrik (BEI)",
+   "storyline": "msci-reclassification",
+   "update_of": "E1499",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261210233113-78-1437430/ojk-siapkan-relaksasi-aturan-agar-emiten-penuhi-free-float-15-persen"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/ojk-bakal-gelontorkan-relaksasi-bagi-emiten-untuk-penuhi-free-float-cek-rinciannya"
+    }
+   ],
+   "why_it_matters": "The rule change is the regulators' answer to MSCI and decides how many stocks stay investable for foreign funds.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by CNN Indonesia, Kontan, Pluang",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "MKT",
+   "event": "Ajaib's financial expert estimated a 65% chance that MSCI downgrades Indonesia to Standalone, with a base-case IHSG low of about 4,300 and Rp63 trillion of outflow.",
+   "key_numbers": "65% probability of downgrade (Ajaib estimate; remainder split between staying Emerging and Frontier) · IHSG base-case low 4,300 (also 4,280) · outflow Rp63 T (derivation not explained) · weakness Q1 2027, recovery H2 2027, 2027 target 6,300 · MSCI final decision by 30 Jun 2027",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "JournalArta",
+     "url": "https://journalarta.com/news/2026/12/10/pasar-modal-ri-terancam-turun-kasta-ihsg-bisa-ambles-ke-4-300/"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/"
+    }
+   ],
+   "why_it_matters": "Shows what a downgrade could mean for the index and foreign money, though it is one broker's estimate, not a forecast to rely on.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikFinance and Bisnis headlines 10-11 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "ECO",
+   "event": "Coordinating Minister Airlangga said there is no plan or 'exercise' yet to raise the subsidised Pertalite price in 2027.",
+   "key_numbers": "Pertalite Rp10,000/litre · Airlangga: 'Belum ada exercise' (10 Dec, 18:05 WIB) · Bahlil on 8 Dec: no subsidised fuel increase through 31 Dec 2026 · Prabowo wants fuel put into a digital system (detik, 11 Dec)",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/energi/d-8792356/airlangga-sebut-belum-ada-rencana-naikkan-harga-bbm-subsidi-pertalite-di-2027"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261211082606-4-793140/airlangga-sebut-belum-ada-kenaikan-harga-bbm-pertalite-di-awal-2027"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/finansial/makro/6b1b97c86c1c8/menko-airlangga-pastikan-harga-pertalite-tak-naik-tahun-depan"
+    }
+   ],
+   "why_it_matters": "Pertalite is the fuel most motorists buy; 'belum' is not a promise for the whole of 2027.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by detik, CNBC, Katadata, Viva, Periskop",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "GLB",
+   "event": "Brent and WTI fell more than 5% on 11 December on hopes of de-escalation after Gadi Eisenkot replaced Netanyahu as Israeli prime minister, and OPEC+ left 2027 targets unresolved.",
+   "key_numbers": "WTI below US$76/bbl · Brent toward US$84 · both -5%+ · Aramco cut Jan Arab Light OSP by US$1 to +US$8 premium (less than the US$5 expected) · OPEC+ no 2027 target deal · compare Brent US$93.80 on 3 Dec",
+   "storyline": "survival-mode",
+   "update_of": "E1361",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/11/brent-and-wti-crude-oil-prices-dive-as-eisencot-win-grows-hopes-of-hormuz-reopening/"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/11/320/3259331/rupiah-ditutup-melemah-ke-rp18-408-per-dolar-as-usai-mpr-sepakat-pilih-amran-jadi-wapres"
+    }
+   ],
+   "why_it_matters": "Lower oil eases pressure on the fuel subsidy bill and the rupiah, if it lasts.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "ECO",
+   "event": "Komisi XI of the DPR approved Rp11.47 trillion in state capital injections (PMN) for four BUMN, and a deputy chair asked why Danantara cannot fund them.",
+   "key_numbers": "PMN Rp11.47 T · Len Industri Rp5.37 T (national EV programme) · SMF Rp3.6 T (housing finance) · KAI Rp1.5 T (KRL Jabodetabek) · Bulog Rp1 T (rice storage) · Dolfie Palit questioned Danantara's role",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Monitor Indonesia",
+     "url": "https://monitorindonesia.com/ekonomi/read/2026/12/640025/dpr-setujui-pmn-rp1147-triliun-untuk-4-bumn-peran-danantara-dipertanyakan"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8787516/sudah-ada-danantara-bumn-kok-masih-minta-suntikan-apbn"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8350138/danantara-buka-suara-soal-usulan-pmn-rp-1147-triliun-ini-penjelasannya"
+    }
+   ],
+   "why_it_matters": "Taxpayer money goes to BUMN even though Danantara was set up to fund them.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 0,
+    "rivals": 2
+   },
+   "spreading_evidence": "Detik and Liputan6 coverage",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "MKT",
+   "event": "Bank Indonesia holds its December Board of Governors meeting on 15-16 December, with economists split between holding and raising from 6.00% after the Fed hike and weaker rupiah.",
+   "key_numbers": "BI-Rate 6.00% since 18 Nov · Fed funds 4.00-4.25% · Danamon projects up to 6.25-6.50% · some outlets expect a hold (MetroTV) · rupiah Rp18,408 · 10Y SBN ~7.975%",
+   "storyline": "rupiah",
+   "update_of": "E1503",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Fortune Indonesia",
+     "url": "https://www.fortuneidn.com/finance/bi-rate-sudah-6-persen-diprediksi-kembali-naik-desember-2026-00-ccw2k-dk4dlm"
+    },
+    {
+     "label": "MetroTV",
+     "url": "https://www.metrotvnews.com/read/KRXCzqpP-bi-diprediksi-tahan-suku-bunga-di-tengah-ekspektasi-kenaikan-fed-fund-rate"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-melemah-ke-rp-18408-per-dolar-as-hari-ini-1112-asia-menguat"
+    }
+   ],
+   "why_it_matters": "A BI-Rate move shifts loan, mortgage and deposit rates.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Kontan video 'BI rate terancam naik lagi'",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Foreign net sell/buy on 11 Dec not found",
+  "No 11 Dec MSCI statement found; Ajaib 65% is one broker estimate",
+  "CNN Indonesia free-float sentence on 5 suspended issuers ambiguous; verify the original",
+  "VP election and BI RDG outcome not in markets scope beyond market reaction",
+  "Antara ekonomi page not scanned; BPS Dec releases (trade 15 Dec) not verified"
+ ]
+}
