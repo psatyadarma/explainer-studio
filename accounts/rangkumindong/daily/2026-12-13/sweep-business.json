@@ -1,0 +1,271 @@
+{
+ "area": "business",
+ "run_date": "2026-12-13",
+ "checked": [
+  "CNBC Indonesia tech",
+  "detikInet",
+  "Katadata/Bisnis/CNN Indonesia section pages not fetched (no URL handed)",
+  "watch list: Harbolnas, scams/pinjol, data leaks (Nestle), AI jobs, chip prices (cars), Komdigi ojol rule",
+  "storylines: anthropic-ipo, nvidia-huang-probe, chip-ram-prices, online-scams, telco-ai-tokens, crypto-hacks",
+  "Sunday week-ahead: 14-20 Dec dates"
+ ],
+ "events": [
+  {
+   "date": "2026-12-15",
+   "category": "TECH",
+   "event": "Anthropic (ANT) joins the Russell 1000 from the 14 Dec open, and its first lock-up expiry on 15 Dec frees up to 303 million shares, with Nasdaq-100 inclusion following on 21 Dec.",
+   "key_numbers": "Lock-up 15 Dec 6am ET: up to 303M shares (174M Class A + 129M Class N), about US$25.1B at the US$83 IPO price or about US$36.1B at ~US$119 · IPO 19 Nov at US$83 · Nasdaq-100 on 21 Dec (last trading day before: 18 Dec) · bank ratings due 14 Dec · about US$12.5T benchmarked to Russell",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1435",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Trend and Ticker",
+     "url": "https://trendandticker.com/news/technology/2026-12-12/anthropic-ant-lockup-303-million-shares-december-15"
+    },
+    {
+     "label": "AIStockWire",
+     "url": "https://aistockwire.com/blog/anthropic-ant-russell-1000-december-11-ipo-bank-ratings-december-14"
+    }
+   ],
+   "why_it_matters": "Index funds must buy and insiders may sell on the same days, so the stock could swing sharply this week.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "several finance outlets, 12 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-12",
+   "category": "TECH",
+   "event": "CNBC Indonesia, citing the Wall Street Journal, reported that AI data-centre demand for chips and DRAM could push new car prices up in 2027.",
+   "key_numbers": "Average +US$300 (about Rp5.5 juta) per new car · data-centre builders reportedly offer up to 10x market price for chips · GM US$4.5B prepayment reserve · Subaru Indiana plant halted 3 days in Oct-Nov",
+   "storyline": "chip-ram-prices",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261212101304-37-793568/bersiap-harga-mobil-bisa-naik-gila-gilaan-di-2027-ini-penyebabnya"
+    }
+   ],
+   "why_it_matters": "The AI chip crunch that raised phone and laptop prices is now reaching cars, so buyers may pay more next year.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNBC Indonesia tech front page, 12 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "TECH",
+   "event": "CNBC Indonesia reported that the European Commission is preparing a 'Quality Jobs Act', due around 15 Dec, that would stop algorithms from deciding on dismissals.",
+   "key_numbers": "Due about 15 Dec (leaked draft, not final) · humans must make firing, promotion and discipline decisions · 26 Meta employees sued in July over AI used in layoffs",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261211120644-37-793270/banyak-karyawan-dipecat-gara-gara-ai-pemerintah-akhirnya-turun-tangan"
+    }
+   ],
+   "why_it_matters": "First big rule on whether AI can be the one to fire you, a worry for office workers everywhere.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNBC Indonesia tech, 11 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Nestle confirmed unauthorised access to employee, consumer and partner data after the Emperador ransomware group demanded US$80 million and set a countdown to publish data around 26 Dec.",
+   "key_numbers": "Ransom US$80M in Bitcoin or Monero · claimed 51GB, about 360,000 files · 987,909 employee records claimed (unverified) · countdown 20 days from 7 Dec, to about 26 Dec",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Blockchain Media Indonesia",
+     "url": "https://blockchainmedia.id/nestle-diretas-hacker-minta-tebusan-us80-juta-dalam-bitcoin-atau-monero"
+    }
+   ],
+   "why_it_matters": "A household-name food maker is being held to ransom, a reminder that personal data held by big brands can leak.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet headline, 12 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "category": "TECH",
+   "event": "Menko PM Muhaimin Iskandar said the government is preparing concrete steps against online lending (pinjol) after raising a moratorium on 8 Dec, while MUI renewed its criticism of riba-based loans.",
+   "key_numbers": "Outstanding pinjol financing Rp106,16 triliun (Oct 2026), +14,25% yoy · TWP90 5,93% vs 5,36% in Sep · moratorium raised 8 Dec",
+   "storyline": "online-scams",
+   "update_of": "E1519",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/11/123424/usai-dapat-label-haram-kini-pemerintah-wacanakan-setop-pinjol"
+    }
+   ],
+   "why_it_matters": "A pinjol stop would hit millions of borrowers who rely on quick loans, and could push them to illegal lenders.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "several outlets, 10-11 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-12",
+   "category": "TECH",
+   "event": "OJK's Satgas PASTI listed five current scam modes for Jan-Oct 2026: fake jobs, investment/crypto fraud, official impersonation, paylater limit misuse, and phishing/OTP theft.",
+   "key_numbers": "5 modes · monitoring period Jan-Oct 2026 · no loss figure in the article",
+   "storyline": "online-scams",
+   "update_of": "E1580",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261212144632-17-793594/5-modus-tipu-tipu-kekinian-loker-palsu-hingga-incar-limit-paylater"
+    }
+   ],
+   "why_it_matters": "Christmas and year-end shopping is peak season for these scams, so people can learn what to watch for now.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC Indonesia, 12 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "TECH",
+   "event": "Harbolnas 2026 ends on 16 Dec after the 12.12 peak, with marketplaces such as Shopee, Tokopedia and TikTok Shop running 10-16 Dec promos.",
+   "key_numbers": "Harbolnas 10-16 Dec · 12.12 peak · TikTok Shop up to 99% discount and vouchers up to Rp1,2 juta (promo claims)",
+   "storyline": "ecommerce-seller-rules",
+   "update_of": "E0843",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Dataindonesia.id",
+     "url": "https://dataindonesia.id/berita/detail/harbolnas-2026-digelar-1016-desember-ini-jadwal-diskon-puncak-promo-1212-dan-tips-belanja-aman"
+    },
+    {
+     "label": "Aktualita",
+     "url": "https://aktualita.co/ekonomi/promo-12-12-desember-2026-tokopedia-tiktok-shop-diskon-99-persen"
+    }
+   ],
+   "why_it_matters": "Last days to buy on promo, and a chance to check whether the 'discounts' are real.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "marketplace promo coverage, 10-12 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "TECH",
+   "event": "Rep. Maxine Waters urged the SEC to probe Jensen Huang's return to Nvidia, as reports said he answered 'I do not recall' 138 times in closed-door testimony.",
+   "key_numbers": "'I do not recall' 138 times · Huang's 10 Dec closed-door House Intelligence testimony",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1613",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+    },
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
+    }
+   ],
+   "why_it_matters": "The probe over AI chip sales to China affects the world's biggest chip supplier.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet and CNBC Indonesia headlines, 11 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "TECH",
+   "event": "Komdigi said the implementing rules for the ojol (online motorcycle taxi) presidential regulation, including price transparency for food and goods delivery, will be issued before 31 Dec 2026.",
+   "key_numbers": "Target: before 31 Dec 2026 · covers GoFood-type delivery fees and courier platform fees",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Bisnis.com",
+     "url": "https://ekonomi.bisnis.com/read/20261013/98/2012009/komdigi-aturan-turunan-perpres-ojol-terbit-sebelum-31-desember-2026"
+    },
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/tekno/2026/10/09/110533/komdigi-siapkan-aturan-harga-gofood-dan-layanan-antar-barang-platform-wajib-transparan"
+    }
+   ],
+   "why_it_matters": "Could change what delivery apps charge you and what drivers earn.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 0,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "detikInet headlines not verified: Time Person of the Year 2026 = Dario Amodei; Nvidia changing GPU AI sales from outright sale to another model; Starlink Mobile claim",
+  "telco-ai-tokens: no new development found beyond E1429 (ATSI vs WhatsApp travel eSIM)",
+  "No Indonesian phone launches found for 14-20 Dec; no Komdigi dated event in 14-20 Dec found",
+  "Komdigi 70,384 illegal pinjol content cases (harapanrakyat) could not be fetched",
+  "Nvidia CNBC article could not be fetched; Waters item from search snippet"
+ ]
+}

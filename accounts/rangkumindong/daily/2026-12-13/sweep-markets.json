@@ -1,0 +1,111 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-13",
+  "checked": ["CNBC Indonesia market (search snippets + 11 Dec IHSG article)", "detikFinance front page (stored copy, 11 Dec)", "Bisnis/Antara section pages (search snippets only)", "known-events window 14d", "storylines msci-reclassification, rupiah", "BI RDG 15-16 Dec preview", "weekly IHSG/rupiah wrap 12 Dec", "economic calendar 14-20 Dec (IDN Times, Pintu)", "BPS November data search", "Danantara/PHK search", "fuel/tax 2027 search", "watch-list found: IHSG close, foreign net sell, rupiah, BI RDG, MSCI, Fed, tax, fuel"],
+  "events": [
+    {
+      "date": "2026-12-14",
+      "category": "MKT",
+      "event": "Analysts expect the IHSG to trade choppy on Monday 14 December after it fell about 4% in the week of 7-11 December, with the new vice president's MPR inauguration, the rupiah, BI's RDG and the MSCI review as the main sentiment drivers.",
+      "key_numbers": "IHSG weekly -4% · close 5,194.49 on 11 Dec (-2.22%) · Phintraco: support/resistance ~5,260 · MNC Sekuritas: support 5,134, resistance 5,283 · Fed funds 4.00-4.25%",
+      "storyline": "msci-reclassification",
+      "update_of": "E1595",
+      "status": "partial",
+      "sources": [{"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-sepekan-simak-proyeksi-dan-rekomendasi-saham-pekan-depan"}, {"label": "JournalArta", "url": "https://journalarta.com/news/2026/12/12/ihsg-anjlok-222-tembus-5-194-bank-jumbo-kompak-merah/"}],
+      "why_it_matters": "Sepekan IHSG turun sekitar 4%, dan pekan depan ada keputusan BI plus kabar MSCI yang bisa menentukan arah berikutnya.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "weekly outlook pieces at Kontan, Bisnis, Liputan6, Katadata",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "MKT",
+      "event": "Bank Indonesia is due to announce its BI-Rate decision on the afternoon of Wednesday 16 December after the 15-16 December RDG, with its rate at 6.00% after a 25 bp hike on 18 November.",
+      "key_numbers": "BI-Rate 6.00% · RDG 15-16 Dec · decision Wed 16 Dec afternoon WIB · Nov inflation 3.01% y/y (target 2.5% +/-1) · Nov m/m -0.04% · FX reserves US$147.9 B (~5.2 months of imports) · JISDOR record Rp18,431 on 3 Dec · some forecasts 6.25% (Investor.id, Kontan)",
+      "storyline": "rupiah",
+      "update_of": "E1603",
+      "status": "upcoming",
+      "sources": [{"label": "Pintu News (calendar)", "url": "https://pintu.co.id/news/300856-kalender-ekonomi-jadwal-nfp-cpi-fomc-bi-rate-wib"}, {"label": "Olenka", "url": "https://olenka.id/bi-rate-bakal-tetap-6-atau-naik-lagi-ini-pertimbangan-bank-indonesia-jelang-rdg-desember"}, {"label": "Investor.id", "url": "https://investor.id/macroeconomy/462579/bi-diprediksi-kerek-suku-bunga-acuan-ke-level-625-pada-desember-2026"}],
+      "why_it_matters": "Keputusan BI menentukan bunga KPR, kredit, dan tekanan terhadap rupiah yang sudah di atas Rp18.400.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "GLB",
+      "event": "After the 25 bp hike to 4.00-4.25%, the Fed's projections raised the median policy rate for end-2027 to about 4.6% from 4.1%, signalling further hikes next year that pressure the rupiah.",
+      "key_numbers": "Fed funds 4.00-4.25% · median end-2027 4.6% (from 4.1%) · signal of two more hikes in 2027 · rupiah Rp18,408 on 11 Dec",
+      "storyline": "rupiah",
+      "update_of": "E1564",
+      "status": "verified",
+      "sources": [{"label": "Olenka", "url": "https://olenka.id/bi-rate-bakal-tetap-6-atau-naik-lagi-ini-pertimbangan-bank-indonesia-jelang-rdg-desember"}, {"label": "JournalArta", "url": "https://journalarta.com/news/2026/12/12/ihsg-anjlok-222-tembus-5-194-bank-jumbo-kompak-merah/"}, {"label": "Bisnis", "url": "https://market.bisnis.com/read/20261210/7/2028403/sikap-hawkish-the-fed-bayangi-prospek-rupiah-dan-ihsg-pada-2027"}],
+      "why_it_matters": "Bunga AS yang terus naik membuat dolar makin kuat dan menekan rupiah serta saham Indonesia sepanjang 2027.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "GLB",
+      "event": "The European Central Bank (16-17 December), Bank of England and Bank of Japan (17-18 December) hold policy meetings the same week as BI's RDG and after the Fed hike.",
+      "key_numbers": "ECB 16-17 Dec · BoE and BoJ 17-18 Dec (exact decision days not given) · US PPI Nov: Tue 15 Dec 20.30 WIB · US retail sales Nov: Wed 16 Dec 20.30 WIB",
+      "storyline": "",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [{"label": "IDN Times", "url": "https://www.idntimes.com/business/economy/agenda-pasar-global-desember-2026-c1c2-01-1mc7z-g1lk8w"}, {"label": "Pintu News", "url": "https://pintu.co.id/news/300856-kalender-ekonomi-jadwal-nfp-cpi-fomc-bi-rate-wib"}],
+      "why_it_matters": "Rangkaian keputusan bank sentral dunia pekan ini ikut menggerakkan dolar dan arus modal ke pasar Indonesia.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "MKT",
+      "event": "Businesspeople projected the US dollar could reach Rp18,700 next year, per a detikFinance headline, while the rupiah ended the week at about Rp18,408.",
+      "key_numbers": "projection Rp18,700 in 2027 · rupiah Rp18,408 (11-12 Dec) · weekly change about -0.14% (Berita Satu headline)",
+      "storyline": "rupiah",
+      "update_of": "E1596",
+      "status": "partial",
+      "sources": [{"label": "detikFinance", "url": "https://finance.detik.com/"}, {"label": "RRI", "url": "https://rri.co.id/keuangan/2973370/rupiah-makin-loyo-di-akhir-pekan-ke-level-rp18408-per-dolar-as"}],
+      "why_it_matters": "Dolar mahal berarti harga barang impor, BBM dan cicilan berdenominasi dolar ikut naik.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "detikFinance front page",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "MKT",
+      "event": "detikFinance reported that tens of trillions of rupiah could flow out if the Indonesian market is cut to Standalone status by MSCI.",
+      "key_numbers": "outflow 'puluhan triliun' (exact estimate not seen) · decision deadline 30 Jun 2027 · feedback deadline 30 Apr 2027",
+      "storyline": "msci-reclassification",
+      "update_of": "E1599",
+      "status": "partial",
+      "sources": [{"label": "detikFinance", "url": "https://finance.detik.com/"}],
+      "why_it_matters": "Penurunan status bisa memaksa dana pasif asing menjual saham Indonesia.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikFinance front page",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ECO",
+      "event": "Businesses told detikFinance they are receiving many tax compliance letters (SP2DK) and audit notices.",
+      "key_numbers": "no figures in headline",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "detikFinance", "url": "https://finance.detik.com/"}],
+      "why_it_matters": "Pengusaha dan pelaku usaha kecil perlu tahu apa itu SP2DK dan cara menanggapinya.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detikFinance front page",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "BPS November trade balance and other BPS release dates for 14-20 Dec not found; BPS usually publishes mid-month, check bps.go.id calendar",
+    "Exact amount and details of the 'tens of trillions' outflow estimate, the detik tax-letter (SP2DK) story and 'Bos BEI dilarang melantai di bursa luar negeri' not opened; only headlines seen",
+    "No news from Saturday 12 Dec for OJK/BEI free-float rules, Danantara DSI export fee (due December), or PHK; kompas.id blocked by robots and beritasatu failed",
+    "MPR inauguration date of the new vice president (Andi Amran Sulaiman) not confirmed; belongs to the POL sweep"
+  ]
+}
