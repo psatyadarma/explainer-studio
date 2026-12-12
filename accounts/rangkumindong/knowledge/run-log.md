@@ -327,3 +327,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Weekly #8 (5–11 Des, 8:21, YouTube only): writer → FC 7 FIX → 9 chapter-builders → render (3×3 parallel) → editor 3 FIX. MPR result (Sugiono mundur, Amran by mufakat, dilantik same session) found at 18:00 → ch01 w9–w10 re-voiced twice (oath already happened). Sent ~18:20; awaiting "OK weekly" (07:40 Sat default-post wake-up set).
 - Analyst: Nvidia P3 72 h IG 175 / 44.1% / hold 75.7%, YT 1,197; Kebumen 23 h IG 119 / 26.7% / hold 60.0%, YT 882.
 - Sat 12 Dec 07:40 news check clean (DKI tofu halt 14–16 Dec still planned, Amran oath stands) → weekly #8 default-posted (no live yes, not denied) → live 08:00 YT a-LOVNxl7Wc.
+
+## 2026-12-12 (Sat, chapter cut: "Wapres baru, bursa merah" PART 9 (default pick); Pratama, story, block subs, no B)
+- Sweeps 31 events (28 merged). Ideas: ⭐ IHSG/Amran bab 1 8/12, Nvidia P4 8, tahu-tempe 6, Fed/BI 6, Papua P2 6; light FC 3 FIX. No pick by 14:00 → default #1. User "K post ok to add list" mid-afternoon (no new blocked domains → nothing to add).
+- #55 Wapres baru, bursa merah (84.1 s; real oath scene instead of "Pak Budi"; Setpres PD photo; FC full 3 FIX; QA FIX ×2: timing.json carried tts 0.65 s shift past the tagline → fixed, 3-line blocks split to 2-line pages) → QA PASS. 15:10 schedule **denied** despite the early "K post"; 18:40 default post **worked** → live 19:00 (IG Dg2JcZXBWW1 · YT O0X22BWx6yM).
+- Analyst: BSU 24 h IG 123 / 30.2% / hold 61.3%, YT 192; Bener Meriah 72 h IG 77 / 68.8%, YT 541 / 38.6%; weekly #8 YT 43 at ~11 h.
+- QA reviewer skipped safezone/stills/number diff on the first pass → always ask for the full check list.
