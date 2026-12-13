@@ -333,3 +333,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - #55 Wapres baru, bursa merah (84.1 s; real oath scene instead of "Pak Budi"; Setpres PD photo; FC full 3 FIX; QA FIX ×2: timing.json carried tts 0.65 s shift past the tagline → fixed, 3-line blocks split to 2-line pages) → QA PASS. 15:10 schedule **denied** despite the early "K post"; 18:40 default post **worked** → live 19:00 (IG Dg2JcZXBWW1 · YT O0X22BWx6yM).
 - Analyst: BSU 24 h IG 123 / 30.2% / hold 61.3%, YT 192; Bener Meriah 72 h IG 77 / 68.8%, YT 541 / 38.6%; weekly #8 YT 43 at ~11 h.
 - QA reviewer skipped safezone/stills/number diff on the first pass → always ask for the full check list.
+
+## 2026-12-13 (Sun, Minggu Depan 14–20 Des; Pratama, question_reveal, word subs, no B)
+- Sweeps 35 events (28 merged); outlet pages were 11–12 Dec stored copies. Ideas: ⭐ Minggu Depan 9/12, TPL Rp3,9 T 11, chip AI mobil 10, Nataru 9, BI-Rate 8; light FC 3 FIX (ECB dropped, BI time dropped, attributions). No pick by 14:00 → default #1.
+- #56 Minggu Depan "Tiga kabar besar, jatuh di satu hari" (77.5 s; FC full 1 FIX BPKP; QA PASS first pass). User live "Ok post and add to list" ~14:28 → scheduled at once, worked; live 19:00 (IG Dg4uLAyyX5U, YT dEElUBsmLK8). "add to list": only tempo.co blocked, already allowed.
+- Analyst W50: IG flat (937 views/week, reach <150 daily since 5 Dec) vs YT 6,005; Wapres 24 h IG 164 / 30.7%, YT 1,543. Recs: IG 12:30 slot test Tue/Thu, standard format default, block subs freeze (await user). 14–20 Dec schedule applied at 19:00 with block/standard (slot test not applied until user OK).
