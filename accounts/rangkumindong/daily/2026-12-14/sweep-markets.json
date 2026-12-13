@@ -1,0 +1,92 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-14",
+  "checked": [
+    "detikFinance finansial page (headlines to 12 Dec)",
+    "CNBC Indonesia market (search snippets only; section page not returned by search)",
+    "Bisnis market (weekly IHSG recap 12 Dec)",
+    "Kontan IHSG Monday 14 Dec preview",
+    "Antara ekonomi (rupiah/BI outlook 6 Dec)",
+    "Watch list found: IHSG close and foreign net sell · rupiah and BI RDG 15-16 Dec · Fed/US data · OJK free float (already known E1598) · fuel prices (known E1600) · PHK (known E1446/E1533) · oil · Anthropic lock-up",
+    "Storylines: msci-reclassification, rupiah, survival-mode, anthropic-ipo",
+    "Danantara/BUMN: no fresh December item found"
+  ],
+  "events": [
+    {
+      "date": "2026-12-12",
+      "category": "MKT",
+      "event": "Bisnis's weekly recap showed the IHSG lost about 4% over 7-11 December to close at 5,194.49, from 5,410.69 a week earlier, with foreign investors net selling Rp2.85 trillion on Friday alone.",
+      "key_numbers": "IHSG 5,194.49 (11 Dec) vs 5,410.69 (4 Dec) · weekly -4% · market cap Rp8,779 trillion vs Rp9,092 trillion (-3.44%) · foreign net sell Rp2.85 trillion on 11 Dec · 2026 YTD foreign net sell Rp104.61 trillion · average daily value Rp7.33 trillion (-38.01%)",
+      "storyline": "msci-reclassification",
+      "update_of": "E1595",
+      "status": "partial",
+      "sources": [
+        {"label": "Bisnis", "url": "https://market.bisnis.com/read/20261212/7/2028995/ihsg-sepekan-melemah-4-tertekan-hawkish-the-fed"},
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-ambles-4-sepekan-simak-sentimen-dan-rekomendasi-saham-untuk-senin-1412"}
+      ],
+      "why_it_matters": "About Rp313 trillion of market value vanished in one week and foreigners have sold over Rp100 trillion this year, which hits every stock investor and mutual fund holder.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Weekly recap carried by Bisnis, Kontan, detik and many regional outlets",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "MKT",
+      "event": "Ahead of the 15-16 December RDG, economists are split on whether Bank Indonesia will raise the BI-Rate by 25 bp to 6.25% or hold at 6.00%, as Fed hawkishness and a rupiah near Rp18,400 narrow BI's room.",
+      "key_numbers": "BI-Rate 6.00% (after +25 bp on 18 Nov) · Hans Kwee: 25 bp hike to 6.25% possible, hold also plausible (12 Dec) · Danamon's Irman Faiz expected 6.25% (6 Dec) · rupiah about Rp18,400/USD · JISDOR record low Rp18,431 (3 Dec) · FX reserves US$147.9 billion (5.2 months of imports) · Nov inflation 3.01% y/y · US-Indonesia rate spread 1.75 points",
+      "storyline": "rupiah",
+      "update_of": "E1624",
+      "status": "partial",
+      "sources": [
+        {"label": "Investor Trust", "url": "https://investortrust.id/market/125462/kenaikan-suku-bunga-the-fed-tekan-rupiah-bi-rate-desember-2026-diprediksi-bertahan"},
+        {"label": "Pasardana", "url": "https://pasardana.id/news/2026/12/10/the-fed-kerek-suku-bunga-rupiah-terancam-bi-kini-dihadapkan-pilihan-sulit"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5902787/ekonom-rupiah-berpeluang-menguat-ke-rp18100-rp18200-akhir-2026"}
+      ],
+      "why_it_matters": "The BI-Rate decision moves mortgage, loan and deposit rates and the rupiah, and this week's call is genuinely uncertain.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "RDG previews across Investor Trust, Pasardana, Kontan, regional outlets; CORE reportedly expects a hold at 6% (headline only)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "GLB",
+      "event": "Kontan's Monday preview listed US November CPI of 3.7% y/y, a US 10-year Treasury yield near 5% and a 1.1% jump in the dollar index to 105.71 after the Fed's 25 bp hike, as the main external pressures on the IHSG and rupiah.",
+      "key_numbers": "Fed funds 4.00-4.25% · Fed dot plot median 4.6% end-2027 (4.1% in Sept) · US Nov CPI 3.7% y/y, core 2.9% · US 10-year yield near 5% · DXY +1.1% to 105.71 · rupiah about Rp18,400",
+      "storyline": "rupiah",
+      "update_of": "E1625",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-ambles-4-sepekan-simak-sentimen-dan-rekomendasi-saham-untuk-senin-1412"},
+        {"label": "Pasardana", "url": "https://pasardana.id/news/2026/12/10/the-fed-kerek-suku-bunga-rupiah-terancam-bi-kini-dihadapkan-pilihan-sulit"}
+      ],
+      "why_it_matters": "Higher US rates and a stronger dollar pull money out of emerging markets like Indonesia and keep the rupiah weak.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "MKT",
+      "event": "Anthropic (ANT) closed Friday 11 December at US$121.64, and up to 303 million locked-up shares, about 25% of the roughly 1.22 billion freely traded shares, become sellable on Tuesday 15 December.",
+      "key_numbers": "ANT US$121.64 (11 Dec close) · up to 303 million shares unlock 15 Dec (174 million Class A, 129 million Class N) · about 25% of free float · IPO price US$83 · Nasdaq-100 entry 21 Dec, JPMorgan est. US$12.7 billion index-fund buying (about 104 million shares)",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1569",
+      "status": "upcoming",
+      "sources": [
+        {"label": "FinanceFeeds", "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"},
+        {"label": "HeyGoTrade", "url": "https://www.heygotrade.com/id/news/ipo-anthropic-303-juta-saham-lepas-lock-up/"}
+      ],
+      "why_it_matters": "A large share unlock can swing a hot new stock that many Indonesian retail investors follow.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Covered by several finance outlets; Indonesian coverage on HeyGoTrade",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Monday 14 Dec IHSG open/close not yet published at run time; E1623 covers the outlook only.",
+    "Oil conflict: Tirto/Reuters had Brent at US$89.02, down 1.29% in early trade 11 Dec, while known E1601 says Brent and WTI fell over 5% that day; worth re-checking the size of the drop.",
+    "IDX tighter IPO requirements (detikFinance headline 9 Dec) and OJK return of Rp28.8 million manipulation proceeds: headlines only, not opened.",
+    "No confirmation found of BPS releasing November trade data on 15 Dec; check the BPS schedule.",
+    "CNBC Indonesia and Bisnis section pages were not returned by search so only search snippets and article pages were used; money.kompas.com was blocked by robots (logged)."
+  ]
+}

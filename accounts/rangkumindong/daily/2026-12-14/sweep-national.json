@@ -1,0 +1,148 @@
+{
+  "area": "national",
+  "run_date": "2026-12-14",
+  "checked": ["detik homepage most-read (13 Dec)", "detikHot terpopuler (stale copy 10 Dec, entertainment only)", "CNN Indonesia nasional", "ANTARA terkini (search snippets)", "turnbackhoax/cek-fakta (not reached)", "watch list: disasters (Ciwidey helicopter crash, Jabodetabek floods), viral incidents (RANS influencer, Surabaya mall cleaner), crime (DSI), haji/umrah (none), education (none)", "storyline searches: kendari-papua-unrest, aceh-banjir-bener-meriah", "cnbcindonesia (no URL from search; skipped)"],
+  "events": [
+    {
+      "date": "2026-12-13",
+      "category": "NEWS",
+      "event": "An Army Aviation (Puspenerbad) Bell-412EP helicopter, registration HA-5176, crashed in Ciwidey, Bandung Regency, West Java, killing six of seven soldiers aboard.",
+      "key_numbers": "7 aboard · 6 dead · 1 injured (Lettu Cpn Wahyu) · Bell-412EP HA-5176, Skadron 11 · 13 Dec 2026",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Viva", "url": "https://www.viva.co.id/berita/nasional/1950463-update-helikopter-tni-ad-jatuh-di-ciwidey-6-personel-gugur-ini-identitas-korbannya"},
+        {"label": "CNN Indonesia", "url": "https://cnnindonesia.com/nasional/20261213181322-20-1438351/update-kecelakaan-helikopter-di-ciwidey-6-prajurit-tni-meninggal"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213202415-20-1438368/cerita-warga-lihat-heli-tni-berputar-dan-terbang-rendah-sebelum-jatuh"}
+      ],
+      "why_it_matters": "Deadliest military aviation accident in a while; the Army has not given a cause and witnesses say it flew low and circled first.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "detik homepage most-read #1, #2, #3, #5; CNN Indonesia 8+ items on 13 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "NEWS",
+      "event": "Nagita Slavina held a press conference defending RANS's roughly Rp14 billion in state-funded influencer/content contracts flagged by ICW, denying a rumoured Rp500 million-per-second Instagram Story rate.",
+      "key_numbers": "Rp14 billion total · 150+ outputs · ~1,500 clients since 2019 · rumoured Rp500 juta per second (denied) · partners: Kemendikbudristek, KKP, MD Media (Telkom/Telkomsel unit)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/ekonomi/20261213190653-92-1438359/nagita-slavina-buka-suara-soal-temuan-icw-jasa-influencer-rp14-miliar"},
+        {"label": "detikFinance", "url": "https://finance.detik.com/bursa-dan-valas/d-8796374/nagita-slavina-buka-bukaan-soal-heboh-jasa-influencer-dari-apbn"}
+      ],
+      "why_it_matters": "Shows how state budget money flows to celebrity-run agencies; ICW's original report details were not verified here.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik homepage headline 13 Dec; covered by CNN, JawaPos, Pikiran Rakyat, Akurat, Hops",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "ENV",
+      "event": "Heavy rain flooded parts of Jabodetabek: Parung Panjang (Bogor) reached about 1.5 m, Jambe (Tangerang) 70-120 cm with 100 families affected, and South Jakarta up to 90 cm at Mampang.",
+      "key_numbers": "Parung Panjang ~1.5 m · Jambe 70-120 cm, 100 KK (BPBD report 14:47 WIB) · Mampang 90 cm · Pondok Labu 80 cm · Pancoran cafe roof collapse",
+      "storyline": "",
+      "update_of": "E1621",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213194952-20-1438362/banjir-jambe-tangerang-capai-120-cm-100-kk-dievakuasi"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213183151-20-1438352/sejumlah-wilayah-jaksel-banjir-ketinggian-air-di-mampang-capai-90-cm"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213165338-20-1438337/banjir-rendam-parung-panjang-hingga-15-meter-warga-dievakuasi"}
+      ],
+      "why_it_matters": "BMKG already warned of heavy rain across Java (E1648); more flooding likely this week.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "5 CNN Indonesia items 13 Dec; Republika, Media Indonesia coverage",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "NEWS",
+      "event": "A fourth group of North Sumatran victims of the Wamena unrest, including two seriously injured, was flown home to North Sumatra.",
+      "key_numbers": "4th repatriation wave · 2 seriously injured · earlier: 644 North Sumatrans flown home (12 Dec, E1644)",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1644",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213153031-20-1438316/2-korban-luka-berat-kerusuhan-wamena-dipulangkan-ke-sumut"}
+      ],
+      "why_it_matters": "Continuing aftermath of the Wamena unrest; no new official death toll found.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "POL",
+      "event": "KPK responded to questions about new Vice President Amran Sulaiman's track record, saying it should be 'safe, insya Allah'.",
+      "key_numbers": "",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1605",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213200054-12-1438365/kpk-respons-soal-rekam-jejak-wapres-amran-insya-allah-aman"}
+      ],
+      "why_it_matters": "Public vetting of the new VP; details unread, only headline seen.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "NEWS",
+      "event": "Bareskrim seized 23 assets worth about Rp10 billion in the DSI investment fraud case.",
+      "key_numbers": "23 assets · ~Rp10 billion (headline only)",
+      "storyline": "online-scams",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213164913-12-1438336/bareskrim-sita-23-aset-rp10-miliar-terkait-kasus-investasi-bodong-dsi"}
+      ],
+      "why_it_matters": "Victim recovery in an investment scam; article could not be opened, numbers from headline only.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "NEWS",
+      "event": "Police said a one-way traffic system sped up the return of Haul Guru Sekumpul pilgrims in Martapura, South Kalimantan; the Kapolda thanked an estimated 5 million attendees.",
+      "key_numbers": "~5 million jamaah (Kapolda, per ANTARA Kalsel) · haul ke-22 on 13 Dec",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "ANTARA Kalsel", "url": "https://kalsel.antaranews.com/amp/berita/498199/kapolda-terima-kasih-atas-ketertiban-5-juta-jamaah-sekumpul"},
+        {"label": "TvOne", "url": "https://www.tvonenews.com/berita/402179-jutaan-jamaah-ikuti-haul-guru-sekumpul-kemacetan-bisa-terurai-jelang-dini-hari-setelah-polisi-terapkan-one-way"}
+      ],
+      "why_it_matters": "One of Indonesia's largest religious gatherings; the 5 million figure is a police estimate, and snippet-based only.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "ANTARA Kalsel and ANTARA national coverage",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "NEWS",
+      "event": "A viral video of a Surabaya mall cleaner confronting a woman who scolded her in a toilet ended with the cleaner receiving an award.",
+      "key_numbers": "",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213153333-20-1438319/viral-ditegur-sales-di-toilet-mal-petugas-kebersihan-raih-penghargaan"}
+      ],
+      "why_it_matters": "Feel-good viral incident, low-stakes; involves private individuals.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": [
+    "Cause of the Ciwidey Bell-412 crash and purpose of the flight not stated; investigation ongoing",
+    "ICW's original Rp14 billion RANS finding (agency, dates, breakdown) not seen",
+    "DSI seizure article blocked (see blocked-domains.txt); no numbers beyond headline",
+    "CNBC Indonesia and turnbackhoax/cek-fakta pages not reached; no hoax debunk data today",
+    "No newer official Wamena/Kendari toll or Bener Meriah update found for 12-13 Dec"
+  ]
+}

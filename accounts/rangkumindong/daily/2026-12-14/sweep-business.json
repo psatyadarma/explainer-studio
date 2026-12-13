@@ -1,0 +1,100 @@
+{
+  "area": "business",
+  "run_date": "2026-12-14",
+  "checked": ["WebSearch+WebFetch cnbcindonesia.com/tech (fresh to 13 Dec)", "inet.detik.com (stored copy, ~12 Dec, stale)", "katadata/bisnis/cnnindonesia/dailysocial section pages not reached (no search result URL handed)", "storyline searches: nvidia-huang-probe, anthropic-ipo, online-scams, chip-ram-prices", "watch list found: data leaks, AI chips, telco, Harbolnas/e-commerce, ojol Perpres", "not found fresh: GoTo/Grab funding, Coretax, SATUSEHAT, app outages"],
+  "events": [
+    {
+      "date": "2026-12-12",
+      "category": "TECH",
+      "event": "US researcher Eaton Zveare disclosed bugs in immigration systems of six countries (Nigeria, Ethiopia, Ghana, Zambia, Fiji, Sri Lanka) that exposed passport and visa data, including that of Bill Gates, Sam Altman and Prince Harry.",
+      "key_numbers": "6 countries · Nigeria: ~830,000 passports and 400,000+ visa applications · other countries 'millions' of records (unspecified) · Nigeria says leak happened 2025 · researcher says all flaws now fixed",
+      "storyline": "crypto-hacks",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Media Indonesia", "url": "https://mediaindonesia.com/internasional/966655/celah-keamanan-imigrasi-6-negara-dibobol-data-paspor-pangeran-harry-hingga-bill-gates-bocor"},
+        {"label": "CNBC Indonesia (headline, tech page)", "url": "https://www.cnbcindonesia.com/tech"},
+        {"label": "detikInet (headline)", "url": "https://inet.detik.com/"}
+      ],
+      "why_it_matters": "Even celebrity passport data sat behind weak government systems, a reminder of how safe our own immigration and ID data really are.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech list and detikInet feed, many outlets 11-13 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "TECH",
+      "event": "Nvidia will lease rather than sell its Vera Rubin AI systems to regional cloud providers and keep ownership, to curb chip smuggling to China, per Jensen Huang's prepared statement to the House Intelligence Committee.",
+      "key_numbers": "Lease model starting with Vera Rubin · cloud providers must list end users and get US Commerce licence before remote access · physical inspections planned · detikInet most-read #4",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1613",
+      "status": "verified",
+      "sources": [
+        {"label": "Telset", "url": "https://telset.id/news/ai/nvidia-sewakan-chip-ai-vera-rubin-bukan-jual-demi-cegah-penyelundupan"},
+        {"label": "Kompas Tekno (search result)", "url": "https://tekno.kompas.com/read/2026/12/13/08020097/nvidia-siapkan-strategi-baru-cegah-penyelundupan-chip-ke-china"},
+        {"label": "detikInet (most-read list)", "url": "https://inet.detik.com/"}
+      ],
+      "why_it_matters": "It changes how AI chips reach the market, which feeds into data-centre costs and the chip and RAM price squeeze consumers feel.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet terpopuler #4",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "TECH",
+      "event": "Telkomsel forecast Christmas and New Year 2026 data traffic up to 10.1% above normal, with online gaming rising most.",
+      "key_numbers": "Total 71.08 PB (+10.1%) · video streaming 27.5 PB (+16.2%) · social media 16.3 PB (+12.1%) · e-commerce 1.4 PB (+24.6%) · gaming 1.4 PB (+55.4%) · 8,000+ 5G BTS · 4G covers 97%+ of population",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://cnbcindonesia.com/tech/20261213195858-37-793749/pemerintah-dorong-keandalan-infrastruktur-telekomunikasi-digital"}
+      ],
+      "why_it_matters": "Shows what Indonesians do online over the holidays and whether networks can hold up when everyone streams and plays at once.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "TECH",
+      "event": "Komdigi said its Rp100,000 100 Mbps fixed wireless internet programme on the 1.4 GHz band has reached 614,870 subscribers, as it also added 700 MHz and 2.6 GHz spectrum.",
+      "key_numbers": "614,870 subscribers · Rp100,000/month for up to 100 Mbps · 1.4 GHz service in Sulawesi, Kalimantan, Sumatra, Maluku, Papua",
+      "storyline": "telco-ai-tokens",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://cnbcindonesia.com/tech/20261213195858-37-793749/pemerintah-dorong-keandalan-infrastruktur-telekomunikasi-digital"},
+        {"label": "Warta Ekonomi (search result)", "url": "https://wartaekonomi.co.id/read651726/komdigi-sebut-internet-murah-14-ghz-tembus-614870-pelanggan"}
+      ],
+      "why_it_matters": "Home internet at Rp100 thousand a month would cut a big household bill if it reaches your area.",
+      "signals": {"spreading": 0, "wallet": 2, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "TECH",
+      "event": "Anthropic's first IPO lock-up expires on 15 December, a day after it joined the Russell 1000, making up to 303 million shares sellable.",
+      "key_numbers": "303M shares unlock 15 Dec · further 706M shares from Jan to early Feb 2027 · ANT closed $116.80 on 8 Dec vs $83 IPO price · Russell 1000 entry effective 14 Dec open, $17.9B investable cap threshold",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1634",
+      "status": "upcoming",
+      "sources": [
+        {"label": "HeyGoTrade (citing Motley Fool, FTSE Russell)", "url": "https://www.heygotrade.com/id/news/ipo-anthropic-303-juta-saham-lepas-lock-up/"},
+        {"label": "Investing.com Indonesia (search result)", "url": "https://id.investing.com/news/stock-market-news/sahamsaham-yang-perlu-diperhatikan-pekan-ini-1418-desember-2026-3151969"}
+      ],
+      "why_it_matters": "A big batch of shares becoming sellable can swing the price of the most-watched AI IPO of the year.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Only 5 events (Monday, stale detik copy, katadata/bisnis/cnnindonesia/dailysocial section pages not fetched)",
+    "CNBC headlines not opened: Bill Gates warning of cyberattack 'tsunami' (13 Dec), neighbouring country attacked every 6 minutes, 'Android ditinggalkan' (12 Dec)",
+    "Pikiran Rakyat headline: DDR5 chip prices fell 5 weeks in a row but shop RAM not cheaper; could not open for numbers (chip-ram-prices)",
+    "Jawapos headline: online scam losses Rp9.1 trillion; not opened (online-scams)",
+    "Canva AI claim and OpenAI water-per-answer claim on detikInet most-read list, not checked"
+  ]
+}

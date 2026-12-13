@@ -1,0 +1,124 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-14",
+  "checked": [
+    "detik news.detik.com front page (stored copy, snapshot 13 Dec)",
+    "CNN Indonesia nasional/politik (stored copy, newest items 12 Dec)",
+    "Antara politik (search snippets only, page not fetched)",
+    "Tempo politik (search snippets only, page not fetched)",
+    "watch list found: Wapres/Istana (Amran), reshuffle speculation, KPK, Polri, TNI",
+    "watch list not seen in headlines: MK, MA verdicts, DPD, KY, KPU/Bawaslu, Komnas HAM, demonstrations, UMP",
+    "storyline searches: listyo-sigit-penyadapan, kendari-papua-unrest, corruption-cases (KPK), RUU Perampasan Aset",
+    "storylines not searched: gibran-ijazah-mk, pengadaan-480t, definisi-korupsi, mbg-food-safety"
+  ],
+  "events": [
+    {
+      "date": "2026-12-13",
+      "category": "NEWS",
+      "event": "An Army Aviation (TNI AD) Bell-412EP helicopter crashed in Ciwidey, Kabupaten Bandung, killing six of seven personnel aboard; TNI AD says the cause is still to be investigated.",
+      "key_numbers": "7 aboard · 6 dead · 1 survivor in intensive care · Bell-412EP HA-5176, Skadron 11/AAJ Puspenerbad · 13 Dec 2026",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261213181322-20-1438351/update-kecelakaan-helikopter-di-ciwidey-6-prajurit-tni-meninggal"},
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8796286/tni-ad-selidiki-penyebab-heli-jatuh-di-ciwidey-bandung"}
+      ],
+      "why_it_matters": "Six soldiers died in a military aircraft crash, and the cause has not been explained.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Several items on the detik news front page (13 Dec); covered by CNN, CNBC, Liputan6",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "POL",
+      "event": "Polda Metro Jaya suspended the detention of PT Pertamina Hulu Energi president director Sunaryanto, a suspect in an ITE Law case, at the request of PHE's president commissioner.",
+      "key_numbers": "Arrested 3 Dec 2026 at Soekarno-Hatta · detention suspended 12 Dec · complaint filed by 7 commissioners under a special power of attorney dated 30 Nov · cited: Art. 48 jo. 32 ITE Law and/or Art. 259 KUHP",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8794628/polda-metro-tangguhkan-penahanan-dirut-pertamina-hulu-energi"},
+        {"label": "Okezone", "url": "https://news.okezone.com/read/2026/12/12/337/3259474/polda-metro-tangguhkan-penahanan-dirut-pertamina-hulu-energi-sunaryanto"}
+      ],
+      "why_it_matters": "A state-oil subsidiary's own board reported its CEO to police over a leaked closed meeting, which raises governance questions at a major energy company.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Top-5 on detik news front page (13 Dec)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "POL",
+      "event": "KPK said it has confirmed witness accounts that regional ATR/BPN land office heads allegedly gave money to suspect AS, a former Kebumen regent, in the Summarecon HGB bribery case; three Kakanwil (Riau, Kepulauan Riau, Aceh) were examined on 11 December.",
+      "key_numbers": "8 suspects from the 14 Sep 2026 sting (OTT) · 3 Kakanwil examined 11 Dec plus 5 other witnesses · amounts not disclosed",
+      "storyline": "corruption-cases",
+      "update_of": "E1610",
+      "status": "partial",
+      "sources": [
+        {"label": "tvOne News", "url": "https://www.tvonenews.com/berita/483419-kpk-dalami-dugaan-tiga-kakanwil-bpn-beri-uang-ke-tersangka-as"},
+        {"label": "Infoaceh", "url": "https://www.infoaceh.net/2026/12/13/kakanwil-bpn-aceh-arinaldi-diperiksa-kpk-terkait-kasus-suap-hgb/"}
+      ],
+      "why_it_matters": "The probe is moving from the suspects to senior land-office officials, which shows how far the land-permit bribery may reach.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "POL",
+      "event": "Newly sworn-in Vice President Amran Sulaiman went to the Agriculture Ministry on Saturday morning and then flew to Makassar and Wamena, and said earlier that the choice of his successor as Agriculture Minister is Prabowo's decision.",
+      "key_numbers": "Sworn in 11 Dec 2026 for the rest of the 2024-2029 term · first trips as VP: Makassar, Wamena (Papua)",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1631",
+      "status": "partial",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/politik"}
+      ],
+      "why_it_matters": "Who takes over Agriculture, which runs rice and food-price policy, is the first cabinet slot to watch after the VP change.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Three Amran items among the top 14 on the detik news front page (13 Dec)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "POL",
+      "event": "Prabowo claimed that free-meal (MBG) poisoning cases have fallen since ex-Kapolri Listyo Sigit was arrested in the wiretapping and treason case, and said he suspects a link between Listyo and the poisonings; no evidence was published in the headline coverage.",
+      "key_numbers": "Statement reported by CNN Indonesia on 11 Dec 2026 · figures on the claimed fall not seen",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/politik"}
+      ],
+      "why_it_matters": "A president linking a police case to the school-meal poisonings is a big claim that touches a program that feeds millions of children.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 0, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "POL",
+      "event": "Former Supreme Court (MA) chief justice Muhammad Syarifuddin, who led the court from 2020 to 2024, died in Jakarta at age 72.",
+      "key_numbers": "Chief justice 2020-2024 (14th MA chair) · age 72 · died 12 Dec 2026",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261212075327-20-1437973/mantan-ketua-ma-muhammad-syarifuddin-meninggal-dunia"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/20261212160538-4-793603/ketua-ma-2020-2024-m-syarifuddin-meninggal-dunia-berikut-profilnya"}
+      ],
+      "why_it_matters": "An obituary for a former head of the country's top court; low value as an explainer.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Neither CNN politik nor the detik front page had items dated 14 Dec (stored copies from 12-13 Dec); Antara and Tempo section pages were not fetched (no URL returned by search), so Monday's news is not covered.",
+    "RUU Perampasan Aset must be passed by 15 Dec (already tracked as E1452/E1578); no new development found, worth checking in the Monday plenary.",
+    "Kendari-Papua: sources say 17 suspects (kumparan) but I could not confirm the date or whether it is new versus E1508/E1646; not reported.",
+    "Reshuffle speculation after the VP vote (Tempo, Wartaekonomi snippets) is unconfirmed; no official statement seen.",
+    "Storylines gibran-ijazah-mk, pengadaan-480t, definisi-korupsi and mbg-food-safety were not searched separately."
+  ]
+}
