@@ -34,6 +34,7 @@ _One dated line per piece of feedback about topics or angles. The coordinator ap
 - 2026-12-02: No pick by 14:00 (default ⭐ #1 daging MBG Cirebon used, not a preference). ~18:41 said "K to post" after the 18:40 default post was held.
 - 2026-12-03: Picked #5 (rupiah tembus Rp18.400, 8/12, wallet) over the ⭐ #1 (Kendari hoax, 10/12) on politics Thursday. Said: "focus on the impact" and "we got traction whenever it's related to important things about the govt" — favour impact on people + what the government/BI does about it.
 - 2026-12-07: Picked #2 (Bitcoin jatuh 12% sehari / komputer kuantum, crypto/tech explainer, 10/12) over the recommended #1 (tahu-tempe mogok, kedelai, 11/12) on markets Monday, and said "ok to post" in the same reply (~early morning). Crypto topics picked again (cf. Binance, Ledger).
+- 2026-12-13: No pick by 14:00 (default ⭐ #1 Minggu Depan 14-20 Des used, not a preference). ~14:28 said "Ok post and add to list" on the finished video (nothing new to add: only tempo.co was blocked, already allowed).
 
 ## What the audience shows
 _Written by the analyst each Sunday from real IG/YT numbers (W49, 6 Dec). The writer weighs this next to the user's picks; it is a tiebreaker, not an override._
