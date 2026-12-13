@@ -1,0 +1,134 @@
+{
+ "direction": "[clear, quick, neutral, no advice]",
+ "voice": "male:Pratama",
+ "format": "minggu_depan",
+ "hook_style": "question_reveal",
+ "subs": "word",
+ "storytelling": false,
+ "storyline": "minggu-depan; rupiah; mbg-food-safety",
+ "part": null,
+ "disclaimer": null,
+ "title_card_a": "3 KABAR, 1 HARI / HARI APA?",
+ "reveal": "Rabu 16 Des: pengumuman BI-Rate (RDG 15-16 Des), hari terakhir Harbolnas (10-16 Des), sidang perdana kasus motor listrik BGN di PN Jakarta Pusat. Revealed at w1 (~65 % of runtime).",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, quick]",
+   "text": "Tiga kabar besar, jatuh di satu hari. Hari apa?",
+   "say": "Tiga kabar besar, jatuh di satu hari. Hari apa?"
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing]",
+   "text": "Satu soal bunga, satu soal belanja, satu di pengadilan.",
+   "say": "Satu soal bunga, satu soal belanja, satu di pengadilan."
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "i1",
+   "tag": "[leaning in]",
+   "text": "Kita cek hari per hari. Yang paling padat, di akhir.",
+   "say": "Kita cek hari per hari. Yang paling padat, di akhir."
+  },
+  {
+   "id": "s1",
+   "tag": "[matter-of-fact, quick]",
+   "text": "Selasa, 15 Desember: Bank Indonesia mulai rapat dua hari.",
+   "say": "Selasa, lima belas Desember: Bank Indonesia mulai rapat dua hari."
+  },
+  {
+   "id": "s2",
+   "tag": "[explaining]",
+   "text": "Bunga acuannya sekarang 6 persen, setelah naik November lalu.",
+   "say": "Bunga acuannya sekarang enam persen, setelah naik November lalu."
+  },
+  {
+   "id": "j1",
+   "tag": "[upbeat]",
+   "text": "Jumat, 18 Desember: truk besar mulai dibatasi di jalan.",
+   "say": "Jumat, delapan belas Desember: truk besar mulai dibatasi di jalan."
+  },
+  {
+   "id": "j2",
+   "tag": "[explaining, quick]",
+   "text": "Truk tiga sumbu ke atas, sampai 5 Januari. Angkutan sembako dan BBM dikecualikan.",
+   "say": "Truk tiga sumbu ke atas, sampai lima Januari. Angkutan sembako dan, Be Be Em, dikecualikan."
+  },
+  {
+   "id": "n1",
+   "tag": "[serious]",
+   "text": "Kenapa? Libur Nataru. Kemenhub perkirakan 127,78 juta orang bepergian.",
+   "say": "Kenapa? Libur Nataru. Kemenhub perkirakan seratus dua puluh tujuh koma tujuh delapan juta orang bepergian."
+  },
+  {
+   "id": "n2",
+   "tag": "[emphatic]",
+   "text": "Puncaknya Kamis, 24 Desember: 20,95 juta orang berangkat. Dalam. Satu. Hari.",
+   "say": "Puncaknya Kamis, dua puluh empat Desember: dua puluh koma sembilan lima juta orang berangkat. Dalam. Satu. Hari."
+  },
+  {
+   "id": "t1",
+   "tag": "[shift, leaning in]",
+   "text": "Tapi hari paling padat minggu ini justru di tengah.",
+   "say": "Tapi... hari paling padat minggu ini justru di tengah."
+  },
+  {
+   "id": "w1",
+   "tag": "[reveal, slower]",
+   "text": "Rabu, 16 Desember.",
+   "say": "Rabu, enam belas Desember."
+  },
+  {
+   "id": "w2",
+   "tag": "[serious, quick]",
+   "text": "Satu: BI umumkan bunga acuan. Tahan di 6 persen, atau naik lagi?",
+   "say": "Satu: Be I umumkan bunga acuan. Tahan di enam persen, atau naik lagi?"
+  },
+  {
+   "id": "w3",
+   "tag": "[upbeat]",
+   "text": "Dua: hari terakhir Harbolnas. Target pemerintah Rp40 triliun.",
+   "say": "Dua: hari terakhir Harbolnas. Target pemerintah empat puluh triliun rupiah."
+  },
+  {
+   "id": "w4",
+   "tag": "[serious, neutral]",
+   "text": "Tiga: sidang perdana kasus motor listrik BGN. Lima terdakwa.",
+   "say": "Tiga: sidang perdana kasus motor listrik, Be Ge En. Lima terdakwa."
+  },
+  {
+   "id": "w5",
+   "tag": "[matter-of-fact]",
+   "text": "Kata Kejagung, kerugian negaranya Rp863,8 miliar.",
+   "say": "Kata Kejagung, kerugian negaranya delapan ratus enam puluh tiga koma delapan miliar rupiah."
+  },
+  {
+   "id": "w6",
+   "tag": "[neutral]",
+   "text": "Salah satu terdakwanya kolonel TNI. Jadi, ada hakim militer di majelisnya.",
+   "say": "Salah satu terdakwanya kolonel, Te En I. Jadi, ada hakim militer di majelisnya."
+  },
+  {
+   "id": "cta",
+   "tag": "[playful, asking the viewer]",
+   "text": "Dari tiga kabar Rabu ini, mana yang paling kamu tunggu? Komen alasannya!",
+   "say": "Dari tiga kabar Rabu ini, mana yang paling kamu tunggu? Komen alasannya!"
+  },
+  {
+   "id": "end",
+   "tag": "[friendly, upbeat]",
+   "text": "Follow biar nggak ketinggalan!",
+   "say": "Follow biar nggak ketinggalan!"
+  }
+ ],
+ "tail": 1.2,
+ "end_card": {
+  "text": "Follow Rangkumin Dong",
+  "spoken": true
+ },
+ "hook_pick": "hooks-review.md PICK A = hooks.md candidate 1 (h1-h2). No hook_b (hook_b empty, standing rule 9 Nov)."
+}

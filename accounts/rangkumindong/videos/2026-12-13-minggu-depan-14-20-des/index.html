@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Minggu Depan 14-20 Des: hari apa paling padat? — Rangkumin Dong</title>
+<link rel="stylesheet" href="../../../../styles/sticker/sticker.css">
+<script src="../../../../styles/sticker/sticker.js"></script>
+<script>window.SUB_MODE = "word"; window.SUB_LEAD = 0.0; /* last word-mode QA (11 Des, Pratama) passed at lead 0 */</script>
+<script src="build/timing.js"></script>
+<style>
+  .zone { position: absolute; width: 1080px; height: 1920px; }
+  .big { font-weight: 900; letter-spacing: -6px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 26px 18px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; font-variant-numeric: tabular-nums; }
+  .chip small { display: block; font-weight: 700; font-size: 26px; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .chip.g { background: #2E9E5B; color: #fff; }
+  .chip.g small { color: #E4F4EA; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 28px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stampx small { display: block; font-size: .42em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .stampx.s { color: var(--slate); border-color: var(--slate); }
+  .lbar { background: var(--ink); color: var(--hi); font-weight: 900; font-size: 44px; letter-spacing: 3px; padding: 8px 22px 12px; border-radius: 8px; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 60px; letter-spacing: -1px; padding: 12px 30px 16px; border-radius: 18px; white-space: nowrap; text-align: center; }
+  .day b { color: var(--hi); }
+  .day small { display: block; font-size: 26px; font-weight: 800; color: #C9D3DC; letter-spacing: 0; }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 28px; padding: 4px 14px 7px; border-radius: 10px; letter-spacing: .5px; white-space: nowrap; }
+  .tc { font-weight: 900; font-size: 74px; letter-spacing: -1px; line-height: 1; padding: 14px 34px 24px; border-radius: 26px; white-space: nowrap; }
+  .tc.k { background: var(--ink); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  .tc.a { background: var(--accent); color: #fff; box-shadow: 0 0 0 10px #fff, 0 20px 30px rgba(27,36,48,.25); }
+  /* week strip tiles */
+  .wk { position: absolute; width: 860px; height: 200px; }
+  .tile { position: absolute; top: 0; width: 106px; height: 150px; border-radius: 16px; background: #fff; border: 6px solid #1B2430;
+          box-shadow: 0 0 0 5px #fff, 0 10px 16px rgba(27,36,48,.18); text-align: center; overflow: hidden; }
+  .tile .f { position: absolute; inset: 0; background: var(--slate); color: #fff; font-weight: 900; font-size: 84px; line-height: 138px; }
+  .tile .hd { background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; padding: 6px 0 8px; letter-spacing: 1px; }
+  .tile .n { font-weight: 900; font-size: 56px; letter-spacing: -2px; margin-top: 12px; line-height: 1; }
+  .tile.quiet .hd { background: #9FB0BF; } .tile.quiet .n { color: #9FB0BF; }
+  .tile.hot .hd { background: var(--accent); }
+  .bigtile { width: 380px; height: 330px; border-radius: 30px; background: #fff; border: 9px solid #1B2430; overflow: hidden; text-align: center;
+             box-shadow: 0 0 0 8px #fff, 0 18px 28px rgba(27,36,48,.25); }
+  .bigtile .hd { background: var(--accent); color: #fff; font-weight: 900; font-size: 60px; padding: 12px 0 18px; letter-spacing: 2px; }
+  .bigtile .n { font-weight: 900; font-size: 150px; letter-spacing: -6px; line-height: 1; margin-top: 18px; }
+  .ghostt { width: 300px; height: 280px; border: 9px dashed #9FB0BF; border-radius: 28px; background: rgba(255,255,255,.75); text-align: center; }
+  .ghostt .hd { font-weight: 900; font-size: 46px; color: var(--slate); margin-top: 26px; letter-spacing: 2px; }
+  .ghostt .n { font-weight: 900; font-size: 120px; letter-spacing: -4px; line-height: 1; color: var(--accent); margin-top: 6px; }
+  .bar { position: absolute; height: 70px; border-radius: 14px; background: #C9D3DC; border: 7px solid #1B2430; overflow: hidden; }
+  .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); }
+  .dbar { display: flex; align-items: center; gap: 18px; }
+  .beat { font-weight: 900; font-size: 120px; letter-spacing: -4px; color: var(--ink); white-space: nowrap; }
+  #part { position: absolute; left: 60px; top: 204px; z-index: 5; background: var(--ink); color: #fff; font-weight: 900; font-size: 30px;
+          padding: 4px 16px 7px; border-radius: 12px; letter-spacing: 1px; }
+  #part b { color: var(--hi); }
+  #endcard { position: absolute; inset: 0; z-index: 8; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 22px; background: var(--paper); opacity: 0; }
+  #endcard .logo { background: var(--accent); color: #fff; font-weight: 900; font-size: 116px; letter-spacing: -4px;
+                   padding: 30px 58px 40px; border-radius: 44px; line-height: .95; text-align: center; transform: rotate(-3deg); }
+  #endcard .tl2 { font-weight: 800; font-size: 54px; color: var(--slate); }
+  #endcard .h { font-weight: 900; font-size: 50px; background: var(--ink); color: #fff; padding: 12px 26px; border-radius: 16px; }
+  #endcard .src { font-weight: 700; font-size: 28px; color: var(--slate); margin-top: 6px; text-align: center; line-height: 1.4; max-width: 860px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- z0: hook (question_reveal). Title card is the cover from frame 0 -->
+    <div id="z0" class="zone" style="left:0; top:0;">
+      <div id="hT1" class="abs tc a" style="left:540px; top:390px; font-size:100px;">3 KABAR, 1 HARI</div>
+      <div id="hT2" class="abs tc k" style="left:540px; top:530px; font-size:92px;">HARI APA?</div>
+      <div id="hWk" class="abs ill" style="left:540px; top:700px; font-size:32px;">MINGGU INI · 14–20 DESEMBER</div>
+      <div id="hStrip" class="wk" style="left:110px; top:790px;"></div>
+      <div id="hS1" class="abs sticker-svg" style="left:300px; top:1110px;"></div>
+      <div id="hS2" class="abs sticker-svg" style="left:540px; top:1110px;"></div>
+      <div id="hS3" class="abs sticker-svg" style="left:780px; top:1110px;"></div>
+    </div>
+
+    <!-- zT: tagline -->
+    <div id="zT" class="zone" style="left:1240px; top:0;">
+      <div id="stamp" class="abs stamp sticker" style="left:540px; top:860px; font-size:110px;">Rangkumin dong!</div>
+    </div>
+
+    <!-- zW: week strip (i1, t1, w1) -->
+    <div id="zW" class="zone" style="left:2480px; top:0;">
+      <div id="wHd" class="abs lbar" style="left:540px; top:440px;">MINGGU INI · 14–20 DES</div>
+      <div id="wStrip" class="wk" style="left:110px; top:560px;"></div>
+      <div id="wTag" class="abs chip" style="left:600px; top:860px; font-size:44px;">yang paling padat → di akhir</div>
+      <div id="wQ" class="abs chip" style="left:540px; top:860px; font-size:52px; background:var(--hi);">paling padat: di tengah?</div>
+      <div id="wBig" class="abs bigtile" style="left:540px; top:1030px;"><div class="hd">RABU</div><div class="n">16</div><div style="font-weight:900; font-size:40px; color:var(--slate);">DESEMBER</div></div>
+      <div id="wS1" class="abs sticker-svg" style="left:330px; top:850px;"></div>
+      <div id="wS2" class="abs sticker-svg" style="left:540px; top:820px;"></div>
+      <div id="wS3" class="abs sticker-svg" style="left:750px; top:850px;"></div>
+    </div>
+
+    <!-- zS: Selasa 15 Des, RDG -->
+    <div id="zS" class="zone" style="left:3720px; top:0;">
+      <div id="sD" class="abs day" style="left:540px; top:420px;">SELASA <b>15 DES</b></div>
+      <div id="sB" class="abs sticker-svg" style="left:300px; top:720px;"></div>
+      <div id="sBL" class="abs ill" style="left:300px; top:880px;">Bank Indonesia</div>
+      <div id="sR" class="abs chip" style="left:720px; top:700px; font-size:52px;">RDG<small>rapat 2 hari · 15–16 Des</small></div>
+      <div id="sLab" class="abs ill" style="left:540px; top:990px; font-size:30px;">BI-Rate sekarang</div>
+      <div id="sCt" class="abs big" style="left:540px; top:1110px; font-size:170px; color:var(--accent);"><span id="sCtv">0,00</span>%</div>
+      <div id="sUp" class="abs chip" style="left:740px; top:860px; font-size:40px; background:var(--hi);">+0,25<small>naik, RDG Nov</small></div>
+    </div>
+
+    <!-- zJ: Jumat 18 Des, truk dibatasi -->
+    <div id="zJ" class="zone" style="left:0; top:2400px;">
+      <div id="jD" class="abs day" style="left:540px; top:420px;">JUMAT <b>18 DES</b></div>
+      <div id="jT" class="abs sticker-svg" style="left:500px; top:690px;"></div>
+      <div id="jSb" class="abs chip" style="left:790px; top:540px; font-size:44px;">3 sumbu+</div>
+      <div id="jX" class="abs stampx" style="left:560px; top:700px; font-size:84px; transform:rotate(-8deg)">DIBATASI</div>
+      <div id="jBar" class="abs dbar" style="left:540px; top:920px;"><div class="chip" style="font-size:48px;">18 DES</div><div id="jAr" style="width:120px; height:12px; background:#1B2430; border-radius:6px;"></div><div class="chip" style="font-size:48px; background:var(--hi);">5 JAN</div></div>
+      <div id="jEx" class="abs ill" style="left:540px; top:1050px; font-size:30px;">dikecualikan</div>
+      <div id="jE1" class="abs chip g" style="left:380px; top:1150px; font-size:46px;">✓ sembako</div>
+      <div id="jE2" class="abs chip g" style="left:700px; top:1150px; font-size:46px;">✓ BBM</div>
+    </div>
+
+    <!-- zN: Nataru look ahead -->
+    <div id="zN" class="zone" style="left:1240px; top:2400px;">
+      <div id="nK" class="abs headline" style="left:540px; top:420px; font-size:110px;"><span class="acc">KENAPA?</span></div>
+      <div id="nL" class="abs stampx" style="left:540px; top:560px; font-size:70px; transform:rotate(-3deg)">LIBUR NATARU</div>
+      <div id="nCt" class="abs big" style="left:540px; top:740px; font-size:130px; letter-spacing:-4px;"><span id="nCtv">0,00</span> juta</div>
+      <div id="nCl" class="abs ill" style="left:540px; top:840px;">orang bepergian · perkiraan Kemenhub</div>
+      <div id="nBar" class="bar" style="left:160px; top:900px; width:760px;"><i id="nBi" style="width:0"></i></div>
+      <div id="nG" class="abs ghostt" style="left:280px; top:1150px;"><div class="hd">KAMIS</div><div class="n">24</div><div style="font-weight:900; font-size:30px; color:var(--slate);">DES · puncak</div></div>
+      <div id="nPk" class="abs chip" style="left:690px; top:1090px; font-size:70px; color:var(--accent);">20,95 juta<small>berangkat · perkiraan Kemenhub</small></div>
+      <div id="nB1" class="abs beat" style="left:520px; top:1050px;">DALAM.</div>
+      <div id="nB2" class="abs beat" style="left:520px; top:1050px;">SATU.</div>
+      <div id="nB3" class="abs beat" style="left:520px; top:1050px; color:var(--accent);">HARI.</div>
+    </div>
+
+    <!-- zR: w2 BI-Rate -->
+    <div id="zR" class="zone" style="left:2480px; top:2400px;">
+      <div id="rHd" class="abs lbar" style="left:540px; top:420px;">1 · BUNGA ACUAN BI</div>
+      <div id="rDl" class="abs sticker-svg" style="left:540px; top:700px;"></div>
+      <div id="rA" class="abs chip" style="left:320px; top:1000px; font-size:64px;">TAHAN<small>di 6%</small></div>
+      <div id="rB" class="abs chip" style="left:760px; top:1000px; font-size:64px;">NAIK<small>lagi?</small></div>
+      <div id="rVs" class="abs big" style="left:540px; top:1000px; font-size:70px; color:var(--slate);">atau</div>
+      <div id="rL" class="abs ill" style="left:540px; top:1150px;">diumumkan Rabu 16 Des</div>
+    </div>
+
+    <!-- zH: w3 Harbolnas -->
+    <div id="zH" class="zone" style="left:3720px; top:2400px;">
+      <div id="haHd" class="abs lbar" style="left:540px; top:420px;">2 · HARBOLNAS</div>
+      <div id="haC" class="abs sticker-svg" style="left:330px; top:720px;"></div>
+      <div id="haLast" class="abs stampx" style="left:730px; top:690px; font-size:62px; transform:rotate(4deg)">HARI<br>TERAKHIR<small>10–16 Des</small></div>
+      <div id="haL" class="abs ill" style="left:540px; top:960px; font-size:30px;">target pemerintah</div>
+      <div id="haCt" class="abs big" style="left:540px; top:1090px; font-size:150px; color:var(--accent);">Rp<span id="haCtv">0</span> T</div>
+    </div>
+
+    <!-- zG: w4-w6 sidang BGN -->
+    <div id="zG" class="zone" style="left:0; top:4800px;">
+      <div id="gHd" class="abs lbar" style="left:540px; top:400px;">3 · SIDANG PERDANA</div>
+      <div id="gCt" class="abs sticker-svg" style="left:300px; top:590px;"></div>
+      <div id="gGv" class="abs sticker-svg" style="left:740px; top:600px;"></div>
+      <div id="gHm" class="abs chip g" style="left:740px; top:600px; font-size:44px;">+ hakim militer<small>di majelis</small></div>
+      <div id="gCs" class="abs chip" style="left:540px; top:770px; font-size:44px;">kasus motor listrik BGN<small>PN Jakarta Pusat</small></div>
+      <div id="gPpl" class="abs" style="left:540px; top:940px; width:760px; height:170px;"></div>
+      <div id="gIl" class="abs ill" style="left:540px; top:1050px; font-size:28px;">5 terdakwa · belum diputus bersalah</div>
+      <div id="gRp" class="abs stampx" style="left:540px; top:1170px; font-size:74px;">Rp863,8 miliar<small>kerugian negara · kata Kejagung (hasil audit)</small></div>
+    </div>
+
+    <!-- zQ: CTA -->
+    <div id="zQ" class="zone" style="left:1240px; top:4800px;">
+      <div id="qHd" class="abs headline" style="left:540px; top:450px; font-size:70px; white-space:nowrap;">Rabu 16 Des:<br><span class="acc">mana yang kamu tunggu?</span></div>
+      <div id="q1" class="abs sticker-svg" style="left:280px; top:780px;"></div>
+      <div id="q2" class="abs sticker-svg" style="left:540px; top:780px;"></div>
+      <div id="q3" class="abs sticker-svg" style="left:800px; top:780px;"></div>
+      <div id="q1L" class="abs ill" style="left:280px; top:940px; font-size:34px;">BI-Rate</div>
+      <div id="q2L" class="abs ill" style="left:540px; top:940px; font-size:34px;">Harbolnas</div>
+      <div id="q3L" class="abs ill" style="left:800px; top:940px; font-size:34px;">sidang BGN</div>
+      <div id="qKm" class="abs chip" style="left:540px; top:1080px; font-size:72px; background:#FFD23F;">Komen alasannya!</div>
+    </div>
+  </div>
+
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="part">MINGGU DEPAN · <b>14–20 DES</b></div>
+  <div id="subs"></div>
+  <div id="endcard">
+    <div class="logo">RANGKUMIN<br>DONG</div>
+    <div class="tl2">Berita ribet? Rangkumin dong.</div>
+    <div class="h">Follow @rangkumindong</div>
+    <div class="src">Sumber: Bank Indonesia, Bisnis.com, MetroTV, Kontan, CNBC Indonesia, CNN Indonesia, RM.id, GridOto, ANTARA</div>
+    <div class="h" style="background:var(--accent);">Sumber di komentar</div>
+    <div class="src" style="font-size:26px; margin-top:0; color:var(--ink);">Angka Nataru: perkiraan Kemenhub · Terdakwa belum diputus bersalah<br>Jadwal per 13 Des 2026, bisa berubah</div>
+  </div>
+  <div id="progress"></div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING;
+window.DURATION = T.duration;
+const at = K.at, W = K.word;
+const END = at('end', -0.15); /* end card during "Follow..."; voice ends ~76.2 s, video 77.5 s (>=1.2 s tail) */
+const dec = (n, d = 2) => n.toFixed(d).replace('.', ',');
+
+// ---------- SVG stickers (generic, no logos) ----------
+const dialSVG = (w = 200, k = 0.5) => { const a = Math.PI * (1 - k), x = 100 + 62 * Math.cos(a), y = 110 - 62 * Math.sin(a);
+  return `<svg width="${w}" height="${w * 0.8}" viewBox="0 0 200 160"><path d="M18 110 A82 82 0 0 1 182 110 Z" fill="#fff" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M32 110 A68 68 0 0 1 72 48" stroke="#2E9E5B" stroke-width="16" fill="none"/><path d="M128 48 A68 68 0 0 1 168 110" stroke="#FF5A36" stroke-width="16" fill="none"/>
+  <path d="M100 110 L${x.toFixed(1)} ${y.toFixed(1)}" stroke="#1B2430" stroke-width="10" stroke-linecap="round"/><circle cx="100" cy="110" r="12" fill="#1B2430"/>
+  <text x="100" y="150" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#1B2430">%</text></svg>`; };
+const cartSVG = (w = 200) => `<svg width="${w}" height="${w * 0.85}" viewBox="0 0 220 190"><path d="M10 26 H44 L70 128 H180 L204 52 H54" fill="#FFD23F" stroke="#1B2430" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M80 70 H180 M86 98 H172" stroke="#1B2430" stroke-width="7"/><circle cx="84" cy="160" r="17" fill="#3E5568" stroke="#1B2430" stroke-width="8"/><circle cx="168" cy="160" r="17" fill="#3E5568" stroke="#1B2430" stroke-width="8"/></svg>`;
+const gavelSVG = (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><g transform="rotate(-35 100 90)"><rect x="50" y="40" width="100" height="50" rx="12" fill="#B07A4A" stroke="#1B2430" stroke-width="9"/>
+  <rect x="92" y="88" width="16" height="90" rx="7" fill="#C9935F" stroke="#1B2430" stroke-width="7"/></g><rect x="40" y="168" width="120" height="22" rx="8" fill="#8A5A34" stroke="#1B2430" stroke-width="8"/></svg>`;
+const bankSVG = (w = 240) => `<svg width="${w}" height="${w * 0.85}" viewBox="0 0 240 204"><path d="M20 70 L120 14 L220 70 Z" fill="#3E5568" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  <rect x="26" y="70" width="188" height="18" fill="#fff" stroke="#1B2430" stroke-width="8"/>
+  ${[50, 94, 138, 182].map((x) => `<rect x="${x - 10}" y="92" width="20" height="78" fill="#fff" stroke="#1B2430" stroke-width="7"/>`).join('')}
+  <rect x="14" y="170" width="212" height="24" rx="6" fill="#FFD23F" stroke="#1B2430" stroke-width="8"/></svg>`;
+const truckSVG = (w = 520, hi = 0) => { const ax = [300, 380, 450];
+  return `<svg width="${w}" height="${w * 0.45}" viewBox="0 0 520 234"><rect x="150" y="30" width="350" height="140" rx="12" fill="#fff" stroke="#1B2430" stroke-width="10"/>
+  <path d="M20 170 V100 L60 56 H140 V170 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="10" stroke-linejoin="round"/><path d="M42 102 L68 72 H118 V102 Z" fill="#CFE3EE" stroke="#1B2430" stroke-width="7"/>
+  <rect x="14" y="166" width="492" height="18" rx="6" fill="#3E5568" stroke="#1B2430" stroke-width="7"/>
+  <circle cx="80" cy="196" r="28" fill="#1B2430"/><circle cx="80" cy="196" r="10" fill="#9FB0BF"/>
+  ${ax.map((x) => `<circle cx="${x}" cy="196" r="28" fill="${hi ? '#FFD23F' : '#1B2430'}" stroke="#1B2430" stroke-width="8"/><circle cx="${x}" cy="196" r="10" fill="#9FB0BF"/>`).join('')}</svg>`; };
+const courtSVG = (w = 230) => `<svg width="${w}" height="${w * 0.8}" viewBox="0 0 240 192"><path d="M20 64 L120 12 L220 64 Z" fill="#fff" stroke="#1B2430" stroke-width="9" stroke-linejoin="round"/>
+  ${[52, 92, 148, 188].map((x) => `<rect x="${x - 9}" y="70" width="18" height="84" fill="#E3DED3" stroke="#1B2430" stroke-width="7"/>`).join('')}
+  <rect x="104" y="96" width="32" height="58" rx="4" fill="#3E5568" stroke="#1B2430" stroke-width="6"/>
+  <rect x="12" y="154" width="216" height="26" rx="6" fill="#9FB0BF" stroke="#1B2430" stroke-width="8"/><text x="120" y="54" text-anchor="middle" font-family="Inter" font-weight="900" font-size="20" fill="#1B2430">PN</text></svg>`;
+const personSVG = (w = 120, badge = false) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 120 150"><circle cx="60" cy="44" r="30" fill="#3E5568" stroke="#1B2430" stroke-width="7"/>
+  <path d="M12 150 Q12 86 60 86 Q108 86 108 150 Z" fill="#3E5568" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/>
+  ${badge ? '<rect x="60" y="104" width="44" height="28" rx="6" fill="#4F6B3A" stroke="#1B2430" stroke-width="5"/><text x="82" y="125" text-anchor="middle" font-family="Inter" font-weight="900" font-size="16" fill="#fff">TNI</text>' : ''}</svg>`;
+
+// ---------- week strips ----------
+const DAYS = [['SEN', 14], ['SEL', 15], ['RAB', 16], ['KAM', 17], ['JUM', 18], ['SAB', 19], ['MIN', 20]];
+const mkStrip = (box, pre) => DAYS.forEach(([d, n], i) => { const el = document.createElement('div'); el.className = 'tile'; el.id = pre + i;
+  el.style.left = (i * 122) + 'px'; el.innerHTML = `<div class="hd">${d}</div><div class="n">${n}</div><div class="f">?</div>`; box.appendChild(el); });
+mkStrip($('hStrip'), 'ht'); mkStrip($('wStrip'), 'wt');
+$('hS1').innerHTML = dialSVG(190); $('hS2').innerHTML = cartSVG(190); $('hS3').innerHTML = gavelSVG(180);
+$('wS1').innerHTML = dialSVG(150); $('wS2').innerHTML = cartSVG(150); $('wS3').innerHTML = gavelSVG(140);
+$('sB').innerHTML = bankSVG(250);
+$('rDl').innerHTML = dialSVG(330);
+$('haC').innerHTML = cartSVG(270);
+$('gCt').innerHTML = courtSVG(240); $('gGv').innerHTML = gavelSVG(190);
+$('q1').innerHTML = dialSVG(230); $('q2').innerHTML = cartSVG(230); $('q3').innerHTML = gavelSVG(220);
+for (let i = 0; i < 5; i++) { const d = document.createElement('div'); d.className = 'sticker-svg'; d.id = 'gp' + i;
+  d.style.cssText = `position:absolute; left:${40 + i * 140}px; top:0;`; $('gPpl').appendChild(d); }
+
+// ---------- helpers ----------
+const slam = (el, t, tIn, rot = 0, from = 2, tOut = Infinity) => { const s = K.spring(t - tIn, 320, 18), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) scale(${(from - (from - 1) * s) * (1 - 0.2 * o)}) rotate(${rot}deg)`; };
+const pulse = (el, t, tIn, amt = 0.1) => { if (t >= tIn) { const k = K.clamp((t - tIn) / 0.45); el.style.transform += ` scale(${1 + amt * Math.sin(Math.PI * k)})`; } };
+const setTxt = (el, v) => { if (el.textContent !== v) el.textContent = v; };
+const setHTML = (el, key, f) => { if (el.dataset.k !== key) { el.dataset.k = key; el.innerHTML = f(); } };
+// tile: pop-in at tIn; face "?" until tFlip, then flips (scaleX through 0) to the day; cls = quiet | hot
+const tileAt = (el, t, tIn, tFlip = Infinity, cls = '') => { const s = K.spring(t - tIn, 300, 17), p = K.prog(t, tFlip, 0.36);
+  const sx = Math.abs(Math.cos(Math.PI * p)), shown = p >= 0.5;
+  el.style.opacity = t >= tIn ? K.clamp((t - tIn) / 0.08) : 0;
+  el.querySelector('.f').style.display = shown ? 'none' : 'block';
+  el.className = 'tile' + (shown && cls ? ' ' + cls : '');
+  el.style.transform = `translateY(${(1 - s) * 60}px) scale(${(0.5 + 0.5 * s) * Math.max(0.02, sx)}, ${0.5 + 0.5 * s})`; };
+
+const POS = { z0: [0, 0], zT: [1240, 0], zW: [2480, 0], zS: [3720, 0], zJ: [0, 2400], zN: [1240, 2400], zR: [2480, 2400], zH: [3720, 2400],
+  zG: [0, 4800], zQ: [1240, 4800] };
+const ZT = [['z0', 0], ['zT', at('rd', -0.05)], ['zW', at('i1', -0.3)], ['zS', at('s1', -0.25)], ['zJ', at('j1', -0.25)], ['zN', at('n1', -0.25)],
+  ['zW', at('t1', -0.25)], ['zR', at('w2', -0.2)], ['zH', at('w3', -0.2)], ['zG', at('w4', -0.2)], ['zQ', at('cta', -0.2)]];
+
+function seek(t) {
+  const Z = (x, y, z = 1.0) => ({ x, y: y + 60 / z, z });
+  const zc = (id, z = 1, dx = 0, dy = 0) => Z(POS[id][0] + 540 + dx, POS[id][1] + 960 + dy, z);
+  const rd = at('rd', -0.05);
+  const keys = [{ t: 0, ...zc('z0', 1.0) },
+    { t: W('h1', 'satu') - 0.1, ...zc('z0', 1.03, 0, 20), dur: 0.6 },
+    { t: at('h2', -0.1), ...zc('z0', 1.0, 0, 60), dur: 0.5 }];
+  ZT.slice(1).forEach(([id, t0]) => keys.push({ t: t0, ...zc(id, id === 'zT' ? 1.08 : 1), dur: id === 'zT' ? 0.001 : 0.55 }));
+  keys.push({ t: W('i1', 'yang') - 0.2, ...zc('zW', 1.03, 30, 20), dur: 0.6 },
+    { t: at('s2', -0.15), ...zc('zS', 1.03, 0, 80), dur: 0.6 },
+    { t: at('j2', -0.15), ...zc('zJ', 1.02, 0, 60), dur: 0.6 },
+    { t: W('j2', 'angkutan') - 0.2, ...zc('zJ', 1.03, 0, 120), dur: 0.6 },
+    { t: W('n1', 'kemenhub') - 0.2, ...zc('zN', 1.02, 0, 40), dur: 0.6 },
+    { t: at('n2', -0.15), ...zc('zN', 1.03, 0, 140), dur: 0.6 },
+    { t: W('t1', 'justru') - 0.2, ...zc('zW', 1.05, 0, -40), dur: 0.5 },
+    { t: at('w1', -0.1), ...zc('zW', 1.0, 0, 60), dur: 0.5 },
+    { t: W('w2', 'tahan') - 0.2, ...zc('zR', 1.03, 0, 80), dur: 0.6 },
+    { t: W('w3', 'target') - 0.2, ...zc('zH', 1.03, 0, 80), dur: 0.6 },
+    { t: at('w5', -0.15), ...zc('zG', 1.02, 0, 100), dur: 0.6 },
+    { t: W('cta', 'komen') - 0.25, ...zc('zQ', 1.04, 0, 40), dur: 0.45 });
+  keys.sort((a, b) => a.t - b.t);
+  K.camera($('world'), keys, t, 1080, 1920, 0.6);
+  let ci = 0; ZT.forEach(([, t0], j) => { if (t >= t0) ci = j; });
+  const cur = ZT[ci][0], prev = ci > 0 ? ZT[ci - 1][0] : null, fade = 1 - K.prog(t, ZT[ci][1], 0.2);
+  Object.keys(POS).forEach((id) => { const o = id === cur ? 1 : id === prev ? fade : 0; const el = $(id); if (el.style.opacity !== String(o)) el.style.opacity = o; });
+
+  // ---------- hook (h1-h2): title card is the cover from frame 0 ----------
+  { const s1 = t < 0.02 ? 1 : K.spring(t + 0.25, 320, 18), off = K.clamp((t - rd) / 0.25);
+    [['hT1', -2], ['hT2', 1.5]].forEach(([id, r]) => { const el = $(id);
+      el.style.opacity = 1 - off; el.style.transform = `translate(-50%,-50%) scale(${(0.9 + 0.1 * s1) * (1 - 0.15 * off)}) rotate(${r}deg)`; });
+    pulse($('hT1'), t, W('h1', 'satu') - 0.05, 0.07);
+    pulse($('hT2'), t, W('h1', 'hari', 1) - 0.05, 0.08);
+    K.pop($('hWk'), t, 0.45, rd, 0);
+    // 7 face-down tiles pop in one by one (0.6-1.3 s); all stay "?"
+    DAYS.forEach((_, i) => tileAt($('ht' + i), t, 0.6 + i * 0.1));
+    // "Hari apa?": tiles wobble
+    { const tw = W('h1', 'hari', 1) - 0.05;
+      if (t >= tw) DAYS.forEach((_, i) => { $('ht' + i).style.transform += ` rotate(${6 * Math.sin((t - tw) * 7 + i)}deg)`; }); }
+    // h2: three stickers pop on bunga / belanja / pengadilan, then fly onto the middle tile
+    const tl = W('h2', 'pengadilan') + 0.55;
+    [['hS1', W('h2', 'bunga'), -6, 240], ['hS2', W('h2', 'belanja'), 4, 0], ['hS3', W('h2', 'pengadilan'), -4, -240]].forEach(([id, tIn, r, dx], k) => {
+      const el = $(id); K.pop(el, t, tIn - 0.12, rd, r);
+      const m = K.easeInOut(K.prog(t, tl + k * 0.08, 0.45));
+      el.style.transform += ` translate(${dx * m}px, ${-250 * m}px) scale(${1 - 0.55 * m})`; });
+    if (t >= tl + 0.5) $('ht2').style.boxShadow = `0 0 0 5px #fff, 0 0 0 ${12 + 6 * Math.sin((t - tl) * 8)}px rgba(255,90,54,.6)`; else $('ht2').style.boxShadow = '';
+  }
+
+  // ---------- tagline ----------
+  K.pop($('stamp'), t, at('rd', -0.1), at('i1', -0.2), -6);
+
+  // ---------- zW: strip ----------
+  { const tq = at('t1', -0.2), tw = W('w1', 'rabu') - 0.08;
+    K.pop($('wHd'), t, at('i1', -0.1), Infinity, -1);
+    DAYS.forEach((_, i) => { const el = $('wt' + i);
+      // before the turn: all face-down. At t1 the visited / quiet days are already flipped; the middle one waits for w1
+      const flip = i === 2 ? tw : (t >= tq ? tq - 1 : Infinity), cls = i === 2 ? 'hot' : (i === 1 || i === 4) ? '' : 'quiet';
+      tileAt(el, t, at('i1', 0.05 * i), flip, cls); });
+    if (t >= W('t1', 'tengah') - 0.1 && t < tw) $('wt2').style.transform += ` rotate(${8 * Math.sin((t - tq) * 22)}deg)`;
+    K.pop($('wTag'), t, W('i1', 'yang') - 0.1, tq, -2);
+    if (t >= W('i1', 'akhir') - 0.1 && t < tq) $('wTag').style.transform += ` translateX(${10 * Math.sin((t - at('i1')) * 6)}px)`;
+    K.pop($('wQ'), t, W('t1', 'paling') - 0.1, tw, 2);
+    slam($('wBig'), t, tw, -2, 1.6);
+    pulse($('wBig'), t, W('w1', '16') - 0.05, 0.08);
+    // the three hook stickers drop onto Wednesday (payoff of the opening)
+    [['wS1', -8], ['wS2', 4], ['wS3', 8]].forEach(([id, r], k) => { const ti = W('w1', 'desember') - 0.1 + k * 0.12, el = $(id);
+      const d = K.spring(t - ti, 260, 15); el.style.opacity = t >= ti ? 1 : 0;
+      el.style.transform = `translate(-50%,-50%) translateY(${-260 * (1 - d)}px) rotate(${r}deg)`; }); }
+
+  // ---------- zS: Selasa ----------
+  slam($('sD'), t, W('s1', 'selasa') - 0.08, -2, 1.6);
+  pulse($('sD'), t, W('s1', '15') - 0.05, 0.06);
+  K.pop($('sB'), t, W('s1', 'bank') - 0.12, Infinity, -3);
+  K.pop($('sBL'), t, W('s1', 'indonesia') - 0.05, Infinity, 0);
+  K.pop($('sR'), t, W('s1', 'rapat') - 0.1, Infinity, 2);
+  pulse($('sR'), t, W('s1', 'dua') - 0.05, 0.08);
+  K.pop($('sLab'), t, W('s2', 'bunga') - 0.1, Infinity, 0);
+  { const t6 = W('s2', '6') - 0.5; slam($('sCt'), t, at('s2', 0.1), -1, 1.4);
+    setTxt($('sCtv'), dec(6 * K.easeOut(K.prog(t, t6, 0.5)))); pulse($('sCt'), t, W('s2', 'persen') - 0.05, 0.06); }
+  slam($('sUp'), t, W('s2', 'naik') - 0.08, 4, 1.7);
+
+  // ---------- zJ: Jumat ----------
+  slam($('jD'), t, W('j1', 'jumat') - 0.08, -2, 1.6);
+  pulse($('jD'), t, W('j1', '18') - 0.05, 0.06);
+  { const tt = W('j1', 'truk') - 0.12, hi = t >= W('j2', 'tiga') - 0.08 ? 1 : 0;
+    K.pop($('jT'), t, tt, Infinity, 0);
+    if (t >= tt) $('jT').style.transform += ` translateX(${(1 - K.easeOut(K.prog(t, tt, 0.6))) * -200}px)`;
+    setHTML($('jT'), 'h' + hi, () => truckSVG(520, hi)); }
+  slam($('jX'), t, W('j1', 'dibatasi') - 0.08, -8, 2);
+  K.pop($('jSb'), t, W('j2', 'tiga') - 0.1, Infinity, 3);
+  pulse($('jSb'), t, W('j2', 'atas') - 0.05, 0.08);
+  { const tb = W('j2', 'sampai') - 0.1; K.pop($('jBar'), t, tb, Infinity, 0);
+    $('jAr').style.transform = `scaleX(${K.easeOut(K.prog(t, tb + 0.1, 0.4))})`; $('jAr').style.transformOrigin = '0 50%';
+    pulse($('jBar'), t, W('j2', 'januari') - 0.05, 0.05); }
+  K.pop($('jE1'), t, W('j2', 'sembako') - 0.1, Infinity, -2);
+  K.pop($('jE2'), t, W('j2', 'bbm') - 0.1, Infinity, 2);
+  K.pop($('jEx'), t, W('j2', 'dikecualikan') - 0.1, Infinity, 0);
+
+  // ---------- zN: Nataru ----------
+  { const tn = W('n2', 'puncaknya') - 0.15;
+    slam($('nK'), t, at('n1', -0.05), -2, 1.7, tn);
+    slam($('nL'), t, W('n1', 'libur') - 0.08, -3, 1.7, tn);
+    const tc = W('n1', '127') - 0.45; K.pop($('nCt'), t, W('n1', 'kemenhub') - 0.1, Infinity, 0);
+    setTxt($('nCtv'), dec(127.78 * K.easeOut(K.prog(t, tc, 0.6)))); pulse($('nCt'), t, W('n1', 'juta') - 0.05, 0.05);
+    K.pop($('nCl'), t, W('n1', 'orang') - 0.1, Infinity, 0);
+    $('nBar').style.opacity = t >= tc ? 1 : 0;
+    // grey bar = 127,78 juta; red slice = 20,95 / 127,78 (exact share)
+    $('nBi').style.width = (100 * 20.95 / 127.78 * K.easeOut(K.prog(t, W('n2', '2095') - 0.15, 0.5))).toFixed(2) + '%';
+    K.pop($('nG'), t, W('n2', 'kamis') - 0.12, Infinity, -3);
+    pulse($('nG'), t, W('n2', '24') - 0.05, 0.08);
+    const tb1 = W('n2', 'dalam') - 0.06, tb2 = W('n2', 'satu') - 0.06, tb3 = W('n2', 'hari') - 0.06;
+    K.pop($('nPk'), t, W('n2', '2095') - 0.12, tb1, 2);
+    slam($('nB1'), t, tb1, -3, 1.8, tb2); slam($('nB2'), t, tb2, 2, 1.8, tb3); slam($('nB3'), t, tb3, -2, 2.0);
+    ['nB1', 'nB2', 'nB3'].forEach((id) => { $(id).style.left = '690px'; }); }
+
+  // ---------- zR: w2 BI-Rate ----------
+  K.pop($('rHd'), t, W('w2', 'satu') - 0.1, Infinity, -1);
+  { const td = W('w2', 'bi') - 0.12; K.pop($('rDl'), t, td, Infinity, 0);
+    const sw = t >= W('w2', 'tahan') ? 0.5 + 0.16 * Math.sin((t - W('w2', 'tahan')) * 3) : 0.5; setHTML($('rDl'), sw.toFixed(2), () => dialSVG(330, sw)); }
+  K.pop($('rA'), t, W('w2', 'tahan') - 0.1, Infinity, -3);
+  K.pop($('rVs'), t, W('w2', 'atau') - 0.1, Infinity, 0);
+  K.pop($('rB'), t, W('w2', 'naik') - 0.1, Infinity, 3);
+  K.pop($('rL'), t, W('w2', 'lagi') + 0.1, Infinity, 0);
+
+  // ---------- zH: w3 Harbolnas ----------
+  K.pop($('haHd'), t, W('w3', 'dua') - 0.1, Infinity, -1);
+  K.pop($('haC'), t, W('w3', 'hari') - 0.12, Infinity, -4);
+  if (t >= W('w3', 'hari')) $('haC').style.transform += ` translateX(${8 * Math.sin((t - W('w3', 'hari')) * 9)}px)`;
+  slam($('haLast'), t, W('w3', 'terakhir') - 0.08, 4, 1.8);
+  K.pop($('haL'), t, W('w3', 'target') - 0.1, Infinity, 0);
+  { const tc = W('w3', 'rp40') - 0.35; K.pop($('haCt'), t, tc, Infinity, -1);
+    setTxt($('haCtv'), String(Math.round(40 * K.easeOut(K.prog(t, tc, 0.5))))); pulse($('haCt'), t, W('w3', 'triliun') - 0.05, 0.06); }
+
+  // ---------- zG: w4-w6 sidang BGN ----------
+  { const th = W('w6', 'hakim') - 0.1;
+    K.pop($('gHd'), t, W('w4', 'tiga') - 0.1, Infinity, -1);
+    K.pop($('gCt'), t, W('w4', 'sidang') - 0.12, Infinity, -2);
+    K.pop($('gGv'), t, W('w4', 'perdana') - 0.1, th, 4);
+    if (t >= W('w4', 'perdana') && t < th) $('gGv').style.transform += ` rotate(${-10 * Math.abs(Math.sin((t - W('w4', 'perdana')) * 5))}deg)`;
+    K.pop($('gCs'), t, W('w4', 'kasus') - 0.1, Infinity, 1);
+    const tl = W('w4', 'lima') - 0.1, badge = t >= W('w6', 'kolonel') - 0.08;
+    for (let i = 0; i < 5; i++) { const el = $('gp' + i), ti = tl + i * 0.08, s = K.spring(t - ti, 300, 16);
+      setHTML(el, 'b' + (badge && i === 2 ? 1 : 0), () => personSVG(120, badge && i === 2));
+      el.style.opacity = t >= ti ? 1 : 0; el.style.transform = `translateY(${(1 - s) * 50}px) scale(${0.5 + 0.5 * s})`;
+      if (i === 2 && badge) el.style.transform += ` scale(${1 + 0.12 * Math.sin(Math.PI * K.clamp((t - W('w6', 'kolonel')) / 0.45))})`; }
+    K.pop($('gIl'), t, W('w4', 'terdakwa') + 0.1, Infinity, 0);
+    slam($('gRp'), t, W('w5', 'rp863') - 0.1, -2, 1.6);
+    pulse($('gRp'), t, W('w5', 'miliar') - 0.05, 0.05);
+    slam($('gHm'), t, th, 3, 1.7); }
+
+  // ---------- CTA ----------
+  const qOut = END - 0.3;
+  K.pop($('qHd'), t, at('cta', -0.1), qOut, -1);
+  pulse($('qHd'), t, W('cta', 'mana') - 0.05, 0.05);
+  [['q1', 'q1L', W('cta', 'tiga') - 0.1, -4], ['q2', 'q2L', W('cta', 'kabar') - 0.05, 3], ['q3', 'q3L', W('cta', 'rabu') - 0.05, -3]].forEach(([a, b, ti, r], k) => {
+    K.pop($(a), t, ti, qOut, r); K.pop($(b), t, ti + 0.1, qOut, 0);
+    if (t >= W('cta', 'tunggu') - 0.1) $(a).style.transform += ` translateY(${-10 * Math.abs(Math.sin((t - W('cta', 'tunggu')) * 4 + k))}px)`; });
+  slam($('qKm'), t, W('cta', 'komen') - 0.08, 3, 1.7, qOut);
+
+  // ---------- overlays ----------
+  const en = K.prog(t, END, 0.3);
+  $('part').style.opacity = 1 - en;
+  $('endcard').style.opacity = en;
+  $('endcard').querySelector('.logo').style.transform = `rotate(-3deg) scale(${0.6 + 0.4 * K.spring(t - END)})`;
+  K.subtitles($('subs'), t);
+  $('subs').style.visibility = en > 0.5 ? 'hidden' : 'visible';
+  if (en > 0) $('subs').style.opacity = Math.max(0, 1 - 3 * en);
+  $('progress').style.width = (100 * t / window.DURATION) + '%';
+  return true;
+}
+window.seek = seek; seek(0);
+</script>
+</body>
+</html>
