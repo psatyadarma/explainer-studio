@@ -338,3 +338,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 35 events (28 merged); outlet pages were 11–12 Dec stored copies. Ideas: ⭐ Minggu Depan 9/12, TPL Rp3,9 T 11, chip AI mobil 10, Nataru 9, BI-Rate 8; light FC 3 FIX (ECB dropped, BI time dropped, attributions). No pick by 14:00 → default #1.
 - #56 Minggu Depan "Tiga kabar besar, jatuh di satu hari" (77.5 s; FC full 1 FIX BPKP; QA PASS first pass). User live "Ok post and add to list" ~14:28 → scheduled at once, worked; live 19:00 (IG Dg4uLAyyX5U, YT dEElUBsmLK8). "add to list": only tempo.co blocked, already allowed.
 - Analyst W50: IG flat (937 views/week, reach <150 daily since 5 Dec) vs YT 6,005; Wapres 24 h IG 164 / 30.7%, YT 1,543. Recs: IG 12:30 slot test Tue/Thu, standard format default, block subs freeze (await user). 14–20 Dec schedule applied at 19:00 with block/standard (slot test not applied until user OK).
+
+## 2026-12-14 (Mon, pasar & bisnis; Pratama, question_reveal, block subs, standard, no B)
+- Sweeps 23 events (20 merged; outlet section pages were 12–13 Dec copies). Ideas: ⭐ Rp14 M influencer APBN (RANS/ICW) 10,5, BI-Rate 7,5, Nvidia sewa chip 8, Dirut PHE 8, Anthropic lock-up 7; light FC 3 FIX. New blocked domain: money.kompas.com (offered). No pick by 14:00 → default #1.
+- #57 "Rp14,7 miliar uang negara buat influencer. Dapat berapa konten?" (88.3 s, 1.07× retime; FC full 2 FIX; QA PASS first pass; Nagita CC BY 3.0 framed photo, no rembg). Sent ~14:43; 18:00 re-check nothing new.
+- 18:40 default post **denied** (no live yes) → held, user told + push. Analyst: Minggu Depan 20 h IG 912 views / 32.6% / hold 62.7% (≈5× usual IG), YT 946; BSU 68 h IG 125 / 30.5%.
