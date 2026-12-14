@@ -1,0 +1,126 @@
+{
+ "direction": "[clear, curious, neutral reporter, no judgement]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "storyline": "rans-influencer-apbn",
+ "part": null,
+ "events": [
+  "E1664",
+  "E0948",
+  "E1322"
+ ],
+ "title_card": "RP14,7 MILIAR / DAPAT BERAPA KONTEN?",
+ "title_card_chip": "Temuan ICW · jawaban RANS",
+ "reveal": "Lebih dari 150 output (klaim RANS, pernyataan 10 Nov) → rata-rata paling tinggi ±Rp98 juta per output (hitungan kami: Rp14.696.955.002 ÷ 150). Revealed at q1-q2 (~58 % of runtime), turn t1-t3 right after (~65 %).",
+ "disclaimer": null,
+ "sensitivity_note": "HIGH (real people, public money). Structure = what ICW found / what RANS and KKP answer / what KPK asked. Every claim attributed ('menurut ICW', 'kata Nagita', 'menurut RANS'). The 'Rp500 juta per detik' Instagram Story rate appears ONLY in r3 as a rumour Nagita denied; never on a title card, hook or thumbnail. Do not say or imply corruption, 'mark-up', 'buzzer' or wrongdoing: KPK only asked for an evaluation. Do not state Raffi's share percentage (ICW 0,9% direct vs RANS 'majority shareholder' framing conflict). Do not repeat Nagita's 'all contracts before Raffi became envoy' (KKP packages are 2025-2026 per ICW; unresolved). Nagita and Raffi shown at equal size if both get cut-outs; ICW and KKP as name tags of the same size.",
+ "tail": 1.4,
+ "hook_b": "",
+ "hook_pick": "hooks-review.md PICK A = hooks.md candidate 1 (h1-h2, 13/14). No hook_b (standing rule 9 Nov).",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, punchy]",
+   "text": "Rp14,7 miliar uang negara buat influencer.",
+   "say": "Empat belas koma tujuh miliar rupiah uang negara, buat influencer."
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing question]",
+   "text": "Dapat berapa konten?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear]",
+   "text": "Jadi gini. 9 November, ICW, lembaga pemantau korupsi, merilis temuan.",
+   "say": "Jadi gini. Sembilan November, I Ce We, lembaga pemantau korupsi, merilis temuan."
+  },
+  {
+   "id": "b2",
+   "tag": "[matter-of-fact]",
+   "text": "Dua kementerian membeli jasa influencer dari anak usaha RANS. Delapan paket.",
+   "say": "Dua kementerian membeli jasa influencer dari anak usaha Rans. Delapan paket."
+  },
+  {
+   "id": "b3",
+   "tag": "[clear]",
+   "text": "Rinciannya, kata RANS: KKP sekitar Rp10,8 miliar. Kemendikbudristek, Rp3,9 miliar.",
+   "say": "Rinciannya, kata Rans: Ka Ka Pe sekitar sepuluh koma delapan miliar. Kemendikbudristek, tiga koma sembilan miliar."
+  },
+  {
+   "id": "b4",
+   "tag": "[even]",
+   "text": "Isinya, menurut ICW: konten di akun Raffi Ahmad dan Nagita Slavina, YouTube RANS, sampai Raffi hadir di acara.",
+   "say": "Isinya, menurut, I Ce We: konten di akun Raffi Ahmad dan Nagita Slavina, YouTube Rans, sampai Raffi hadir di acara."
+  },
+  {
+   "id": "b5",
+   "tag": "[measured]",
+   "text": "Catatan ICW: spesifikasinya mengarah ke satu penyedia. Manfaatnya juga belum jelas terukur.",
+   "say": "Catatan, I Ce We: spesifikasinya mengarah ke satu penyedia. Manfaatnya juga belum jelas terukur."
+  },
+  {
+   "id": "r1",
+   "tag": "[clear]",
+   "text": "Kemarin, Minggu 13 Desember, Nagita, Direktur Utama RANS, buka suara.",
+   "say": "Kemarin, Minggu tiga belas Desember, Nagita, Direktur Utama Rans, buka suara."
+  },
+  {
+   "id": "r2",
+   "tag": "[neutral]",
+   "text": "Katanya, semua lewat mekanisme resmi, sesuai aturan pengadaan barang dan jasa."
+  },
+  {
+   "id": "r3",
+   "tag": "[neutral, slightly lighter]",
+   "text": "Isu tarif Instagram Story “Rp500 juta per detik”? Ia membantahnya: “udah jelas enggak begitu.”",
+   "say": "Isu tarif Instagram Story lima ratus juta per detik? Ia membantahnya: udah jelas enggak begitu."
+  },
+  {
+   "id": "q1",
+   "tag": "[building, reveal]",
+   "text": "Jadi, dapat berapa konten? Menurut RANS: lebih dari 150 output.",
+   "say": "Jadi, dapat berapa konten? Menurut Rans: lebih dari seratus lima puluh output."
+  },
+  {
+   "id": "q2",
+   "tag": "[punchy, slow on the number]",
+   "text": "Dibagi rata, paling tinggi sekitar Rp98 juta. Per. Output.",
+   "say": "Dibagi rata, paling tinggi sekitar sembilan puluh delapan juta. Per. Output."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning point, slower]",
+   "text": "Tapi, itu bukan harga satu posting."
+  },
+  {
+   "id": "t2",
+   "tag": "[explaining]",
+   "text": "Menurut RANS, biayanya termasuk produksi, perjalanan, logistik, sampai kehadiran di acara."
+  },
+  {
+   "id": "t3",
+   "tag": "[measured]",
+   "text": "ICW mempersoalkan hal lain juga: perlu atau tidak, kenapa cuma satu penyedia, dan bagaimana harganya ditetapkan.",
+   "say": "I Ce We mempersoalkan hal lain juga: perlu atau tidak, kenapa cuma satu penyedia, dan bagaimana harganya ditetapkan."
+  },
+  {
+   "id": "n1",
+   "tag": "[clear]",
+   "text": "Sementara itu, KPK sudah meminta kedua kementerian mengevaluasi pengadaannya, dari analisis kebutuhan sampai hasilnya.",
+   "say": "Sementara itu, Ka Pe Ka sudah meminta kedua kementerian mengevaluasi pengadaannya, dari analisis kebutuhan sampai hasilnya."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Kalau kamu yang pegang anggarannya: kampanye pemerintah pakai influencer atau tidak? Kenapa? Komen."
+  }
+ ]
+}
