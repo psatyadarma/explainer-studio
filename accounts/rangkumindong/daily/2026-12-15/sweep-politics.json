@@ -1,0 +1,156 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-15",
+  "checked": ["detik news front page", "CNN Indonesia nasional", "Antara politik", "Tempo politik (fetch refused, snippets only)", "Presiden/Wapres/Istana/reshuffle", "DPR RUU", "KPK", "Kejagung", "Polri big cases", "demonstrations", "MK (no new ruling found)", "storyline: gibran-ijazah-mk", "storyline: listyo-sigit-penyadapan", "storyline: kendari-papua-unrest", "storyline: corruption-cases", "storyline: pengadaan-480t", "storyline: mbg-food-safety"],
+  "events": [
+    {
+      "date": "2026-12-14",
+      "category": "POL",
+      "event": "Kapolri Suyudi Ario Seto announced at Mabes Polri that a joint team broke up an East Kalimantan narcotics cartel led by Faturrahman alias Maboy, and said police officers linked to the network are held in a special facility pending an ethics hearing.",
+      "key_numbers": "Announced 14 Dec 2026 · joint team: Bareskrim, BNN, Bea Cukai, Immigration and Corrections Ministry, PPATK support · more officers may be investigated and dismissed",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8797424/bongkar-bandar-narkoba-kartel-sinaloa-kapolri-bakal-tindak-anggota-jika-terlibat"},
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8797984/jubir-gerindra-apresiasi-kapolri-bongkar-kartel-narkoba-maboy"},
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8798019/waka-komisi-iii-dpr-puji-kapolri-bongkar-kartel-narkoba-maboy-pancen-oye"}
+      ],
+      "why_it_matters": "A big narcotics bust with police officers implicated, led by the new police chief, and dominating detik headlines.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Several detik front-page items and a video on the Ferrari/Hermes/bulldozer evidence on 14 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "POL",
+      "event": "At the 11 Dec cabinet plenary, President Prabowo claimed free-meal (MBG) poisoning cases had dropped sharply since ex-Kapolri Listyo Sigit was arrested, while saying he did not know if the two are linked and that police may look into it; police said they would examine the claim.",
+      "key_numbers": "Cabinet session 11 Dec 2026 · Listyo arrested 2 Nov, detention extended to 2 Jan 2027, dismissed by ethics council 30 Nov · no poisoning statistics given in the report",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1606",
+      "status": "verified",
+      "sources": [
+        {"label": "Detik", "url": "https://news.detik.com/berita/d-8798074/prabowo-singgung-keracunan-mbg-turun-usai-listyo-ditangkap-polri-siap-dalami"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261214182334-12-1438776/keracunan-mbg-disebut-berkurang-usai-listyo-ditangkap-polisi-selidiki"},
+        {"label": "Literasi Hukum", "url": "https://literasihukum.com/berita/prabowo-keracunan-mbg-turun-listyo-sigit-ditangkap"}
+      ],
+      "why_it_matters": "The president tied a food-safety trend to a police scandal, a claim without published numbers behind it.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Detik and CNN Indonesia both ran it on 14 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "POL",
+      "event": "At the ex-Jampidsus Febrie Adriansyah trial in the Jakarta Tipikor court, a bank witness confirmed a Rp40 billion deposit into PT Parwita Permata Mulia on 25 Nov 2024, and prosecutors said the company bought shares the next day.",
+      "key_numbers": "Rp40 billion deposit (25 Nov 2024) · shares worth about Rp28.06 billion bought the next day · extortion charge Rp55 billion · TPPU charges about Rp346.7 billion plus US$440,990 · 74 kg gold in one seized vault",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261214204419-12-1438829/sidang-eks-jampidsus-febrie-ada-transaksi-rp40-m-untuk-beli-saham"},
+        {"label": "Detik", "url": "https://news.detik.com/berita/d-8797851/sidang-eks-jampidsus-febrie-jaksa-ungkap-transaksi-rp-40-m-untuk-beli-saham"}
+      ],
+      "why_it_matters": "A former top prosecutor is on trial, and the money trail from alleged extortion into stocks and gold is now laid out in court.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Detik and CNN Indonesia lists on 14 Dec; Detik also ran a piece on the Febrie foundation account (Rp6 billion)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "POL",
+      "event": "DPR deputy speaker Dasco said the Aceh Government Bill and the death penalty execution bill will go to the DPR plenary on Thursday 17 Dec, after an earlier report that the death penalty bill would pass on 15 Dec.",
+      "key_numbers": "Plenary Thursday 17 Dec 2026 · death penalty bill moved up from a 7 Jan 2027 target · CNN and detik headlines cite special autonomy funds at 2.25% (not opened)",
+      "storyline": "",
+      "update_of": "E1541",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Tirto", "url": "https://tirto.id/dpr-sahkan-ruu-pemerintahan-aceh-pidana-mati-pada-17-desember-ieQl"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261214185420-32-1438790/dpr-ralat-jadwal-pengesahan-ruu-pidana-mati-mundur-jadi-kamis"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261214193110-32-1438804/ruu-pemerintahan-aceh-disahkan-17-desember-dana-otsus-naik-225"}
+      ],
+      "why_it_matters": "Two contested laws, on executions and on Aceh's autonomy money, are due to be passed within days.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia and detik headlines on 14 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "POL",
+      "event": "Papuan student protesters at the UN office on Jalan Thamrin, Jakarta, clashed with police who fired tear gas, closing the road, in a protest that began around 8 Dec and called for a referendum.",
+      "key_numbers": "Protest ongoing since 8 Dec 2026 · clash and tear gas 14 Dec · Thamrin closed between Sarinah and Monas",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1455",
+      "status": "partial",
+      "sources": [
+        {"label": "Detik", "url": "https://news.detik.com/berita/d-8797933/ada-demo-papua-di-depan-kantor-pbb-lalin-dari-sarinah-ke-monas-ditutup"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261214193126-20-1438806/lalu-lintas-di-jalan-thamrin-macet-total-imbas-demo-di-kantor-pbb"},
+        {"label": "Jawa Pos", "url": "https://www.jawapos.com/nasional/2612080337/aksi-di-depan-kantor-pbb-jakarta-mahasiswa-papua-desak-dewan-keamanan-gelar-referendum?page=all"}
+      ],
+      "why_it_matters": "The Papua unrest is now on Jakarta's main avenue, with a referendum demand aimed at the UN.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Detik and CNN Indonesia lists on 14 Dec, with video coverage",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "POL",
+      "event": "Media reported that President Prabowo is being urged to reshuffle the cabinet now that Amran Sulaiman has become Vice President and left the Agriculture Minister post vacant; Amran said choosing his successor is the President's prerogative.",
+      "key_numbers": "Agriculture Minister seat vacant · KSP post still held by an acting head",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1456",
+      "status": "partial",
+      "sources": [
+        {"label": "Detik", "url": "https://news.detik.com/berita/d-8794990/wapres-amran-buka-suara-soal-penggantinya-di-posisi-mentan"},
+        {"label": "Inilah.com", "url": "https://www.inilah.com/reshuffle-kabinet-usai-amran-jadi-wapres-prabowo-didorong-depak-menteri-terafiliasi-geng-solo"}
+      ],
+      "why_it_matters": "A reshuffle would change who runs food and farm policy, including free meals and rice.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "NEWS",
+      "event": "A military helicopter crashed in Ciwidey, West Java, killing six soldiers, and the Panglima TNI inspected the bodies in Cimahi while DPR Speaker Puan called for an evaluation.",
+      "key_numbers": "6 soldiers killed · coffins returned to three cities 14 Dec 2026",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Detik", "url": "https://news.detik.com/berita/d-8798156/puan-berduka-6-prajurit-gugur-usai-heli-jatuh-di-ciwidey-dorong-evaluasi"},
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5918711/panglima-tni-tinjau-jenazah-korban-kecelakaan-helikopter-di-cimahi"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261214184134-22-1438781/foto-enam-peti-pulang-ke-tiga-kota-duka-prajurit-heli-ciwidey"}
+      ],
+      "why_it_matters": "Another military aircraft accident raises questions about the age and upkeep of TNI equipment.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Top item on detik front page, also on Antara and CNN Indonesia",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "POL",
+      "event": "Vice President Amran Sulaiman was scheduled to make his first working visit to Wamena, Papua, as Wamena prepared to receive him.",
+      "key_numbers": "First working visit as VP · Wamena, Papua · 15 Dec 2026",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5918919/wapres-amran-dijadwalkan-kunjungan-kerja-di-wamena"},
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5918239/wamena-bersiap-sambut-kunjungan-perdana-wapres-amran"}
+      ],
+      "why_it_matters": "The new VP goes to Papua first while Papuan protests continue in Jakarta.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Asset Forfeiture Bill: known events E1452/E1578 say it must pass by 15 Dec, but a detik piece of 19 Nov said the plenary would pass it that day; I could not confirm whether it already passed. Check before using.",
+    "Kartel Maboy: a detik headline says about Rp3 trillion laundered over 6 years; not confirmed in an article body, so not in key_numbers.",
+    "Aceh Government Bill: the 2.25% special autonomy figure is from headlines only.",
+    "Papua unrest aftermath: headlines say 237 Papuans sheltering at Polda Sultra, 190 returned to Kendari, and advocates are asking for 8 students to be freed; not opened.",
+    "Badan Pengadaan Belanja Negara (pengadaan-480t): headlines say inauguration was expected the week of 7 Dec; I could not confirm whether it happened.",
+    "Tempo and Kompas pages were refused (robots), so Tempo politics was covered by search snippets only; the detik, Antara and CNN pages were stored copies from 14 Dec."
+  ]
+}

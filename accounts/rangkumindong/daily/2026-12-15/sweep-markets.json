@@ -1,0 +1,299 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-15",
+ "checked": [
+  "CNBC Indonesia market (via search + close article)",
+  "Bisnis market page (terpopuler read)",
+  "Antara ekonomi page",
+  "detik finance (search snippets only; section page not fetched)",
+  "CNBC Indonesia weekly preview",
+  "watch list found: IHSG close, foreign selling, rupiah, BI RDG, APBN, fuel price, Danantara/BUMN, MSCI risk",
+  "storylines searched: msci-reclassification, rupiah, survival-mode, anthropic-ipo (via search/headlines)",
+  "not searched separately: chip-ram-prices, crypto-hacks, telco-ai-tokens, nvidia-huang-probe"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "category": "MKT",
+   "event": "The IHSG closed down 0.46% at 5,170.50 on 14 December, near its November low, as foreign outflows, a weaker rupiah and caution before the BI meeting weighed on banks.",
+   "key_numbers": "IHSG 5,170.50 (-23.99 pts, -0.46%) from 5,194.49 · open 5,205.57, high 5,246.22, closed at day low · value Rp5.76 T, 170.41 M lots · 220 up / 446 down / 279 flat · BBCA -1.69% to Rp5,800 · BYAN -2.51% · TLKM +2.87% · energy sector -1.95%",
+   "storyline": "msci-reclassification",
+   "update_of": "E1623",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261214153230-17-794061/ihsg-ditutup-melemah-046-ke-level-517050"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261214/7/2029429/ihsg-ditutup-melemah-ke-5170-saham-bbca-bbri-bren-kompak-merah"
+    }
+   ],
+   "why_it_matters": "The index keeps sliding toward the lows of the MSCI shock while investors wait for BI's rate decision.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC Indonesia and Bisnis close reports; no most-read placement seen",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "MKT",
+   "event": "The rupiah closed weaker at Rp18,433 per US dollar on 14 December, with a Rp18,380-18,460 range forecast for 15 December ahead of BI's meeting and US PPI data.",
+   "key_numbers": "Spot (Bloomberg) Rp18,433, -Rp25 (-0.14%) from Rp18,408 · JISDOR Rp18,421 · 15 Dec forecast Rp18,380-18,460, downside test Rp18,480-18,500 · dollar index ~105.5 · BI-Rate 6.00% · Fed funds 4.00-4.25%",
+   "storyline": "rupiah",
+   "update_of": "E1530",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/jelang-rdg-bi-rupiah-berpeluang-tertekan-ke-rp-18460-pada-selasa-1512"
+    },
+    {
+     "label": "Owrite",
+     "url": "https://www.owrite.id/ekbis/2026/12/14/rupiah-ditutup-melemah-ke-rp18-433-per-dolar-as-ihsg-turun-046-persen/"
+    }
+   ],
+   "why_it_matters": "A weaker rupiah raises prices of imported goods, fuel and overseas tuition or travel.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "MKT",
+   "event": "Bank Indonesia holds its December Board of Governors meeting on 15-16 December, with Bank Danamon's economist expecting a 25 bp hike to 6.25% and a 50 bp hike as the alternative.",
+   "key_numbers": "BI-Rate now 6.00% (25 bp hike in November) · Danamon base case 6.25%, alternative 6.50% · BI-Rate 175 bp below upper Fed funds bound (4.25%); Danamon says 200-300 bp needed · BI-Rate projected 6.75% by end-2027 · decision 16 Dec",
+   "storyline": "rupiah",
+   "update_of": "E1603",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://nasional.kontan.co.id/news/antisipasi-tekanan-rupiah-bi-diproyeksi-akan-naikkan-bunga-acuan-pada-desember-2026"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/research/20261213185015-128-793739/ri-dihujani-13-kabar-genting-pekan-ini-bi-rate-nasib-apbn--ktt-g20"
+    }
+   ],
+   "why_it_matters": "The BI-Rate decides loan and deposit rates, and the rupiah's direction.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Headline of CNBC Indonesia and Antara weekly previews",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-12",
+   "category": "BIZ",
+   "event": "Forbes' Indonesia's 50 Richest 2026 list showed the combined wealth of the 50 richest Indonesians fell 42%, with Prajogo Pangestu losing the most and the Hartono family still first.",
+   "key_numbers": "2026 total US$178 B vs 2025 US$306 B (-US$128 B, -42%) · 35 of 50 fell · Hartono family US$26.9 B (-US$16.9 B) · Prajogo Pangestu US$9 B (-US$30.8 B) · Low Tuck Kwong US$9.4 B (-62%) · entry threshold US$650 M from US$920 M · valued at 20 Nov prices",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261212/192/2029010/kekayaan-50-konglomerat-ri-anjlok-rp2304-triliun-pada-2026-ini-penyebabnya"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261212135206-17-793589/harta-orang-terkaya-ri-menguap-rp2354-t-imbas-ihsg-rontok"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8796111/ihsg-rupiah-lesu-harta-50-orang-terkaya-ri-lenyap-rp-2-354-t"
+    }
+   ],
+   "why_it_matters": "It puts a single number on how hard the stock and rupiah slump hit Indonesia's biggest fortunes.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by Bisnis, CNBC Indonesia and detik within a day",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-13",
+   "category": "BIZ",
+   "event": "President Prabowo said at the Indonesia-US CEO Forum in Florida that he targets cutting state-owned enterprises (BUMN) to 70 by 15 August 2027.",
+   "key_numbers": "Target 70 BUMN by 15 Aug 2027 · 1,074 BUMN at start of term · 1,004 to be closed · 450 already closed (per Antara) · ~600 more by end-Dec 2026 (per Antara) · overseen by Rosan Roeslani",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5919171/prabowo-akan-rampingkan-bumn-menjadi-70-perusahaan-pada-2027"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261214131300-17-793969/prabowo-akan-sisakan-70-bumn-di-tahun-2027"
+    }
+   ],
+   "why_it_matters": "Fewer state firms could mean mergers, privatisation and job changes for BUMN workers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Reported by Antara, CNBC Indonesia, Kontan, Liputan6, Okezone",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "ECO",
+   "event": "Deputy Finance Minister Luky Alfirman said at APBN Kita that the government keeps open the option of adjusting subsidised fuel prices, mainly Pertalite, depending on oil prices and the rupiah.",
+   "key_numbers": "Pertalite Rp10,000/litre (current, per Industry.co.id headline) · subsidy and compensation paid through Nov Rp388.8 T (headline) · conditions: oil price, rupiah · social aid planned to cushion inflation",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bloomberg Technoz",
+     "url": "https://www.bloombergtechnoz.com/detail-news/130642/wamenkeu-buka-opsi-penyesuaian-harga-bbm-subsidi"
+    },
+    {
+     "label": "Republika",
+     "url": "https://news.republika.co.id/berita/tq1ux18030000/pemerintah-buka-opsi-penyesuaian-harga-bbm-subsidi-cermati-inflasi-dan-daya-beli"
+    }
+   ],
+   "why_it_matters": "A Pertalite price change would hit every motorist and push up transport and food prices.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Several outlets plus Antara economy page",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "ECO",
+   "event": "The Finance Ministry's APBN Kita report put the 2026 budget deficit through October at Rp379.3 trillion, while Antara reported a Rp82.3 trillion government cash withdrawal from banks and a Rp571.5 trillion December spending need.",
+   "key_numbers": "Deficit Rp379.3 T = 1.47% of GDP (3% cap) · revenue Rp2,618 T (83% of Rp3,153.6 T target) · spending Rp2,997.2 T (78% of Rp3,842.7 T) · SAL withdrawn Rp82.3 T, Rp200 T left · transfers to regions Rp709.7 T · December spend needed Rp571.5 T",
+   "storyline": "",
+   "update_of": "E1497",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/research/20261213185015-128-793739/ri-dihujani-13-kabar-genting-pekan-ini-bi-rate-nasib-apbn--ktt-g20"
+    },
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/ekonomi"
+    }
+   ],
+   "why_it_matters": "It shows how much room the state has to fund aid and subsidies before year-end.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "GLB",
+   "event": "Anthropic's first IPO lock-up expires on 15 December, making about 303 million shares eligible for sale after the stock rose on 14 December.",
+   "key_numbers": "~303 M shares (174 M Class A + 129 M Class N) · ~US$35-37 B at current prices · ~25% of ~1.22 B tradable shares, ~2.2% of outstanding · ANT US$127.33 intraday 14 Dec (+4.7%) · IPO price US$83",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1662",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250"
+    },
+    {
+     "label": "FinanceFeeds",
+     "url": "https://financefeeds.com/anthropic-stock-rebounds-before-303-million-shares-unlock/"
+    }
+   ],
+   "why_it_matters": "A test of whether the biggest AI listing holds its price when early holders can sell.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-17",
+   "category": "GLB",
+   "event": "Central banks in the US, Europe, UK and Japan are set to decide on rates this week, with the BoE, ECB and BoJ priced for possible 25 bp hikes after the Fed's 9 December hike.",
+   "key_numbers": "Fed funds 4.00-4.25% after 25 bp hike on 9 Dec · ECB deposit rate 2.50% · BoE and ECB 16-17 Dec, BoJ 17-18 Dec (dates differ by source) · US PPI Nov due 15 Dec (Oct 6.5% y/y) · G20 summit Miami 14-15 Dec",
+   "storyline": "rupiah",
+   "update_of": "E1450",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/research/20261213185015-128-793739/ri-dihujani-13-kabar-genting-pekan-ini-bi-rate-nasib-apbn--ktt-g20"
+    },
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5919115/ihsg-menguat-di-tengah-wait-and-see-rdg-bi-pekan-ini"
+    }
+   ],
+   "why_it_matters": "Global rate hikes keep pressure on the rupiah and Indonesian stocks.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Foreign net buy/sell total for 14 Dec not found (only 'BCA most sold'); CNBC midday showed foreign inflow Rp43 B in session I.",
+  "APBN deficit conflict: APBN Kita via CNBC says Rp379.3 T (1.47% GDP) through October vs known E1497 Rp464.7 T; Kontan also cites 2.85% GDP projection. Verify period.",
+  "Forbes wealth total in rupiah differs (Rp2,304 T Bisnis at Rp18,000 vs Rp2,354 T CNBC); use USD.",
+  "Bisnis 12 Dec headlines not opened: 7 IPO queue (4 jumbo) and 'rupiah could hit 19,000 in 2027, MSCI risk'; Indonesia-US 7 deals worth Rp62 T; ICP US$95.11; Pertamina 1,848 SPBU Nataru. Seen as headlines only.",
+  "Layoffs: KSPI ~88,900 PHK figure seen only in a search snippet; not verified.",
+  "BoE/ECB/BoJ meeting dates conflict between Antara (16-17 Dec) and CNBC (ECB 17 Dec, BoJ ~18 Dec).",
+  "detik finance and CNBC section pages not fetched (no handed URL); Bisnis market page was captured Dec 13 23:37 UTC."
+ ]
+}

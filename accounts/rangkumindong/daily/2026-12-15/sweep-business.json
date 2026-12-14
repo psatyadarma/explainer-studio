@@ -1,0 +1,318 @@
+{
+ "area": "business",
+ "run_date": "2026-12-15",
+ "checked": [
+  "CNBC Indonesia tech section (stored copy of 14 Dec, no terpopuler list loaded)",
+  "detikInet (stored copy, popular list: Poco prices/non-news)",
+  "Katadata digital",
+  "CNN Indonesia teknologi (terpopuler slots empty)",
+  "bisnis teknologi / dailysocial not reached (no search result URL)",
+  "watch list found: app outages (Meta, Biznet Gio, Azure), scams/pinjol (Permenkomdigi 7/2026, OJK TWP90), data leaks (SeaBank, APEXX airlines, Emperador), consumer tech (Apple financing lock)",
+  "storyline searches: ecommerce-seller-rules/Harbolnas, online-scams, ai-data-centres, chip-ram-prices, nvidia-huang-probe, anthropic-ipo (no new development beyond known E1662)"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "WhatsApp, Instagram and Threads suffered a simultaneous outage in Indonesia and other countries, with users unable to send photos, videos and documents; Meta blamed a 'technical issue' and apologised.",
+   "key_numbers": "Downdetector WhatsApp reports began 10:57 WIB and hit 11,820 at 11:27 WIB · 56% messaging, 36% app, 5% website · WhatsApp Business fully down per CNN Indonesia · Meta gave no root cause",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261214143930-37-794023/meta-buka-suara-penyebab-whatsapp-instagram-threads-error-serentak"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b1f74010e47a/threads-whatsapp-hingga-instagram-down-di-beberapa-negara-termasuk-indonesia"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261214135239-185-1438616/meta-sempat-down-instagram-hingga-whatsapp-mulai-pulih"
+    }
+   ],
+   "why_it_matters": "Millions of Indonesians and small sellers who run on WhatsApp could not work for hours.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC Indonesia tech: 6 separate WhatsApp/Meta outage stories on 14 Dec; CNN Indonesia teknologi: 7+",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "Local cloud provider Biznet Gio Cloud had a major outage that knocked customers' services offline for most of the day, with no recovery time given.",
+   "key_numbers": "Outage announced 10:36 WIB on 14 Dec · still being restored one service at a time at 15:52 WIB · article published 16:40 WIB with no ETA · no customer count disclosed",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261214162834-37-794076/biznet-gio-cloud-down-seharian-semua-layanan-tak-bisa-diakses"
+    },
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/telecommunication/d-8797219/layanan-biznet-gio-cloud-tumbang-pelanggan-terdampak"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261214122624-185-1438567/biznet-gio-cloud-alami-gangguan-pengguna-mengeluh"
+    }
+   ],
+   "why_it_matters": "Shows how many Indonesian apps and websites depend on a single local cloud.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech #4 headline on 14 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "A Microsoft Azure Storage disruption crippled IndiGo's reservation and check-in systems, cancelling hundreds of flights in India; Microsoft said it was not a cyberattack.",
+   "key_numbers": "287 of 2,253 scheduled IndiGo flights cancelled per India's Civil Aviation Ministry · 51,264 passengers affected · 31,000+ rebooked · about 3,500 took refunds · early figures 230+ cancelled and ~870 delayed · IndiGo has nearly two-thirds of India's domestic traffic",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/security/d-8798268/kacaunya-penerbangan-maskapai-indigo-akibat-microsoft-azure-tumbang"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261214131531-185-1438584/microsoft-down-penerbangan-maskapai-terbesar-india-berantakan"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b1f9c3725471/microsoft-azure-down-1000-lebih-penerbangan-di-india-tertunda-dan-batal"
+    }
+   ],
+   "why_it_matters": "One cloud failure grounded a whole airline: a lesson in concentration risk that applies to Indonesian banks and apps too.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech 14 Dec (2 stories); Katadata digital top 5",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "Komdigi (via Menkomdigi Meutya Hafid) said under Permenkomdigi No. 7/2026 mobile operators must block phone numbers suspected of fraud within 24 hours of a ministry request, and new SIM buyers must register with facial/biometric verification.",
+   "key_numbers": "Block within 1x24 hours of request · biometric registration replaces KK/KTP-number registration · 103,940 online fraud reports 20 Oct 2024-19 Nov 2026 · 67,578 fraudulent contents actioned Oct 2024-4 Nov 2026 · effective date not stated; press conference was 24 Nov 2026",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261214164018-37-794080/aturan-baru-pemerintah-nomor-hp-tipe-ini-wajib-diblokir-dalam-24-jam"
+    }
+   ],
+   "why_it_matters": "Your SIM registration process changes and scam numbers get cut off faster.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech #2 headline 14 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "Komdigi said it has handled 70,394 illegal-pinjol related contents and 4,416 illegal fintech services, and is working with OJK and PPATK on faster data exchange; Deputy DPR Speaker Cucun proposed a DPR task force for pinjol victims.",
+   "key_numbers": "70,394 pinjol contents as of 2 Dec 2026 · 4,416 illegal fintech services · phone numbers used for unlawful debt collection can be deactivated in 1x24 hours · pinjol complaints exceed online gambling complaints per Meutya Hafid",
+   "storyline": "online-scams",
+   "update_of": "E1638",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/nasional/2612140380/komdigi-tangani-70394-konten-pinjol-ilegal-hingga-desember-2026?page=all"
+    }
+   ],
+   "why_it_matters": "Pinjol harassment is the top digital complaint, and the state is now moving on debt-collector numbers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Several outlets covering pinjol crackdown 14 Dec (JawaPos, Harapan Rakyat)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "ECO",
+   "event": "OJK recorded 18 fintech lending (pinjol) platforms with 90-day delinquency (TWP90) above 5% as of October 2026, with industry-wide bad loans at 5.93%, and said it is preparing sanctions.",
+   "key_numbers": "18 platforms with TWP90 above 5% (Oct 2026) · industry TWP90 5.93% · OJK closely monitoring 3 lenders · Katadata also reports layoffs may raise defaults · numbers from headlines/snippets only, article not opened",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjoltersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/bertambah-ojk-catat-18-fintech-lending-punya-twp90-di-atas-5-per-oktober-2026"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/fintech/6b1f959a22289/18-platfom-pinjaman-daring-punya-kredit-macet-di-atas-5-ojk-siapkan-sanksi"
+    }
+   ],
+   "why_it_matters": "Rising pinjol defaults hint at household stress and could tighten lending for borrowers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by CNBC Indonesia, Kontan, Katadata, Media Indonesia",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "SeaBank Indonesia denied reports that it was hacked and that data on 943,000 customers was stolen.",
+   "key_numbers": "943,000 customer records alleged · SeaBank denies breach · KYC data reported as the focus · details of who made the claim not verified (Katadata page blocked)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/fintech/6b1f5f0deeb37/seabank-bantah-kabar-peretasan-dan-pencurian-943-ribu-data-nasabah"
+    },
+    {
+     "label": "Media Kompeten",
+     "url": "https://www.mediakompeten.co.id/seabank-bantah-kebocoran-data-nasabah"
+    }
+   ],
+   "why_it_matters": "SeaBank is a Shopee-linked digital bank with many ordinary savers, so a leak would hit identity data.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "Several smaller outlets republished the denial",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "Ryanair, Jet2, Virgin Atlantic and Wizz Air disclosed passenger data exposures, mostly via an attack on London payment processor APEXX, affecting more than 575,000 passengers.",
+   "key_numbers": "575,000+ passengers in total · Ryanair about 500,000 (names, contacts, booking refs; no payment data) · Jet2 about 75,000 (23 customers' payment info accessed) · Virgin Atlantic about 100 customers · Wizz Air separate incident found 10 Dec 2026, email addresses exposed",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261214133539-37-793989/ramai-ramai-maskapai-tumbang-575000-penumpang-jadi-korban"
+    }
+   ],
+   "why_it_matters": "Shows how one third-party payment vendor can leak data from several airlines at once.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech #5 headline 14 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "Swiss building-materials group Holcim confirmed data theft by the Emperador ransomware gang, the same group that listed Nestle and threatened to publish its data on 26 December.",
+   "key_numbers": "Holcim: access detected 3 Nov 2026 after leak-site listing 31 Oct · claimed 360 GB (leak site 364.2 GB) · Emperador active since Aug 2026, about 80 attacks · Nestle listed 6 Dec: 51 GB, about 360,000 files, US$80 million ransom demanded · Nestle publication deadline 26 Dec 2026",
+   "storyline": "crypto-hacks",
+   "update_of": "E1637",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/security/d-8797728/selain-nestle-semen-holcim-juga-jadi-korban-geng-ransomware-emperador/amp"
+    }
+   ],
+   "why_it_matters": "Big consumer brands that Indonesians use may be next, and a data dump is scheduled for 26 Dec.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet security 14 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "CNBC Indonesia reported that Apple's Managed Financing lets a lender lock an iPhone 15 or newer running iOS 27.2 into Restricted Mode when the owner misses instalment payments.",
+   "key_numbers": "iPhone 15 and later with iOS 27.2+ · Phone, Messages, Settings, App Store, Wallet etc. stay usable · factory reset does not remove lock; unlock needs one-time six-digit lender code · first seen in an iOS 27 beta in July · article does not say it launches in Indonesia",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261214091527-37-793826/apple-blokir-iphone-milik-orang-yang-nunggak-cicilan"
+    }
+   ],
+   "why_it_matters": "If it reaches Indonesia, missing an iPhone instalment could lock your phone, and used buyers need to check financing status.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNBC Indonesia tech 14 Dec",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Katadata and CNN Indonesia article pages (SeaBank, OJK TWP90, AI ARTEX SMK data, Meta cause) were refused by WebFetch; URLs logged in blocked-domains.txt; SeaBank and TWP90 figures are from headlines/snippets only",
+  "Katadata: 'AI ARTEX' allegedly used to breach CIA and now Indonesian SMK data; not verified",
+  "CNN Indonesia: new Nvidia CEO Colette Kress pay package after 11 days, may be an update to nvidia-huang-probe; not opened",
+  "No Harbolnas 12.12 results or data-centre/chip-price development found beyond known events; no terpopuler lists were readable",
+  "dailysocial.id and teknologi.bisnis.com not scanned"
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "area": "national",
+ "run_date": "2026-12-15",
+ "checked": [
+  "detik terpopuler news",
+  "CNN Indonesia nasional",
+  "Antara terpopuler",
+  "Antara cek fakta/hoaks",
+  "watch-list found: Papua unrest, floods/BMKG/Katulampa, hoaxes, MBG, DPR bills",
+  "storyline searches: kendari-papua-unrest, aceh-banjir-bener-meriah (nothing newer than 11-12 Dec in snippets), mbg-food-safety",
+  "not scanned: cnbcindonesia, antaranews/terkini (no search result URL returned)"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "category": "NEWS",
+   "event": "Vice President Amran Sulaiman said the central government is taking over recovery in Papua after the December unrest, with a budget of about Rp790 billion to repair damaged homes and churches.",
+   "key_numbers": "Budget Rp790 billion · announced 14 Dec 2026 (Wamena visit)",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "E1558",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798278/wapres-amran-ungkap-pemerintah-pusat-ambil-alih-pemulihan-papua-pascaricuh"
+    },
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798354/amran-anggaran-pemulihan-papua-rp-790-m-rumah-dan-gereja-rusak-diperbaiki"
+    },
+    {
+     "label": "Murianews",
+     "url": "https://berita.murianews.com/anggara-jiwandhana/482442/siapkan-rp-790-miliar-pusat-kebut-pemulihan-papua-pascaricuh"
+    }
+   ],
+   "why_it_matters": "The central government, not Papua's regional government, now funds and runs rebuilding after the unrest.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler #2; Antara terpopuler #7 (Gubernur Papua harap kunjungan Wapres)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "NEWS",
+   "event": "Papuan students protested outside the UN office in the Menara Thamrin building in Central Jakarta, closing roads from Sarinah to Monas, with police reporting injured officers.",
+   "key_numbers": "Police injured: 15 (11 Dec, Kompas/kumparan) · detik headline 14 Dec says 19 (unverified, article not opened) · protest in its fourth day by 11 Dec",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "E1608",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798342/19-polisi-terluka-saat-tangani-aksi-massa-depan-kantor-pbb-jakarta"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://megapolitan.kompas.com/read/2026/12/11/12455171/15-polisi-terluka-saat-kawal-demo-mahasiswa-papua-di-kantor-pbb-jakpus-1"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214193126-20-1438806/lalu-lintas-di-jalan-thamrin-macet-total-imbas-demo-di-kantor-pbb"
+    }
+   ],
+   "why_it_matters": "The Papua unrest is now a recurring protest in central Jakarta that jams the city's main avenue.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler #5, #7, #19",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-11",
+   "category": "POL",
+   "event": "At a 11 December cabinet plenary, Prabowo said MBG poisoning cases dropped sharply, especially after Listyo Sigit Prabowo was arrested; he did not say whether the two are linked. Police chief Suyudi Ario Seto said police would investigate if a link is confirmed (14 Dec).",
+   "key_numbers": "No case counts given in the article · remarks 11 Dec · police response 14 Dec",
+   "storyline": "mbg-food-safety",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798074/prabowo-singgung-keracunan-mbg-turun-usai-listyo-ditangkap-polri-siap-dalami"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214182334-12-1438776/keracunan-mbg-disebut-berkurang-usai-listyo-ditangkap-polisi-selidiki"
+    }
+   ],
+   "why_it_matters": "Links the free-meal poisonings to the wiretapping case, with no figures to back the claim yet.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler #12",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "ENV",
+   "event": "Flash flood in Bangli, Bali swept away four residents, of whom three died and one is missing, per a CNN Indonesia headline.",
+   "key_numbers": "Swept away: 4 · dead: 3 · missing: 1 (headline, article not opened)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214195559-20-1438813/4-warga-terseret-air-bah-di-bangli-bali-3-tewas-1-hilang"
+    },
+    {
+     "label": "Balijani",
+     "url": "https://balijani.id/duka-air-bah-di-kintamani-kapolres-bangli-pimpin-langsung-pencarian-empat-warga-terseret-arus/"
+    }
+   ],
+   "why_it_matters": "Rainy-season flash floods are killing people in places not usually seen as flood-prone.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "ENV",
+   "event": "Floods hit the Tangerang area: water in the Grand Daru City housing estate rose about 2 m within minutes, hundreds of homes were damaged, and the regent summoned the developer.",
+   "key_numbers": "Water ~2 m · 'in 5 minutes' per Kompas headline · hundreds of homes damaged",
+   "storyline": "",
+   "update_of": "E1665",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kompas",
+     "url": "https://regional.kompas.com/read/2026/12/14/102333078/detik-detik-banjir-terjang-grand-city-daru-tangerang-air-naik-2-meter-dalam"
+    },
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798213/bupati-panggil-pihak-pengembang-buntut-banjir-2-meter-di-perumahan-tangerang"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214062935-20-1438405/banjir-kepung-tangerang-rendam-2-perumahan-dan-perkampungan"
+    }
+   ],
+   "why_it_matters": "Home buyers ask whether developers who ignore drainage are to blame for floods.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler #13",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "ENV",
+   "event": "Katulampa weir in Bogor went to Siaga 3 after heavy rain in Puncak, and detik reported four provinces on disaster alert for the Christmas and New Year peak rainy period.",
+   "key_numbers": "Katulampa Siaga 3 (night of 14 Dec) · 4 provinces on disaster alert (headline)",
+   "storyline": "",
+   "update_of": "E1648",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798135/puncak-bogor-hujan-deras-bendung-katulampa-siaga-3-malam-ini"
+    },
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798122/waspada-puncak-hujan-saat-nataru-4-provinsi-berstatus-siaga-bencana"
+    }
+   ],
+   "why_it_matters": "Jakarta and its suburbs face flood risk during the holiday travel period.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler #14, #17",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-17",
+   "category": "POL",
+   "event": "DPR moved the passage of the death penalty procedure bill to Thursday 17 December, the same day the Aceh Governance Bill is to be passed, with Aceh special autonomy funds rising 2.25%.",
+   "key_numbers": "Plenary 17 Dec · Aceh special autonomy funds +2.25% (CNN headline) · earlier plan was 15 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214185420-32-1438790/dpr-ralat-jadwal-pengesahan-ruu-pidana-mati-mundur-jadi-kamis"
+    },
+    {
+     "label": "Tirto",
+     "url": "https://tirto.id/dpr-sahkan-ruu-pemerintahan-aceh-pidana-mati-pada-17-desember-ieQl"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214193110-32-1438804/ruu-pemerintahan-aceh-disahkan-17-desember-dana-otsus-naik-225"
+    }
+   ],
+   "why_it_matters": "Two bills on execution procedure and Aceh's autonomy become law within days.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "NEWS",
+   "event": "Jakarta Governor Pramono reprimanded the Central Jakarta mayor after a mass-organisation event closed roads in Tanah Abang.",
+   "key_numbers": "Event in Tanah Abang, 14 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detik",
+     "url": "https://news.detik.com/berita/d-8798112/pramono-tegur-walkot-jakpus-buntut-acara-ormas-tutup-jalan-di-tanah-abang"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214210450-20-1438833/pramono-tegur-wali-kota-jakpus-usai-jalanan-ditutup-untuk-acara-ormas"
+    }
+   ],
+   "why_it_matters": "Shows a governor publicly pushing back on road closures by private events.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler #4; CNN nasional",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "NEWS",
+   "event": "Police confirmed a bomb threat at RSUD Tarakan in Central Jakarta was a hoax after finding no suspicious object.",
+   "key_numbers": "No suspicious object found · 14 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5919495/ancaman-bom-di-rsud-tarakan-polisi-pastikan-tak-temukan-benda-mencurigakan"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261214184842-20-1438792/pramono-pastikan-teror-bom-di-rsud-tarakan-jakarta-pusat-hoaks"
+    }
+   ],
+   "why_it_matters": "Hospital bomb scares disrupt public services.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara terpopuler #9",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "NEWS",
+   "event": "Antara fact-checked as hoax a poster claiming MUI revoked halal certification for all American fast-food restaurants in Indonesia.",
+   "key_numbers": "Published 14-15 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5920407/hoaks-mui-cabut-label-halal-semua-restoran-cepat-saji-milik-amerika"
+    }
+   ],
+   "why_it_matters": "The false claim could make people avoid chains and hurt workers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara cek fakta top item",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "NEWS",
+   "event": "Antara fact-checked as hoax a Facebook post showing aerial footage of a large fire in Jayapura.",
+   "key_numbers": "Published 14 Dec",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5917959/hoaks-rekaman-udara-kebakaran-besar-di-jayapura"
+    }
+   ],
+   "why_it_matters": "Fake disaster footage keeps feeding tension around Papua.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara cek fakta",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-14",
+   "category": "NEWS",
+   "event": "CNN Indonesia published a BSU 2026 guide covering salary requirements and how to check status.",
+   "key_numbers": "Details not opened",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://cnnindonesia.com/nasional/20261214091549-25-1438447/panduan-lengkap-bsu-2026-syarat-gaji-hingga-cek-status"
+    }
+   ],
+   "why_it_matters": "BSU is a wage subsidy aimed at lower-paid workers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused later article opens (permission unanswered): detik 8798342 (19 police injured), CNN Bangli flood, CNN death-penalty bill, detik S-400 story; logged in blocked-domains.txt. Numbers from those are from headlines only.",
+  "Detik headline says 19 police injured at UN office protest vs 15 per Kompas/kumparan on 11 Dec: needs checking (may be a second incident).",
+  "Not verified: Russian ambassador on Turkey selling S-400 to Indonesia, Prabowo at G20 Miami, RI-AS Rp62 trillion deals (appear in detik/Antara popular lists, other categories).",
+  "Bener Meriah and karhutla storylines: no newer item found."
+ ]
+}
