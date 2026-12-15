@@ -343,3 +343,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 23 events (20 merged; outlet section pages were 12–13 Dec copies). Ideas: ⭐ Rp14 M influencer APBN (RANS/ICW) 10,5, BI-Rate 7,5, Nvidia sewa chip 8, Dirut PHE 8, Anthropic lock-up 7; light FC 3 FIX. New blocked domain: money.kompas.com (offered). No pick by 14:00 → default #1.
 - #57 "Rp14,7 miliar uang negara buat influencer. Dapat berapa konten?" (88.3 s, 1.07× retime; FC full 2 FIX; QA PASS first pass; Nagita CC BY 3.0 framed photo, no rembg). Sent ~14:43; 18:00 re-check nothing new.
 - 18:40 default post **denied** (no live yes) → held, user told + push. Analyst: Minggu Depan 20 h IG 912 views / 32.6% / hold 62.7% (≈5× usual IG), YT 946; BSU 68 h IG 125 / 30.5%.
+
+## 2026-12-15 (Tue, tekno; Pratama, person_collage, block subs, standard, no B)
+- Sweeps 39 events (36 merged). Ideas: ⭐ Kapolri/kartel Maboy 10, banjir Grand Daru 10, MBG/Listyo 9,5, WhatsApp/Azure/Biznet 8,5, iPhone cicilan 8,5; light FC 3 FIX. User "ok situs" → megapolitan.kompas.com + nasional.kompas.com allowed.
+- User picked #1 (~08:50). #58 "Kapolri siap pecat polisi terlibat narkoba, meski 1.000 orang" (89.4 s; FC full 2 FIX; QA PASS after length trim). Sent ~09:20; scheduling with the morning "Ok to add and add to list" was **denied** (not specific to the video) → user live "Ok to post" 18:01 → scheduled, live 19:00 (IG Dg932uZPuMT, YT NyyFi2wL9iY). New storyline kartel-maboy-samarinda.
+- Analyst: Wapres 72 h IG 166 / 31.0%, YT 1,574 / 51.1%; Minggu Depan 47 h IG 1,200 / hold 62.1%. RANS (14 Dec) still unposted; MP4 not kept (re-render needed if the user wants it).
