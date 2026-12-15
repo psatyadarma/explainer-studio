@@ -1,0 +1,98 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-16",
+  "checked": ["CNBC Indonesia market (IHSG close article + BI-Rate projection article)", "detikFinance front page (30+ headlines)", "Kontan pusatdata IHSG close", "BI RDG 15-16 Dec decision search (no announcement found)", "IHSG close and foreign flow", "rupiah and BI-Rate/RDG", "BI external debt (ULN)", "BBM subsidy headlines", "BUMN/Danantara headlines", "APBN savings", "MSCI storyline search", "Anthropic IPO storyline search", "survival-mode storyline search", "Fed (FOMC 9-10 Dec)", "Bisnis, Antara ekonomi and cnbcindonesia /news section pages not separately fetched (no search-returned URL)"],
+  "events": [
+    {
+      "date": "2026-12-16",
+      "category": "MKT",
+      "event": "Bank Indonesia is due to announce its December RDG decision on the BI-Rate on 16 December, with no announced result found in the sources available at the time of this sweep.",
+      "key_numbers": "BI-Rate currently 6.00% (raised 25 bp on 18 Nov 2026) · Perbanas chief economist Winang Budoyo expects a hold and says BI-Rate could reach 6-6.5% in 2027 · other economists reportedly expect +25 bp to 6.25% · Fed raised 25 bp to 4.00-4.25% on 10 Dec WIB (12-0 vote), dot plot signals 2-3 hikes in 2027 · rupiah around Rp18,400-18,443 per US dollar · IHSG down about 4.3% over the past week",
+      "storyline": "rupiah",
+      "update_of": "E1624",
+      "status": "upcoming",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261215142615-17-794391/ekonom-proyeksi-bi-rate-bisa-naik-hingga-65-tahun-depan"},
+        {"label": "HeyGoTrade (FOMC result)", "url": "https://www.heygotrade.com/id/news/hasil-fomc-desember-2026-the-fed-naikkan-suku-bunga/"}
+      ],
+      "why_it_matters": "The decision moves loan, KPR and deposit rates and signals how BI will defend the rupiah near its record low.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Many outlets ran RDG previews on 14-15 Dec; CNBC Indonesia economist-projection article 15 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "MKT",
+      "event": "The IHSG closed down 0.97% at 5,120.50 on 15 December, its third straight daily decline, after touching an intraday low of 5,029 as foreign investors net sold.",
+      "key_numbers": "Close 5,120.50 (-50 points, -0.97%) · intraday high 5,196.10, low 5,029.60 · down 4.34% over the past week and 40.78% year to date (Kontan) · foreign net sell Rp99.59 bn all markets, Rp106.35 bn regular market · biggest foreign net sells BRMS Rp79.3 bn, BBCA Rp63.4 bn, BMRI Rp37.2 bn · biggest net buys BBNI Rp75.3 bn, BRPT Rp63.9 bn, BREN Rp63.7 bn · 591 decliners vs 127 gainers · only the industrial sector rose (+0.50%); consumer staples -2.46%, technology -2.18% · turnover Rp7.82 tn (CNBC) vs Rp9.30 tn (Kontan)",
+      "storyline": "msci-reclassification",
+      "update_of": "E1671",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261215160400-17-794443/ihsg-ditutup-melemah-nyaris-1-ke-level-5120"},
+        {"label": "Kontan", "url": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-097-ke-posisi-5120-disertai-net-sell-pada-hari-ini-1512"}
+      ],
+      "why_it_matters": "The index is now about 41% down this year, hitting the savings and reksadana of ordinary investors just before the BI decision.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Covered by CNBC Indonesia, Kontan, Okezone, RRI, Bloomberg Technoz and others on 15 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "ECO",
+      "event": "Bank Indonesia reported that Indonesia's external debt (ULN) rose to US$461.3 billion in October 2026, equal to 30.8% of GDP.",
+      "key_numbers": "ULN US$461.3 bn in Oct vs US$460.3 bn in Sep (+US$1.0 bn) · government ULN US$221.1 bn (Sep US$220.2 bn) · private ULN US$197.6 bn, relatively stable · central bank ULN roughly US$42.6 bn (calculated by subtraction), rise driven by foreign holdings of SRBI · ratio to GDP 30.8% · long-term debt 84.1% of total · Okezone converts to about Rp8,498.5 tn",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5921522/bi-utang-ln-naik-jadi-4613-miliar-dolar-as-rasio-308-persen-pdb"},
+        {"label": "detikFinance", "url": "https://finance.detik.com/moneter/d-8798712/tambah-banyak-utang-luar-negeri-ri-tembus-us-461-3-miliar"}
+      ],
+      "why_it_matters": "With the rupiah near Rp18,400, every dollar of foreign debt costs more rupiah to service.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Covered by detik, ANTARA, Okezone, Inilah and others; detikFinance headline today",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "BIZ",
+      "event": "At the G20 summit in Miami, President Prabowo said 450 BUMN were closed the previous week, 150 more would close by 31 December 2026, and the government would close up to 1,000 BUMN by August 2027.",
+      "key_numbers": "450 BUMN closed last week · 150 more by 31 Dec 2026 (600 total this year) · up to 1,000 BUMN by Aug 2027 · 145 fertiliser-distribution rules revoked, fertiliser prices down 20% (Prabowo's claim) · remaining BUMN count not stated in the article",
+      "storyline": "",
+      "update_of": "E1674",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261215091057-17-794203/prabowo-ungkap-rencana-tutup-1000-bumn-di-ktt-g20"},
+        {"label": "detikFinance (headline)", "url": "https://finance.detik.com/"}
+      ],
+      "why_it_matters": "Closing hundreds of state companies affects jobs, services and Danantara's portfolio, and the 1,000 figure is far bigger than the earlier 70 BUMN target.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia, detik, IDN Times, Katadata, Investor.id all ran it on 15 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "ECO",
+      "event": "Prabowo told US business leaders at the Indonesia-US CEO Forum that centralised, AI-based government procurement could save up to US$28 billion (about Rp515 trillion) in 2027.",
+      "key_numbers": "Up to US$28 bn, about Rp515.2 tn at Rp18,400 per dollar (headline says Rp500 tn) · at least half considered achievable · savings targeted in the first half of 2027 · 514 regional hospitals buy the same medicines at 18 to 25 different prices",
+      "storyline": "survival-mode",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8798202/rencana-prabowo-mau-hemat-anggaran-rp-500-triliun"}
+      ],
+      "why_it_matters": "A saving of this size would be a major part of the 2027 budget, but it rests on a new procurement body that does not yet exist.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "Reported by detik, Ulasan, Economix, Koran Manado and others; detikFinance front page 15 Dec",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "BI RDG 16 Dec result was not published in any source I could reach; re-check at about 14:00 WIB.",
+    "Rupiah close on 15 Dec not verified (detik headline only: opened at Rp18,443); the headline 'Kurs Rupiah Menguat di Tengah Lonjakan Yield SUN' needs checking.",
+    "Headline-only items not opened: UBS dragged into Rp2.2 tn gold smuggling case to New York; government adds disaster budget to Rp63.56 tn; ANDA IPO jumping 34.39% on debut; Waskita share-suspension lift target Q1 2027; PTKP vs itemized deduction tax rumour.",
+    "BBM subsidy price option (Kemenkeu, 15 Dec) is already known as E1675; Tempo was robots-blocked, no new numbers.",
+    "Bisnis, ANTARA ekonomi and CNBC /news section pages were not fetched (no search result gave their URL); Anthropic lock-up day (new high near US$131.84 per KuCoin snippet) not verified."
+  ]
+}

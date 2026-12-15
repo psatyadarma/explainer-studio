@@ -1,0 +1,92 @@
+{
+  "area": "business",
+  "run_date": "2026-12-16",
+  "checked": ["detikInet front page + most-read", "CNBC Indonesia Tech", "Katadata digital", "DailySocial", "bisnis/cnnindonesia section pages not fetched (no search-returned URL)", "storyline searches: telco-ai-tokens (OCTA), chip-ram-prices, nvidia-huang-probe, anthropic-ipo, google-youtube-channels, online-scams, crypto-hacks", "watch list found: app outages, data leaks/ransomware, AI cyberattacks, consumer tech prices (Nintendo)"],
+  "events": [
+    {
+      "date": "2026-12-15",
+      "category": "TECH",
+      "event": "Biznet Gio Cloud CEO Dondy Bappedyanto confirmed on Threads that the provider was hit by ransomware on several services after an outage of more than a day, and said some data may not be fully recoverable.",
+      "key_numbers": "Outage began 14 Dec (unusual activity on Object Storage; 10:00 WIB two Neo Lite clusters hit) · Neo Lite cluster 02 reconnected 15 Dec 02:21 WIB · customer count and ransom not disclosed",
+      "storyline": "crypto-hacks",
+      "update_of": "E1688",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261215133512-37-794352/biznet-gio-cloud-down-2-hari-ceo-akhirnya-ngaku-kena-ransomware"}],
+      "why_it_matters": "A local cloud provider's customers (businesses and sites) may have lost data, which shows how exposed Indonesian services hosted locally are to ransomware.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "TECH",
+      "event": "Meta said the 14 December WhatsApp, Instagram, Facebook and Threads outage was caused by an internal technical problem, not a cyberattack, and apologised without giving the exact cause.",
+      "key_numbers": "Outage 14 Dec from ~10:57 WIB · Downdetector reports: WhatsApp 13,429 (by 11:43 WIB), Facebook 696, Instagram 646, Threads 91 · most common issue: photos and videos not sending",
+      "storyline": "",
+      "update_of": "E1687",
+      "status": "verified",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261215084348-37-794188/alasan-whatsapp-instagram-down-di-seluruh-dunia-ini-penjelasan-meta"}, {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261215071310-185-1438875/instagram-whatsapp-sempat-down-meta-sebut-bukan-karena-serangan-siber"}],
+      "why_it_matters": "Millions of Indonesians and small sellers depend on WhatsApp for chat and sales; Meta says it was a glitch, not a hack.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 0},
+      "spreading_evidence": "detikInet editor's pick ('Senin Kelabu Digital') and CNBC Tech list 14-15 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "TECH",
+      "event": "Reuters reported that two hackers used a newly disclosed Microsoft IIS flaw and AI tools to breach NASA, the US Department of Energy, the Patent Office and nearly 80 other US government bodies.",
+      "key_numbers": "~80 victims in data Reuters reviewed · potential victims >300 (Hudson Rock, SocRadar estimate) · 2 hackers · SocRadar CEO: AI can make attackers up to 100x faster · found after hackers accidentally exposed their data",
+      "storyline": "cyber-threats-gov",
+      "update_of": "",
+      "status": "verified",
+      "sources": [{"label": "Kumparan (Reuters)", "url": "https://kumparan.com/kevin-kurnianto/hacker-berulah-lagi-serang-nasa-hingga-departemen-energi-as-pakai-ai-28lQhMgrbiP"}, {"label": "detikInet", "url": "https://inet.detik.com/"}],
+      "why_it_matters": "Shows that two people with AI can breach dozens of government systems, raising the question of how ready Indonesian agencies are.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet most-read #1, #2 and #5 (AI cyberattack stories)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "TECH",
+      "event": "Nvidia shares fell 3.1% on Monday 14 December US time, closing at US$123.62 and erasing all gains made since Jensen Huang was reinstated as CEO, as probes and lawsuits continue.",
+      "key_numbers": "Close US$123.62 (-3.1%) · below the ~US$125.53 close before the 23 Nov reinstatement announcement",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1659",
+      "status": "partial",
+      "sources": [{"label": "Quartz", "url": "https://qz.com/nvidia-stock-gains-erased-jensen-huang-return-121526"}, {"label": "CNBC", "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"}],
+      "why_it_matters": "Investors who bought on the comeback news are now flat or in the red, a follow-up to our Nvidia storyline.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "TECH",
+      "event": "Nintendo began officially selling Switch and Switch 2 consoles in Indonesia with local warranty, and CNBC Indonesia reports an official Nintendo store has opened in Jakarta and old consoles can be traded in.",
+      "key_numbers": "Prices Rp4.2 juta (Rp4,229,000 Switch) up to Rp9.9 juta (Switch 2) per headlines · on sale from 10 Dec · official prices announced 15 Sep",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "Radar Situbondo (Jawapos)", "url": "https://radarsitubondo.jawapos.com/teknologi/2612110026/nintendo-switch-dan-switch-2-resmi-masuk-indonesia-harga-mulai-rp42-juta-hingga-rp99-juta"}, {"label": "CNBC Indonesia Tech", "url": "https://www.cnbcindonesia.com/tech"}],
+      "why_it_matters": "Gamers can now buy consoles with official warranty instead of grey imports, though RAM and chip prices keep hardware costly.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 0, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "TECH",
+      "event": "detikInet reported that Bitcoin has fallen 63% to around US$45,000 under successive market pressure.",
+      "key_numbers": "-63% · ~US$45,000 (peak and date of the drop not verified)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "detikInet", "url": "https://inet.detik.com/"}, {"label": "Media Kompeten", "url": "https://www.mediakompeten.co.id/tekanan-pasar-membuat-bitcoin-anjlok-63-persen"}],
+      "why_it_matters": "Indonesia has about 22 million crypto accounts, so a deep drawdown touches many retail investors.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 1, "rivals": 0},
+      "spreading_evidence": "detikInet editor's pick",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": ["Bitcoin -63% figure comes from headlines only (peak, timeframe unverified); article pages could not be fetched", "Nintendo Switch 2 exact price list and trade-in terms unverified (kompas fetch refused)", "Korea free government AI vs ChatGPT and national exam changed after AI cheating seen in CNBC headlines, not opened", "Anthropic lock-up outcome on 15 Dec (price move) not found; ANT joins Nasdaq-100 on 21 Dec per FinanceFeeds", "No new development found for OCTA, chip/RAM prices or Google YouTube channels"]
+}
