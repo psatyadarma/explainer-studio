@@ -1,0 +1,198 @@
+{
+ "area": "business",
+ "run_date": "2026-12-17",
+ "checked": [
+  "inet.detik.com/business",
+  "cnbcindonesia.com/tech (latest 16 Dec)",
+  "storyline searches: nvidia-huang-probe, online-scams, chip-ram-prices",
+  "watch list found: Nvidia, chips/RAM, pinjol scams, Biznet outage (known E1719), Nintendo Switch (known E1723), consumer phones"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "category": "TECH",
+   "event": "Kemkomdigi said people can report debt-collector phone numbers used for improper pinjol collection, and reported numbers can be deactivated within 24 hours with mobile operators.",
+   "key_numbers": "Deactivation within 1x24 hours · 70,394 pinjol-related contents handled · 4,416 illegal fintech services (as of 2 Dec 2026)",
+   "storyline": "online-scams",
+   "update_of": "E1691",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis.com",
+     "url": "https://finansial.bisnis.com/read/20261214/563/2029551/penindakan-pinjol-ilegal-nomor-penagih-bisa-dinonaktifkan-dalam-24-jam"
+    }
+   ],
+   "why_it_matters": "Victims of abusive pinjol collectors get a concrete way to cut off harassing numbers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Several outlets ahead of Nataru",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "TECH",
+   "event": "AMD CTO Mark Papermaster said falling consumer PC demand caused by the memory shortage frees memory for servers, and expects client-market declines next year.",
+   "key_numbers": "Consumer hardware revenue +7% YoY · server revenue doubled in latest quarter · gaming revenue -40% YoY",
+   "storyline": "chip-ram-prices",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/business/d-8798941/pembelian-pc-turun-karena-harga-memori-bos-amd-malah-senang"
+    }
+   ],
+   "why_it_matters": "Expensive RAM is pushing PC and laptop sales down while AI servers win.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-15",
+   "category": "TECH",
+   "event": "Nvidia shares fell 3.1% on 14 December US time, erasing all gains since Jensen Huang's return as CEO, as the board probes his relationship with a former Megaspeed executive.",
+   "key_numbers": "Close US$123.62, lowest since May 2025 · US$125.53 on 20 Nov · +31% jump on 23 Nov · StoneX target cut US$270 to US$200",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1722",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/business/d-8799562/saham-nvidia-anjlok-hapus-seluruh-keuntungan-comeback-jensen-huang"
+    }
+   ],
+   "why_it_matters": "The world's biggest AI chip stock has lost its whole comeback premium within three weeks.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech page dominated by Nvidia stories 16 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "TECH",
+   "event": "CNBC Indonesia reported Telkomsel launched Telco Verify, a mobile-number verification service.",
+   "key_numbers": "",
+   "storyline": "telco-ai-tokens",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261216133530-37-794744/lewat-telco-verify-verifikasi-nomor-seluler-jadi-lebih-praktis-aman"
+    }
+   ],
+   "why_it_matters": "May affect how banks and apps verify phone numbers against scams.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "TECH",
+   "event": "CNBC Indonesia reported police found suspicious transactions of Rp401 billion at a fintech (headline only; details not read).",
+   "key_numbers": "Rp401 billion",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261216125427-37-794716/polisi-temukan-transaksi-janggal-rp-401-miliar-di-fintech"
+    }
+   ],
+   "why_it_matters": "Possible fintech money-laundering or scam case; needs a read.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "CNBC Indonesia reported the Oppo Reno 17 series will be released in Indonesia on 23 December (hands-on; headline only).",
+   "key_numbers": "Release 23 Dec 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261216132337-37-794729/hands-on-oppo-reno-17-series-di-ri-hp-bodi-kucing-rilis-23-desember"
+    }
+   ],
+   "why_it_matters": "New mid-range phone launching for year-end shoppers.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "TECH",
+   "event": "CNBC Indonesia reported on a purported secret Chinese nuclear weapons project allegedly using Nvidia chips (headline only; unverified).",
+   "key_numbers": "",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1722",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261216114624-37-794681/geger-proyek-senjata-nuklir-rahasia-china-ternyata-pakai-chip-nvidia"
+    }
+   ],
+   "why_it_matters": "Adds export-control pressure to the Nvidia probe.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC tech page 16 Dec",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "katadata, bisnis teknologi, cnnindonesia, dailysocial section pages not fetched; CNBC Indonesia article pages blocked by permission prompt (logged); items 4-7 are headline-only",
+  "Detik business page showed no dates; no articles dated 17 Dec seen"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-17",
+  "checked": ["detikFinance bursa-valas index", "Bisnis ekonomi/market pages (via BI Rate and IHSG articles)", "CNBC Indonesia market (search only, stale)", "Antara ekonomi (not reached)", "IHSG close and big movers", "rupiah and BI Rate RDG", "SBN yield", "Fed/global shocks", "Anthropic ANT lock-up", "Pertalite/fuel price (already known E1600)", "BPS trade (only Oct data found)", "Danantara/BUMN (no new development found)", "storylines: rupiah, msci-reclassification, survival-mode, anthropic-ipo, bumn-penutupan, chip-ram-prices"],
+  "events": [
+    {
+      "date": "2026-12-16",
+      "category": "MKT",
+      "event": "Bank Indonesia raised the BI-Rate by 25 bp to 6.25% at its 15-16 December RDG, a surprise against most pre-meeting forecasts of a hold.",
+      "key_numbers": "BI-Rate 6.00% -> 6.25% · Deposit Facility 5.50% · Lending Facility 7.00% · latest inflation 3.01% vs target 2.5% +/-1% · real rate 2.99% · BIG Consensus Insights: 57.14% (4 of 7) expected hold, 42.86% expected +25 bp · Indef model 72-76% hold probability · fourth hike of 2026 per Bisnis (125 bp total)",
+      "storyline": "rupiah",
+      "update_of": "E1707",
+      "status": "verified",
+      "sources": [
+        {"label": "Bisnis (breaking)", "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-jadi-625-di-desember-2026"},
+        {"label": "Bisnis (reasons)", "url": "https://ekonomi.bisnis.com/read/20261216/9/2030137/rupiah-dan-inflasi-jadi-alasan-bi-kerek-bi-rate-ke-625"}
+      ],
+      "why_it_matters": "Higher BI-Rate pushes up loan and mortgage rates and deposit yields, and BI is spending policy room to defend a rupiah above Rp18.000.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Bisnis breaking plus multiple follow-ups on 16 Dec; the lead story of the day across market outlets",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "MKT",
+      "event": "Bank Indonesia Governor Destry Damayanti said the rupiah is undervalued against fundamentals, called the hike pre-emptive, and projected Fed hikes in January and March 2027; BI also eased the underlying-document rule for exporters buying foreign currency.",
+      "key_numbers": "Rupiah Rp18.417 per US$ at the time of the announcement (Bisnis) · Fed rate hikes projected Jan and Mar 2027 · Fed at 4.00-4.25% after the 8-9 Dec hike (12-0 vote), dot-plot median end-2027 4.6% · reasons: Middle East conflict, imported inflation in 2027",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Bisnis", "url": "https://ekonomi.bisnis.com/read/20261216/9/2030137/rupiah-dan-inflasi-jadi-alasan-bi-kerek-bi-rate-ke-625"},
+        {"label": "Bisnis (Fed hikes, headline list)", "url": "https://market.bisnis.com/read/20261216/7/2030121/ihsg-ditutup-melemah-ke-507601-usai-bi-naikkan-suku-bunga-ke-625"}
+      ],
+      "why_it_matters": "BI is telling markets that more US rate hikes are coming, so the rupiah and borrowing costs stay under pressure into 2027.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "MKT",
+      "event": "The IHSG closed down 0.87% at 5,076.01 on 16 December after the BI hike, its fourth straight daily decline.",
+      "key_numbers": "IHSG 5,076.01 (-44.49 pts, -0.87%) · range 5,057.18-5,122.46 · 169 up / 501 down / 276 unchanged · -5.17% over the week and -5.02% over the month · BBRI -0.69% to Rp2,880 · BMRI -1.04% to Rp3,800 · BREN -2.54% to Rp2,690 · Oct 16 post-MSCI low was 5,185.10, so this is below it",
+      "storyline": "msci-reclassification",
+      "update_of": "E1708",
+      "status": "verified",
+      "sources": [
+        {"label": "Bisnis", "url": "https://market.bisnis.com/read/20261216/7/2030121/ihsg-ditutup-melemah-ke-507601-usai-bi-naikkan-suku-bunga-ke-625"}
+      ],
+      "why_it_matters": "The index is now below the level it hit on the day MSCI's downgrade proposal hit, which matters for anyone with stocks or mutual funds.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "Bisnis close report; Bisnis LIVE blog",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "MKT",
+      "event": "The rupiah closed stronger at Rp18,402 per US dollar on 16 December after the BI rate hike.",
+      "key_numbers": "Rp18,402 per US$ (Bisnis headline) · 15 Dec close Rp18,420 (+13 pts, +0.07%) · intraday weaker 0.15% at midday 16 Dec · analyst range Rp18,350-18,500 (Lukman Leong, Doo Financial Futures) · not a record: record is Rp18,433 (3 Dec/14 Dec)",
+      "storyline": "rupiah",
+      "update_of": "E1672",
+      "status": "partial",
+      "sources": [
+        {"label": "Bisnis (close headline)", "url": "https://market.bisnis.com/read/20261216/7/2030121/ihsg-ditutup-melemah-ke-507601-usai-bi-naikkan-suku-bunga-ke-625"},
+        {"label": "Bisnis (15 Dec rupiah)", "url": "https://market.bisnis.com/read/20261216/93/2029919/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-rabu-16-desember-2026"}
+      ],
+      "why_it_matters": "It shows whether the hike actually steadies the rupiah, which sets prices of imported goods, fuel and gadgets.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "MKT",
+      "event": "Indonesian 10-year government bond yields reached their highest level since 2020 on 15 December, drawing foreign buyers according to Bisnis's rupiah report.",
+      "key_numbers": "10-year SBN yield highest since 2020 (exact level not given in the fetched article) · earlier: 7.975% on 9 Dec (E1597) · rupiah 15 Dec Rp18,420",
+      "storyline": "rupiah",
+      "update_of": "E1597",
+      "status": "partial",
+      "sources": [
+        {"label": "Bisnis", "url": "https://market.bisnis.com/read/20261216/93/2029919/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-rabu-16-desember-2026"}
+      ],
+      "why_it_matters": "Higher bond yields mean the government pays more to borrow and signal pressure on loan rates.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "GLB",
+      "event": "Anthropic (ANT) is due to join the Nasdaq 100 before the open on 21 December, after its first 303 million-share IPO lock-up expired on 15 December.",
+      "key_numbers": "ANT -3.5% to US$117.35 in overnight trading on 14 Dec (about 41% above US$83 IPO price) · 303M shares free from 15 Dec (~US$36B) · next releases: up to 303M on 5 Jan and up to 353M on 19 Jan · Nasdaq 100 entry 21 Dec",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1677",
+      "status": "upcoming",
+      "sources": [
+        {"label": "StockAnalysis", "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"}
+      ],
+      "why_it_matters": "A single lock-up release worth about US$36B tests the biggest IPO on record, and index inclusion forces funds to buy.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "BIZ",
+      "event": "Fitch again downgraded the rating of debt securities of an entity of BUMA Internasional, per a Bisnis market headline.",
+      "key_numbers": "Details (new rating, size of notes) not read",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Bisnis", "url": "https://market.bisnis.com/read/20261216/7/2030233/fitch-kembali-turunkan-rating-surat-utang-entitas-buma-internasional"}
+      ],
+      "why_it_matters": "A second downgrade of a coal-mining contractor group's bonds is a sign of credit stress in the sector.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Search index and fetch cache only reached 16 Dec; no 17 Dec morning data (IHSG open, rupiah, ECB/BoE/BoJ results).",
+    "BPS November 2026 trade/inflation release not found (only Oct data from 1 Dec); BPS usually publishes mid-month, worth a check.",
+    "Foreign net sell for 15-16 Dec and exact 16 Dec rupiah percentage not found; CNBC Indonesia and Antara section pages not fetched (no URL returned by search).",
+    "Fitch/BUMA downgrade details unread; Danantara/BUMN and chip-ram storylines showed no new development in headlines."
+  ]
+}

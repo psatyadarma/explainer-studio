@@ -1,0 +1,64 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-17",
+  "checked": ["detik news indeks (stale copy, ~15 Dec)", "storyline search: listyo-sigit-penyadapan", "storyline search: RUU Perampasan Aset", "storyline search: mbg-food-safety trial", "DPR bills: Aceh Governance Bill, death-penalty procedure bill", "watch list found: DPR RUU, Polri/Bareskrim big case, TNI, courts"],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "category": "POL",
+      "event": "DPR is scheduled to decide the revised Aceh Governance Bill (RUU Pemerintahan Aceh) at a plenary on Thursday 17 December after first-level deliberations with the government were completed.",
+      "key_numbers": "Otsus fund 2% of national DAU ceiling in 2027 · 2.25% from 2028 for 20 years · minimum 40% share for districts/cities · plenary 17 Dec 2026",
+      "storyline": "",
+      "update_of": "E1715",
+      "status": "upcoming",
+      "sources": [{"label": "RMOL", "url": "https://rmol.id/read/2026/12/14/731828/dpr-sepakati-dana-otsus-aceh-2-25-persen"}],
+      "why_it_matters": "Decides how much special autonomy money flows to Aceh and its districts for the next 20 years.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "POL",
+      "event": "DPR Komisi III and the government finished first-level deliberation of the bill on procedures for carrying out the death penalty (RUU Tata Cara Pelaksanaan Pidana Mati); the plenary decision is reported for 7 January 2027, which differs from an earlier note that it would be decided sooner.",
+      "key_numbers": "208 DIM discussed (113 fixed, 63 substantive, 17 editorial, 15 new) · execution within 30 days of the Attorney General's decision · plenary 7 Jan 2027",
+      "storyline": "",
+      "update_of": "E1712",
+      "status": "upcoming",
+      "sources": [{"label": "Bisnis", "url": "https://kabar24.bisnis.com/read/20261210/16/2028422/pokok-pokok-penting-ruu-pidana-mati"}],
+      "why_it_matters": "Sets how and how fast death sentences are carried out, including delays for pregnant women and the mentally ill.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "POL",
+      "event": "PN Jakarta Pusat was scheduled to open the first hearing, the reading of the indictment, in the corruption case over BGN electric motorbikes for the MBG programme, with five defendants including active TNI colonel Budi Utomo tried in a civilian court.",
+      "key_numbers": "5 defendants · case no. 112/Pid.Sus-TPK/2026/PN.Jkt.Pst · hearing 16 Dec 2026 · loss figure not stated in source (headline elsewhere: Rp 86.38 bn, unverified)",
+      "storyline": "mbg-food-safety",
+      "update_of": "E1629",
+      "status": "partial",
+      "sources": [{"label": "AFU", "url": "https://afu.id/hukum-kriminal/sidang-perdana-korupsi-motor-listrik-bgn-digelar-rabu-depan-kolonel-tni-aktif-budi-utomo-diadili-di-pengadilan-sipil"}],
+      "why_it_matters": "A serving military officer is being tried over free-meal programme procurement in a civilian court.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "POL",
+      "event": "Bareskrim said it questioned five people from the presidential palace circle in the treason (makar) case involving ex-Kapolri Listyo Sigit and others, and responded to a suspect's lawyer on the alleged command post (posko).",
+      "key_numbers": "5 palace-circle people questioned · 6 suspects named earlier · seized earlier: 14 vehicles, 58 phones, 3 laptops (4 Dec)",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1725",
+      "status": "partial",
+      "sources": [{"label": "detikNews index", "url": "https://news.detik.com/berita/indeks"}, {"label": "Justisio", "url": "https://justisio.com/berita/2026-12-04-bareskrim-sita-14-kendaraan-58-ponsel-dan-3-laptop-di-kasus-dugaan-mak"}],
+      "why_it_matters": "The case over alleged wiretapping of the President is moving closer to the palace itself.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "detik index top headlines",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": ["Asset Forfeiture law: Metro TV says DPR passed it on 19 Nov 2026 (361 members present), but known events E1452/E1578 say it is due by 15 Dec; needs reconciling", "Detik index copy was stale (~15 Dec), so 16-17 Dec headlines were not seen; cnnindonesia, antaranews and tempo section pages were not fetched", "Yaqut verdict (22 Dec) and Fahd El Fouz pretrial (18 Dec) not rechecked", "MBG e-motorbike hearing outcome on 16 Dec not found"]
+}
