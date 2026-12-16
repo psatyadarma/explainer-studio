@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>BUMN dipangkas: dari 1.074 tinggal 70 — Rangkumin Dong</title>
+<link rel="stylesheet" href="../../../../styles/sticker/sticker.css">
+<script src="../../../../styles/sticker/sticker.js"></script>
+<script>window.SUB_MODE = "block"; window.SUB_LEAD = 0.0;</script>
+<script src="build/timing.js"></script>
+<style>
+  .zone { position: absolute; width: 1080px; height: 1920px; }
+  .big { font-weight: 900; letter-spacing: -6px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 26px 18px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; font-variant-numeric: tabular-nums; }
+  .chip small { display: block; font-weight: 700; font-size: 26px; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 28px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stampx small { display: block; font-size: .42em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .stampx.s { color: var(--slate); border-color: var(--slate); }
+  .lbar { background: var(--ink); color: var(--hi); font-weight: 900; font-size: 44px; letter-spacing: 3px; padding: 8px 22px 12px; border-radius: 8px; white-space: nowrap; }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 28px; padding: 4px 14px 7px; border-radius: 10px; letter-spacing: .5px; white-space: nowrap; }
+  .name { background: #fff; border-radius: 16px; padding: 12px 22px; font-weight: 900; font-size: 38px; line-height: 1.1;
+          box-shadow: 0 0 0 7px #fff, 0 14px 24px rgba(27,36,48,.2); white-space: nowrap; text-align: center; }
+  .name small { display: block; font-weight: 700; font-size: 25px; color: var(--slate); }
+  .person { position: absolute; transform-origin: 50% 100%; filter: url(#cut); }
+  .person img { width: 100%; display: block; }
+  .ledge { position: absolute; left: -80px; width: 1240px; height: 700px; background: var(--paper); border-top: 6px solid #fff; }
+  .step { width: 780px; display: flex; align-items: center; gap: 24px; background: #fff; border-radius: 22px; padding: 14px 26px; box-shadow: 0 0 0 7px #fff, 0 12px 20px rgba(27,36,48,.16);
+          font-weight: 900; font-size: 50px; letter-spacing: -1px; white-space: nowrap; }
+  .step .n { width: 84px; height: 84px; border-radius: 50%; background: var(--ink); display: flex; align-items: center; justify-content: center; flex: none; }
+  .quote { width: 820px; background: #fff; border-radius: 28px; padding: 26px 34px 30px; text-align: center; border-left: 18px solid var(--accent);
+           box-shadow: 0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.2); font-weight: 900; font-size: 52px; letter-spacing: -1px; line-height: 1.1; }
+  .quote small { display: block; font-size: 28px; font-weight: 700; color: var(--slate); letter-spacing: 0; margin-top: 12px; }
+  .quote .q { color: rgba(27,36,48,.25); }
+  .quote .q.on { color: var(--ink); }
+  .quote .q.acc.on { color: var(--accent); }
+  .qb { width: 840px; background: #fff; border-radius: 30px; padding: 28px 36px 32px; text-align: center; border: 8px solid #1B2430; box-shadow: 0 18px 26px rgba(27,36,48,.2); }
+  .qb .q { font-weight: 900; font-size: 56px; letter-spacing: -2px; line-height: 1.06; }
+  .qb .q span { color: var(--accent); }
+  .grid { position: absolute; }
+  .grid > div { position: absolute; }
+  #credit, #disc { position: absolute; left: 60px; z-index: 6; font-weight: 700; font-size: 22px; color: var(--slate); background: rgba(243,239,230,.92);
+            padding: 4px 10px 6px; border-radius: 8px; white-space: nowrap; opacity: 0; }
+  #credit { top: 254px; }
+  #disc { top: 294px; font-weight: 900; font-size: 26px; color: #fff; background: var(--slate); }
+  #endcard { position: absolute; inset: 0; z-index: 8; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 22px; background: var(--paper); opacity: 0; }
+  #endcard .logo { background: var(--accent); color: #fff; font-weight: 900; font-size: 96px; letter-spacing: -4px;
+                   padding: 30px 58px 40px; border-radius: 44px; line-height: .95; text-align: center; transform: rotate(-3deg); }
+  #endcard .tl2 { font-weight: 800; font-size: 46px; color: var(--slate); }
+  #endcard .h { font-weight: 900; font-size: 50px; background: var(--ink); color: #fff; padding: 12px 26px; border-radius: 16px; }
+  #endcard .src { font-weight: 700; font-size: 30px; color: var(--slate); margin-top: 6px; text-align: center; line-height: 1.4; max-width: 840px; }
+
+  /* ---------- hook overlay (shock_number), cover from frame 0 ---------- */
+  #hookA { position: absolute; inset: 0; z-index: 4; overflow: hidden;
+    background: radial-gradient(circle at 1px 1px, rgba(62,85,104,.16) 1.6px, transparent 0) 0 0 / 36px 36px, var(--paper); }
+  #hookIn { position: absolute; inset: 0; transform-origin: 50% 45%; }
+  .tcard { position: absolute; font-weight: 900; letter-spacing: -5px; line-height: 1; white-space: nowrap; padding: 10px 34px 22px; border-radius: 22px;
+           box-shadow: 0 0 0 9px #fff, 0 18px 26px rgba(27,36,48,.22); }
+  #hLedge { position: absolute; left: -40px; top: 1200px; width: 1160px; height: 760px; background: var(--paper); border-top: 6px solid #fff; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+    <feMorphology in="SourceAlpha" operator="dilate" radius="9" result="d"/>
+    <feFlood flood-color="#FFFFFF"/><feComposite in2="d" operator="in" result="edge"/>
+    <feGaussianBlur in="d" stdDeviation="9" result="b"/><feOffset in="b" dy="14" result="bo"/>
+    <feFlood flood-color="#1B2430" flood-opacity=".25"/><feComposite in2="bo" operator="in" result="sh"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</svg>
+<div id="stage">
+  <div id="world">
+    <!-- zT: tagline -->
+    <div id="zT" class="zone" style="left:0; top:0;">
+      <div id="stamp" class="abs stamp sticker" style="left:540px; top:860px; font-size:110px;">Rangkumin dong!</div>
+    </div>
+
+    <!-- zA: l1-l3 timeline 450 -> ±600 -> 70 -->
+    <div id="zA" class="zone" style="left:1240px; top:0;">
+      <div id="aHd" class="abs lbar" style="left:500px; top:400px;">KATA PRABOWO</div>
+      <div id="aTr" class="abs" style="left:230px; top:840px; width:16px; height:560px; background:#C9CFD6; border-radius:8px;"></div>
+      <div id="aFill" class="abs" style="left:230px; top:840px; width:16px; height:560px; background:var(--accent); border-radius:8px; transform-origin:50% 0;"></div>
+      <div id="aD1" class="abs" style="left:230px; top:580px; width:54px; height:54px; border-radius:50%; background:var(--accent); border:8px solid var(--ink);"></div>
+      <div id="aD2" class="abs" style="left:230px; top:840px; width:54px; height:54px; border-radius:50%; background:var(--accent); border:8px solid var(--ink);"></div>
+      <div id="aD3" class="abs" style="left:230px; top:1100px; width:54px; height:54px; border-radius:50%; background:var(--accent); border:8px solid var(--ink);"></div>
+      <div id="aC1" class="abs chip" style="left:560px; top:580px; font-size:60px;"><small style="margin:0 0 2px;">14 Des 2026</small><span id="aN1">0</span> ditutup</div>
+      <div id="aC2" class="abs chip" style="left:560px; top:840px; font-size:60px;"><small style="margin:0 0 2px;">akhir Des 2026 · target</small>±600 ditutup</div>
+      <div id="aC3" class="abs chip" style="left:560px; top:1100px; font-size:60px; background:var(--hi);"><small style="margin:0 0 2px; color:var(--ink);">15 Agu 2027</small>tinggal 70 BUMN</div>
+      <div id="aSt" class="abs stampx" style="left:760px; top:690px; font-size:46px; transform:rotate(-6deg)">SUDAH</div>
+    </div>
+
+    <!-- zB: l4 family tree, 1.074 -->
+    <div id="zB" class="zone" style="left:2480px; top:0;">
+      <div id="bHd" class="abs lbar" style="left:500px; top:400px;">AWAL PEMERINTAHAN</div>
+      <div id="bCt" class="abs big" style="left:500px; top:540px; font-size:150px;"><span id="bCv">0</span> <span style="font-size:70px; letter-spacing:-2px;">BUMN</span></div>
+      <svg id="bLn" class="abs" width="760" height="460" viewBox="0 0 760 460" style="left:500px; top:960px; overflow:visible">
+        <g id="bL1" stroke="#1B2430" stroke-width="9" fill="none" stroke-linecap="round"><path d="M380 110 V170 H190 V220 M380 170 H570 V220"/></g>
+        <g id="bL2" stroke="#1B2430" stroke-width="7" fill="none" stroke-linecap="round"><path d="M190 300 V340 H90 V380 M190 340 H290 V380 M570 300 V340 H470 V380 M570 340 H670 V380"/></g>
+      </svg>
+      <div id="bP" class="abs sticker-svg" style="left:500px; top:790px;"></div>
+      <div id="bA1" class="abs sticker-svg" style="left:310px; top:1000px;"></div>
+      <div id="bA2" class="abs sticker-svg" style="left:690px; top:1000px;"></div>
+      <div id="bAt" class="abs ill" style="left:500px; top:1010px; font-size:30px;">anak</div>
+      <div id="bG" class="abs" style="left:500px; top:1180px; width:640px; height:110px;"></div>
+      <div id="bGt" class="abs ill" style="left:500px; top:1110px; font-size:30px;">cucu</div>
+      <div id="bIk" class="abs chip" style="left:500px; top:1300px; font-size:40px;">ikut dihitung</div>
+    </div>
+
+    <!-- zC: l5 dari tiap 15, sisa 1 -->
+    <div id="zC" class="zone" style="left:3720px; top:0;">
+      <div id="cHd" class="abs lbar" style="left:500px; top:400px;">HITUNGAN KAMI</div>
+      <div id="cEq" class="abs ill" style="left:500px; top:480px; font-size:32px;">1.074 ÷ 70 ≈ 15</div>
+      <div id="cG" class="abs" style="left:500px; top:780px; width:700px; height:400px;"></div>
+      <div id="cOne" class="abs stampx" style="left:500px; top:1120px; font-size:92px; transform:rotate(-4deg)">SISA 1</div>
+    </div>
+
+    <!-- zD: l6 four schemes (Danantara) -->
+    <div id="zD" class="zone" style="left:0; top:2400px;">
+      <div id="dHd" class="abs lbar" style="left:500px; top:390px;">4 CARA · KATA DANANTARA</div>
+      <div id="dNm" class="abs name" style="left:500px; top:500px; font-size:32px;">Dony Oskaria<small>COO Danantara</small></div>
+      <div id="dS1" class="abs step" style="left:500px; top:660px;"><div class="n" id="dI1"></div>restrukturisasi</div>
+      <div id="dS2" class="abs step" style="left:500px; top:810px;"><div class="n" id="dI2"></div>likuidasi</div>
+      <div id="dS3" class="abs step" style="left:500px; top:960px;"><div class="n" id="dI3"></div>jual ke swasta</div>
+      <div id="dS4" class="abs step" style="left:500px; top:1110px;"><div class="n" id="dI4" style="background:var(--accent)"></div>digabung</div>
+    </div>
+
+    <!-- zE: l7 16 -> 3, 23 -> 1 (plans) -->
+    <div id="zE" class="zone" style="left:1240px; top:2400px;">
+      <div id="eHd" class="abs lbar" style="left:500px; top:390px;">RENCANANYA</div>
+      <div id="eL1" class="abs chip" style="left:500px; top:520px; font-size:44px;"><span id="eN1">16</span> perusahaan asuransi</div>
+      <div id="eG1" class="abs" style="left:500px; top:690px; width:800px; height:180px;"></div>
+      <div id="eL2" class="abs chip" style="left:500px; top:900px; font-size:44px;"><span id="eN2">23</span> kawasan industri</div>
+      <div id="eG2" class="abs" style="left:500px; top:1080px; width:800px; height:180px;"></div>
+      <div id="eKt" class="abs ill" style="left:500px; top:1220px; font-size:28px;">rencana · kata Danantara</div>
+    </div>
+
+    <!-- zF: l8 Prabowo quote -->
+    <div id="zF" class="zone" style="left:2480px; top:2400px;">
+      <div id="fQ" class="abs quote" style="left:500px; top:520px;"><span class="q" id="fq1">“Yang tidak efisien,</span> <span class="q" id="fq2">yang tidak untung,</span> <span class="q acc" id="fq3">yang merugi, kita tutup!”</span><small>Prabowo, Sidang Kabinet, 11 Des</small></div>
+      <div id="fP" class="person" data-r="1.2849" data-base="1210" style="left:500px; top:0; width:430px;"><img src="../../assets/people/prabowo-subianto.png" alt=""></div>
+      <div class="ledge" style="top:1200px;"></div>
+      <div id="fNm" class="abs name" style="left:500px; top:1180px;">Prabowo Subianto<small>Presiden</small></div>
+    </div>
+
+    <!-- zG: l9 ~Rp50 T savings -->
+    <div id="zG" class="zone" style="left:3720px; top:2400px;">
+      <div id="gHd" class="abs lbar" style="left:500px; top:400px;">HEMATNYA, KATANYA</div>
+      <div id="gCt" class="abs big" style="left:500px; top:580px; font-size:170px; color:var(--accent);">≈ Rp<span id="gCv">0</span> T</div>
+      <div id="gKt" class="abs ill" style="left:500px; top:700px; font-size:28px;">kata Prabowo</div>
+      <div id="gTie" class="abs sticker-svg" style="left:300px; top:930px;"></div>
+      <div id="gOf" class="abs sticker-svg" style="left:700px; top:930px;"></div>
+      <div id="gT1" class="abs chip" style="left:300px; top:1120px; font-size:38px;">gaji direksi</div>
+      <div id="gT2" class="abs chip" style="left:700px; top:1120px; font-size:38px;">sewa kantor</div>
+      <div id="gX1" class="abs" style="left:300px; top:930px;"></div>
+      <div id="gX2" class="abs" style="left:700px; top:930px;"></div>
+    </div>
+
+    <!-- zH: l10-l11 the turn: "ditutup" is mixed -->
+    <div id="zH" class="zone" style="left:0; top:4800px;">
+      <div id="hHd" class="abs headline" style="left:500px; top:400px; font-size:150px;"><span class="acc">TAPI…</span></div>
+      <div id="hSt" class="abs stampx" style="left:500px; top:600px; font-size:96px; transform:rotate(-5deg)">“DITUTUP”</div>
+      <div id="hCp" class="abs chip" style="left:500px; top:740px; font-size:44px; background:var(--hi);">= campuran</div>
+      <div id="hOk" class="abs ill" style="left:500px; top:850px; font-size:30px;">Okt 2026 · kata Prabowo sendiri</div>
+      <div id="hC1" class="abs step" style="left:500px; top:960px; width:640px; font-size:46px;"><div class="n" id="hI1"></div>dikonsolidasi</div>
+      <div id="hC2" class="abs step" style="left:500px; top:1080px; width:640px; font-size:46px;"><div class="n" id="hI2"></div>ditutup</div>
+      <div id="hC3" class="abs step" style="left:500px; top:1200px; width:640px; font-size:46px;"><div class="n" id="hI3"></div>dirampingkan</div>
+      <div id="hBb" class="abs stampx s" style="left:500px; top:1330px; font-size:46px; transform:rotate(6deg)">nggak semua bubar</div>
+    </div>
+
+    <!-- zI: l12 workers (pays off the h2 loop) -->
+    <div id="zI" class="zone" style="left:1240px; top:4800px;">
+      <div id="iHd" class="abs headline" style="left:500px; top:400px; font-size:96px;">Karyawan<span class="acc">nya?</span></div>
+      <div id="iQ" class="abs quote" style="left:500px; top:640px; width:780px; font-size:58px;">“Tidak akan ada <span style="color:var(--accent)">PHK</span>”<small>kata BP BUMN</small></div>
+      <div id="iW" class="abs" style="left:500px; top:960px; width:720px; height:220px;"></div>
+      <div id="iJl" class="abs chip" style="left:500px; top:1150px; font-size:42px;">unit usahanya <span style="color:#2E9E5B">tetap jalan</span></div>
+    </div>
+
+    <!-- zJ: l13 moving target -->
+    <div id="zJ" class="zone" style="left:2480px; top:4800px;">
+      <div id="jHd" class="abs lbar" style="left:500px; top:400px;">TARGETNYA BERGESER</div>
+      <div id="jTr" class="abs" style="left:500px; top:900px; width:820px; height:16px; background:var(--ink); border-radius:8px;"></div>
+      <div id="jGoal" class="abs sticker-svg" style="left:780px; top:800px;"></div>
+      <div id="jC1" class="abs chip" style="left:520px; top:620px; font-size:44px; color:var(--slate);"><small style="margin:0 0 2px;">Juni 2026</small>sisa 200–300</div>
+      <div id="jC2" class="abs chip" style="left:300px; top:1070px; font-size:64px; background:var(--hi);"><small style="margin:0 0 2px; color:var(--ink);">sekarang</small>sisa 70</div>
+      <div id="jAr" class="abs" style="left:500px; top:960px; font-size:80px; font-weight:900; color:var(--accent);">⟵</div>
+    </div>
+
+    <!-- zQ: CTA -->
+    <div id="zQ" class="zone" style="left:3720px; top:4800px;">
+      <div id="qQb" class="abs qb" style="left:500px; top:580px;"><div class="q">Kalau kamu yang pegang, <span>BUMN mana</span> yang wajib dipertahankan?</div></div>
+      <div id="qCm" class="abs sticker-svg" style="left:330px; top:1000px;"></div>
+      <div id="qKm" class="abs chip" style="left:640px; top:1000px; font-size:80px; background:#FFD23F;">Komen!</div>
+    </div>
+  </div>
+
+  <!-- hook overlay (shock_number): cover from frame 0 -->
+  <div id="hookA"><div id="hookIn">
+    <div id="hT1" class="tcard" style="left:80px; top:250px; font-size:140px; background:var(--ink); color:#fff;">BUMN</div>
+    <div id="hT2" class="tcard" style="left:80px; top:430px; font-size:124px; background:var(--accent); color:#fff;">TINGGAL <span id="hT70">70</span></div>
+    <div id="hCt" class="abs chip" style="left:740px; top:330px; font-size:64px;"><small style="margin:0 0 2px;">dari</small><span id="hCv">1.074</span></div>
+    <div id="hWall" class="grid" style="left:65px; top:660px; width:850px; height:470px;"></div>
+    <div id="hLg" class="abs ill" style="left:490px; top:1170px; font-size:26px;">1 ikon ≈ 7 BUMN · termasuk anak &amp; cucu usaha</div>
+    <div id="hCut" class="abs sticker-svg" style="left:-200px; top:900px;"></div>
+    <div id="hP" class="person" data-r="1.2849" style="left:720px; top:0; width:440px;"><img src="../../assets/people/prabowo-subianto.png" alt=""></div>
+    <div id="hLedge"></div>
+    <div id="hNm" class="abs name" style="left:250px; top:690px;">Prabowo Subianto<small>Presiden</small></div>
+    <div id="h450" class="abs stampx" style="left:260px; top:870px; font-size:70px; transform:rotate(-5deg)">450<small>DITUTUP · kata Prabowo</small></div>
+    <div id="hWk" class="abs sticker-svg" style="left:260px; top:1070px;"></div>
+  </div></div>
+
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="credit">Foto: Ministry of State Secretariat, Public domain, via Wikimedia Commons</div>
+  <div id="disc">Bukan ajakan jual/beli saham</div>
+  <div id="subs"></div>
+  <div id="endcard">
+    <div class="logo">RANGKUMIN<br>DONG</div>
+    <div class="tl2">Berita ribet? Rangkumin dong.</div>
+    <div class="h">Follow @rangkumindong</div>
+    <div class="src">Sumber: CNBC Indonesia, ANTARA, Katadata, Bisnis.com, Kontan<br>Angka penutupan = klaim pemerintah/Danantara · target bisa berubah</div>
+    <div class="h" style="background:var(--accent);">Sumber di komentar</div>
+    <div class="src" style="font-size:24px; margin-top:0;">Foto Prabowo: Ministry of State Secretariat, Public domain, via Wikimedia Commons<br>Bukan ajakan jual/beli saham</div>
+  </div>
+  <div id="progress"></div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING;
+window.DURATION = T.duration;
+const at = K.at, W = K.word;
+const END = K.line('cta').end + 0.1;
+const hash = (s) => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+const rnd = (s) => { let x = hash(s); x ^= x << 13; x ^= x >>> 17; x ^= x << 5; return ((x >>> 0) % 10000) / 10000; };
+
+// ---------- SVG stickers (generic, no logos) ----------
+const bldSVG = (w = 40, fill = '#3E5568', win = '#FFD23F') => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 100 120"><rect x="14" y="14" width="72" height="100" rx="6" fill="${fill}" stroke="#1B2430" stroke-width="8"/>
+  <g fill="${win}"><rect x="28" y="28" width="14" height="14"/><rect x="58" y="28" width="14" height="14"/><rect x="28" y="54" width="14" height="14"/><rect x="58" y="54" width="14" height="14"/></g>
+  <rect x="40" y="82" width="20" height="32" fill="#1B2430"/></svg>`;
+const bigBldSVG = (w = 200, fill = '#FF5A36') => `<svg width="${w}" height="${w * 1.05}" viewBox="0 0 200 210"><rect x="30" y="20" width="140" height="180" rx="10" fill="${fill}" stroke="#1B2430" stroke-width="10"/>
+  <g fill="#FFD23F" stroke="#1B2430" stroke-width="4">${[0, 1, 2].map((r) => [0, 1, 2].map((c) => `<rect x="${52 + c * 36}" y="${40 + r * 38}" width="24" height="24"/>`).join('')).join('')}</g>
+  <rect x="82" y="150" width="36" height="50" fill="#1B2430"/><rect x="20" y="190" width="160" height="12" rx="4" fill="#1B2430"/></svg>`;
+const scissorsSVG = (w = 220) => `<svg width="${w}" height="${w * 0.7}" viewBox="0 0 220 154"><g stroke="#1B2430" stroke-width="9" stroke-linecap="round">
+  <path d="M20 40 L200 110" stroke="#C9CFD6" stroke-width="18"/><path d="M20 114 L200 44" stroke="#C9CFD6" stroke-width="18"/></g>
+  <circle cx="34" cy="34" r="26" fill="#FF5A36" stroke="#1B2430" stroke-width="9"/><circle cx="34" cy="120" r="26" fill="#FF5A36" stroke="#1B2430" stroke-width="9"/>
+  <circle cx="110" cy="77" r="8" fill="#1B2430"/></svg>`;
+const workerSVG = (w = 150, q = true, col = '#3E5568') => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 160 200" style="overflow:visible">
+  <circle cx="80" cy="70" r="34" fill="#F2C9A0" stroke="#1B2430" stroke-width="8"/>
+  <path d="M46 58 Q50 26 80 26 Q110 26 114 58 Z" fill="#FFD23F" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M18 196 Q18 116 80 116 Q142 116 142 196 Z" fill="${col}" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M80 118 L72 150 L80 160 L88 150 Z" fill="#fff" stroke="#1B2430" stroke-width="5"/>
+  ${q ? `<g><circle cx="146" cy="16" r="30" fill="#fff" stroke="#1B2430" stroke-width="7"/><text x="146" y="32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="46" fill="#FF5A36">?</text></g>` : ''}</svg>`;
+const icon = (k, w = 52) => {
+  const S = { wrench: '<path d="M30 70 L62 38 M62 38 A16 16 0 1 0 54 16 L48 26 L58 36 L68 30 A16 16 0 0 0 62 38" fill="none" stroke="#FFD23F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>',
+    lock: '<rect x="20" y="40" width="44" height="34" rx="6" fill="#FFD23F"/><path d="M30 40 V28 Q30 14 42 14 Q54 14 54 28 V40" fill="none" stroke="#FFD23F" stroke-width="9"/>',
+    tag: '<path d="M16 44 L44 16 H70 V42 L42 70 Z" fill="#FFD23F"/><circle cx="58" cy="28" r="6" fill="#1B2430"/>',
+    merge: '<rect x="10" y="28" width="30" height="30" rx="6" fill="#FFD23F"/><rect x="44" y="28" width="30" height="30" rx="6" fill="#fff"/><path d="M38 43 H46" stroke="#1B2430" stroke-width="6"/>',
+    group: '<circle cx="28" cy="30" r="12" fill="#FFD23F"/><circle cx="56" cy="30" r="12" fill="#FFD23F"/><rect x="14" y="48" width="56" height="20" rx="8" fill="#FFD23F"/>',
+    x: '<path d="M22 22 L62 62 M62 22 L22 62" stroke="#FFD23F" stroke-width="12" stroke-linecap="round"/>',
+    slim: '<path d="M14 42 H70 M28 28 L14 42 L28 56 M56 28 L70 42 L56 56" fill="none" stroke="#FFD23F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>' };
+  return `<svg width="${w}" height="${w}" viewBox="0 0 84 84">${S[k]}</svg>`; };
+const umbSVG = (w = 60, fill = '#2B6CB0') => `<svg width="${w}" height="${w}" viewBox="0 0 80 80"><path d="M6 40 Q40 -6 74 40 Z" fill="${fill}" stroke="#1B2430" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M40 40 V66 Q40 74 32 74 Q26 74 26 68" fill="none" stroke="#1B2430" stroke-width="6" stroke-linecap="round"/></svg>`;
+const facSVG = (w = 60, fill = '#3E5568') => `<svg width="${w}" height="${w}" viewBox="0 0 80 80"><path d="M6 74 V40 L26 28 V40 L46 28 V40 L60 30 V10 H72 V74 Z" fill="${fill}" stroke="#1B2430" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="16" y="52" width="10" height="10" fill="#FFD23F"/><rect x="36" y="52" width="10" height="10" fill="#FFD23F"/></svg>`;
+const tieSVG = (w = 150) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 120 156"><path d="M44 10 H76 L68 34 H52 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M52 34 H68 L84 116 L60 148 L36 116 Z" fill="#FF5A36" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/></svg>`;
+const officeSVG = (w = 190) => `<svg width="${w}" height="${w}" viewBox="0 0 190 190"><rect x="30" y="20" width="130" height="160" rx="8" fill="#9FB0BF" stroke="#1B2430" stroke-width="8"/>
+  <g fill="#fff" stroke="#1B2430" stroke-width="4">${[0, 1, 2].map((r) => [0, 1, 2].map((c) => `<rect x="${48 + c * 34}" y="${38 + r * 34}" width="22" height="22"/>`).join('')).join('')}</g>
+  <rect x="64" y="140" width="62" height="40" fill="#fff" stroke="#1B2430" stroke-width="6"/><text x="95" y="167" text-anchor="middle" font-family="Inter" font-weight="900" font-size="20" fill="#1B2430">SEWA</text></svg>`;
+const xSVG = (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><path d="M30 30 L170 170 M170 30 L30 170" stroke="#FF5A36" stroke-width="26" stroke-linecap="round"/></svg>`;
+const goalSVG = (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><path d="M30 190 V40 H170 V190" fill="none" stroke="#1B2430" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M30 40 L60 70 H140 L170 40 M60 70 V190 M140 70 V190" fill="none" stroke="#9FB0BF" stroke-width="5"/>
+  <path d="M100 40 V4 L140 16 L100 28" fill="#FF5A36" stroke="#1B2430" stroke-width="5" stroke-linejoin="round"/></svg>`;
+const commentSVG = () => `<svg width="190" height="168" viewBox="0 0 260 230"><path d="M20 30 Q20 10 40 10 H220 Q240 10 240 30 V150 Q240 170 220 170 H110 L60 214 L70 170 H40 Q20 170 20 150 Z" fill="#fff" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="80" cy="90" r="14" fill="#1B2430"/><circle cx="130" cy="90" r="14" fill="#1B2430"/><circle cx="180" cy="90" r="14" fill="#1B2430"/></svg>`;
+
+// hook wall: 153 icons (1 ikon ≈ 7 BUMN), 10 stay (≈ 70)
+const WALL = [], NC = 17, KEEP = new Set([8, 25, 40, 59, 74, 79, 94, 113, 128, 144]);
+for (let i = 0; i < 153; i++) { const d = document.createElement('div'); const c = i % NC, r = Math.floor(i / NC);
+  d.style.left = (c * 50) + 'px'; d.style.top = (r * 52) + 'px'; d.innerHTML = bldSVG(42, KEEP.has(i) ? '#FF5A36' : '#3E5568'); $('hWall').appendChild(d); WALL.push(d); }
+const KI = [...KEEP];
+$('hCut').innerHTML = scissorsSVG(240); $('hWk').innerHTML = workerSVG(150, true);
+$('bP').innerHTML = bigBldSVG(200); $('bA1').innerHTML = bigBldSVG(130, '#3E5568'); $('bA2').innerHTML = bigBldSVG(130, '#3E5568');
+const GC = []; [90, 190, 470, 570].forEach((x, i) => { const d = document.createElement('div'); d.className = 'sticker-svg'; d.style.position = 'absolute';
+  d.style.left = (x - 190 + 60 - 50) + 'px'; d.style.top = '0px'; d.innerHTML = bigBldSVG(96, '#9FB0BF'); $('bG').appendChild(d); GC.push(d); });
+const CB = []; for (let i = 0; i < 15; i++) { const d = document.createElement('div'); d.style.position = 'absolute';
+  d.style.left = ((i % 5) * 140 + 20) + 'px'; d.style.top = (Math.floor(i / 5) * 130) + 'px'; $('cG').appendChild(d); CB.push(d); }
+const ONE = 7;
+['wrench', 'lock', 'tag', 'merge'].forEach((k, i) => { $('dI' + (i + 1)).innerHTML = icon(k, 56); });
+['merge', 'x', 'slim'].forEach((k, i) => { $('hI' + (i + 1)).innerHTML = icon(k, 56); });
+const UM = [], FA = [];
+for (let i = 0; i < 16; i++) { const d = document.createElement('div'); d.style.position = 'absolute'; d.style.left = ((i % 8) * 96 + 16) + 'px'; d.style.top = (Math.floor(i / 8) * 86) + 'px';
+  d.innerHTML = umbSVG(70, i % 6 === 0 ? '#FF5A36' : '#2B6CB0'); $('eG1').appendChild(d); UM.push(d); }
+for (let i = 0; i < 23; i++) { const d = document.createElement('div'); d.style.position = 'absolute'; d.style.left = ((i % 12) * 66 + 6) + 'px'; d.style.top = (Math.floor(i / 12) * 86) + 'px';
+  d.innerHTML = facSVG(64, i === 11 ? '#FF5A36' : '#3E5568'); $('eG2').appendChild(d); FA.push(d); }
+const UKEEP = [0, 6, 12], FKEEP = 11;
+$('gTie').innerHTML = tieSVG(140); $('gOf').innerHTML = officeSVG(190); $('gX1').innerHTML = xSVG(200); $('gX2').innerHTML = xSVG(220);
+const WK = []; for (let i = 0; i < 4; i++) { const d = document.createElement('div'); d.className = 'sticker-svg'; d.style.position = 'absolute';
+  d.style.left = (i * 180 + 15) + 'px'; d.style.top = '0px'; d.innerHTML = workerSVG(150, false, ['#3E5568', '#2B6CB0', '#2E9E5B', '#FF5A36'][i]); $('iW').appendChild(d); WK.push(d); }
+$('jGoal').innerHTML = goalSVG(200); $('qCm').innerHTML = commentSVG();
+
+// ---------- helpers ----------
+const slam = (el, t, tIn, rot = 0, from = 2, tOut = Infinity) => { const s = K.spring(t - tIn, 320, 18), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) scale(${(from - (from - 1) * s) * (1 - 0.2 * o)}) rotate(${rot}deg)`; };
+const pulse = (el, t, tIn, amt = 0.1) => { if (t >= tIn) { const k = K.clamp((t - tIn) / 0.45); el.style.transform += ` scale(${1 + amt * Math.sin(Math.PI * k)})`; } };
+const rise = (el, t, tIn) => { const ps = K.spring(t - tIn, 140, 15), h = parseFloat(el.style.width) * parseFloat(el.dataset.r), base = parseFloat(el.dataset.base || 1210);
+  el.style.opacity = t >= tIn ? 1 : 0;
+  el.style.transform = `translate(-50%, ${base - h + (1 - ps) * 700}px) scale(${0.92 + 0.08 * ps})`; };
+const setTxt = (el, v) => { if (el.textContent !== v) el.textContent = v; };
+const count = (t, t0, dur, a, b) => Math.round(a + (b - a) * K.easeOut(K.prog(t, t0, dur)));
+const thou = (n) => n >= 1000 ? Math.floor(n / 1000) + '.' + String(n % 1000).padStart(3, '0') : String(n);
+const card = (el, t, tIn, tOut = Infinity, rot = 0) => { // screen-space pop for non-centred elements (title cards)
+  const s = K.spring(t - tIn, 300, 18), o = K.clamp((t - tOut) / 0.3);
+  el.style.opacity = t >= tIn ? 1 - o : 0; el.style.transform = `translateX(${-1100 * K.easeInOut(o)}px) scale(${0.6 + 0.4 * s}) rotate(${rot}deg)`; el.style.transformOrigin = '0 50%'; };
+
+const POS = { zT: [0, 0], zA: [1240, 0], zB: [2480, 0], zC: [3720, 0], zD: [0, 2400], zE: [1240, 2400], zF: [2480, 2400], zG: [3720, 2400],
+  zH: [0, 4800], zI: [1240, 4800], zJ: [2480, 4800], zQ: [3720, 4800] };
+const ZT = [['hook', 0], ['zT', at('rd', -0.05)], ['zA', at('l1', -0.3)], ['zB', at('l4', -0.2)], ['zC', at('l5', -0.15)], ['zD', at('l6', -0.15)],
+  ['zE', at('l7', -0.15)], ['zF', at('l8', -0.2)], ['zG', at('l9', -0.15)], ['zH', at('l10', -0.15)], ['zI', at('l12', -0.15)], ['zJ', at('l13', -0.15)], ['zQ', at('cta', -0.15)]];
+
+function subPages(box, t) {
+  const spans = [...box.querySelectorAll('span')]; if (!spans.length) return;
+  const id = box.dataset.id;
+  if (box._pid !== id) {
+    box._pid = id; spans.forEach((s) => { s.style.display = ''; });
+    const tops = [...new Set(spans.map((s) => s.offsetTop))].sort((a, b) => a - b);
+    const nl = tops.length, np = nl >= 4 ? Math.ceil(nl / 3) : 1, per = Math.ceil(nl / np);
+    box._page = spans.map((s) => Math.floor(tops.indexOf(s.offsetTop) / per));
+    box._np = np;
+  }
+  if (box._np <= 1) return;
+  const L = K.line(id), tt = t + (window.SUB_LEAD ?? 0.08);
+  let i = 0; L.words.forEach((w, k) => { if (tt >= w.start) i = k; });
+  const pg = box._page[Math.min(i, box._page.length - 1)];
+  spans.forEach((s, k) => { const d = box._page[k] === pg ? '' : 'none'; if (s.style.display !== d) s.style.display = d; });
+}
+
+function seek(t) {
+  const Z = (x, y, z = 1.0) => ({ x, y: y + 60 / z, z });
+  const zc = (id, z = 1, dx = 0, dy = 0) => Z(POS[id][0] + 540 + dx, POS[id][1] + 960 + dy, z);
+  const rd = at('rd', -0.05);
+  const keys = [{ t: 0, ...zc('zT', 1.08) }];
+  ZT.slice(2).forEach(([id, t0]) => keys.push({ t: t0, ...zc(id), dur: ['zB', 'zD', 'zF', 'zH', 'zJ'].includes(id) ? 0.5 : 0.001 }));
+  keys.push({ t: W('l2', 'targetnya') - 0.2, ...zc('zA', 1.02, 0, 60), dur: 0.6 },
+    { t: W('l3', '15') - 0.2, ...zc('zA', 1.03, 0, 110), dur: 0.6 },
+    { t: W('l4', 'anak') - 0.2, ...zc('zB', 1.02, 0, 80), dur: 0.6 },
+    { t: W('l5', 'nanti') - 0.2, ...zc('zC', 1.04, 0, 40), dur: 0.5 },
+    { t: W('l6', 'likuidasi') - 0.2, ...zc('zD', 1.02, 0, 60), dur: 0.8 },
+    { t: W('l7', '23') - 0.2, ...zc('zE', 1.03, 0, 70), dur: 0.5 },
+    { t: W('l8', 'merugi') - 0.2, ...zc('zF', 1.04, 0, -30), dur: 0.5 },
+    { t: W('l9', 'gaji') - 0.2, ...zc('zG', 1.03, 0, 60), dur: 0.5 },
+    { t: at('l11', -0.15), ...zc('zH', 1.0, 0, 200), dur: 0.6 },
+    { t: W('l12', 'unit') - 0.2, ...zc('zI', 1.03, 0, 60), dur: 0.5 },
+    { t: W('l13', 'sekarang') - 0.2, ...zc('zJ', 1.04, -40, 60), dur: 0.5 },
+    { t: W('cta', 'komen') - 0.25, ...zc('zQ', 1.04, 0, 60), dur: 0.45 });
+  keys.sort((a, b) => a.t - b.t);
+  K.camera($('world'), keys, t, 1080, 1920, 0.6);
+  const cur = ZT.filter(([, t0]) => t >= t0).pop()[0];
+
+  // ---------- hook (h1-h2) ----------
+  { const gone = K.easeInOut(K.prog(t, rd, 0.3));
+    $('hookA').style.display = gone >= 1 ? 'none' : '';
+    $('hookA').style.transform = `translateX(${-1150 * gone}px) rotate(${-3 * gone}deg)`;
+    const h2 = at('h2', -0.05), tB = W('h1', 'bumn') - 0.02, tCut = W('h1', 'dipangkas') - 0.08, tS = W('h1', 'sampai') - 0.05, t70 = W('h1', '70') - 0.05;
+    $('hookIn').style.transform = `scale(${1 + 0.03 * K.easeOut(K.prog(t, tCut, 0.4)) - 0.03 * K.easeOut(K.prog(t, h2, 0.4))})`;
+    // title card: on screen from frame 0 to the tagline
+    card($('hT1'), t, -1, Infinity, -2); card($('hT2'), t, -1, Infinity, 1.5);
+    if (t >= t70) { const k = K.clamp((t - t70) / 0.45); $('hT2').style.transform += ` scale(${1 + 0.08 * Math.sin(Math.PI * k)})`; }
+    // counter chip 1.074 -> 70
+    K.pop($('hCt'), t, -1, h2, 4); pulse($('hCt'), t, tB, 0.08);
+    setTxt($('hCv'), thou(count(t, tS, Math.max(0.6, t70 + 0.2 - tS), 1074, 70)));
+    // wall: ripple on "BUMN", scissors sweep on "dipangkas", 143 icons fall, 10 gather
+    const wOut = K.clamp((t - h2) / 0.3);
+    $('hWall').style.opacity = 1 - wOut; $('hLg').style.opacity = 1 - wOut; $('hLg').style.transform = 'translate(-50%,-50%)';
+    const gather = K.easeInOut(K.prog(t, tS, 0.6));
+    WALL.forEach((d, i) => { const c = i % NC, r = Math.floor(i / NC);
+      const rip = t >= tB ? 1 + 0.25 * Math.max(0, Math.sin(Math.PI * K.clamp((t - tB - (c + r) * 0.015) / 0.3))) : 1;
+      if (KEEP.has(i)) { const k = KI.indexOf(i), tx = 225 + (k % 5) * 80 - c * 50, ty = 150 + Math.floor(k / 5) * 96 - r * 52;
+        d.style.opacity = 1; d.style.transform = `translate(${tx * gather}px, ${ty * gather}px) scale(${rip * (1 + 0.6 * gather)})`; return; }
+      const tf = tCut + 0.05 + (c / NC) * 0.55 + rnd('f' + i) * 0.3, f = K.clamp((t - tf) / 0.45);
+      d.style.opacity = 1 - f; d.style.transform = `translate(${(rnd('x' + i) - .5) * 60 * f}px, ${500 * f * f}px) rotate(${(rnd('r' + i) - .5) * 120 * f}deg) scale(${rip})`; });
+    { const k = K.prog(t, tCut, 0.75); $('hCut').style.opacity = k > 0 && k < 1 ? 1 : 0;
+      $('hCut').style.transform = `translate(-50%,-50%) translateX(${1400 * K.easeInOut(k)}px) rotate(${10 * Math.sin(t * 30)}deg)`; }
+    // h2: Prabowo rises, name, 450 stamp, worker with "?"
+    { const ps = K.spring(t - h2, 140, 15), hh = 440 * 1.2849; $('hP').style.opacity = t >= h2 ? 1 : 0;
+      $('hP').style.transform = `translate(-50%, ${1210 - hh + (1 - ps) * 700}px) scale(${0.92 + 0.08 * ps})`; }
+    K.pop($('hNm'), t, W('h2', 'prabowo') + 0.1, Infinity, -2);
+    slam($('h450'), t, W('h2', '450') - 0.05, -5, 1.8);
+    K.pop($('hWk'), t, W('h2', 'karyawannya') - 0.1, Infinity, 3);
+    if (t >= W('h2', 'gimana')) $('hWk').style.transform += ` rotate(${6 * Math.sin((t - W('h2', 'gimana')) * 9)}deg)`;
+  }
+
+  // ---------- tagline ----------
+  K.pop($('stamp'), t, at('rd', -0.1), at('l1', -0.2), -6);
+
+  // ---------- zA: l1-l3 ----------
+  { const t0 = at('l1', -0.1); K.pop($('aHd'), t, t0, Infinity, -1);
+    const t1 = W('l1', '450') - 0.1, t2 = W('l2', 'desember') - 0.1, t3 = W('l3', '15') - 0.1;
+    K.pop($('aD1'), t, t0 + 0.15); slam($('aC1'), t, t0 + 0.25, -2, 1.5); pulse($('aC1'), t, t1, 0.08);
+    setTxt($('aN1'), t < t1 ? '…' : String(count(t, t1, 0.7, 0, 450)));
+    slam($('aSt'), t, W('l1', 'ditutup') - 0.08, -6, 1.8);
+    K.pop($('aD2'), t, t2); K.pop($('aC2'), t, W('l2', '600') - 0.12, Infinity, 1);
+    K.pop($('aD3'), t, t3); K.pop($('aC3'), t, t3, Infinity, -1); pulse($('aC3'), t, W('l3', '70') - 0.05, 0.08);
+    $('aTr').style.opacity = t >= t0 ? 1 : 0; $('aTr').style.transform = `translate(-50%,-50%)`;
+    const f = 0.5 * K.easeOut(K.prog(t, t2 - 0.3, 0.5)) + 0.5 * K.easeOut(K.prog(t, t3 - 0.3, 0.5));
+    $('aFill').style.opacity = t >= t0 ? 1 : 0; $('aFill').style.transform = `translate(-50%,-50%) scaleY(${f})`; $('aFill').style.transformOrigin = '50% 0';
+    $('aTr').style.zIndex = 0; }
+
+  // ---------- zB: l4 ----------
+  { K.pop($('bHd'), t, at('l4', -0.1), Infinity, -1);
+    const tc = W('l4', '1074') - 0.1; K.pop($('bCt'), t, tc, Infinity, 0); setTxt($('bCv'), thou(count(t, tc, 0.8, 0, 1074)));
+    K.pop($('bP'), t, tc + 0.2, Infinity, 0);
+    const ta = W('l4', 'anak') - 0.1, tg = W('l4', 'cucu') - 0.1;
+    $('bLn').style.transform = 'translate(-50%,-50%)'; $('bLn').style.opacity = t >= ta ? 1 : 0;
+    $('bL1').style.opacity = t >= ta ? 1 : 0; $('bL2').style.opacity = t >= tg ? 1 : 0;
+    K.pop($('bA1'), t, ta, Infinity, -4); K.pop($('bA2'), t, ta + 0.1, Infinity, 4); K.pop($('bAt'), t, ta + 0.05, Infinity, 0);
+    $('bG').style.transform = 'translate(-50%,-50%)';
+    GC.forEach((d, i) => { const ti = tg + i * 0.08, s = K.spring(t - ti, 300, 16); d.style.opacity = t >= ti ? 1 : 0; d.style.transform = `scale(${0.4 + 0.6 * s}) rotate(${(i % 2 ? 4 : -4)}deg)`; });
+    K.pop($('bGt'), t, tg + 0.05, Infinity, 0);
+    slam($('bIk'), t, W('l4', 'ikut') - 0.08, -2, 1.5); }
+
+  // ---------- zC: l5 ----------
+  { K.pop($('cHd'), t, at('l5', -0.1), Infinity, -1);
+    const t15 = W('l5', '15') - 0.12, tn = W('l5', 'nanti') - 0.05, t1 = W('l5', 'satu') - 0.08;
+    K.pop($('cEq'), t, W('l5', 'kami') - 0.05, Infinity, 1);
+    $('cG').style.transform = 'translate(-50%,-50%)';
+    CB.forEach((d, i) => { const ti = t15 + i * 0.04, s = K.spring(t - ti, 300, 16), keep = i === ONE;
+      const fo = keep ? 0 : K.clamp((t - tn - (i * 0.03)) / 0.35);
+      const key = keep && t >= tn ? 'k' : 'n'; if (d.dataset.k !== key) { d.dataset.k = key; d.innerHTML = bigBldSVG(100, key === 'k' ? '#FF5A36' : '#3E5568'); }
+      d.style.opacity = t >= ti ? 1 - 0.85 * fo : 0; d.style.filter = fo > 0 ? `grayscale(${fo})` : '';
+      d.style.transform = `scale(${(0.4 + 0.6 * s) * (keep && t >= t1 ? 1 + 0.35 * K.easeOut(K.prog(t, t1, 0.3)) : 1)}) translateY(${fo * 20}px)`; });
+    slam($('cOne'), t, t1, -4, 1.8); }
+
+  // ---------- zD: l6 ----------
+  { K.pop($('dHd'), t, at('l6', -0.1), Infinity, -1);
+    K.pop($('dNm'), t, W('l6', 'danantara') - 0.1, Infinity, 1);
+    K.pop($('dS1'), t, W('l6', 'restrukturisasi') - 0.12, Infinity, -1);
+    K.pop($('dS2'), t, W('l6', 'likuidasi') - 0.12, Infinity, 1);
+    K.pop($('dS3'), t, W('l6', 'jual') - 0.12, Infinity, -1);
+    K.pop($('dS4'), t, W('l6', 'digabung') - 0.12, Infinity, 1); pulse($('dS4'), t, W('l6', 'digabung') + 0.2, 0.05); }
+
+  // ---------- zE: l7 ----------
+  { K.pop($('eHd'), t, at('l7', -0.1), Infinity, -1);
+    const a1 = W('l7', '16') - 0.12, b1 = W('l7', '3') - 0.1, a2 = W('l7', '23') - 0.12, b2 = W('l7', '1', 1) - 0.1;
+    K.pop($('eL1'), t, a1, Infinity, -1); K.pop($('eL2'), t, a2, Infinity, 1);
+    setTxt($('eN1'), t >= b1 ? '16 → 3' : '16'); setTxt($('eN2'), t >= b2 ? '23 → 1' : '23');
+    if (t >= b1) pulse($('eL1'), t, b1, 0.06); if (t >= b2) pulse($('eL2'), t, b2, 0.06);
+    $('eG1').style.transform = 'translate(-50%,-50%)'; $('eG2').style.transform = 'translate(-50%,-50%)';
+    const g1 = K.easeInOut(K.prog(t, b1 - 0.25, 0.45)), g2 = K.easeInOut(K.prog(t, b2 - 0.25, 0.45));
+    UM.forEach((d, i) => { const ti = a1 + i * 0.03, s = K.spring(t - ti, 300, 16), k = UKEEP.indexOf(i);
+      const x0 = (i % 8) * 96 + 16, y0 = Math.floor(i / 8) * 86;
+      if (k >= 0) { d.style.opacity = t >= ti ? 1 : 0; d.style.transform = `translate(${(250 + k * 110 - x0) * g1}px, ${(40 - y0) * g1}px) scale(${(0.4 + 0.6 * s) * (1 + 0.4 * g1)})`; }
+      else { d.style.opacity = t >= ti ? 1 - g1 : 0; d.style.transform = `translate(${(360 - x0) * g1}px, ${(40 - y0) * g1}px) scale(${(0.4 + 0.6 * s) * (1 - 0.6 * g1)})`; } });
+    FA.forEach((d, i) => { const ti = a2 + i * 0.025, s = K.spring(t - ti, 300, 16);
+      const x0 = (i % 12) * 66 + 6, y0 = Math.floor(i / 12) * 86;
+      if (i === FKEEP) { d.style.opacity = t >= ti ? 1 : 0; d.style.transform = `translate(${(368 - x0) * g2}px, ${(40 - y0) * g2}px) scale(${(0.4 + 0.6 * s) * (1 + 0.8 * g2)})`; }
+      else { d.style.opacity = t >= ti ? 1 - g2 : 0; d.style.transform = `translate(${(368 - x0) * g2}px, ${(40 - y0) * g2}px) scale(${(0.4 + 0.6 * s) * (1 - 0.6 * g2)})`; } });
+    K.pop($('eKt'), t, a1 + 0.3, Infinity, 0); }
+
+  // ---------- zF: l8 ----------
+  { rise($('fP'), t, at('l8', -0.2));
+    K.pop($('fNm'), t, W('l8', 'prabowo') - 0.1, Infinity, -1);
+    K.pop($('fQ'), t, W('l8', 'yang') - 0.15, Infinity, -1);
+    $('fq1').classList.toggle('on', t >= W('l8', 'yang') - 0.05);
+    $('fq2').classList.toggle('on', t >= W('l8', 'yang', 1) - 0.05);
+    $('fq3').classList.toggle('on', t >= W('l8', 'yang', 2) - 0.05);
+    pulse($('fQ'), t, W('l8', 'tutup') - 0.05, 0.05); }
+
+  // ---------- zG: l9 ----------
+  { K.pop($('gHd'), t, at('l9', -0.1), Infinity, -1);
+    const tr = W('l9', 'rp50') - 0.15; K.pop($('gCt'), t, tr, Infinity, -2); setTxt($('gCv'), String(count(t, tr, 0.6, 0, 50)));
+    K.pop($('gKt'), t, W('l9', 'triliun') + 0.1, Infinity, 0);
+    K.pop($('gTie'), t, W('l9', 'gaji') - 0.12, Infinity, -5); K.pop($('gT1'), t, W('l9', 'direksi') - 0.1, Infinity, -1);
+    K.pop($('gOf'), t, W('l9', 'sewa') - 0.12, Infinity, 4); K.pop($('gT2'), t, W('l9', 'kantor') - 0.1, Infinity, 1);
+    const tx = W('l9', 'berhenti') - 0.08; slam($('gX1'), t, tx, 0, 1.8); slam($('gX2'), t, tx + 0.12, 0, 1.8); }
+
+  // ---------- zH: l10-l11 ----------
+  { slam($('hHd'), t, at('l10', -0.05), -3, 1.8, at('l11', -0.3));
+    slam($('hSt'), t, W('l10', 'ditutup') - 0.08, -5, 1.8);
+    if (t >= W('l10', 'campuran') - 0.1) $('hSt').style.transform += ` rotate(${3 * Math.sin((t - W('l10', 'campuran')) * 14) * Math.exp(-(t - W('l10', 'campuran')) * 2)}deg)`;
+    slam($('hCp'), t, W('l10', 'campuran') - 0.08, 2, 1.5);
+    K.pop($('hOk'), t, W('l11', 'oktober') - 0.1, Infinity, 0);
+    K.pop($('hC1'), t, W('l11', 'dikonsolidasi') - 0.12, Infinity, -1);
+    K.pop($('hC2'), t, W('l11', 'ditutup') - 0.12, Infinity, 1);
+    K.pop($('hC3'), t, W('l11', 'dirampingkan') - 0.12, Infinity, -1);
+    slam($('hBb'), t, W('l11', 'nggak') - 0.08, 6, 1.6); }
+
+  // ---------- zI: l12 ----------
+  { slam($('iHd'), t, at('l12', -0.05), -2, 1.5);
+    K.pop($('iQ'), t, W('l12', 'kata') - 0.1, Infinity, -1); pulse($('iQ'), t, W('l12', 'phk') - 0.05, 0.06);
+    $('iW').style.transform = 'translate(-50%,-50%)';
+    WK.forEach((d, i) => { const ti = W('l12', 'tidak') - 0.1 + i * 0.1, s = K.spring(t - ti, 260, 16);
+      d.style.opacity = t >= ti ? 1 : 0; d.style.transform = `translateY(${(1 - s) * 60 + (t >= W('l12', 'jalan') ? -10 * Math.abs(Math.sin((t - W('l12', 'jalan')) * 6 + i)) : 0)}px)`; });
+    K.pop($('iJl'), t, W('l12', 'unit') - 0.1, Infinity, 1); }
+
+  // ---------- zJ: l13 ----------
+  { K.pop($('jHd'), t, at('l13', -0.1), Infinity, -1);
+    $('jTr').style.opacity = 1; $('jTr').style.transform = 'translate(-50%,-50%)';
+    const tj = W('l13', 'juni') - 0.1, ts = W('l13', 'sekarang') - 0.1;
+    K.pop($('jC1'), t, tj, Infinity, 2);
+    const mv = K.easeInOut(K.prog(t, ts, 0.8));
+    K.pop($('jGoal'), t, at('l13', 0.1), Infinity, 0); $('jGoal').style.transform += ` translateX(${-520 * mv}px)`;
+    $('jC1').style.opacity = String(parseFloat($('jC1').style.opacity || 0) * (1 - 0.55 * mv));
+    $('jAr').style.opacity = t >= ts ? K.clamp((t - ts) / 0.2) : 0; $('jAr').style.transform = `translate(-50%,-50%) translateX(${-60 * mv}px)`;
+    slam($('jC2'), t, W('l13', '70') - 0.08, -3, 1.7); }
+
+  // ---------- CTA ----------
+  const qOut = END - 0.3;
+  K.pop($('qQb'), t, at('cta', -0.15), qOut, -1); pulse($('qQb'), t, W('cta', 'bumn') - 0.05, 0.04);
+  K.pop($('qCm'), t, W('cta', 'komen') - 0.15, qOut, -4);
+  slam($('qKm'), t, W('cta', 'komen') - 0.08, 3, 1.7, qOut);
+
+  // ---------- overlays ----------
+  const en = K.prog(t, END, 0.3);
+  const photo = (cur === 'hook' && t >= at('h2', -0.05)) || cur === 'zF';
+  $('credit').style.opacity = photo && en < 0.5 ? 1 : 0;
+  $('disc').style.opacity = t >= at('l6', -0.25) && en < 0.5 ? 1 : 0;
+  $('disc').style.top = photo && cur !== 'hook' ? '294px' : '254px';
+  $('credit').style.top = cur === 'hook' ? '1222px' : '254px';
+  $('endcard').style.opacity = en;
+  $('endcard').querySelector('.logo').style.transform = `rotate(-3deg) scale(${0.6 + 0.4 * K.spring(t - END)})`;
+  K.subtitles($('subs'), t);
+  subPages($('subs'), t);
+  $('subs').style.visibility = en > 0.5 ? 'hidden' : 'visible';
+  $('progress').style.width = (100 * t / window.DURATION) + '%';
+  return true;
+}
+window.seek = seek; seek(0);
+</script>
+</body>
+</html>

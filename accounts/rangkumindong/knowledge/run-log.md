@@ -348,3 +348,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 39 events (36 merged). Ideas: ⭐ Kapolri/kartel Maboy 10, banjir Grand Daru 10, MBG/Listyo 9,5, WhatsApp/Azure/Biznet 8,5, iPhone cicilan 8,5; light FC 3 FIX. User "ok situs" → megapolitan.kompas.com + nasional.kompas.com allowed.
 - User picked #1 (~08:50). #58 "Kapolri siap pecat polisi terlibat narkoba, meski 1.000 orang" (89.4 s; FC full 2 FIX; QA PASS after length trim). Sent ~09:20; scheduling with the morning "Ok to add and add to list" was **denied** (not specific to the video) → user live "Ok to post" 18:01 → scheduled, live 19:00 (IG Dg932uZPuMT, YT NyyFi2wL9iY). New storyline kartel-maboy-samarinda.
 - Analyst: Wapres 72 h IG 166 / 31.0%, YT 1,574 / 51.1%; Minggu Depan 47 h IG 1,200 / hold 62.1%. RANS (14 Dec) still unposted; MP4 not kept (re-render needed if the user wants it).
+
+## 2026-12-16 (Wed, viral; Pratama, shock_number, block subs, standard, no B)
+- Sweeps 25 events (23 merged). Ideas: ⭐ 450 BUMN/target 1.000 10,5, peretas AI NASA 10, hoaks surat Aceh 10, longsor Bogor 9,5, BI-Rate 8,5; light FC 3 FIX. New blocked domain mediakompeten.co.id → added after user "add to list".
+- No pick by 14:00 → default ⭐ #1. Writer reframed the hook (450 is cumulative, not "in a week"): #59 "BUMN dipangkas: dari 1.074 tinggal 70" (86.5 s; FC full 4 FIX; QA PASS after 1 FIX). User "Ok to post and add to list" (~14:20, before the video was sent) → scheduling at 14:35 **worked** (job 64c34c07) for 19:00.
+- Analyst (14:35): Kapolri 20 h IG 1,390 / 40.6% / hold 69.6%, YT 2,458 (best of the month); Minggu Depan 68 h IG 1,200 flat, YT 1,551.
