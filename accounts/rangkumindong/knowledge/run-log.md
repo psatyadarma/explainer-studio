@@ -353,3 +353,4 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 25 events (23 merged). Ideas: ⭐ 450 BUMN/target 1.000 10,5, peretas AI NASA 10, hoaks surat Aceh 10, longsor Bogor 9,5, BI-Rate 8,5; light FC 3 FIX. New blocked domain mediakompeten.co.id → added after user "add to list".
 - No pick by 14:00 → default ⭐ #1. Writer reframed the hook (450 is cumulative, not "in a week"): #59 "BUMN dipangkas: dari 1.074 tinggal 70" (86.5 s; FC full 4 FIX; QA PASS after 1 FIX). User "Ok to post and add to list" (~14:20, before the video was sent) → scheduling at 14:35 **worked** (job 64c34c07) for 19:00.
 - Analyst (14:35): Kapolri 20 h IG 1,390 / 40.6% / hold 69.6%, YT 2,458 (best of the month); Minggu Depan 68 h IG 1,200 flat, YT 1,551.
+- Live 19:00 on slot: IG https://www.instagram.com/reel/DhAcqQho0lj/ · YT https://www.youtube.com/watch?v=t3wfXSgkjTg.
