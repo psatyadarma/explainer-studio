@@ -11,57 +11,185 @@
 <script src="../../build/week.js"></script>
 <script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
 <style>
-  /* chapter-specific styles go here */
-  .stat { font-weight: 900; font-size: 190px; letter-spacing: -6px; color: var(--accent); }
-  .bar { position: absolute; bottom: 0; width: 150px; border-radius: 18px 18px 0 0; background: var(--slate); transform-origin: 50% 100%; }
-  .bar.hi { background: var(--accent); }
-  .lab { position: absolute; font-weight: 800; font-size: 38px; white-space: nowrap; transform: translateX(-50%); }
+  .it { position:absolute; transform:translate(-50%,-50%); opacity:0; width:max-content; max-width:1600px; box-sizing:border-box; }
+  .big { font-weight:900; font-size:110px; letter-spacing:-4px; line-height:1.02; text-align:center; white-space:nowrap; }
+  .acc { color:var(--accent); }
+  .hd { font-weight:900; font-size:66px; letter-spacing:-1.5px; text-align:center; white-space:nowrap; }
+  .stat { font-weight:900; font-size:220px; letter-spacing:-8px; color:var(--accent); line-height:1; white-space:nowrap; }
+  .stat.ink { color:var(--ink); }
+  .lab { font-weight:800; font-size:44px; color:var(--slate); text-align:center; white-space:nowrap; }
+  .card { background:#fff; border-radius:28px; padding:28px 42px; text-align:center; font-weight:900; font-size:56px; line-height:1.15;
+          box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .card small { display:block; font-weight:700; font-size:34px; color:var(--slate); margin-top:10px; line-height:1.25; }
+  .card .q { font-weight:800; font-size:32px; color:var(--slate); margin-bottom:10px; text-align:left; }
+  .card.quote { text-align:left; border-left:16px solid var(--accent); }
+  .card.quote.ink2 { border-left-color:var(--ink); }
+  .card.ink { background:var(--ink); color:#fff; } .card.ink small { color:#c9d3dc; }
+  .card.grey { background:#D9D5CC; color:var(--slate); }
+  .chip { background:var(--ink); color:#fff; font-weight:800; font-size:48px; padding:16px 30px; border-radius:18px; white-space:nowrap;
+          box-shadow:0 0 0 8px #fff,0 14px 22px rgba(27,36,48,.2); }
+  .chip.acc { background:var(--accent); } .chip.light { background:#fff; color:var(--ink); } .chip.hi { background:var(--hi); color:var(--ink); }
+  .stamp { background:var(--accent); color:#fff; font-weight:900; font-size:84px; letter-spacing:-2px; padding:12px 34px; border-radius:18px;
+           white-space:nowrap; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .stamp.ink { background:var(--ink); }
+  .cal { width:320px; background:#fff; border-radius:26px; overflow:hidden; text-align:center; box-shadow:0 0 0 9px #fff,0 18px 26px rgba(27,36,48,.22); }
+  .cal .d { background:var(--accent); color:#fff; font-weight:900; font-size:36px; padding:12px 0; letter-spacing:2px; }
+  .cal.ink .d { background:var(--ink); }
+  .cal .n { font-weight:900; font-size:150px; letter-spacing:-6px; line-height:1.05; padding-top:6px; }
+  .cal .m { font-weight:800; font-size:38px; color:var(--slate); padding-bottom:18px; letter-spacing:2px; }
+  .seat { width:340px; height:340px; border-radius:30px; border:10px dashed var(--accent); color:var(--accent); font-weight:900; font-size:56px;
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; box-sizing:border-box; background:rgba(255,255,255,.55); }
+  .seat small { font-size:30px; font-weight:800; text-align:center; line-height:1.2; }
+  .nametag { background:#fff; border-radius:16px; padding:10px 24px; font-weight:900; font-size:40px; white-space:nowrap;
+             box-shadow:0 0 0 7px #fff,0 12px 20px rgba(27,36,48,.2); border-top:10px solid var(--ink); }
+  .house { width:120px; height:110px; }
+  .lower { bottom:auto; top:132px; }
 </style>
 </head>
 <body>
+<!-- ch02. Seminggu wapres Amran (PART 10). Numbers on screen, all spoken: G20, ±50 (CEO), Rp300 miliar, 578, 18 Desember, 2024.
+     Dates not spoken ("11 Des", "14 Des") are left off on purpose: "Jumat lalu", "Senin". Name tags only, no photos, no party colours. -->
 <div id="stage">
   <div id="world">
-    <!-- ZONE A (x≈960): headline stat -->
-    <div id="statA" class="abs" style="left:960px; top:470px; text-align:center;">
-      <div class="stat" id="statNum">0</div>
-      <div class="tag light sticker" id="statLab" style="display:inline-block; margin-top:10px;">label</div>
-    </div>
-    <!-- ZONE B (x≈2960): bar chart -->
-    <div id="chart" class="abs" style="left:2960px; top:520px; width:900px; height:520px;"></div>
+    <!-- Z1 a1 (x 960): sworn in -->
+    <div class="it hd" id="e1" style="left:960px;top:340px;">Wakil presiden baru</div>
+    <div class="it card" id="e2" style="left:960px;top:520px;width:860px;">Andi Amran Sulaiman<small>dilantik jadi wakil presiden</small></div>
+    <div class="it chip acc" id="e3" style="left:960px;top:740px;">JUMAT LALU</div>
+    <!-- Z2 a1 (x 2880): Prabowo to G20 -->
+    <div class="it chip" id="e4" style="left:2880px;top:340px;">Malamnya · Presiden Prabowo</div>
+    <div class="it" id="e5" style="left:2560px;top:530px;"><div id="plane"><svg width="300" height="300" viewBox="0 0 100 100" class="sticker-svg">
+      <path d="M50 6c4 0 6 5 6 10v22l34 18v9L56 54v20l10 8v7l-16-5-16 5v-7l10-8V54L10 65v-9l34-18V16c0-5 2-10 6-10z" fill="#3E5568"/></svg></div></div>
+    <div class="it stamp" id="e6" style="left:3220px;top:500px;">KTT G20</div>
+    <div class="it lab" id="e7" style="left:3220px;top:650px;">di Miami</div>
+    <!-- Z3 a2 (x 4800): Amran leads -->
+    <div class="it hd" id="e8" style="left:4800px;top:340px;">Presiden di luar negeri</div>
+    <div class="it" id="e9" style="left:4500px;top:560px;"><svg width="300" height="320" viewBox="0 0 100 106" class="sticker-svg">
+      <rect x="18" y="4" width="64" height="56" rx="12" fill="#3E5568"/><rect x="10" y="56" width="80" height="18" rx="8" fill="#1B2430"/>
+      <rect x="18" y="72" width="9" height="32" rx="3" fill="#1B2430"/><rect x="73" y="72" width="9" height="32" rx="3" fill="#1B2430"/></svg></div>
+    <div class="it nametag" id="e10" style="left:4500px;top:560px;">Amran</div>
+    <div class="it card ink" id="e11" style="left:5150px;top:560px;width:620px;">memimpin pemerintahan<small>diminta selama presiden di luar negeri</small></div>
+    <!-- Z4 a2b (x 6720): Miami meetings -->
+    <div class="it hd" id="e12" style="left:6720px;top:340px;">Di Miami · Prabowo bertemu</div>
+    <div class="it stat" id="e13" style="left:6330px;top:500px;">±50</div>
+    <div class="it lab" id="e14" style="left:6330px;top:640px;">CEO</div>
+    <div class="it card" id="e15" style="left:7120px;top:540px;width:600px;">Erdogan<small>Presiden Turki</small></div>
+    <div class="it chip hi" id="e16" style="left:6720px;top:780px;">menurut ANTARA</div>
+    <!-- Z5 a3 (x 8640): Wamena -->
+    <div class="it chip acc" id="e17" style="left:8640px;top:330px;">SENIN · kunjungan kerja pertama</div>
+    <div class="it" id="e18" style="left:8640px;top:560px;"><svg width="1100" height="520" viewBox="0 0 1100 520">
+      <path d="M1033.314,262.908L1070.038,277.507L1109.124,289.638L1123.752,300.484L1135.486,311.158L1138.762,323.71L1173.962,336.852L1179.143,348.133L1159.638,350.441L1164.362,364.626L1183.257,378.652L1196.971,401.366L1209.086,400.64L1208.248,410.15L1224.629,413.783L1218.229,417.818L1240.705,426.877L1238.419,433.106L1224.4,434.6L1219.143,429.026L1201.01,426.622L1179.6,423.383L1163.143,409.678L1151.105,397.884L1140.133,379.158L1112.552,369.793L1094.648,375.903L1081.695,382.958L1084.362,398.754L1067.752,406.12L1055.943,402.527L1034,401.62L1033.695,332.061ZM1279.638,285.366L1287.714,292.151L1290.229,303.179L1283.6,308.821L1279.638,296.317L1274.686,288.094L1265.086,281.167L1253.048,272.125L1237.81,265.885L1243.676,260.757L1255.105,266.709L1262.267,271.372L1271.181,276.466ZM1251.295,331.665L1239.714,336.852L1228.895,341.824L1217.619,341.788L1200.248,335.627L1188.21,329.685L1189.962,323.098L1208.933,326.193L1220.514,324.538L1223.714,314.358L1226.762,313.818L1228.819,325.114L1240.857,323.494L1246.8,316.228L1258.61,308.641L1256.324,296.137L1268.971,295.742L1273.238,299.227L1272.857,310.978L1265.771,323.962L1254.648,325.69ZM1324.514,321.012L1330.914,325.833L1341.2,339.338L1351.181,346.546L1348.21,352.533L1342.267,354.662L1333.124,346.474L1323.829,332.962L1319.333,316.767L1322.229,314.717Z" fill="#E7E2D6" stroke="#fff" stroke-width="3"/>
+      <path d="M1033.314,262.908L1033.695,332.061L1034,401.62L1015.181,384.044L993.695,379.773L988.438,385.854L961.619,386.506L970.61,369.106L983.943,363.181L978.457,340.022L968.248,322.163L927.257,304.185L909.81,302.388L878.038,282.782L871.79,293.085L863.638,294.952L858.838,287.197L858.762,277.973L842.61,267.57L865.39,259.932L880.476,260.327L878.724,254.734L847.714,254.698L839.333,242.082L820.438,238.176L811.524,227.678L840.019,222.555L850.838,215.677L884.819,224.346L888.171,232.228L894.114,266.458L915.981,279.157L933.657,256.67L957.962,243.91L976.781,243.874L994.914,251.257L1010.61,258.857ZM694.038,396.796L696.171,401.039L696.552,407.535L682.762,423.565L664.629,428.297L662.114,425.712L664.019,418.4L673.086,405.321ZM889.619,354.121L887.562,338.076L891.295,330.441L895.714,323.242L900.514,329.469L900.514,339.626ZM544.019,120.21L531.981,139.342L547.524,159.425L543.867,169.175L567.638,188.739L542.571,191.247L535.486,205.683L536.4,224.848L516.057,239.323L515.524,260.434L507.371,292.834L504.248,285.294L480.171,294.845L471.79,281.885L456.705,280.664L446.114,273.883L420.971,281.49L413.276,271.265L399.41,272.412L381.962,269.973L378.686,241.544L368.171,235.668L357.962,217.576L355.067,199.056L357.505,179.424L370.076,165.376L373.657,179.531L388.133,191.498L401.771,187.163L415.257,188.703L427.6,177.991L437.733,176.127L457.771,182.075L474.99,177.561L485.886,148.095L494.038,140.741L501.352,116.618L525.657,116.618ZM787.219,267.176L810.457,273.345L818.152,289.566L800.324,280.808L782.648,279.05L770.686,280.449L756.057,279.696L761.01,268.036ZM734.343,288.13L719.714,284.253L715.6,275.139L737.01,274.098L742.267,281.095ZM756.743,161.827L758.267,173.368L770.762,175.231L772.743,183.867L771.6,202.388L760.705,200.31L757.505,213.17L766.19,224.346L760.248,226.89L751.714,213.492L745.467,186.446L749.733,169.533ZM650.838,189.312L675.143,188.417L696.095,173.046L699.752,177.776L682.762,198.806L666.838,202.853L646.495,198.734L611.219,199.773L592.705,202.818L589.733,218.83L608.629,237.674L620.057,228.072L659.524,220.872L657.848,230.616L648.629,227.535L639.41,239.968L620.743,248.174L640.781,275.318L636.971,282.602L655.943,307.096L655.79,321.048L644.514,327.273L636.21,319.824L646.419,302.424L625.619,310.654L620.362,304.76L623.105,296.568L607.867,284.146L609.467,263.482L595.295,269.902L597.124,294.629L597.962,325.042L584.552,328.101L575.486,321.875L581.505,302.316L578.229,281.849L569.314,281.705L562.762,267.176L571.524,253.3L574.571,236.492L585.162,204.573L589.581,195.868L607.638,180.14L624.171,186.375ZM595.067,426.113L567.029,411.058L586.762,406.846L597.886,413.383L605.276,419.927L603.981,425.712ZM617.238,389.186L631.333,387.556L650.305,379.737L647.181,391.613L615.41,397.702L587.219,395.056L587.219,387.23L603.981,382.777ZM552.019,385.456L565.124,383.718L570.381,392.809L545.924,397.122L531.219,399.987L519.867,399.806L527.105,387.483L538.762,387.302L544.4,379.737ZM345.162,344.059L348.057,351.631L388.667,353.76L393.314,344.96L432.552,355.203L440.248,369.034L472.019,372.938L498,385.637L473.848,393.787L450.533,385.166L431.41,385.745L409.467,384.152L389.657,380.316L365.124,372.178L349.581,370.046L340.743,372.721L302.19,363.94L298.533,354.77L279.105,353.183L293.657,332.854L319.333,334.114L336.4,342.437ZM258.076,230.795L261.657,245.558L269.048,257.387L284.59,259.251L294.876,272.664L289.543,299.047L288.705,331.917L265.238,332.35L247.41,314.573L220.286,297.251L211.219,284.397L195.219,267.14L184.705,251.257L168.552,221.624L149.962,203.964L143.79,185.766L135.943,169.247L116.895,155.912L105.848,137.763L89.924,125.919L67.829,102.494L66,91.703L79.562,92.566L112.324,96.668L131.067,117.408L147.448,131.806L159.105,140.634L179.143,163.405L200.705,163.727L218.457,178.241L230.724,195.976L246.8,205.647L238.343,222.914L250.457,230.258Z" fill="#3E5568" stroke="#fff" stroke-width="3"/>
+      <g id="pin" transform="translate(989.9 294.7)"><circle r="16" fill="#FF5A36" stroke="#fff" stroke-width="6"/>
+        <circle id="ring" r="16" fill="none" stroke="#FF5A36" stroke-width="5"/></g></svg></div>
+    <div class="it chip" id="e19" style="left:9080px;top:690px;">Wamena, Papua</div>
+    <!-- Z6 a3 (x 10560): Rp300 miliar -->
+    <div class="it lab" id="e20" style="left:10560px;top:300px;">kata Amran · pemerintah menyiapkan</div>
+    <div class="it stat" id="e21" style="left:10560px;top:500px;">Rp300 miliar</div>
+    <div class="it chip light" id="e22" style="left:10560px;top:720px;">untuk membangun lagi rumah</div>
+    <!-- Z7 a3 (x 12480): 578 houses -->
+    <div class="it stat ink" id="e23" style="left:12480px;top:360px;">578</div>
+    <div class="it lab" id="e24" style="left:12480px;top:510px;">rumah terbakar saat kerusuhan</div>
+    <div id="houses"></div>
+    <!-- Z8 a4 (x 14400): hoaxes -->
+    <div class="it" id="e25" style="left:14020px;top:540px;"><svg width="300" height="480" viewBox="0 0 60 96" class="sticker-svg">
+      <rect x="2" y="2" width="56" height="92" rx="9" fill="#1B2430"/><rect x="6" y="10" width="48" height="74" rx="3" fill="#fff"/>
+      <rect x="11" y="18" width="34" height="8" rx="4" fill="#D9D5CC"/><rect x="11" y="32" width="38" height="8" rx="4" fill="#D9D5CC"/>
+      <rect x="11" y="46" width="26" height="8" rx="4" fill="#D9D5CC"/><rect x="11" y="60" width="34" height="8" rx="4" fill="#D9D5CC"/></svg></div>
+    <div class="it stamp" id="e26" style="left:14020px;top:540px;">HOAKS</div>
+    <div class="it" id="e27" style="left:14720px;top:470px;"><svg width="240" height="280" viewBox="0 0 100 116" class="sticker-svg">
+      <path d="M50 4 92 20v34c0 28-18 48-42 58C26 102 8 82 8 54V20z" fill="#3E5568"/>
+      <path d="M30 58l14 14 26-30" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="it card" id="e28" style="left:14720px;top:720px;width:640px;font-size:46px;">minta polisi menindak<small>hoaks yang bisa mengganggu perdamaian</small></div>
+    <!-- Z9 a5 (x 16320): the empty seat (turn) -->
+    <div class="it hd" id="e29" style="left:16320px;top:330px;">Kursi yang ia tinggalkan</div>
+    <div class="it seat" id="e30" style="left:15760px;top:560px;">KOSONG<small>Menteri<br>Pertanian</small></div>
+    <div class="it cal ink" id="e31" style="left:16300px;top:560px;"><div class="d">SAMPAI JUMAT</div><div class="n">18</div><div class="m">DESEMBER</div></div>
+    <div class="it card" id="e32" style="left:16840px;top:470px;width:520px;font-size:44px;">✗ menteri baru</div>
+    <div class="it card" id="e33" style="left:16840px;top:650px;width:520px;font-size:44px;">✗ pelaksana tugas</div>
+    <!-- Z10 a6 (x 18240): two positions -->
+    <div class="it card quote ink2" id="e34" style="left:18340px;top:400px;width:1200px;"><div class="q">Pimpinan DPR</div>wapres <span class="acc">tidak bisa</span> merangkap menteri</div>
+    <div class="it card quote" id="e35" style="left:18340px;top:660px;width:1200px;"><div class="q">Amran</div>penggantinya: hak prerogatif presiden</div>
+    <!-- Z11 a7 (x 20160): reshuffle talk -->
+    <div class="it card grey" id="e36" style="left:20160px;top:450px;width:900px;"><span style="font-size:130px;line-height:1">?</span><br>kabar reshuffle kabinet<small>dari sumber tanpa nama</small></div>
+    <div class="it stamp ink" id="e37" style="left:20160px;top:740px;font-size:64px;">belum ada konfirmasi resmi</div>
+    <!-- Z12 a8 (x 22080): MK -->
+    <div class="it chip" id="e38" style="left:22080px;top:330px;">Satu lagi · RABU</div>
+    <div class="it" id="e39" style="left:21580px;top:530px;"><svg width="340" height="300" viewBox="0 0 120 106" class="sticker-svg">
+      <path d="M60 4 114 30H6z" fill="#1B2430"/><rect x="8" y="32" width="104" height="8" fill="#1B2430"/>
+      <g fill="#3E5568"><rect x="16" y="44" width="12" height="44"/><rect x="38" y="44" width="12" height="44"/><rect x="70" y="44" width="12" height="44"/><rect x="92" y="44" width="12" height="44"/></g>
+      <rect x="4" y="90" width="112" height="12" rx="3" fill="#1B2430"/></svg></div>
+    <div class="it nametag" id="e40" style="left:21580px;top:715px;">MK</div>
+    <div class="it card" id="e41" style="left:22380px;top:500px;width:820px;font-size:50px;">gugatan warga<small>minta pilpres 2024 diulang</small></div>
+    <div class="it stamp" id="e42" style="left:22380px;top:690px;">TIDAK DITERIMA</div>
+    <div class="it chip light" id="e43" style="left:22080px;top:850px;">salah satu alasan: permohonan tidak jelas</div>
   </div>
   <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
-  <div class="lower" id="lower1">Sumber<small>keterangan</small></div>
+  <div class="lower" id="l0">Wapres Andi Amran Sulaiman · pekan pertama<small>sumber: Setneg, ANTARA, RMOL, CNBC Indonesia, Suara</small></div>
+  <div class="lower" id="l1">Putusan Mahkamah Konstitusi<small>sumber: detik</small></div>
   <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
   <div id="subs"></div>
   <div id="progress"></div>
 </div>
 <script>
-// ---- chapter data (the chapter-builder replaces this block; every number must be in the script and verified) ----
+// ---- chapter data: all numbers on screen are spoken in a2b, a3, a5, a8 and verified in factcheck.md ----
 window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
-const DATA = { stat: 0, statLabel: '', bars: [] };          // e.g. bars: [{label:'2024', v: 12}, ...]
-// -----------------------------------------------------------------------------------------------
+const HOUSES = 10;   // decorative row of house stickers (not a count)
+// ----------------------
 const $ = (id) => document.getElementById(id);
 const T = window.TIMING; window.DURATION = T.duration;
 const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
 $('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
-$('statLab').textContent = DATA.statLabel;
-const chart = $('chart'), max = Math.max(1, ...DATA.bars.map((b) => b.v));
-const bars = DATA.bars.map((b, i) => {
-  const x = 90 + i * (720 / Math.max(1, DATA.bars.length - 1 || 1));
-  const e = document.createElement('div'); e.className = 'bar' + (i === DATA.bars.length - 1 ? ' hi' : '');
-  Object.assign(e.style, { left: x - 75 + 'px', height: (b.v / max * 420) + 'px' }); chart.appendChild(e);
-  const l = document.createElement('div'); l.className = 'lab'; l.textContent = b.label; Object.assign(l.style, { left: x + 'px', top: '540px' }); chart.appendChild(l);
-  return e;
-});
-const L = T.lines, tB = L[Math.min(2, L.length - 1)].start;   // when to move to zone B (pick a line id in real chapters)
-
+window.FRAME_ZOOM = 0.88; window.FRAME_CY = 490;   // keep content clear of the subtitle block
+const T0 = 2.15;                                    // nothing pops under the 2 s title card
+const W = K.word, A = K.at;
+// house stickers: grey (burned) -> rebuilt (accent roof) as "membangun lagi" lands
+const hs = [];
+for (let i = 0; i < HOUSES; i++) {
+  const d = document.createElement('div'); d.className = 'it'; d.id = 'h' + i;
+  d.style.left = (12480 - 4.5 * 150 + i * 150) + 'px'; d.style.top = '690px';
+  d.innerHTML = `<svg class="house sticker-svg" viewBox="0 0 100 92"><path class="roof" d="M50 4 96 44H4z" fill="#8A949C"/>
+    <rect class="wall" x="14" y="42" width="72" height="46" rx="4" fill="#B8B2A6"/><rect x="42" y="58" width="16" height="30" fill="#1B2430"/></svg>`;
+  $('world').appendChild(d); hs.push(d);
+}
+const IT = [
+  ['e1', T0], ['e2', T0 + 0.2], ['e3', W('a1','dilantik'), -3],
+  ['e4', W('a1','malamnya')], ['e5', W('a1','berangkat')], ['e6', W('a1','ktt'), 2], ['e7', W('a1','miami')],
+  ['e8', A('a2')], ['e9', W('a2','amran') - 0.2], ['e10', W('a2','amran'), -4], ['e11', W('a2','memimpin')],
+  ['e12', A('a2b')], ['e13', W('a2b','50')], ['e14', W('a2b','ceo')], ['e15', W('a2b','presiden'), 1.5], ['e16', W('a2b','antara'), -2],
+  ['e17', A('a3')], ['e18', W('a3','kunjungan')], ['e19', W('a3','wamena')],
+  ['e20', W('a3','kata')], ['e21', W('a3','rp300')], ['e22', W('a3','untuk')],
+  ['e23', W('a3','578')], ['e24', W('a3','rumah')],
+  ['e25', A('a4')], ['e26', W('a4','hoaks'), -8], ['e27', W('a4','polisi')], ['e28', W('a4','menindak')],
+  ['e29', A('a5')], ['e30', W('a5','menteri'), -2], ['e31', W('a5','sampai')], ['e32', W('a5','menteri', 1)], ['e33', W('a5','pelaksana')],
+  ['e34', A('a6')], ['e35', W('a6','kata')],
+  ['e36', A('a7')], ['e37', W('a7','belum'), -2],
+  ['e38', A('a8')], ['e39', W('a8','mk')], ['e40', W('a8','mk') + 0.15], ['e41', W('a8','gugatan')], ['e42', W('a8','tidak') , -3], ['e43', W('a8','salah')],
+  ...hs.map((h, i) => [h.id, W('a3','578') + 0.4 + i * 0.09]),
+].map(([id, tin, rot = 0]) => ({ el: $(id), tin: Math.max(T0, tin), rot }));
+const tRebuild = W('a3','rumah') + 0.6;
+const zone = (t, x, off = -0.35, y = 540, z = 1) => ({ t: t + off, x, y, z });
+const CAM = [{ t: 0, x: 960, y: 540, z: 1 },
+  zone(W('a1','malamnya'), 2880), zone(A('a2'), 4800), zone(A('a2b'), 6720), zone(A('a3'), 8640),
+  zone(W('a3','kata'), 10560), zone(W('a3','578'), 12480, -0.45), zone(A('a4'), 14400), zone(A('a5'), 16320),
+  zone(A('a6'), 18340), zone(A('a7'), 20160), zone(A('a8'), 22080), zone(W('a8','salah'), 22080, -0.3, 600, 1.06)];
 function seek(t) {
-  K.cam16($('world'), [{ t: 0, x: 960, y: 540, z: 1 }, { t: tB, x: 2960, y: 540, z: 1 }], t);
+  K.cam16($('world'), CAM, t);
   K.titleCard($('card'), t, 2.0);
-  const s = K.spring(t - 2.1); $('statNum').textContent = Math.round(DATA.stat * K.clamp(K.prog(t, 2.1, 1.0))).toLocaleString('id-ID');
-  K.pop($('statA'), t, 2.1);
-  bars.forEach((e, i) => { e.style.transform = `scaleY(${K.spring(t - tB - 0.3 - i * 0.12)})`; });
-  K.lower($('lower1'), t, 3.0, Math.max(3.1, T.duration - 1.0));
+  IT.forEach((o) => K.pop(o.el, t, o.tin, Infinity, o.rot));
+  // plane glides toward the G20 stamp
+  const fk = K.easeInOut(K.prog(t, W('a1','berangkat'), 3.0));
+  $('plane').style.transform = `translate(${fk * 140}px, ${-fk * 40}px) rotate(${60 + 0 * fk}deg)`;
+  // Wamena pin pulse
+  const pr = ((t - W('a3','wamena')) % 1.2 + 1.2) % 1.2;
+  $('ring').setAttribute('r', 16 + pr * 40); $('ring').setAttribute('opacity', t >= W('a3','wamena') ? 1 - pr / 1.2 : 0);
+  // houses turn from burned grey to rebuilt, left to right
+  hs.forEach((h, i) => {
+    const on = t >= tRebuild + i * 0.12;
+    h.querySelector('.roof').setAttribute('fill', on ? '#FF5A36' : '#8A949C');
+    h.querySelector('.wall').setAttribute('fill', on ? '#FFFFFF' : '#B8B2A6');
+  });
+  K.lower($('l0'), t, T0 + 0.8, A('a2b') - 0.4);
+  K.lower($('l1'), t, W('a8','mk') + 0.6, T.duration - 0.6);
   K.subtitles($('subs'), t);
   K.weekly(t);
 }

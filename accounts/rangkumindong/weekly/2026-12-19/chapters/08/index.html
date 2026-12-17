@@ -11,57 +11,141 @@
 <script src="../../build/week.js"></script>
 <script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
 <style>
-  /* chapter-specific styles go here */
-  .stat { font-weight: 900; font-size: 190px; letter-spacing: -6px; color: var(--accent); }
-  .bar { position: absolute; bottom: 0; width: 150px; border-radius: 18px 18px 0 0; background: var(--slate); transform-origin: 50% 100%; }
-  .bar.hi { background: var(--accent); }
-  .lab { position: absolute; font-weight: 800; font-size: 38px; white-space: nowrap; transform: translateX(-50%); }
+  /* chapter 08 — outro. No numbers on screen: every word comes from script lines o1/o2. */
+  .card3 { width: 470px; height: 470px; background: #fff; border-radius: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }
+  .card3 .ic { width: 240px; height: 200px; }
+  .card3 .t { font-weight: 900; font-size: 54px; letter-spacing: -1.5px; text-align: center; line-height: 1.05; }
+  .card3 .t em { font-style: normal; color: var(--accent); }
+  .q { font-weight: 900; font-size: 96px; line-height: 1.04; letter-spacing: -3px; text-align: center; width: 1500px; }
+  .q .acc { color: var(--accent); display: inline-block; }
+  .cbox { width: 1080px; height: 150px; background: #fff; border-radius: 34px; display: flex; align-items: center; gap: 26px; padding: 0 34px; }
+  .cbox .av { width: 86px; height: 86px; border-radius: 50%; background: var(--slate); flex: none; }
+  .cbox .ph { font-weight: 700; font-size: 46px; color: var(--ink); white-space: nowrap; overflow: hidden; flex: 1; }
+  .cbox .cur { display: inline-block; width: 4px; height: 52px; background: var(--accent); vertical-align: middle; margin-left: 4px; }
+  .cbox .send { flex: none; background: var(--accent); color: #fff; font-weight: 900; font-size: 38px; border-radius: 20px; padding: 14px 26px; }
+  .subbtn { display: flex; align-items: center; gap: 26px; background: #E8322B; color: #fff; font-weight: 900; font-size: 84px; letter-spacing: 1px;
+    border-radius: 999px; padding: 30px 70px 34px 50px; white-space: nowrap; }
+  .subbtn.done { background: var(--ink); }
+  .subbtn .play { width: 0; height: 0; border-left: 54px solid #fff; border-top: 34px solid transparent; border-bottom: 34px solid transparent; }
+  .wk { font-weight: 900; font-size: 120px; letter-spacing: -4px; white-space: nowrap; }
+  .wk .acc { color: var(--accent); }
+  .cal { width: 300px; height: 300px; background: #fff; border-radius: 34px; overflow: hidden; display: flex; flex-direction: column; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 64px; text-align: center; padding: 18px 0 22px; }
+  .cal .sun { flex: 1; display: flex; align-items: center; justify-content: center; }
+  .cal .lbl { font-weight: 900; font-size: 50px; text-align: center; padding-bottom: 22px; }
+  .xm { font-weight: 900; font-size: 150px; letter-spacing: -5px; white-space: nowrap; }
+  .xm .acc { color: #2E8B57; }
+  .xs { font-weight: 800; font-size: 54px; color: var(--slate); white-space: nowrap; }
+  .tree { width: 360px; height: 440px; }
 </style>
 </head>
 <body>
 <div id="stage">
   <div id="world">
-    <!-- ZONE A (x≈960): headline stat -->
-    <div id="statA" class="abs" style="left:960px; top:470px; text-align:center;">
-      <div class="stat" id="statNum">0</div>
-      <div class="tag light sticker" id="statLab" style="display:inline-block; margin-top:10px;">label</div>
+    <!-- ZONE A (x≈960): the week's three stories, as named in o1 -->
+    <div id="a1" class="abs card3 sticker" style="left:400px; top:470px;">
+      <svg class="ic" viewBox="0 0 240 200"><rect x="20" y="40" width="150" height="130" rx="18" fill="#FFD23F" stroke="#1B2430" stroke-width="7"/>
+        <circle cx="66" cy="82" r="16" fill="none" stroke="#1B2430" stroke-width="8"/><circle cx="124" cy="130" r="16" fill="none" stroke="#1B2430" stroke-width="8"/>
+        <line x1="124" y1="70" x2="66" y2="142" stroke="#1B2430" stroke-width="9" stroke-linecap="round"/>
+        <path d="M208 170 L208 50 M182 80 L208 48 L234 80" fill="none" stroke="#FF5A36" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="t">Bunga<br><em>naik</em></div>
     </div>
-    <!-- ZONE B (x≈2960): bar chart -->
-    <div id="chart" class="abs" style="left:2960px; top:520px; width:900px; height:520px;"></div>
+    <div id="a2" class="abs card3 sticker" style="left:960px; top:470px;">
+      <svg class="ic" viewBox="0 0 240 200"><rect x="30" y="30" width="120" height="150" rx="10" fill="#3E5568" stroke="#1B2430" stroke-width="7"/>
+        <g fill="#FFD23F"><rect x="50" y="52" width="26" height="22" rx="4"/><rect x="104" y="52" width="26" height="22" rx="4"/><rect x="50" y="92" width="26" height="22" rx="4"/><rect x="104" y="92" width="26" height="22" rx="4"/></g>
+        <rect x="74" y="136" width="32" height="44" rx="4" fill="#F3EFE6" stroke="#1B2430" stroke-width="5"/>
+        <g transform="translate(176 104) rotate(-30)" stroke="#1B2430" stroke-width="7" fill="#fff">
+          <circle cx="-22" cy="44" r="16"/><circle cx="22" cy="44" r="16"/>
+          <path d="M-14 30 L18 -56 M14 30 L-18 -56" stroke="#FF5A36" stroke-width="11" stroke-linecap="round"/></g></svg>
+      <div class="t">BUMN<br><em>dipangkas</em></div>
+    </div>
+    <div id="a3" class="abs card3 sticker" style="left:1520px; top:470px;">
+      <svg class="ic" viewBox="0 0 240 200"><rect x="30" y="20" width="120" height="160" rx="12" fill="#fff" stroke="#1B2430" stroke-width="7"/>
+        <g stroke="#3E5568" stroke-width="8" stroke-linecap="round"><path d="M52 55 H128"/><path d="M52 82 H128"/><path d="M52 109 H108"/></g>
+        <g transform="translate(170 120) rotate(-35)"><rect x="-40" y="-24" width="80" height="36" rx="10" fill="#C9A26B" stroke="#1B2430" stroke-width="7"/>
+          <rect x="-7" y="10" width="14" height="70" rx="5" fill="#C9A26B" stroke="#1B2430" stroke-width="6"/></g>
+        <path d="M150 188 H226" stroke="#FF5A36" stroke-width="12" stroke-linecap="round"/></svg>
+      <div class="t">Aturan baru<br><em>hukuman mati</em></div>
+    </div>
+    <!-- ZONE B (x≈2960): the question to the viewer -->
+    <div id="q" class="abs q" style="left:2960px; top:330px;">Menurut kamu, <span class="acc">kabar mana</span> yang paling terasa tahun depan?</div>
+    <div id="cb" class="abs cbox sticker" style="left:2960px; top:660px;"><div class="av"></div><div class="ph" id="cbTxt"></div><div class="send">Kirim</div></div>
+    <!-- ZONE C (x≈4960): subscribe + weekly slot -->
+    <div id="sb" class="abs subbtn sticker" style="left:4720px; top:330px;"><div class="play"></div><span id="sbTxt">SUBSCRIBE</span></div>
+    <div id="wk" class="abs wk" style="left:4720px; top:590px;">Rangkumin <span class="acc">Seminggu</span></div>
+    <div id="cal" class="abs cal sticker" style="left:5570px; top:460px;"><div class="top">SABTU</div>
+      <div class="sun"><svg width="130" height="110" viewBox="0 0 130 110"><path d="M10 95 H120" stroke="#1B2430" stroke-width="8" stroke-linecap="round"/>
+        <path d="M25 95 A40 40 0 0 1 105 95" fill="#FFD23F" stroke="#1B2430" stroke-width="7"/>
+        <path d="M65 12 V30 M18 45 L32 55 M112 45 L98 55" stroke="#FF5A36" stroke-width="8" stroke-linecap="round"/></svg></div>
+      <div class="lbl">pagi</div></div>
+    <!-- ZONE D (x≈6960): season's greeting -->
+    <svg id="tree" class="abs tree sticker-svg" style="left:6460px; top:470px;" viewBox="0 0 360 440">
+      <rect x="152" y="360" width="56" height="60" rx="8" fill="#8B5A3C"/>
+      <path d="M180 60 L300 220 H240 L320 360 H40 L120 220 H60 Z" fill="#2E8B57" stroke="#1B2430" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M100 250 Q180 290 262 240 M80 330 Q180 360 290 320" fill="none" stroke="#FFD23F" stroke-width="10" stroke-linecap="round"/>
+      <g id="balls"><circle cx="140" cy="200" r="14" fill="#FF5A36"/><circle cx="220" cy="270" r="14" fill="#fff"/><circle cx="120" cy="300" r="14" fill="#FFD23F"/>
+        <circle cx="250" cy="335" r="14" fill="#FF5A36"/><circle cx="185" cy="160" r="12" fill="#fff"/></g>
+      <path id="star" d="M180 10 L192 42 L226 43 L199 63 L209 96 L180 76 L151 96 L161 63 L134 43 L168 42 Z" fill="#FFD23F" stroke="#1B2430" stroke-width="6" stroke-linejoin="round"/>
+    </svg>
+    <div id="xm" class="abs xm" style="left:7180px; top:420px;">Selamat <span class="acc">Natal</span></div>
+    <div id="xs" class="abs xs" style="left:7180px; top:560px;">buat yang merayakan</div>
   </div>
   <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
-  <div class="lower" id="lower1">Sumber<small>keterangan</small></div>
+  <div class="lower" id="lower1">Kolom komentar<small>jawab pertanyaan minggu ini</small></div>
   <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
   <div id="subs"></div>
   <div id="progress"></div>
 </div>
 <script>
-// ---- chapter data (the chapter-builder replaces this block; every number must be in the script and verified) ----
+// ---- chapter data: outro, no numbers on screen (all text is from the script lines o1/o2) ----
 window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
-const DATA = { stat: 0, statLabel: '', bars: [] };          // e.g. bars: [{label:'2024', v: 12}, ...]
+const DATA = { comment: 'Tulis di komentar…' };
 // -----------------------------------------------------------------------------------------------
 const $ = (id) => document.getElementById(id);
 const T = window.TIMING; window.DURATION = T.duration;
 const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
 $('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
-$('statLab').textContent = DATA.statLabel;
-const chart = $('chart'), max = Math.max(1, ...DATA.bars.map((b) => b.v));
-const bars = DATA.bars.map((b, i) => {
-  const x = 90 + i * (720 / Math.max(1, DATA.bars.length - 1 || 1));
-  const e = document.createElement('div'); e.className = 'bar' + (i === DATA.bars.length - 1 ? ' hi' : '');
-  Object.assign(e.style, { left: x - 75 + 'px', height: (b.v / max * 420) + 'px' }); chart.appendChild(e);
-  const l = document.createElement('div'); l.className = 'lab'; l.textContent = b.label; Object.assign(l.style, { left: x + 'px', top: '540px' }); chart.appendChild(l);
-  return e;
-});
-const L = T.lines, tB = L[Math.min(2, L.length - 1)].start;   // when to move to zone B (pick a line id in real chapters)
+
+// cues (relative to chapter start); the 2 s title card covers "Minggu ini: bunga naik, BUMN dipangkas"
+const tA1 = Math.max(2.3, K.word('o1', 'naik')), tA2 = Math.max(2.55, K.word('o1', 'bumn')), tA3 = K.word('o1', 'hukuman');
+const tB = K.word('o1', 'menurut') - 0.3, tQ = K.word('o1', 'menurut'), tKabar = K.word('o1', 'kabar');
+const tCB = K.word('o1', 'tulis');
+const tC = K.at('o2') - 0.35, tSB = K.at('o2'), tWK = K.word('o2', 'rangkumin', 1), tCal = K.word('o2', 'sabtu');
+const tClick = K.word('o2', 'tiap');
+const tD = K.word('o2', 'selamat') - 0.3, tX = K.word('o2', 'selamat'), tXS = K.word('o2', 'buat');
 
 function seek(t) {
-  K.cam16($('world'), [{ t: 0, x: 960, y: 540, z: 1 }, { t: tB, x: 2960, y: 540, z: 1 }], t);
+  K.cam16($('world'), [{ t: 0, x: 960, y: 540, z: 1 }, { t: tB, x: 2960, y: 540, z: 1 }, { t: tC, x: 4960, y: 540, z: 1 },
+    { t: tD, x: 6860, y: 500, z: 1 }], t);
   K.titleCard($('card'), t, 2.0);
-  const s = K.spring(t - 2.1); $('statNum').textContent = Math.round(DATA.stat * K.clamp(K.prog(t, 2.1, 1.0))).toLocaleString('id-ID');
-  K.pop($('statA'), t, 2.1);
-  bars.forEach((e, i) => { e.style.transform = `scaleY(${K.spring(t - tB - 0.3 - i * 0.12)})`; });
-  K.lower($('lower1'), t, 3.0, Math.max(3.1, T.duration - 1.0));
+  K.pop($('a1'), t, tA1, Infinity, -3);
+  K.pop($('a2'), t, tA2, Infinity, 2);
+  K.pop($('a3'), t, tA3, Infinity, -2);
+  // question: pop, then "kabar mana" pulses when spoken
+  K.pop($('q'), t, tQ);
+  $('q').querySelector('.acc').style.transform = `scale(${1 + 0.12 * Math.sin(Math.PI * K.clamp((t - tKabar) / 0.5))})`;
+  // comment box: pop + typed placeholder + blinking cursor
+  K.pop($('cb'), t, tCB - 0.15);
+  const n = Math.round(DATA.comment.length * K.prog(t, tCB, 0.8));
+  $('cbTxt').innerHTML = DATA.comment.slice(0, n) + '<span class="cur" style="opacity:' + (Math.floor(t * 2.5) % 2 ? 0 : 1) + '"></span>';
+  // subscribe button, pressed on "tiap"
+  K.pop($('sb'), t, tSB, Infinity, -2);
+  const press = K.prog(t, tClick, 0.15), rel = K.spring(t - tClick - 0.15, 300, 16);
+  const done = t >= tClick + 0.15;
+  $('sb').classList.toggle('done', done); $('sbTxt').textContent = done ? 'SUBSCRIBED' : 'SUBSCRIBE';
+  if (t >= tClick) $('sb').style.transform += ` scale(${done ? 0.9 + 0.1 * rel : 1 - 0.1 * press})`;
+  K.pop($('wk'), t, tWK);
+  K.pop($('cal'), t, tCal, Infinity, 4);
+  // Natal: tree pops, star spins in, gentle sway; greeting text
+  K.pop($('tree'), t, tX - 0.1, Infinity, 2 * Math.sin(t * 2));
+  const st = K.spring(t - tX - 0.25, 200, 12);
+  $('star').style.transformOrigin = '180px 55px';
+  $('star').style.transform = `scale(${st}) rotate(${(1 - K.clamp(st)) * -180}deg)`;
+  $('balls').style.opacity = K.clamp((t - tX - 0.4) / 0.3);
+  K.pop($('xm'), t, tX, Infinity, -2);
+  K.pop($('xs'), t, tXS);
+  // lower third not used: the 3-line subtitle of o1 fills the bottom band, and the comment box carries the CTA
+  $('lower1').style.opacity = 0;
   K.subtitles($('subs'), t);
   K.weekly(t);
 }

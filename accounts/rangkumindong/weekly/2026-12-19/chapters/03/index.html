@@ -11,57 +11,377 @@
 <script src="../../build/week.js"></script>
 <script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
 <style>
-  /* chapter-specific styles go here */
-  .stat { font-weight: 900; font-size: 190px; letter-spacing: -6px; color: var(--accent); }
-  .bar { position: absolute; bottom: 0; width: 150px; border-radius: 18px 18px 0 0; background: var(--slate); transform-origin: 50% 100%; }
-  .bar.hi { background: var(--accent); }
-  .lab { position: absolute; font-weight: 800; font-size: 38px; white-space: nowrap; transform: translateX(-50%); }
+  /* BAB 3 · Makar: grup Garda Melati. Calm palette; every allegation is attributed (Bareskrim / polisi). No photos, generic silhouettes only. */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .chip .a, .a { color: var(--accent); }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .5px; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .hl { font-weight: 900; font-size: 88px; letter-spacing: -3px; line-height: 1.02; text-align: center; white-space: nowrap; }
+  .big { font-weight: 900; font-size: 200px; letter-spacing: -8px; line-height: .9; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: center; }
+  .big small { display: block; font-size: 44px; letter-spacing: -1px; color: var(--ink); margin-top: 8px; }
+  /* folder */
+  .folder { width: 440px; height: 300px; background: #E9D9A8; border-radius: 0 22px 22px 22px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2); }
+  .folder::before { content: ''; position: absolute; left: 0; top: -44px; width: 180px; height: 50px; background: #E9D9A8; border-radius: 18px 18px 0 0; }
+  .folder .nm { position: absolute; left: 36px; top: 40px; font-weight: 900; font-size: 50px; letter-spacing: -1px; }
+  .folder .rl { position: absolute; left: 36px; top: 108px; font-weight: 700; font-size: 30px; color: var(--slate); }
+  /* people */
+  .ppl { position: absolute; transform: translate(-50%,-50%); }
+  /* suspect name cards */
+  .ncard { width: 520px; height: 400px; background: #fff; border-radius: 30px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2);
+           display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 34px; gap: 12px; overflow: hidden; }
+  .ncard .av { width: 100%; height: 190px; background: var(--paper-2); display: flex; align-items: flex-end; justify-content: center; position: absolute; top: 0; }
+  .ncard .rk { background: var(--ink); color: #fff; font-weight: 900; font-size: 32px; padding: 4px 18px 7px; border-radius: 10px; letter-spacing: 1px; }
+  .ncard .nm { font-weight: 900; font-size: 52px; letter-spacing: -1.5px; line-height: 1.02; text-align: center; white-space: nowrap; }
+  /* tiles */
+  .tile { width: 500px; height: 200px; background: #fff; border-radius: 28px; box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2);
+          display: flex; align-items: center; gap: 24px; padding: 0 30px; }
+  .tile .ic { flex: 0 0 120px; height: 120px; border-radius: 24px; background: var(--paper-2); display: flex; align-items: center; justify-content: center; }
+  .tile .n { font-weight: 900; font-size: 96px; letter-spacing: -4px; line-height: .95; font-variant-numeric: tabular-nums; }
+  .tile .l { font-weight: 800; font-size: 34px; color: var(--slate); white-space: nowrap; margin-top: 4px; }
+  .tile.hot .n { color: var(--accent); }
+  /* group chat */
+  .grp { width: 900px; height: 170px; background: #fff; border-radius: 34px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.22);
+         display: flex; align-items: center; gap: 30px; padding: 0 36px; }
+  .grp .gav { flex: 0 0 110px; height: 110px; border-radius: 50%; background: var(--slate); display: flex; align-items: center; justify-content: center; }
+  .grp .gt { display: flex; flex-direction: column; gap: 6px; }
+  .grp .gn { font-weight: 900; font-size: 64px; letter-spacing: -2px; line-height: 1; white-space: nowrap; }
+  .grp .gs { font-weight: 700; font-size: 30px; color: var(--slate); white-space: nowrap; }
+  .panel { width: 820px; height: 560px; background: #fff; border-radius: 34px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.22); overflow: hidden; }
+  .panel .ph { height: 110px; background: var(--ink); color: #fff; display: flex; align-items: center; gap: 22px; padding: 0 30px; }
+  .panel .ph i { flex: 0 0 66px; height: 66px; border-radius: 50%; background: var(--slate); display: flex; align-items: center; justify-content: center; }
+  .panel .ph b { font-weight: 900; font-size: 46px; letter-spacing: -1px; }
+  .panel .ph span { font-weight: 700; font-size: 26px; color: #C8CFD6; display: block; }
+  .panel .body { position: relative; height: 450px; background: #EFEAE0; }
+  .msg { position: absolute; left: 30px; display: flex; align-items: center; gap: 18px; transform-origin: 0 50%; }
+  .msg i { flex: 0 0 64px; height: 64px; border-radius: 50%; background: #C8CFD6; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+  .msg b { background: #fff; border-radius: 6px 26px 26px 26px; padding: 12px 26px 16px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap;
+           box-shadow: 0 6px 12px rgba(27,36,48,.1); }
+  .msg b em { font-style: normal; color: var(--accent); }
+  /* flow */
+  .node { width: 350px; height: 300px; background: #fff; border-radius: 30px; box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2);
+          display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 26px; gap: 6px; }
+  .node .nv { position: absolute; top: 22px; left: 50%; transform: translateX(-50%); }
+  .node b { font-weight: 900; font-size: 42px; letter-spacing: -1px; line-height: 1.02; text-align: center; white-space: nowrap; }
+  .node.hot { background: var(--ink); box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.25); } .node.hot b { color: #fff; }
+  .arr { position: absolute; height: 14px; background: var(--accent); border-radius: 7px; transform-origin: 0 50%; }
+  .arr::after { content: ''; position: absolute; right: -14px; top: 50%; transform: translateY(-50%); border: 20px solid transparent; border-left: 28px solid var(--accent); border-right: 0; }
+  .alab { position: absolute; transform: translate(-50%,-50%); font-weight: 800; font-size: 28px; color: var(--slate); white-space: nowrap; }
+  /* people grid */
+  .pdot { position: absolute; width: 34px; height: 34px; border-radius: 50%; background: var(--slate); transform: translate(-50%,-50%); }
+  /* quote cards */
+  .qc { width: 800px; min-height: 400px; background: #fff; border-radius: 30px; padding: 30px 34px 36px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2); }
+  .qc .hd { display: flex; align-items: center; gap: 22px; }
+  .qc .av { flex: 0 0 110px; height: 110px; border-radius: 50%; background: var(--paper-2); overflow: hidden; display: flex; align-items: flex-end; justify-content: center; }
+  .qc .nm { font-weight: 900; font-size: 52px; letter-spacing: -1.5px; line-height: 1.02; white-space: nowrap; }
+  .qc .rl { font-weight: 700; font-size: 30px; color: var(--slate); white-space: nowrap; margin-top: 4px; }
+  .qc .q { margin-top: 24px; background: var(--hi); border-radius: 24px; padding: 16px 28px 20px; font-weight: 900; font-size: 50px; letter-spacing: -1.5px; line-height: 1.06;
+           white-space: nowrap; transform-origin: 0 50%; }
+  .qc .q + .q { margin-top: 16px; }
+  /* not-a-verdict cards */
+  .env { width: 560px; height: 290px; border-radius: 30px; background: #fff; box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2);
+         display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; }
+  .env b { font-weight: 900; font-size: 60px; letter-spacing: -1.5px; line-height: 1.02; }
+  .env span { font-weight: 800; font-size: 30px; color: var(--slate); }
+  .env.dim { background: #D9D4C8; } .env.dim b { color: #7D8790; }
+  .neq { font-weight: 900; font-size: 170px; color: var(--accent); line-height: 1; }
+  #stage .lower { bottom: 260px; }
+  #disc { position: absolute; left: 50%; top: 50px; transform: translateX(-50%); z-index: 6; background: rgba(255,255,255,.96); border-radius: 12px;
+          padding: 7px 18px 9px; font-weight: 800; font-size: 25px; color: var(--ink); white-space: nowrap; box-shadow: 0 6px 14px rgba(27,36,48,.12); }
 </style>
 </head>
 <body>
 <div id="stage">
   <div id="world">
-    <!-- ZONE A (x≈960): headline stat -->
-    <div id="statA" class="abs" style="left:960px; top:470px; text-align:center;">
-      <div class="stat" id="statNum">0</div>
-      <div class="tag light sticker" id="statLab" style="display:inline-block; margin-top:10px;">label</div>
+    <!-- Z0 (x 960): k1 — 3 new suspects, 9 total -->
+    <div id="aFold" class="abs folder" style="left:520px; top:390px;"><div class="nm">Listyo Sigit</div><div class="rl">eks Kapolri</div></div>
+    <div id="aCase" class="abs chip" style="left:520px; top:610px; font-size:44px;">kasus dugaan <span class="a">makar</span></div>
+    <div id="aDay" class="abs day" style="left:1380px; top:220px;"><b>SELASA</b> · Bareskrim</div>
+    <div id="aRow" class="abs" style="left:1380px; top:400px; width:820px; height:190px;"></div>
+    <div id="aPlus" class="abs tag accent sticker" style="left:1640px; top:560px; font-size:40px;">+3 baru</div>
+    <div id="aTot" class="abs big" style="left:1300px; top:680px; font-size:150px;">9 <span style="font-size:48px; letter-spacing:-1px; color:var(--ink);">tersangka</span></div>
+
+    <!-- Z1 (x 3160): k2 — the three names -->
+    <div id="bTag" class="abs tag sticker" style="left:3160px; top:210px; font-size:40px;">tersangka baru</div>
+    <div id="bC0" class="abs ncard" style="left:2600px; top:500px;"><div class="av"></div><div class="rk">IRJEN</div><div class="nm">Dedy Murti</div></div>
+    <div id="bC1" class="abs ncard" style="left:3160px; top:500px;"><div class="av"></div><div class="rk">KOMBES</div><div class="nm">Rio Wahyu<br>Anggoro</div></div>
+    <div id="bC2" class="abs ncard" style="left:3720px; top:500px;"><div class="av"></div><div class="rk">KOMBES</div><div class="nm">Eko Prasetyo</div></div>
+
+    <!-- Z2 (x 5360): k2b — reminder: dismissed; seizure list -->
+    <div id="cMini" class="abs ill" style="left:4880px; top:260px;">sebagai pengingat</div>
+    <div id="cFold" class="abs folder" style="left:4880px; top:480px;"><div class="nm">Listyo Sigit</div><div class="rl">eks Kapolri</div></div>
+    <div id="cStamp" class="abs stampx" style="left:4900px; top:580px; font-size:70px;">DIBERHENTIKAN<small>dari Polri</small></div>
+    <div id="cTag" class="abs tag sticker" style="left:5870px; top:200px; font-size:38px;">minggu lalu · daftar sitaan</div>
+    <div id="cT0" class="abs tile hot" style="left:5870px; top:380px;"><div class="ic" data-ic="gun"></div><div><div class="n" data-v="86">0</div><div class="l">senjata api</div></div></div>
+    <div id="cT1" class="abs tile" style="left:5870px; top:620px;"><div class="ic" data-ic="pin"></div><div><div class="n" data-v="42">0</div><div class="l">lokasi</div></div></div>
+
+    <!-- Z3 (x 7560): k3 — the turn: one WhatsApp group -->
+    <div id="dHl" class="abs hl" style="left:7560px; top:280px;">yang paling disorot:</div>
+    <div id="dGrp" class="abs grp" style="left:7560px; top:520px;"><div class="gav" data-ic="group"></div><div class="gt"><div class="gn" id="dGn">1 grup WhatsApp</div><div class="gs" id="dGs">grup percakapan</div></div></div>
+
+    <!-- Z4 (x 9760): k4 — what was reported in the group -->
+    <div id="ePan" class="abs panel" style="left:9380px; top:425px;">
+      <div class="ph"><i data-ic="groupS"></i><div><b>Garda Melati</b><span>yang dilaporkan · menurut Bareskrim</span></div></div>
+      <div class="body">
+        <div class="msg" id="eM0" style="top:18px;"><i data-ic="headS"></i><b>soal <em>Presiden Prabowo</em></b></div>
+        <div class="msg" id="eM1" style="top:110px;"><i data-ic="headS"></i><b>kesehatan</b></div>
+        <div class="msg" id="eM2" style="top:202px;"><i data-ic="headS"></i><b>jadwal</b></div>
+        <div class="msg" id="eM3" style="top:294px;"><i data-ic="headS"></i><b style="line-height:1.1;">rencana <em>reshuffle</em> &amp;<br>pergantian <em>Kapolri</em></b></div>
+      </div>
     </div>
-    <!-- ZONE B (x≈2960): bar chart -->
-    <div id="chart" class="abs" style="left:2960px; top:520px; width:900px; height:520px;"></div>
+    <div id="eTag" class="abs tag sticker" style="left:10330px; top:230px; font-size:38px;">menurut Bareskrim</div>
+    <div id="eWho" class="abs chip" style="left:10330px; top:420px; font-size:44px;">sejumlah <span class="a">tersangka</span><small>melapor di grup itu</small></div>
+
+    <!-- Z5 (x 11960): k5 — the information chain -->
+    <div id="fTag" class="abs tag sticker" style="left:11960px; top:200px; font-size:38px;">kata polisi</div>
+    <div id="fN0" class="abs node" style="left:11315px; top:470px;"><div class="nv" data-ic="pair"></div><b>orang dekat<br>presiden</b></div>
+    <div id="fN1" class="abs node" style="left:11745px; top:470px;"><div class="nv" data-ic="pairA"></div><b>Rio &amp; Eko</b></div>
+    <div id="fN2" class="abs node" style="left:12175px; top:470px;"><div class="nv" data-ic="one"></div><b>tersangka<br>lain</b></div>
+    <div id="fN3" class="abs node hot" style="left:12605px; top:470px;"><div class="nv" data-ic="oneW"></div><b>Listyo</b></div>
+    <div id="fA0" class="arr" style="left:11500px; top:463px; width:56px;"></div>
+    <div id="fA1" class="arr" style="left:11930px; top:463px; width:56px;"></div>
+    <div id="fA2" class="arr" style="left:12360px; top:463px; width:56px;"></div>
+    <div id="fL0" class="alab" style="left:11530px; top:690px;">mencari informasi</div>
+    <div id="fL1" class="alab" style="left:12175px; top:690px;">diteruskan</div>
+
+    <!-- Z6 (x 14160): k6 — five from the palace circle, unnamed -->
+    <div id="gTop" class="abs chip" style="left:14160px; top:200px; font-size:48px;"><span class="a">5</span> orang dari lingkar Istana</div>
+    <div id="gBld" class="abs" style="left:13580px; top:470px;"></div>
+    <div id="gRow" class="abs" style="left:14420px; top:450px; width:720px; height:220px;"></div>
+    <div id="gSt" class="abs stampx" style="left:14420px; top:470px; font-size:84px;">DIPERIKSA</div>
+    <div id="gNm" class="abs chip" style="left:14420px; top:660px; font-size:40px;">nama <span class="a">tidak disebut</span></div>
+
+    <!-- Z7 (x 16360): k6b — hundreds of witnesses + 5 experts -->
+    <div id="hTag" class="abs tag sticker" style="left:16900px; top:240px; font-size:38px;">menurut polisi</div>
+    <div id="hCrowd" class="abs" style="left:16010px; top:480px; width:820px; height:380px;"></div>
+    <div id="hLab" class="abs chip" style="left:16010px; top:720px; font-size:48px;"><span class="a">ratusan</span> saksi</div>
+    <div id="hEx" class="abs" style="left:16900px; top:480px; width:440px; height:200px;"></div>
+    <div id="hExL" class="abs chip" style="left:16900px; top:620px; font-size:48px;">+ <span class="a">5</span> ahli</div>
+
+    <!-- Z8 (x 18560): k7 — DPR -->
+    <div id="iBld" class="abs" style="left:18560px; top:420px;"></div>
+    <div id="iDpr" class="abs day" style="left:18560px; top:660px; font-size:56px;">DPR</div>
+    <div id="iQ0" class="abs qc" style="left:18120px; top:440px;">
+      <div class="hd"><div class="av" data-ic="headL"></div><div><div class="nm">Ahmad Sahroni</div><div class="rl">Wakil Ketua Komisi III DPR</div></div></div>
+      <div class="q" id="iQ0a">yakin masih banyak<br>pihak terlibat</div>
+    </div>
+    <div id="iQ1" class="abs qc" style="left:19000px; top:440px;">
+      <div class="hd"><div class="av" data-ic="headL"></div><div><div class="nm">Puan Maharani</div><div class="rl">Ketua DPR</div></div></div>
+      <div class="q" id="iQ1a">hormati proses hukum</div>
+      <div class="q" id="iQ1b">jangan terprovokasi</div>
+    </div>
+
+    <!-- Z9 (x 20760): k8 — not a verdict -->
+    <div id="jHd" class="abs ill" style="left:20760px; top:190px; font-size:34px;">INGAT</div>
+    <div id="jE1" class="abs env" style="left:20310px; top:420px;"><b>keterangan<br>penyidik</b><span>yang dipaparkan polisi</span></div>
+    <div id="jNeq" class="abs neq" style="left:20760px; top:410px;">≠</div>
+    <div id="jE2" class="abs env dim" style="left:21210px; top:420px;"><b>putusan<br>pengadilan</b><span>belum ada</span></div>
+    <div id="jSt" class="abs stampx" style="left:20760px; top:690px; font-size:80px; color:var(--ink); border-color:var(--ink);">tersangka <span style="color:var(--accent)">belum tentu</span> bersalah</div>
   </div>
   <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
-  <div class="lower" id="lower1">Sumber<small>keterangan</small></div>
+  <div id="disc">keterangan penyidik · bukan putusan pengadilan</div>
+  <div class="lower" id="lower1">Bareskrim Polri<small>kasus dugaan makar · Selasa, 15 Des</small></div>
+  <div class="lower" id="lower2">Brigjen Susatyo Purnomo Condro<small>Dirtipidum Bareskrim Polri</small></div>
   <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
   <div id="subs"></div>
   <div id="progress"></div>
 </div>
 <script>
-// ---- chapter data (the chapter-builder replaces this block; every number must be in the script and verified) ----
+// ---- chapter data (verified: claims.json k1–k8 + factcheck.md; every number below is spoken in the script) ----
 window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
-const DATA = { stat: 0, statLabel: '', bars: [] };          // e.g. bars: [{label:'2024', v: 12}, ...]
+const DATA = {
+  before: 6, added: 3, total: 9,   // k1: "tiga lagi", "total sekarang 9" (6 = 9 − 3, shown as figures only)
+  guns: 86, sites: 42,             // k2b: last week's seizure list (weekly #8, factchecked)
+  palace: 5, experts: 5,           // k6, k6b ("ratusan" witnesses is shown as a word, never a count)
+};
 // -----------------------------------------------------------------------------------------------
 const $ = (id) => document.getElementById(id);
 const T = window.TIMING; window.DURATION = T.duration;
 const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
 $('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
-$('statLab').textContent = DATA.statLabel;
-const chart = $('chart'), max = Math.max(1, ...DATA.bars.map((b) => b.v));
-const bars = DATA.bars.map((b, i) => {
-  const x = 90 + i * (720 / Math.max(1, DATA.bars.length - 1 || 1));
-  const e = document.createElement('div'); e.className = 'bar' + (i === DATA.bars.length - 1 ? ' hi' : '');
-  Object.assign(e.style, { left: x - 75 + 'px', height: (b.v / max * 420) + 'px' }); chart.appendChild(e);
-  const l = document.createElement('div'); l.className = 'lab'; l.textContent = b.label; Object.assign(l.style, { left: x + 'px', top: '540px' }); chart.appendChild(l);
-  return e;
-});
-const L = T.lines, tB = L[Math.min(2, L.length - 1)].start;   // when to move to zone B (pick a line id in real chapters)
+
+// ---- icons (generic, no logos, no likenesses) ----
+const S = (vb, w, h, body) => `<svg width="${w}" height="${h}" viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+const INK = '#1B2430', SL = '#3E5568', AC = '#FF5A36', GR = '#8A97A4';
+const person = (x, y, s, c, q) => `<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-58" r="30" fill="${c}"/><path d="M-50 40v-18q0-42 50-42t50 42v18z" fill="${c}"/>${q ? `<text x="0" y="-46" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="38" fill="#fff">?</text>` : ''}</g>`;
+const IC = {
+  gun: S('0 0 130 90', 92, 64, `<path d="M8 14h112v24H62l-10 44H26l9-44H8z" fill="${AC}"/><rect x="60" y="38" width="20" height="14" rx="4" fill="none" stroke="${AC}" stroke-width="7"/>`),
+  pin: S('0 0 100 120', 70, 84, `<path d="M50 6C27 6 12 23 12 45c0 30 38 68 38 68s38-38 38-68C88 23 73 6 50 6z" fill="${SL}"/><circle cx="50" cy="44" r="15" fill="#fff"/>`),
+  group: S('0 0 120 120', 86, 86, person(34, 78, .5, '#fff') + person(86, 78, .5, '#fff') + person(60, 92, .62, '#fff')),
+  groupS: S('0 0 120 120', 50, 50, person(34, 78, .5, '#fff') + person(86, 78, .5, '#fff') + person(60, 92, .62, '#fff')),
+  headS: S('0 0 100 100', 60, 60, person(50, 92, .8, GR.replace('8A', '6F'))),
+  headL: S('0 0 100 100', 100, 100, person(50, 96, .85, GR)),
+  pair: S('0 0 200 150', 180, 135, person(68, 120, .95, GR) + person(132, 120, .95, SL)),
+  pairA: S('0 0 200 150', 180, 135, person(68, 120, .95, AC) + person(132, 120, .95, AC)),
+  one: S('0 0 200 150', 180, 135, person(100, 120, 1.0, SL)),
+  oneW: S('0 0 200 150', 180, 135, person(100, 120, 1.0, '#fff')),
+};
+document.querySelectorAll('[data-ic]').forEach((e) => { e.innerHTML = IC[e.dataset.ic]; });
+// name-card avatars
+document.querySelectorAll('.ncard .av').forEach((e) => { e.innerHTML = S('0 0 200 170', 200, 170, person(100, 170, 1.45, SL)); });
+
+// Z0: row of 9 suspects (6 earlier in slate, 3 new in accent)
+const row = $('aRow'), figs = [];
+for (let i = 0; i < DATA.total; i++) {
+  const e = document.createElement('div'); e.className = 'ppl';
+  e.style.left = (50 + i * 90) + 'px'; e.style.top = '95px';
+  e.innerHTML = S('0 0 100 140', 90, 126, person(50, 100, 1, i < DATA.before ? SL : AC));
+  row.appendChild(e); figs.push(e);
+}
+// Z6: five figures with "?" faces swapped in when "nama tidak disebut"
+const gRow = $('gRow'), gFigs = [];
+for (let i = 0; i < DATA.palace; i++) {
+  const e = document.createElement('div'); e.className = 'ppl';
+  e.style.left = (72 + i * 144) + 'px'; e.style.top = '110px';
+  e.innerHTML = S('0 0 100 140', 130, 182, person(50, 100, 1, SL)) ;
+  gRow.appendChild(e); gFigs.push(e);
+}
+const gQ = S('0 0 100 140', 130, 182, person(50, 100, 1, SL, true)), gP = gFigs[0].innerHTML;
+// generic government building with columns (no insignia)
+$('gBld').innerHTML = S('0 0 440 320', 440, 320, `<g filter="url(#stk)"><path d="M20 110L220 20l200 90z" fill="${SL}"/><rect x="30" y="110" width="380" height="24" fill="${INK}"/>
+  ${[0, 1, 2, 3, 4, 5].map((i) => `<rect x="${54 + i * 62}" y="140" width="30" height="140" rx="6" fill="#fff"/>`).join('')}<rect x="18" y="280" width="404" height="30" rx="6" fill="${INK}"/></g>`);
+const gBldLab = document.createElement('div'); gBldLab.className = 'ill'; gBldLab.textContent = 'lingkar Istana';
+Object.assign(gBldLab.style, { position: 'absolute', left: '50%', top: '330px', transform: 'translateX(-50%)' }); $('gBld').appendChild(gBldLab);
+// Z7: crowd of small dots (no count shown), edges fade so it reads as "many"
+const crowd = $('hCrowd'), cDots = [];
+for (let r = 0; r < 7; r++) for (let c = 0; c < 17; c++) {
+  const d = document.createElement('div'); d.className = 'pdot';
+  const x = 30 + c * 47 + (r % 2) * 23, y = 20 + r * 44;
+  d.style.left = x + 'px'; d.style.top = y + 'px';
+  const edge = Math.min(c, 16 - c, r * 2, (6 - r) * 2);
+  d.dataset.o = Math.min(1, 0.35 + edge * 0.22).toFixed(2);
+  d.dataset.k = (Math.abs(c - 8) + Math.abs(r - 3)) * 0.035;
+  crowd.appendChild(d); cDots.push(d);
+}
+const hEx = $('hEx'), exFigs = [];
+for (let i = 0; i < DATA.experts; i++) {
+  const e = document.createElement('div'); e.className = 'ppl';
+  e.style.left = (44 + i * 88) + 'px'; e.style.top = '110px';
+  e.innerHTML = S('0 0 100 140', 84, 118, person(50, 100, 1, AC));
+  hEx.appendChild(e); exFigs.push(e);
+}
+// Z8: generic parliament building (dome + columns, no insignia)
+$('iBld').innerHTML = S('0 0 520 340', 520, 340, `<g filter="url(#stk)"><path d="M150 120q110-120 220 0z" fill="${GR}"/><rect x="40" y="120" width="440" height="30" fill="${INK}"/>
+  ${[0, 1, 2, 3, 4, 5, 6].map((i) => `<rect x="${66 + i * 58}" y="156" width="28" height="130" rx="6" fill="#fff"/>`).join('')}<rect x="26" y="286" width="468" height="32" rx="6" fill="${INK}"/></g>`);
+
+// ---- timing anchors (chapter-relative seconds) ----
+const W = K.word, L = (id) => K.line(id);
+const tl = {
+  fold: 2.3, tsk: W('k1', 'tersangka'), sel: W('k1', 'selasa'), tiga: W('k1', 'tiga'), tot: W('k1', '9'),
+  names: [W('k2', 'irjen'), W('k2', 'kombes'), W('k2', 'kombes', 1)],
+  ingat2: L('k2b').start, dib: W('k2b', 'diberhentikan'), ming: W('k2b', 'minggu'), g86: W('k2b', '86'), l42: W('k2b', '42'),
+  dis: L('k3').start, grup: W('k3', 'grup'), garda: W('k3', 'garda'),
+  k4: L('k4').start, tsk4: W('k4', 'tersangka'), info: W('k4', 'informasi'), kes: W('k4', 'kesehatan'), jad: W('k4', 'jadwal'), res: W('k4', 'rencana'),
+  k5: L('k5').start, rio: W('k5', 'rio'), cari: W('k5', 'mencari'), org: W('k5', 'orang'), ters: W('k5', 'diteruskan'), lis: W('k5', 'listyo'), lain: W('k5', 'tersangka'),
+  lima: W('k6', 'lima'), ist: W('k6', 'istana'), dip: W('k6', 'diperiksa'), nama: W('k6', 'nama'),
+  k6b: L('k6b').start, saksi: W('k6b', 'saksi'), rat: W('k6b', 'ratusan'), ahli: W('k6b', '5'),
+  dpr: W('k7', 'dpr'), sah: W('k7', 'ahmad'), yak: W('k7', 'yakin'), puan: W('k7', 'puan'), horm: W('k7', 'menghormati'), prov: W('k7', 'tidak'),
+  ingat: L('k8').start, ket: W('k8', 'keterangan'), bukan: W('k8', 'bukan'), bsl: W('k8', 'tersangka'),
+};
+const Z = (i) => 960 + i * 2200;
+const zoneAt = ['k2', 'k2b', 'k3', 'k4', 'k5', 'k6', 'k6b', 'k7', 'k8'];
+const cam = [{ t: 0, x: Z(0), y: 540, z: 1 }, ...zoneAt.map((id, i) => ({ t: L(id).start - 0.45, x: Z(i + 1), y: 540, z: 1 }))];
+const count = (el, v, t, tIn, d = 0.6) => { const s = String(Math.round(v * K.easeOut(K.prog(t, tIn, d)))); if (el.textContent !== s) el.textContent = s; };
+const grow = (el, t, tIn, w) => { el.style.opacity = t >= tIn ? 1 : 0; el.style.transform = `scaleX(${K.easeOut(K.prog(t, tIn, 0.4))})`; el.style.width = w + 'px'; };
+const popIn = (el, t, tIn) => { const s = K.spring(t - tIn, 320, 20); el.style.opacity = K.clamp((t - tIn) / 0.12); el.style.transform = `scale(${0.6 + 0.4 * s})`; };
 
 function seek(t) {
-  K.cam16($('world'), [{ t: 0, x: 960, y: 540, z: 1 }, { t: tB, x: 2960, y: 540, z: 1 }], t);
+  K.cam16($('world'), cam, t);
   K.titleCard($('card'), t, 2.0);
-  const s = K.spring(t - 2.1); $('statNum').textContent = Math.round(DATA.stat * K.clamp(K.prog(t, 2.1, 1.0))).toLocaleString('id-ID');
-  K.pop($('statA'), t, 2.1);
-  bars.forEach((e, i) => { e.style.transform = `scaleY(${K.spring(t - tB - 0.3 - i * 0.12)})`; });
-  K.lower($('lower1'), t, 3.0, Math.max(3.1, T.duration - 1.0));
+
+  // Z0: folder + case; Selasa/Bareskrim; 6 earlier suspects, +3 new, total 9
+  K.pop($('aFold'), t, tl.fold, Infinity, -3);
+  K.pop($('aCase'), t, tl.fold + 0.3);
+  K.pop($('aDay'), t, tl.sel - 0.05);
+  K.pop($('aRow'), t, 0);
+  figs.forEach((f, i) => {
+    const tIn = i < DATA.before ? tl.tsk - 0.15 + i * 0.07 : tl.tiga - 0.05 + (i - DATA.before) * 0.14;
+    const s = K.spring(t - tIn, 300, 18);
+    f.style.opacity = t >= tIn ? 1 : 0; f.style.transform = `translate(-50%,-50%) scale(${s})`;
+  });
+  K.pop($('aPlus'), t, tl.tiga + 0.35, Infinity, 3);
+  K.pop($('aTot'), t, tl.tot - 0.08);
+
+  // Z1: names on each rank word
+  K.pop($('bTag'), t, L('k2').start - 0.2);
+  tl.names.forEach((tn, i) => K.pop($('bC' + i), t, tn - 0.1, Infinity, [-2, 1, 2][i]));
+
+  // Z2: reminder
+  K.pop($('cMini'), t, tl.ingat2 - 0.1);
+  K.pop($('cFold'), t, tl.ingat2 + 0.3, Infinity, -3);
+  K.pop($('cStamp'), t, tl.dib, Infinity, -8);
+  K.pop($('cTag'), t, tl.ming - 0.05);
+  K.pop($('cT0'), t, tl.g86 - 0.1); count($('cT0').querySelector('.n'), DATA.guns, t, tl.g86 - 0.1);
+  K.pop($('cT1'), t, tl.l42 - 0.1); count($('cT1').querySelector('.n'), DATA.sites, t, tl.l42 - 0.1);
+
+  // Z3: the WhatsApp group
+  K.pop($('dHl'), t, tl.dis - 0.05);
+  K.pop($('dGrp'), t, tl.grup - 0.1);
+  const named = t >= tl.garda - 0.05;
+  const gn = named ? 'Garda Melati' : '1 grup WhatsApp';
+  if ($('dGn').textContent !== gn) { $('dGn').textContent = gn; $('dGs').textContent = named ? 'nama grup WhatsApp-nya' : 'grup percakapan'; }
+  $('dGn').style.color = named ? AC : INK;
+  $('dGn').style.transform = `scale(${named ? 0.75 + 0.25 * K.spring(t - tl.garda + 0.05, 320, 16) : 1})`; $('dGn').style.transformOrigin = '0 50%';
+
+  // Z4: topics reported in the group
+  K.pop($('ePan'), t, tl.k4 - 0.1);
+  K.pop($('eTag'), t, tl.k4 + 0.1, Infinity, -2);
+  K.pop($('eWho'), t, tl.tsk4 - 0.1);
+  [tl.info, tl.kes, tl.jad, tl.res].forEach((tm, i) => popIn($('eM' + i), t, tm - 0.08));
+
+  // Z5: chain close-circle -> Rio & Eko -> other suspect -> Listyo
+  K.pop($('fTag'), t, tl.k5 - 0.05, Infinity, -2);
+  K.pop($('fN1'), t, tl.rio - 0.1);
+  K.pop($('fN0'), t, tl.org - 0.1);
+  grow($('fA0'), t, tl.org + 0.35, 56); K.pop($('fL0'), t, tl.org + 0.35);
+  grow($('fA1'), t, tl.ters, 56); K.pop($('fL1'), t, tl.ters);
+  K.pop($('fN3'), t, tl.lis - 0.1);
+  K.pop($('fN2'), t, tl.lain - 0.1);
+  grow($('fA2'), t, tl.lain + 0.25, 56);
+
+  // Z6: five from the palace circle, unnamed
+  K.pop($('gTop'), t, tl.lima - 0.1);
+  gFigs.forEach((f, i) => { const tIn = tl.lima + i * 0.09; const s = K.spring(t - tIn, 300, 18); f.style.opacity = t >= tIn ? 1 : 0; f.style.transform = `translate(-50%,-50%) scale(${s})`;
+    const want = t >= tl.nama + i * 0.06 ? gQ : gP; if (f.dataset.q !== String(want === gQ)) { f.dataset.q = String(want === gQ); f.innerHTML = want; } });
+  K.pop($('gBld'), t, tl.ist - 0.1);
+  K.pop($('gSt'), t, tl.dip, tl.nama - 0.1, -8);
+  K.pop($('gNm'), t, tl.nama);
+
+  // Z7: hundreds of witnesses + 5 experts
+  K.pop($('hTag'), t, tl.k6b - 0.05, Infinity, -2);
+  K.pop($('hCrowd'), t, 0);
+  cDots.forEach((d) => { const tIn = tl.saksi - 0.1 + +d.dataset.k; d.style.opacity = t >= tIn ? d.dataset.o : 0; d.style.transform = `translate(-50%,-50%) scale(${K.spring(t - tIn, 320, 20)})`; });
+  K.pop($('hLab'), t, tl.rat - 0.05);
+  K.pop($('hEx'), t, 0);
+  exFigs.forEach((f, i) => { const tIn = tl.ahli - 0.1 + i * 0.07; f.style.opacity = t >= tIn ? 1 : 0; f.style.transform = `translate(-50%,-50%) scale(${K.spring(t - tIn, 300, 18)})`; });
+  K.pop($('hExL'), t, tl.ahli + 0.15);
+
+  // Z8: DPR
+  K.pop($('iBld'), t, L('k7').start - 0.1, tl.sah - 0.35);
+  K.pop($('iDpr'), t, tl.dpr, tl.sah - 0.35);
+  K.pop($('iQ0'), t, tl.sah - 0.1);
+  popIn($('iQ0a'), t, tl.yak - 0.05);
+  K.pop($('iQ1'), t, tl.puan - 0.15);
+  popIn($('iQ1a'), t, tl.horm - 0.05);
+  popIn($('iQ1b'), t, tl.prov - 0.05);
+
+  // Z9: not a verdict
+  K.pop($('jHd'), t, tl.ingat);
+  K.pop($('jE1'), t, tl.ket - 0.1);
+  K.pop($('jNeq'), t, tl.bukan);
+  K.pop($('jE2'), t, tl.bukan + 0.2);
+  K.pop($('jSt'), t, tl.bsl - 0.05, Infinity, -2);
+
+  // screen-space
+  const dIn = 2.6, dOut = tl.ingat - 0.3;
+  $('disc').style.opacity = K.clamp((t - dIn) / 0.3) * (1 - K.clamp((t - dOut) / 0.3));
+  K.lower($('lower1'), t, tl.sel + 0.4, L('k1').end - 0.1);
+  K.lower($('lower2'), t, tl.k4 + 0.4, tl.kes - 0.2);
   K.subtitles($('subs'), t);
   K.weekly(t);
 }

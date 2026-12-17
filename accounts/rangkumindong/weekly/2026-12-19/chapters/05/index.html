@@ -11,57 +11,336 @@
 <script src="../../build/week.js"></script>
 <script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
 <style>
-  /* chapter-specific styles go here */
-  .stat { font-weight: 900; font-size: 190px; letter-spacing: -6px; color: var(--accent); }
-  .bar { position: absolute; bottom: 0; width: 150px; border-radius: 18px 18px 0 0; background: var(--slate); transform-origin: 50% 100%; }
+  /* BAB 5 · BUMN: 1.074 jadi 70. Every claim attributed (Prabowo / BP BUMN / Danantara); "hitungan kami" marked as ours. */
+  .big { font-weight: 900; letter-spacing: -8px; line-height: .9; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .big.a { color: var(--accent); }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .chip .a { color: var(--accent); }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; white-space: nowrap; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; }
+  .hl { font-weight: 900; font-size: 84px; letter-spacing: -3px; line-height: 1.02; text-align: center; white-space: nowrap; }
+  .hl .a { color: var(--accent); }
+  .arrow { font-weight: 900; font-size: 150px; color: var(--slate); line-height: 1; }
+  /* calendar */
+  .cal { width: 380px; height: 400px; background: #fff; border-radius: 30px; overflow: hidden; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2); text-align: center; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 48px; padding: 18px 0 20px; letter-spacing: 1px; }
+  .cal .d { font-weight: 900; font-size: 200px; letter-spacing: -8px; line-height: 1.1; }
+  .cal .y { font-weight: 800; font-size: 54px; color: var(--slate); margin-top: -10px; }
+  /* dot grid of 1.074 */
+  #gGrid i { position: absolute; width: 16px; height: 16px; border-radius: 50%; background: var(--slate); }
+  #gGrid i.k { background: var(--accent); }
+  /* buildings row */
+  .bld { width: 86px; height: 150px; }
+  /* method cards */
+  .card { width: 480px; height: 330px; background: #fff; border-radius: 30px; box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2);
+          display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; }
+  .card b { font-weight: 900; font-size: 58px; letter-spacing: -1.5px; }
+  .card svg { width: 150px; height: 150px; }
+  /* check rows */
+  .chk { display: flex; align-items: center; gap: 30px; background: #fff; border-radius: 30px; padding: 22px 44px 22px 26px;
+         box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2); white-space: nowrap; }
+  .chk i { flex: 0 0 104px; height: 104px; border-radius: 50%; background: #2F9E6B; display: flex; align-items: center; justify-content: center; }
+  .chk b { font-weight: 900; font-size: 66px; letter-spacing: -2px; }
+  /* merge dots */
+  .md { position: absolute; border-radius: 50%; background: var(--slate); box-shadow: 0 0 0 4px #fff; transform: translate(-50%,-50%); }
+  .md.r { background: var(--accent); box-shadow: 0 0 0 6px #fff, 0 10px 18px rgba(27,36,48,.2); }
+  .rowlab { font-weight: 800; font-size: 34px; color: var(--slate); white-space: nowrap; }
+  /* holding */
+  .hold { width: 560px; height: 420px; background: var(--ink); color: #fff; border-radius: 36px; box-shadow: 0 0 0 9px #fff, 0 18px 30px rgba(27,36,48,.24);
+          display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+  .hold .nm { font-weight: 900; font-size: 76px; letter-spacing: -2px; }
+  .hold .sb { font-weight: 700; font-size: 32px; color: #C8D2DC; }
+  .hold .cnt { margin-top: 10px; background: var(--hi); color: var(--ink); font-weight: 900; font-size: 44px; border-radius: 14px; padding: 4px 20px 8px; }
+  .ship { position: absolute; width: 74px; height: 50px; transform: translate(-50%,-50%); }
+  .bubble { background: var(--hi); border-radius: 34px; padding: 26px 40px 30px; font-weight: 900; font-size: 62px; letter-spacing: -1.5px; line-height: 1.08;
+            box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2); white-space: nowrap; }
+  .bubble small { display: block; font-weight: 800; font-size: 30px; color: var(--slate); letter-spacing: 0; margin-bottom: 8px; }
+  .bubble .a { color: var(--accent); }
+  /* bars */
+  .bar { position: absolute; bottom: 0; width: 230px; border-radius: 20px 20px 0 0; background: var(--slate); transform-origin: 50% 100%; }
   .bar.hi { background: var(--accent); }
-  .lab { position: absolute; font-weight: 800; font-size: 38px; white-space: nowrap; transform: translateX(-50%); }
+  .bar.rng { background: repeating-linear-gradient(135deg, #8A9AA8 0 14px, #B5C0CA 14px 28px); border-radius: 20px 20px 0 0; }
+  .blab { position: absolute; font-weight: 900; font-size: 64px; letter-spacing: -2px; white-space: nowrap; transform: translateX(-50%); }
+  #stage .lower { left: auto; right: 64px; bottom: auto; top: 118px; transform-origin: 100% 50%; text-align: right; }
+  .bx { position: absolute; font-weight: 800; font-size: 38px; white-space: nowrap; transform: translateX(-50%); color: var(--slate); }
 </style>
 </head>
 <body>
 <div id="stage">
   <div id="world">
-    <!-- ZONE A (x≈960): headline stat -->
-    <div id="statA" class="abs" style="left:960px; top:470px; text-align:center;">
-      <div class="stat" id="statNum">0</div>
-      <div class="tag light sticker" id="statLab" style="display:inline-block; margin-top:10px;">label</div>
+    <!-- Z0 (x 960) u1: 450 closed, ~600 by end of December -->
+    <div id="aTag" class="abs tag sticker" style="left:620px; top:200px; font-size:40px;">kata Prabowo, dari Amerika</div>
+    <div id="aNum" class="abs big" style="left:620px; top:430px; font-size:250px;">0</div>
+    <div id="aLab" class="abs chip" style="left:620px; top:650px;">BUMN sudah <span class="a">ditutup</span></div>
+    <div id="aArr" class="abs arrow" style="left:1080px; top:430px;">→</div>
+    <div id="aNum2" class="abs big a" style="left:1450px; top:430px; font-size:250px;">±600</div>
+    <div id="aLab2" class="abs chip" style="left:1450px; top:650px;">target <span class="a">akhir Desember</span></div>
+
+    <!-- Z1 (x 3160) u2: 15 Aug 2027, 70 left -->
+    <div id="bTag" class="abs tag sticker" style="left:3160px; top:170px; font-size:40px;">target berikutnya</div>
+    <div id="bCal" class="abs cal" style="left:2760px; top:500px;"><div class="top">AGUSTUS</div><div class="d">15</div><div class="y">2027</div></div>
+    <div id="bNum" class="abs big a" style="left:3560px; top:450px; font-size:330px;">70</div>
+    <div id="bLab" class="abs chip" style="left:3560px; top:680px;">BUMN <span class="a">tersisa</span></div>
+
+    <!-- Z2 (x 5360) u2 tail: 1.074 incl. subsidiaries -> 70 -->
+    <div id="gGrid" class="abs" style="left:5110px; top:470px; width:1076px; height:396px;"></div>
+    <div id="gNum" class="abs big" style="left:6000px; top:330px; font-size:150px; letter-spacing:-5px;">1.074</div>
+    <div id="gLab" class="abs chip" style="left:6000px; top:510px; font-size:40px;">BUMN<small>termasuk anak &amp; cucu usaha</small></div>
+    <div id="gKeep" class="abs chip" style="left:6000px; top:680px; font-size:52px;">tinggal <span class="a">70</span></div>
+
+    <!-- Z3 (x 7560) u3: from every 15, one left -->
+    <div id="cTag" class="abs tag accent sticker" style="left:7560px; top:180px; font-size:40px;">hitungan kami</div>
+    <div id="cRow" class="abs" style="left:7560px; top:430px; width:1560px; height:160px;"></div>
+    <div id="cBr" class="abs" style="left:7560px; top:540px; width:1540px; height:30px; border:8px solid var(--ink); border-top:none; border-radius:0 0 18px 18px; transform:translate(-50%,-50%);"></div>
+    <div id="cL15" class="abs chip" style="left:7300px; top:680px; font-size:60px;">dari tiap <span class="a">15</span></div>
+    <div id="cL1" class="abs chip" style="left:7820px; top:680px; font-size:60px;">sisa <span class="a">1</span></div>
+
+    <!-- Z4 (x 9760) u4: why, and the claimed saving -->
+    <div id="dTag" class="abs tag sticker" style="left:9760px; top:170px; font-size:40px;">alasannya, kata Prabowo</div>
+    <div id="dC1" class="abs chip" style="left:9260px; top:360px; font-size:60px;">tidak efisien</div>
+    <div id="dC2" class="abs chip" style="left:9260px; top:520px; font-size:60px;">merugi</div>
+    <div id="dSt" class="abs stampx" style="left:9260px; top:690px; font-size:80px;">DITUTUP</div>
+    <div id="dMon" class="abs" style="left:10280px; top:350px;"></div>
+    <div id="dNum" class="abs big a" style="left:10280px; top:560px; font-size:120px; letter-spacing:-4px;">±Rp50 triliun</div>
+    <div id="dLab" class="abs chip" style="left:10280px; top:700px; font-size:42px;">hemat, <span class="a">katanya</span></div>
+
+    <!-- Z5 (x 11960) u5: "closed" is a mix -->
+    <div id="eHl" class="abs hl" style="left:11960px; top:220px;">“ditutup” = <span class="a">campuran</span></div>
+    <div id="eC1" class="abs card" style="left:11380px; top:540px;"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#FF5A36"/><path d="M33 33 L67 67 M67 33 L33 67" stroke="#fff" stroke-width="11" stroke-linecap="round"/></svg><b>dilikuidasi</b></div>
+    <div id="eC2" class="abs card" style="left:11960px; top:540px;"><svg viewBox="0 0 100 100"><path d="M14 50 L50 14 L86 14 L86 50 L50 86 Z" fill="#3E5568" stroke-linejoin="round"/><circle cx="70" cy="30" r="8" fill="#fff"/><text x="32" y="60" font-size="22" font-weight="900" fill="#fff" font-family="Inter, sans-serif">Rp</text></svg><b>dijual</b></div>
+    <div id="eC3" class="abs card" style="left:12540px; top:540px;"><svg viewBox="0 0 100 100"><circle cx="34" cy="50" r="26" fill="#3E5568"/><circle cx="66" cy="50" r="26" fill="#FF5A36" fill-opacity=".85"/></svg><b>digabung</b></div>
+
+    <!-- Z6 (x 14160) u5 tail: BP BUMN: no layoffs -->
+    <div id="fTag" class="abs tag sticker" style="left:14160px; top:200px; font-size:40px;">kata BP BUMN</div>
+    <div id="fK1" class="abs chk" style="left:14160px; top:420px;"><i><svg width="60" height="60" viewBox="0 0 60 60"><path d="M12 31 L25 44 L49 17" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>tidak ada PHK</b></div>
+    <div id="fK2" class="abs chk" style="left:14160px; top:610px;"><i><svg width="60" height="60" viewBox="0 0 60 60"><path d="M12 31 L25 44 L49 17" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>unit usaha tetap jalan</b></div>
+
+    <!-- Z7 (x 16360) u5b: Danantara plan 16 -> 3, 23 -> 1 -->
+    <div id="hTag" class="abs tag sticker" style="left:16360px; top:170px; font-size:40px;">rencananya, kata Danantara</div>
+    <div id="hN1" class="abs big" style="left:15600px; top:390px; font-size:150px; letter-spacing:-5px;">16</div>
+    <div id="hL1" class="abs rowlab" style="left:15600px; top:490px;">perusahaan asuransi</div>
+    <div id="hN2" class="abs big" style="left:15600px; top:650px; font-size:150px; letter-spacing:-5px;">23</div>
+    <div id="hL2" class="abs rowlab" style="left:15600px; top:750px;">kawasan industri</div>
+    <div id="hA1" class="abs arrow" style="left:16520px; top:400px; font-size:120px;">→</div>
+    <div id="hA2" class="abs arrow" style="left:16520px; top:660px; font-size:120px;">→</div>
+    <div id="hR1" class="abs big a" style="left:17180px; top:400px; font-size:150px; letter-spacing:-5px;">3</div>
+    <div id="hR2" class="abs big a" style="left:17180px; top:660px; font-size:150px; letter-spacing:-5px;">1</div>
+    <div id="hDots" class="abs" style="left:0; top:0; width:0; height:0; transform:none;"></div>
+
+    <!-- Z8 (x 18560) u6: Arnantara, 52 Pertamina ships -->
+    <div id="iDay" class="abs tag accent sticker" style="left:18560px; top:170px; font-size:44px;">Kamis</div>
+    <div id="iHold" class="abs hold" style="left:18980px; top:470px;">
+      <svg width="140" height="90" viewBox="0 0 74 50"><path d="M4 30 H70 L60 46 H14 Z" fill="#FF5A36"/><rect x="22" y="14" width="30" height="16" rx="3" fill="#fff"/><rect x="40" y="4" width="8" height="12" fill="#FFD23F"/></svg>
+      <div class="nm">Arnantara</div><div class="sb">holding pelayaran baru</div>
+      <div class="cnt" id="iCnt">52 kapal</div>
     </div>
-    <!-- ZONE B (x≈2960): bar chart -->
-    <div id="chart" class="abs" style="left:2960px; top:520px; width:900px; height:520px;"></div>
+    <div id="iShips" class="abs" style="left:0; top:0; width:0; height:0; transform:none;"></div>
+    <div id="iShLab" class="abs chip" style="left:18200px; top:640px; font-size:52px;"><span class="a">52</span> kapal Pertamina</div>
+    <div id="iQ" class="abs bubble" style="left:18060px; top:470px;"><small>kata BP BUMN:</small>operasionalnya<br><span class="a">tidak berubah</span></div>
+
+    <!-- Z9 (x 20760) u7: target keeps moving -->
+    <div id="jTag" class="abs tag sticker" style="left:20760px; top:150px; font-size:38px;">target BUMN yang tersisa, terus bergeser</div>
+    <div id="jChart" class="abs" style="left:20760px; top:500px; width:900px; height:400px;">
+      <div id="jB1s" class="bar" style="left:120px; height:267px;"></div>
+      <div id="jB1r" class="bar rng" style="left:120px; height:133px; bottom:267px;"></div>
+      <div id="jB2" class="bar hi" style="left:550px; height:93px;"></div>
+      <div style="position:absolute; left:40px; right:40px; bottom:-6px; height:8px; border-radius:4px; background:var(--ink);"></div>
+      <div id="jL1" class="blab" style="left:235px; top:-82px;">200–300</div>
+      <div id="jL2" class="blab" style="left:665px; top:205px; color:var(--accent); font-size:90px;">70</div>
+      <div id="jX1" class="bx" style="left:235px; top:418px;">Juni lalu</div>
+      <div id="jX2" class="bx" style="left:665px; top:418px;">sekarang</div>
+    </div>
   </div>
   <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
-  <div class="lower" id="lower1">Sumber<small>keterangan</small></div>
+  <div class="lower" id="lower1">Sumber: CNBC Indonesia, Bisnis.com<small>pernyataan Prabowo soal BUMN</small></div>
+  <div class="lower" id="lower2">Sumber: Bisnis.com, Katadata<small>Danantara &amp; BP BUMN soal perampingan</small></div>
+  <div class="lower" id="lower3">Sumber: ANTARA, detikFinance<small>peluncuran holding pelayaran Arnantara</small></div>
   <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
   <div id="subs"></div>
   <div id="progress"></div>
 </div>
 <script>
-// ---- chapter data (the chapter-builder replaces this block; every number must be in the script and verified) ----
+// ---- chapter data: every number is in script.json and verified (claims.json, factcheck.md) ----
 window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
-const DATA = { stat: 0, statLabel: '', bars: [] };          // e.g. bars: [{label:'2024', v: 12}, ...]
+const DATA = { closed: 450, targetDec: 600, left: 70, total: 1074, ships: 52, insurance: [16, 3], estates: [23, 1], june: [200, 300], now: 70 };
 // -----------------------------------------------------------------------------------------------
 const $ = (id) => document.getElementById(id);
 const T = window.TIMING; window.DURATION = T.duration;
 const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
 $('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
-$('statLab').textContent = DATA.statLabel;
-const chart = $('chart'), max = Math.max(1, ...DATA.bars.map((b) => b.v));
-const bars = DATA.bars.map((b, i) => {
-  const x = 90 + i * (720 / Math.max(1, DATA.bars.length - 1 || 1));
-  const e = document.createElement('div'); e.className = 'bar' + (i === DATA.bars.length - 1 ? ' hi' : '');
-  Object.assign(e.style, { left: x - 75 + 'px', height: (b.v / max * 420) + 'px' }); chart.appendChild(e);
-  const l = document.createElement('div'); l.className = 'lab'; l.textContent = b.label; Object.assign(l.style, { left: x + 'px', top: '540px' }); chart.appendChild(l);
-  return e;
+const W = K.word, A = K.at;
+const fmt = (n) => Math.round(n).toLocaleString('id-ID');
+
+// ---- times ----
+const tm = {
+  a: 2.25, a2: W('u1', 'sampai'), a600: W('u1', '600'),
+  b: A('u2'), bAgu: W('u2', '15'), b70: W('u2', '70'),
+  g: W('u2', 'dari') - 0.35, g1074: W('u2', '1074'), gAnak: W('u2', 'anak'), gKeep: W('u2', 'usahanya'),
+  c: A('u3') - 0.2, c15: W('u3', '15'), cSisa: W('u3', 'sisa'), c1: W('u3', 'satu'),
+  d: A('u4') - 0.2, dEf: W('u4', 'efisien'), dRug: W('u4', 'merugi'), dTut: W('u4', 'ditutup'), dHem: W('u4', 'hematnya'), dRp: W('u4', 'rp50'),
+  e: A('u5') - 0.2, e1: W('u5', 'dilikuidasi'), e2: W('u5', 'dijual'), e3: W('u5', 'digabung'),
+  f: W('u5', 'kata') - 0.15, fPhk: W('u5', 'phk'), fUnit: W('u5', 'unit'),
+  h: A('u5b') - 0.25, h16: W('u5b', '16'), h3: W('u5b', '3'), h23: W('u5b', '23'), h1: W('u5b', '1', 1),
+  i: A('u6') - 0.25, iHold: W('u6', 'arnantara'), i52: W('u6', '52'), iPin: W('u6', 'pindah'), iQ: W('u6', 'kata'), iOp: W('u6', 'operasionalnya'),
+  j: A('u7') - 0.3, jJun: W('u7', '200'), jNow: W('u7', '70'),
+};
+const ZX = (i) => 960 + 2200 * i;
+const cam = [
+  { t: 0, x: ZX(0), y: 470, z: 1 },
+  { t: tm.b - 0.2, x: ZX(1), y: 470, z: 1 },
+  { t: tm.g - 0.2, x: ZX(2), y: 490, z: 1 },
+  { t: tm.c - 0.2, x: ZX(3), y: 470, z: 1.02 },
+  { t: tm.d - 0.2, x: ZX(4), y: 470, z: 1 },
+  { t: tm.e - 0.2, x: ZX(5), y: 470, z: 1 },
+  { t: tm.f - 0.3, x: ZX(6), y: 470, z: 1.04 },
+  { t: tm.h - 0.2, x: ZX(7), y: 480, z: 1 },
+  { t: tm.i - 0.2, x: ZX(8), y: 470, z: 1 },
+  { t: tm.j - 0.2, x: ZX(9), y: 480, z: 1 },
+];
+
+// ---- builders ----
+// Z2 grid: 1.074 dots, 54 x 20; every 15th one (70 of them) is "kept".
+const grid = $('gGrid'), COLS = 54, dots = [];
+for (let i = 0; i < DATA.total; i++) {
+  const e = document.createElement('i'); const r = Math.floor(i / COLS), c = i % COLS;
+  e.style.left = c * 20 + 'px'; e.style.top = r * 20 + 'px'; grid.appendChild(e);
+  dots.push({ e, keep: i % 15 === 7 && Math.floor(i / 15) < DATA.left, r, c });
+}
+// Z3 row of 15 buildings, the middle one stays
+const bldSvg = (fill) => `<svg class="bld" viewBox="0 0 86 150"><rect x="6" y="20" width="74" height="126" rx="8" fill="${fill}"/>` +
+  [0, 1, 2, 3, 4].map((r) => [0, 1].map((c) => `<rect x="${20 + c * 30}" y="${36 + r * 22}" width="16" height="12" rx="2" fill="#fff" fill-opacity=".85"/>`).join('')).join('') +
+  `<rect x="34" y="122" width="18" height="24" fill="#fff" fill-opacity=".9"/></svg>`;
+const row = $('cRow'), blds = [];
+for (let i = 0; i < 15; i++) {
+  const e = document.createElement('div'); e.style.cssText = `position:absolute; left:${i * 104 + 2}px; top:5px; transform-origin:50% 100%;`;
+  e.innerHTML = bldSvg(i === 7 ? '#FF5A36' : '#3E5568'); row.appendChild(e); blds.push(e);
+}
+// Z4 money stack
+$('dMon').innerHTML = `<svg width="450" height="285" viewBox="0 0 300 190">` + [0, 1, 2].map((k) =>
+  `<g transform="translate(${k * 18},${120 - k * 50})"><rect x="0" y="0" width="250" height="60" rx="10" fill="#2F9E6B" stroke="#fff" stroke-width="6"/><circle cx="125" cy="30" r="17" fill="none" stroke="#fff" stroke-width="5"/></g>`).join('') + `</svg>`;
+// Z7 merge dots: cluster -> result
+const hd = $('hDots');
+const mk = (cls, x, y, s) => { const e = document.createElement('div'); e.className = 'md ' + cls; Object.assign(e.style, { left: x + 'px', top: y + 'px', width: s + 'px', height: s + 'px' }); hd.appendChild(e); return e; };
+const rows = [
+  { n: 16, m: 3, y: 400, cols: 4, tIn: () => tm.h16, tOut: () => tm.h3 },
+  { n: 23, m: 1, y: 660, cols: 6, tIn: () => tm.h23, tOut: () => tm.h1 },
+].map((R) => {
+  const srcs = [], dsts = [];
+  for (let i = 0; i < R.n; i++) {
+    const c = i % R.cols, r = Math.floor(i / R.cols), rr = Math.ceil(R.n / R.cols);
+    const x = 16080 + (c - (R.cols - 1) / 2) * 50, y = R.y + (r - (rr - 1) / 2) * 50;
+    srcs.push({ e: mk('', x, y, 38), x, y, j: i % R.m });
+  }
+  for (let j = 0; j < R.m; j++) { const x = 16880 + (j - (R.m - 1) / 2) * 90; dsts.push({ e: mk('r', x, R.y, 72), x, y: R.y }); }
+  return { ...R, srcs, dsts };
 });
-const L = T.lines, tB = L[Math.min(2, L.length - 1)].start;   // when to move to zone B (pick a line id in real chapters)
+// Z8 ships 13 x 4
+const shipSvg = `<svg viewBox="0 0 74 50" width="74" height="50"><path d="M4 30 H70 L60 46 H14 Z" fill="#3E5568"/><rect x="22" y="14" width="30" height="16" rx="3" fill="#3E5568"/><rect x="40" y="4" width="8" height="12" fill="#FF5A36"/></svg>`;
+const ships = [];
+for (let i = 0; i < DATA.ships; i++) {
+  const c = i % 13, r = Math.floor(i / 13);
+  const x = 18200 + (c - 6) * 66, y = 410 + (r - 1.5) * 66;
+  const e = document.createElement('div'); e.className = 'ship'; e.innerHTML = shipSvg; e.style.left = x + 'px'; e.style.top = y + 'px';
+  $('iShips').appendChild(e); ships.push({ e, x, y, i });
+}
+
+const show = (id, tIn, tOut, rot = 0) => K.pop($(id), t_, tIn, tOut, rot);
+let t_ = 0;
 
 function seek(t) {
-  K.cam16($('world'), [{ t: 0, x: 960, y: 540, z: 1 }, { t: tB, x: 2960, y: 540, z: 1 }], t);
+  t_ = t;
+  K.cam16($('world'), cam, t);
   K.titleCard($('card'), t, 2.0);
-  const s = K.spring(t - 2.1); $('statNum').textContent = Math.round(DATA.stat * K.clamp(K.prog(t, 2.1, 1.0))).toLocaleString('id-ID');
-  K.pop($('statA'), t, 2.1);
-  bars.forEach((e, i) => { e.style.transform = `scaleY(${K.spring(t - tB - 0.3 - i * 0.12)})`; });
-  K.lower($('lower1'), t, 3.0, Math.max(3.1, T.duration - 1.0));
+
+  // Z0
+  show('aTag', tm.a); show('aNum', tm.a + 0.1); show('aLab', tm.a + 0.4);
+  $('aNum').textContent = fmt(DATA.closed * K.easeOut(K.prog(t, tm.a + 0.1, 1.0)));
+  show('aArr', tm.a2); show('aNum2', tm.a2 + 0.25); show('aLab2', tm.a2 + 0.55);
+
+  // Z1
+  show('bTag', tm.b + 0.1); show('bCal', tm.bAgu, Infinity, -3); show('bNum', tm.b70 - 0.1); show('bLab', tm.b70 + 0.3);
+
+  // Z2
+  const gIn = K.prog(t, tm.g1074 - 0.2, 0.9), gDim = K.prog(t, tm.gKeep - 0.3, 0.8);
+  dots.forEach((d) => {
+    const k = K.clamp(gIn * 1.6 - (d.c / COLS) * 0.6);
+    const dim = d.keep ? 0 : gDim;
+    d.e.style.opacity = k * (1 - 0.8 * dim);
+    d.e.style.transform = `scale(${k * (d.keep ? 1 + 0.5 * gDim : 1)})`;
+    d.e.classList.toggle('k', d.keep && gDim > 0);
+  });
+  show('gNum', tm.g1074 - 0.1);
+  $('gNum').textContent = fmt(DATA.total * K.easeOut(K.prog(t, tm.g1074 - 0.1, 0.9)));
+  show('gLab', tm.gAnak - 0.1); show('gKeep', tm.gKeep);
+
+  // Z3
+  show('cTag', tm.c + 0.2);
+  blds.forEach((e, i) => {
+    const s = K.spring(t - tm.c - 0.35 - Math.abs(i - 7) * 0.05);
+    const out = i === 7 ? 0 : K.easeInOut(K.prog(t, tm.cSisa + Math.abs(i - 7) * 0.05, 0.55));
+    e.style.opacity = K.clamp((t - tm.c - 0.35) / 0.1) * (1 - 0.82 * out);
+    e.style.transform = `scale(${s * (1 - 0.35 * out) * (i === 7 ? 1 + 0.25 * K.spring(t - tm.c1) : 1)})`;
+  });
+  const br = $('cBr'); br.style.opacity = K.clamp((t - tm.c15) / 0.2); br.style.transform = `translate(-50%,-50%) scaleX(${K.spring(t - tm.c15)})`;
+  show('cL15', tm.c15); show('cL1', tm.c1);
+
+  // Z4
+  show('dTag', tm.d + 0.2); show('dC1', tm.dEf, Infinity, -2); show('dC2', tm.dRug + 0.1, Infinity, 2); show('dSt', tm.dTut, Infinity, -6);
+  show('dMon', tm.dHem); show('dNum', tm.dRp); show('dLab', tm.dRp + 0.5);
+
+  // Z5
+  show('eHl', tm.e + 0.25); show('eC1', tm.e1); show('eC2', tm.e2); show('eC3', tm.e3);
+
+  // Z6
+  show('fTag', tm.f + 0.2); show('fK1', tm.fPhk - 0.3); show('fK2', tm.fUnit);
+
+  // Z7
+  show('hTag', tm.h + 0.25);
+  show('hN1', tm.h16); show('hL1', tm.h16 + 0.15); show('hA1', tm.h3 - 0.15); show('hR1', tm.h3);
+  show('hN2', tm.h23); show('hL2', tm.h23 + 0.15); show('hA2', tm.h1 - 0.15); show('hR2', tm.h1);
+  rows.forEach((R) => {
+    const tIn = R.tIn(), tOut = R.tOut() - 0.35, mv = K.easeInOut(K.prog(t, tOut, 0.5));
+    R.srcs.forEach((s, i) => {
+      const d = R.dsts[s.j], a = K.spring(t - tIn - i * 0.025);
+      s.e.style.left = K.lerp(s.x, d.x, mv) + 'px'; s.e.style.top = K.lerp(s.y, d.y, mv) + 'px';
+      s.e.style.opacity = t < tIn ? 0 : (1 - K.clamp((mv - 0.85) / 0.15));
+      s.e.style.transform = `translate(-50%,-50%) scale(${a})`;
+    });
+    R.dsts.forEach((d) => { const k = K.spring(t - tOut - 0.45); d.e.style.opacity = t < tOut + 0.45 ? 0 : 1; d.e.style.transform = `translate(-50%,-50%) scale(${k})`; });
+  });
+
+  // Z8
+  show('iDay', tm.i + 0.2); show('iHold', tm.iHold - 0.1);
+  const cnt = $('iCnt'); const ck = K.spring(t - tm.iPin - 0.9); cnt.style.opacity = t < tm.iPin + 0.9 ? 0 : 1; cnt.style.transform = `scale(${ck})`;
+  const hx = 18980, hy = 470;
+  ships.forEach((s) => {
+    const a = K.spring(t - tm.i52 - s.i * 0.012);
+    const mv = K.easeInOut(K.prog(t, tm.iPin + (s.i % 13) * 0.025, 0.7));
+    s.e.style.left = K.lerp(s.x, hx, mv) + 'px'; s.e.style.top = K.lerp(s.y, hy, mv) + 'px';
+    s.e.style.opacity = t < tm.i52 ? 0 : 1 - K.clamp((mv - 0.7) / 0.3);
+    s.e.style.transform = `translate(-50%,-50%) scale(${a * (1 - 0.5 * mv)})`;
+  });
+  show('iShLab', tm.i52 + 0.2, tm.iPin + 0.3);
+  show('iQ', tm.iQ);
+  $('iQ').querySelector('.a').style.background = K.clamp((t - tm.iOp) / 0.2) ? `rgba(255,255,255,${0.9 * K.clamp((t - tm.iOp) / 0.2)})` : 'transparent';
+  $('iQ').querySelector('.a').style.borderRadius = '10px';
+
+  // Z9
+  show('jTag', tm.j + 0.25);
+  const g1 = K.spring(t - tm.jJun + 0.1), g2 = K.spring(t - tm.jNow + 0.1);
+  $('jB1s').style.transform = `scaleY(${g1})`;
+  $('jB1r').style.opacity = K.clamp((t - tm.jJun - 0.2) / 0.2); $('jB1r').style.transform = `scaleY(${K.spring(t - tm.jJun - 0.25)})`;
+  $('jB2').style.transform = `scaleY(${g2})`;
+  [['jL1', tm.jJun + 0.3], ['jL2', tm.jNow + 0.2], ['jX1', tm.jJun - 0.2], ['jX2', tm.jNow - 0.4]].forEach(([id, ti]) => {
+    const e = $(id); e.style.opacity = K.clamp((t - ti) / 0.15); e.style.transform = `translateX(-50%) scale(${0.6 + 0.4 * K.spring(t - ti)})`;
+  });
+
+  K.lower($('lower1'), t, 3.0, A('u2') - 0.4);
+  K.lower($('lower2'), t, tm.e1, tm.f + 2.5);
+  K.lower($('lower3'), t, tm.iHold + 0.3, tm.iQ - 0.2);
   K.subtitles($('subs'), t);
   K.weekly(t);
 }

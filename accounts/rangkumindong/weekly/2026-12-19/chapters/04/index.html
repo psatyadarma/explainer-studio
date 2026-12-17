@@ -11,57 +11,380 @@
 <script src="../../build/week.js"></script>
 <script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
 <style>
-  /* chapter-specific styles go here */
-  .stat { font-weight: 900; font-size: 190px; letter-spacing: -6px; color: var(--accent); }
-  .bar { position: absolute; bottom: 0; width: 150px; border-radius: 18px 18px 0 0; background: var(--slate); transform-origin: 50% 100%; }
-  .bar.hi { background: var(--accent); }
-  .lab { position: absolute; font-weight: 800; font-size: 38px; white-space: nowrap; transform: translateX(-50%); }
+  /* BAB 4 · Kartel Maboy & makelar kasus. Every allegation is attributed (polisi / Bareskrim / BNN). */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .chip .a, .hl .a, .big .a { color: var(--accent); }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .5px; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 50px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .hl { font-weight: 900; font-size: 80px; letter-spacing: -3px; line-height: 1.02; text-align: center; white-space: nowrap; }
+  .big { font-weight: 900; letter-spacing: -8px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .card { width: 700px; height: 300px; border-radius: 30px; background: #fff; box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2);
+          display: flex; align-items: center; gap: 30px; padding: 0 40px; }
+  .card .ic { flex: 0 0 170px; height: 170px; border-radius: 30px; background: var(--paper-2); display: flex; align-items: center; justify-content: center; }
+  .card b { font-weight: 900; font-size: 58px; letter-spacing: -1.5px; line-height: 1.04; }
+  .folder { width: 560px; height: 250px; background: #E9D9A8; border-radius: 0 22px 22px 22px; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2); }
+  .folder::before { content: ''; position: absolute; left: 0; top: -44px; width: 200px; height: 50px; background: #E9D9A8; border-radius: 18px 18px 0 0; }
+  .folder .nm { position: absolute; left: 36px; top: 34px; font-weight: 900; font-size: 54px; letter-spacing: -1.5px; line-height: 1.05; }
+  .folder .nm i { font-style: normal; color: var(--accent); }
+  .folder .rl { position: absolute; left: 36px; bottom: 30px; font-weight: 700; font-size: 28px; color: var(--slate); }
+  .search { width: 980px; height: 130px; background: #fff; border-radius: 65px; box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2);
+            display: flex; align-items: center; gap: 26px; padding: 0 44px; }
+  .search .q { font-weight: 900; font-size: 64px; letter-spacing: -1.5px; white-space: nowrap; }
+  .search .cur { width: 6px; height: 64px; background: var(--accent); border-radius: 3px; }
+  .poster { width: 330px; height: 380px; background: #fff; border-radius: 16px; box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.22);
+            display: flex; flex-direction: column; align-items: center; padding-top: 22px; }
+  .poster .h { font-weight: 900; font-size: 74px; letter-spacing: 2px; color: var(--ink); line-height: 1; }
+  .poster .ph { width: 170px; height: 170px; margin-top: 16px; border-radius: 14px; background: var(--paper-2); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+  .poster .nm { font-weight: 900; font-size: 46px; letter-spacing: -1px; margin-top: 12px; }
+  .bubble { background: var(--hi); border-radius: 34px; padding: 26px 38px 30px; font-weight: 900; font-size: 56px; letter-spacing: -1.5px; line-height: 1.08;
+            box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2); text-align: left; white-space: nowrap; }
+  .bubble small { display: block; font-weight: 800; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-bottom: 8px; }
+  .strike { position: absolute; left: -14px; right: -14px; top: 50%; height: 12px; background: var(--accent); border-radius: 6px; transform-origin: 0 50%; }
+  /* money bar */
+  .mbar { width: 1240px; height: 110px; border-radius: 22px; background: #fff; box-shadow: 0 0 0 9px #fff, 0 16px 24px rgba(27,36,48,.2); overflow: hidden; }
+  .mbar i { position: absolute; top: 0; bottom: 0; }
+  .tl { width: 1240px; height: 120px; }
+  .tl .ln { position: absolute; left: 0; right: 0; top: 30px; height: 14px; border-radius: 7px; background: rgba(62,85,104,.22); }
+  .tl .fill { position: absolute; left: 0; top: 30px; height: 14px; border-radius: 7px; background: var(--accent); transform-origin: 0 50%; }
+  .tl .m { position: absolute; top: 14px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .tl .m u { width: 46px; height: 46px; border-radius: 50%; background: #fff; border: 9px solid var(--slate); }
+  .tl .m.on u { border-color: var(--accent); }
+  .tl .m b { font-weight: 900; font-size: 36px; }
+  .who { width: 62px; height: 96px; position: absolute; transform: translate(-50%,-50%); }
+  #stage .lower { bottom: 268px; }
+  #disc { position: absolute; left: 470px; top: 54px; z-index: 6; background: rgba(255,255,255,.96); border-radius: 12px;
+          padding: 7px 18px 9px; font-weight: 800; font-size: 25px; color: var(--ink); white-space: nowrap; box-shadow: 0 6px 14px rgba(27,36,48,.12); }
 </style>
 </head>
 <body>
 <div id="stage">
   <div id="world">
-    <!-- ZONE A (x≈960): headline stat -->
-    <div id="statA" class="abs" style="left:960px; top:470px; text-align:center;">
-      <div class="stat" id="statNum">0</div>
-      <div class="tag light sticker" id="statLab" style="display:inline-block; margin-top:10px;">label</div>
+    <!-- Z0 (x 960): m1 — Samarinda network broken up; Maboy at the top -->
+    <div id="aDay" class="abs day" style="left:520px; top:230px;">SENIN</div>
+    <div id="aPin" class="abs chip" style="left:520px; top:390px; font-size:56px;"><span id="aPinIc"></span> Samarinda<small>Kalimantan Timur</small></div>
+    <div id="aNet" class="abs" style="left:1260px; top:470px;"></div>
+    <div id="aStamp" class="abs stampx" style="left:1260px; top:500px; font-size:96px;">DIBONGKAR</div>
+    <div id="aFold" class="abs folder" style="left:560px; top:660px;"><div class="nm">Faturrahman<br>alias <i>Maboy</i></div><div class="rl">pucuk jaringan · kata polisi</div></div>
+
+    <!-- Z1 (x 3160): m1b — 22 = 12 + 10 -->
+    <div id="bTag" class="abs tag sticker" style="left:2640px; top:230px; font-size:40px;">sampai 12 Desember</div>
+    <div id="bNum" class="abs big" style="left:2640px; top:450px; font-size:280px; color:var(--accent);">0</div>
+    <div id="bLab" class="abs chip" style="left:2640px; top:650px;">orang terungkap</div>
+    <div id="bPpl" class="abs" style="left:3520px; top:500px; width:900px; height:560px; transform:translate(-50%,-50%);"></div>
+    <div id="bBars" class="abs" style="left:3520px; top:590px;"></div>
+    <div id="bC1" class="abs chip" style="left:3520px; top:225px; font-size:44px;"><span class="a">12</span> tersangka</div>
+    <div id="bC2" class="abs chip" style="left:3520px; top:790px; font-size:44px;"><span class="a">10</span> narapidana<small>sudah di dalam penjara</small></div>
+
+    <!-- Z2 (x 5360): m2 — fire them, even 1.000 -->
+    <div id="cQ" class="abs bubble" style="left:5360px; top:220px;"><small>kalimat paling keras Kapolri</small>polisi yang terlibat <span id="cQ2">→ <span style="color:var(--accent)">dipecat</span></span></div>
+    <div id="cDots" class="abs" style="left:5040px; top:590px;"></div>
+    <div id="cMeski" class="abs ill" style="left:5900px; top:420px; font-size:36px;">meski jumlahnya</div>
+    <div id="cNum" class="abs big" style="left:5900px; top:560px; font-size:220px; color:var(--accent);">0</div>
+    <div id="cOrg" class="abs chip" style="left:5900px; top:720px;">orang</div>
+
+    <!-- Z3 (x 7560): m3 — 12 officers, bintara to kombes, still witnesses -->
+    <div id="dDay" class="abs day" style="left:7060px; top:200px;">SELASA</div>
+    <div id="dTag" class="abs tag sticker" style="left:7440px; top:200px; font-size:40px;">kata Bareskrim</div>
+    <div id="dOff" class="abs" style="left:7560px; top:385px; width:1400px; height:200px; transform:translate(-50%,-50%);"></div>
+    <div id="dC" class="abs chip" style="left:7560px; top:560px;"><span class="a">12</span> polisi · ditempatkan khusus &amp; diperiksa</div>
+    <div id="dRank" class="abs" style="left:7560px; top:715px;"></div>
+    <div id="dStamp" class="abs stampx" style="left:7980px; top:390px; font-size:110px;">SAKSI<small>status masih</small></div>
+
+    <!-- Z4 (x 9760): m4 — the allegations -->
+    <div id="eTag" class="abs tag sticker" style="left:9760px; top:210px; font-size:40px;">dugaannya · menurut Bareskrim</div>
+    <div id="eC1" class="abs card" style="left:9360px; top:480px;"><div class="ic" data-ic="leak"></div><b>membocorkan<br>info <span style="color:var(--accent)">penangkapan</span></b></div>
+    <div id="eC2" class="abs card" style="left:10160px; top:480px;"><div class="ic" data-ic="cash"></div><b>menerima<br><span style="color:var(--accent)">setoran</span></b></div>
+
+    <!-- Z5 (x 11960): m5 — Adly Fairuz -->
+    <div id="fLbl" class="abs ill" style="left:11960px; top:200px; font-size:34px;">nama yang paling ramai dicari</div>
+    <div id="fSearch" class="abs search" style="left:11960px; top:340px;"><span id="fMag"></span><span class="q" id="fQ"></span><span class="cur" id="fCur"></span></div>
+    <div id="fArtis" class="abs tag accent sticker" style="left:12500px; top:230px; font-size:40px;">artis</div>
+    <div id="fBnn" class="abs tag sticker" style="left:11560px; top:540px; font-size:44px;">BNN</div>
+    <div id="fDay" class="abs day" style="left:11960px; top:540px;"><b>14</b> DESEMBER</div>
+    <div id="fC1" class="abs chip" style="left:11660px; top:700px;">ditangkap</div>
+    <div id="fArr" class="abs" style="left:11960px; top:700px; font-weight:900; font-size:80px; color:var(--slate);">→</div>
+    <div id="fC2" class="abs chip" style="left:12280px; top:700px;"><span class="a">tersangka</span></div>
+
+    <!-- Z6 (x 14160): m6 — not syndicate; case broker; promised DPO removal -->
+    <div id="gTag" class="abs tag sticker" style="left:14160px; top:190px; font-size:40px;">kata BNN</div>
+    <div id="gNot" class="abs chip" style="left:13650px; top:360px; font-size:52px;">bagian sindikat narkoba<i class="strike" id="gStrike"></i></div>
+    <div id="gStamp" class="abs stampx" style="left:14660px; top:360px; font-size:84px;">MAKELAR KASUS<small>perannya, kata BNN</small></div>
+    <div id="gPost" class="abs poster" style="left:13560px; top:645px;"><div class="h" id="gDpo" style="position:relative;">BURON<i class="strike" id="gStrike2" style="height:14px;"></i></div><div class="ph" id="gPh"></div><div class="nm">Maboy</div></div>
+    <div id="gB" class="abs bubble" style="left:14400px; top:620px;"><small>yang dijanjikan:</small>status buron Maboy<br>bisa <span style="color:var(--accent)">dihapus</span></div>
+
+    <!-- Z7 (x 16360): m7 — Rp10 miliar, Jan–Apr 2024, Rp800 juta -->
+    <div id="hTag" class="abs tag sticker" style="left:16360px; top:175px; font-size:40px;">bayarannya · menurut BNN</div>
+    <div id="hNum" class="abs big" style="left:16360px; top:310px; font-size:140px; letter-spacing:-5px;"><span class="a" id="hNumV">Rp0</span> miliar</div>
+    <div id="hTl" class="abs tl" style="left:16360px; top:590px;">
+      <div class="ln"></div><div class="fill" id="hFill"></div>
     </div>
-    <!-- ZONE B (x≈2960): bar chart -->
-    <div id="chart" class="abs" style="left:2960px; top:520px; width:900px; height:520px;"></div>
+    <div id="hCicil" class="abs ill" style="left:16360px; top:450px;">dicicil · 2024</div>
+    <div id="hBar" class="abs mbar" style="left:16360px; top:540px;"><i id="hAdly" style="left:0; width:8%; background:var(--accent);"></i><i id="hRest" style="left:8%; right:0;"></i></div>
+    <div id="hBarL" class="abs ill" style="left:16360px; top:450px; font-size:32px;">Rp10 miliar</div>
+    <div id="hC1" class="abs chip" style="left:15960px; top:710px; font-size:44px;">jatah Adly: <span class="a">Rp800 juta</span><small>katanya</small></div>
+    <div id="hC2" class="abs chip" style="left:16820px; top:710px; font-size:44px;">sisanya: <span class="a">ditelusuri</span></div>
+    <div id="hEnv" class="abs" style="left:16360px; top:560px;"></div>
+    <div id="hMag" class="abs" style="left:16700px; top:540px;"></div>
+
+    <!-- Z8 (x 18560): m8 — charges; not a verdict -->
+    <div id="iHd" class="abs ill" style="left:18560px; top:200px; font-size:36px;">dijerat</div>
+    <div id="iC1" class="abs chip" style="left:18130px; top:360px; font-size:58px;">pencucian <span class="a">uang</span></div>
+    <div id="iC2" class="abs chip" style="left:19010px; top:360px; font-size:58px;">menghalangi <span class="a">penyidikan</span></div>
+    <div id="iSt" class="abs stampx" style="left:18560px; top:610px; font-size:90px; color:var(--ink); border-color:var(--ink);">tersangka <span style="color:var(--accent)">belum tentu</span> bersalah</div>
   </div>
   <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
-  <div class="lower" id="lower1">Sumber<small>keterangan</small></div>
+  <div id="disc">keterangan polisi &amp; BNN · bukan putusan pengadilan</div>
+  <div class="lower" id="lower1">Suyudi Ario Seto<small>Kapolri</small></div>
+  <div class="lower" id="lower2">Brigjen Kristian Siagian<small>Dirtipidnarkoba Bareskrim Polri</small></div>
+  <div class="lower" id="lower3">Brigjen Adri Irniadi<small>Plt Deputi Pemberantasan BNN</small></div>
   <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
   <div id="subs"></div>
   <div id="progress"></div>
 </div>
 <script>
-// ---- chapter data (the chapter-builder replaces this block; every number must be in the script and verified) ----
+// ---- chapter data (verified: claims.json lines m1–m8; every number below is spoken in the script) ----
 window.CHAPTER = Number(location.pathname.split('/').slice(-2)[0]);
-const DATA = { stat: 0, statLabel: '', bars: [] };          // e.g. bars: [{label:'2024', v: 12}, ...]
+const DATA = {
+  revealed: 22, suspects: 12, inmates: 10,   // m1b, as of 12 Dec (Kapolri)
+  fireEven: 1000,                            // m2, Kapolri's hypothetical
+  officers: 12,                              // m3, Bareskrim (bintara–kombes, saksi)
+  paid: 10, adly: 0.8,                       // m7, BNN: Rp10 miliar Jan–Apr 2024; Adly's share Rp800 juta
+  months: ['JAN', 'FEB', 'MAR', 'APR'],
+};
 // -----------------------------------------------------------------------------------------------
 const $ = (id) => document.getElementById(id);
 const T = window.TIMING; window.DURATION = T.duration;
 const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
 $('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
-$('statLab').textContent = DATA.statLabel;
-const chart = $('chart'), max = Math.max(1, ...DATA.bars.map((b) => b.v));
-const bars = DATA.bars.map((b, i) => {
-  const x = 90 + i * (720 / Math.max(1, DATA.bars.length - 1 || 1));
-  const e = document.createElement('div'); e.className = 'bar' + (i === DATA.bars.length - 1 ? ' hi' : '');
-  Object.assign(e.style, { left: x - 75 + 'px', height: (b.v / max * 420) + 'px' }); chart.appendChild(e);
-  const l = document.createElement('div'); l.className = 'lab'; l.textContent = b.label; Object.assign(l.style, { left: x + 'px', top: '540px' }); chart.appendChild(l);
-  return e;
+
+// ---- icons (generic, no logos, no real faces) ----
+const S = (vb, w, h, body) => `<svg width="${w}" height="${h}" viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+const INK = '#1B2430', SL = '#3E5568', AC = '#FF5A36', HI = '#FFD23F';
+const person = (c) => `<circle cx="31" cy="22" r="18" fill="${c}"/><path d="M4 94V66q0-24 27-24t27 24v28z" fill="${c}"/>`;
+const officer = (c) => `<circle cx="40" cy="42" r="20" fill="${c}"/><path d="M14 26h52l-6-14H20z" fill="${c}"/><rect x="10" y="24" width="60" height="8" rx="4" fill="${INK}"/>
+  <path d="M8 126V96q0-30 32-30t32 30v30z" fill="${c}"/><path d="M33 72l7 14 7-14" fill="#fff"/><rect x="50" y="90" width="12" height="9" rx="2" fill="${HI}"/>`;
+const IC = {
+  leak: S('0 0 140 140', 120, 120, `<rect x="40" y="10" width="60" height="100" rx="12" fill="${SL}"/><rect x="48" y="24" width="44" height="66" rx="4" fill="#fff"/>
+    <rect x="54" y="32" width="32" height="8" rx="4" fill="${AC}"/><rect x="54" y="48" width="26" height="8" rx="4" fill="${AC}"/>
+    <path d="M100 52q18 4 26 -10M100 70q22 0 34 14M100 88q14 10 16 32" fill="none" stroke="${AC}" stroke-width="7" stroke-linecap="round"/>`),
+  cash: S('0 0 140 120', 124, 106, `<rect x="10" y="30" width="120" height="78" rx="10" fill="#C9A877"/><path d="M10 34l60 40 60-40" fill="none" stroke="#A88A5C" stroke-width="7"/>
+    <rect x="28" y="6" width="84" height="44" rx="6" fill="#7DBF7A"/><circle cx="70" cy="28" r="12" fill="#fff"/><text x="70" y="34" font-size="18" font-weight="900" text-anchor="middle" fill="#3E7A3A" font-family="Inter,sans-serif">Rp</text>`),
+  pin: S('0 0 100 120', 44, 54, `<path d="M50 6C27 6 12 23 12 45c0 30 38 68 38 68s38-38 38-68C88 23 73 6 50 6z" fill="${AC}"/><circle cx="50" cy="44" r="15" fill="#fff"/>`),
+  mag: S('0 0 100 100', 64, 64, `<circle cx="42" cy="42" r="28" fill="none" stroke="${SL}" stroke-width="12"/><path d="M63 63l26 26" stroke="${SL}" stroke-width="14" stroke-linecap="round"/>`),
+};
+document.querySelectorAll('[data-ic]').forEach((e) => { e.innerHTML = IC[e.dataset.ic]; });
+$('aPinIc').innerHTML = IC.pin; $('aPinIc').style.cssText = 'display:inline-block; vertical-align:-6px; margin-right:6px;';
+$('fMag').innerHTML = IC.mag;
+$('hMag').innerHTML = S('0 0 100 100', 150, 150, `<g filter="url(#stk)"><circle cx="42" cy="42" r="28" fill="rgba(255,255,255,.55)" stroke="${INK}" stroke-width="10"/><path d="M63 63l26 26" stroke="${INK}" stroke-width="13" stroke-linecap="round"/></g>`);
+$('hEnv').innerHTML = S('0 0 140 120', 300, 257, `<g filter="url(#stk)">${IC.cash.replace(/^<svg[^>]*>|<\/svg>$/g, '')}</g>`);
+$('gPh').innerHTML = S('0 0 62 96', 110, 170, person('#9AA6B2'));
+
+// Z0 network: 1 top node, 3 middle, 6 bottom
+const NET = { top: [350, 70], mid: [[150, 240], [350, 240], [550, 240]], bot: [[60, 420], [200, 420], [300, 420], [420, 420], [520, 420], [640, 420]] };
+const edges = [];
+NET.mid.forEach((m) => edges.push([NET.top, m]));
+NET.bot.forEach((b, i) => edges.push([NET.mid[Math.min(2, Math.floor(i / 2))], b]));
+$('aNet').innerHTML = S('0 0 700 500', 700, 500,
+  `<g id="nE">${edges.map(([a, b], i) => `<line class="ne" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${SL}" stroke-width="8" stroke-linecap="round"/>`).join('')}</g>
+   <g filter="url(#stk)">${[...NET.mid, ...NET.bot].map((p) => `<circle class="nn" cx="${p[0]}" cy="${p[1]}" r="34" fill="${SL}"/>`).join('')}
+   <circle id="nTop" cx="${NET.top[0]}" cy="${NET.top[1]}" r="52" fill="${INK}"/></g>`);
+
+// Z1 people: row of 12 suspects (top), row of 10 inmates (bottom, behind bars)
+const ppl = [];
+for (let i = 0; i < DATA.revealed; i++) {
+  const top = i < DATA.suspects, n = top ? DATA.suspects : DATA.inmates, j = top ? i : i - DATA.suspects;
+  const d = document.createElement('div'); d.className = 'who';
+  d.style.left = (450 + (j - (n - 1) / 2) * 74) + 'px'; d.style.top = (top ? 150 : 400) + 'px';
+  d.innerHTML = S('0 0 62 96', 62, 96, person(INK)); $('bPpl').appendChild(d); ppl.push(d);
+}
+$('bBars').innerHTML = S('0 0 820 190', 820, 190, `<g filter="url(#stk)"><rect x="0" y="0" width="820" height="16" rx="8" fill="${SL}"/><rect x="0" y="174" width="820" height="16" rx="8" fill="${SL}"/>
+  ${Array.from({ length: 12 }, (_, i) => `<rect x="${8 + i * 72}" y="0" width="12" height="190" rx="6" fill="${SL}"/>`).join('')}</g>`);
+
+// Z2 dots: 1.000 = 40 × 25
+const DC = 40, DR = 25, DS = 18;
+$('cDots').innerHTML = S(`0 0 ${DC * DS} ${DR * DS}`, DC * DS, DR * DS,
+  Array.from({ length: DATA.fireEven }, (_, i) => `<circle class="cd" cx="${(i % DC) * DS + DS / 2}" cy="${Math.floor(i / DC) * DS + DS / 2}" r="6.5" fill="${SL}" opacity="0"/>`).join(''));
+const cdots = [...document.querySelectorAll('.cd')];
+
+// Z3 officers + rank arrow
+const offs = [];
+for (let i = 0; i < DATA.officers; i++) {
+  const d = document.createElement('div'); d.className = 'who'; d.style.width = '80px'; d.style.height = '130px';
+  d.style.left = (700 + (i - 5.5) * 112) + 'px'; d.style.top = '100px';
+  d.innerHTML = S('0 0 80 130', 80, 130, officer('#5B7083'));
+  $('dOff').appendChild(d); offs.push(d);
+}
+$('dRank').innerHTML = `<div style="display:flex; align-items:center; gap:20px; font-weight:900; font-size:48px; white-space:nowrap;">
+  <span style="color:var(--slate); font-size:30px; font-weight:800;">pangkat</span>
+  <span class="chip" id="dR1" style="font-size:46px;">bintara</span>
+  <svg width="330" height="40" viewBox="0 0 330 40"><path id="dRA" d="M6 20H300" stroke="${INK}" stroke-width="10" stroke-linecap="round" stroke-dasharray="300" stroke-dashoffset="300"/><path id="dRH" d="M290 4l30 16-30 16z" fill="${INK}" opacity="0"/></svg>
+  <span class="chip" id="dR2" style="font-size:46px;"><span class="a">kombes</span></span></div>`;
+
+// Z7 timeline months
+DATA.months.forEach((m, i) => {
+  const d = document.createElement('div'); d.className = 'm'; d.id = 'hM' + i; d.style.left = (i / 3 * 1240) + 'px';
+  d.innerHTML = `<u></u><b>${m}</b>`; $('hTl').appendChild(d);
 });
-const L = T.lines, tB = L[Math.min(2, L.length - 1)].start;   // when to move to zone B (pick a line id in real chapters)
+$('hRest').style.background = 'repeating-linear-gradient(-45deg, #D9D4C8 0 18px, #ECE8DE 18px 36px)';
+
+// ---- timing anchors (chapter-relative seconds) ----
+const W = K.word, L = (id) => K.line(id);
+const tl = {
+  kap: W('m1', 'kapolri'), jar: W('m1', 'jaringan'), sam: W('m1', 'samarinda'), bong: W('m1', 'dibongkar'), puc: W('m1', 'pucuknya'), fat: W('m1', 'faturrahman'), mab: W('m1', 'maboy'),
+  sampai: W('m1b', 'sampai'), n22: W('m1b', '22'), n12: W('m1b', '12', 1), n10: W('m1b', '10'), nap: W('m1b', 'narapidana'), penj: W('m1b', 'penjara'),
+  kal: L('m2').start, pecat: W('m2', 'pecat'), meski: W('m2', 'meski'), n1000: W('m2', '1000'),
+  sel: W('m3', 'selasa'), bar: W('m3', 'bareskrim'), o12: W('m3', '12'), ditem: W('m3', 'ditempatkan'), pkt: W('m3', 'pangkatnya'), bin: W('m3', 'bintara'), kom: W('m3', 'kombes'), stat: W('m3', 'statusnya'),
+  dug: L('m4').start, bocor: W('m4', 'membocorkan'), terima: W('m4', 'menerima'),
+  tapi: L('m5').start, artis: W('m5', 'artis'), adly: W('m5', 'adly'), bnn: W('m5', 'bnn'), d14: W('m5', '14'), lalu: W('m5', 'lalu'), tsk: W('m5', 'tersangka'),
+  kata: L('m6').start, bukan: W('m6', 'bukan'), makelar: W('m6', 'makelar'), janji: W('m6', 'menjanjikan'), buron: W('m6', 'buron'), hapus: W('m6', 'dihapus'),
+  bay: L('m7').start, rp10: W('m7', 'rp10'), cicil: W('m7', 'dicicil'), jan: W('m7', 'januari'), apr: W('m7', 'april'), y24: W('m7', '2024'), jatah: W('m7', 'jatah'), rp800: W('m7', 'rp800'), sisa: W('m7', 'sisanya'), telus: W('m7', 'ditelusuri'),
+  jerat: L('m8').start, pen: W('m8', 'pencucian'), meng: W('m8', 'menghalangi'), ingat: W('m8', 'ingat'), tsk2: W('m8', 'tersangka'),
+};
+const Z = (i) => 960 + i * 2200;
+const cam = [
+  { t: 0, x: Z(0), y: 540, z: 1 },
+  { t: L('m1b').start - 0.45, x: Z(1), y: 540, z: 1 },
+  { t: L('m2').start - 0.4, x: Z(2), y: 540, z: 1 },
+  { t: L('m3').start - 0.45, x: Z(3), y: 540, z: 1 },
+  { t: L('m4').start - 0.4, x: Z(4), y: 540, z: 1 },
+  { t: L('m5').start - 0.4, x: Z(5), y: 540, z: 1 },
+  { t: L('m6').start - 0.4, x: Z(6), y: 540, z: 1 },
+  { t: L('m7').start - 0.4, x: Z(7), y: 540, z: 1 },
+  { t: L('m8').start - 0.45, x: Z(8), y: 540, z: 1 },
+];
+const show = (el, k) => { el.style.opacity = k; };
 
 function seek(t) {
-  K.cam16($('world'), [{ t: 0, x: 960, y: 540, z: 1 }, { t: tB, x: 2960, y: 540, z: 1 }], t);
+  K.cam16($('world'), cam, t);
   K.titleCard($('card'), t, 2.0);
-  const s = K.spring(t - 2.1); $('statNum').textContent = Math.round(DATA.stat * K.clamp(K.prog(t, 2.1, 1.0))).toLocaleString('id-ID');
-  K.pop($('statA'), t, 2.1);
-  bars.forEach((e, i) => { e.style.transform = `scaleY(${K.spring(t - tB - 0.3 - i * 0.12)})`; });
-  K.lower($('lower1'), t, 3.0, Math.max(3.1, T.duration - 1.0));
+
+  // Z0 — Samarinda network
+  K.pop($('aDay'), t, 2.3, Infinity, -2);
+  K.pop($('aPin'), t, tl.sam - 0.1);
+  K.pop($('aNet'), t, tl.jar - 0.1);
+  document.querySelectorAll('.ne').forEach((e, i) => e.setAttribute('opacity', K.clamp((t - tl.jar - 0.1 - i * 0.04) / 0.2)));
+  const broken = t >= tl.bong;
+  document.querySelectorAll('.ne').forEach((e, i) => e.setAttribute('stroke-dasharray', broken ? '18 22' : 'none'));
+  K.pop($('aStamp'), t, tl.bong - 0.05, tl.puc - 0.1, -8);
+  $('nTop').setAttribute('fill', t >= tl.puc ? AC : INK);
+  $('nTop').setAttribute('r', 52 + 10 * K.spring(t - tl.puc) * (t >= tl.puc ? 1 : 0));
+  K.pop($('aFold'), t, tl.fat - 0.1, Infinity, -2);
+
+  // Z1 — 22 = 12 + 10
+  K.pop($('bTag'), t, tl.sampai - 0.05, Infinity, -2);
+  K.pop($('bNum'), t, tl.n22 - 0.1);
+  $('bNum').textContent = Math.round(DATA.revealed * K.easeOut(K.prog(t, tl.n22 - 0.1, 0.5)));
+  K.pop($('bLab'), t, W('m1b', 'orang'));
+  ppl.forEach((d, i) => {
+    const s = K.spring(t - tl.n22 - i * 0.03, 300, 20);
+    d.style.transform = `translate(-50%,-50%) scale(${s})`; d.style.opacity = t >= tl.n22 + i * 0.03 ? 1 : 0;
+    const top = i < DATA.suspects;
+    const c = top ? (t >= tl.n12 ? AC : INK) : (t >= tl.n10 ? SL : INK);
+    d.querySelectorAll('circle, path').forEach((p) => p.setAttribute('fill', c));
+  });
+  K.pop($('bC1'), t, tl.n12 - 0.05);
+  K.pop($('bC2'), t, tl.n10 - 0.05);
+  const bb = K.spring(t - tl.nap, 260, 20);
+  $('bBars').style.opacity = t >= tl.nap ? 1 : 0;
+  $('bBars').style.transform = `translate(-50%,-50%) translateY(${(1 - bb) * -160}px)`;
+
+  // Z2 — 1.000
+  K.pop($('cQ'), t, tl.kal - 0.1);
+  $('cQ2').style.opacity = K.clamp((t - tl.pecat + 0.05) / 0.12);
+  K.pop($('cMeski'), t, tl.meski - 0.05, Infinity, -2);
+  const dk = K.easeInOut(K.prog(t, tl.meski, tl.n1000 + 0.3 - tl.meski));
+  cdots.forEach((c, i) => {
+    const on = i < dk * DATA.fireEven;
+    c.setAttribute('opacity', on ? 1 : 0);
+    c.setAttribute('fill', t >= tl.n1000 ? AC : SL);
+  });
+  K.pop($('cDots'), t, tl.meski - 0.1);
+  K.pop($('cNum'), t, tl.n1000 - 0.15);
+  $('cNum').textContent = Math.round(DATA.fireEven * K.easeOut(K.prog(t, tl.n1000 - 0.15, 0.5))).toLocaleString('id-ID');
+  K.pop($('cOrg'), t, W('m2', 'orang'));
+
+  // Z3 — 12 officers
+  K.pop($('dDay'), t, tl.sel - 0.05, Infinity, -2);
+  K.pop($('dTag'), t, tl.bar - 0.05, Infinity, 2);
+  offs.forEach((d, i) => {
+    const s = K.spring(t - tl.o12 + 0.1 - i * 0.05, 300, 20);
+    d.style.transform = `translate(-50%,-50%) scale(${s})`; d.style.opacity = t >= tl.o12 - 0.1 + i * 0.05 ? 1 : 0;
+  });
+  K.pop($('dC'), t, tl.ditem - 0.1);
+  K.pop($('dRank'), t, tl.pkt);
+  $('dR1').style.opacity = K.clamp((t - tl.bin + 0.1) / 0.15);
+  $('dRA').setAttribute('stroke-dashoffset', 300 * (1 - K.easeInOut(K.prog(t, tl.bin + 0.2, tl.kom - tl.bin - 0.2))));
+  $('dRH').setAttribute('opacity', t >= tl.kom - 0.05 ? 1 : 0);
+  $('dR2').style.opacity = K.clamp((t - tl.kom + 0.05) / 0.15);
+  K.pop($('dStamp'), t, tl.stat, Infinity, -7);
+
+  // Z4 — allegations
+  K.pop($('eTag'), t, tl.dug - 0.1);
+  K.pop($('eC1'), t, tl.bocor - 0.1, Infinity, -1.5);
+  K.pop($('eC2'), t, tl.terima - 0.1, Infinity, 1.5);
+
+  // Z5 — Adly
+  K.pop($('fLbl'), t, tl.tapi);
+  K.pop($('fSearch'), t, tl.tapi + 0.3);
+  const name = 'Adly Fairuz', nk = K.prog(t, tl.adly - 0.1, 0.6);
+  $('fQ').textContent = name.slice(0, Math.round(nk * name.length));
+  $('fCur').style.opacity = Math.floor(t * 2.5) % 2 === 0 || (nk > 0 && nk < 1) ? 1 : 0;
+  K.pop($('fArtis'), t, tl.artis - 0.05, Infinity, 6);
+  K.pop($('fBnn'), t, tl.bnn - 0.05, Infinity, -3);
+  K.pop($('fDay'), t, tl.d14 - 0.05, Infinity, 2);
+  K.pop($('fC1'), t, W('m5', 'menangkapnya'));
+  K.pop($('fArr'), t, tl.lalu);
+  K.pop($('fC2'), t, tl.tsk - 0.05, Infinity, -2);
+
+  // Z6 — broker
+  K.pop($('gTag'), t, tl.kata);
+  K.pop($('gNot'), t, tl.bukan - 0.1);
+  $('gStrike').style.transform = `scaleX(${K.easeOut(K.prog(t, tl.bukan + 0.15, 0.4))})`;
+  $('gNot').style.color = t >= tl.bukan + 0.4 ? '#8A949E' : '';
+  K.pop($('gStamp'), t, tl.makelar - 0.05, Infinity, -5);
+  K.pop($('gPost'), t, tl.buron - 0.15, Infinity, -3);
+  K.pop($('gB'), t, tl.janji - 0.1);
+  const er = K.easeOut(K.prog(t, tl.hapus - 0.05, 0.4));
+  $('gStrike2').style.transform = `scaleX(${er})`;
+  $('gDpo').style.color = er > 0.5 ? '#A9B1B9' : '';
+
+  // Z7 — money
+  K.pop($('hTag'), t, tl.bay - 0.05);
+  K.pop($('hEnv'), t, tl.bay + 0.1, tl.cicil - 0.35, -4);
+  K.pop($('hNum'), t, tl.rp10 - 0.1);
+  $('hNumV').textContent = 'Rp' + Math.round(DATA.paid * K.easeOut(K.prog(t, tl.rp10 - 0.1, 0.5)));
+  K.pop($('hTl'), t, tl.cicil - 0.1, tl.jatah - 0.35);
+  K.pop($('hCicil'), t, tl.cicil - 0.1, tl.jatah - 0.35);
+  const tf = K.prog(t, tl.jan, tl.apr - tl.jan);
+  $('hFill').style.width = '1240px'; $('hFill').style.transform = `scaleX(${K.easeInOut(tf)})`;
+  DATA.months.forEach((m, i) => $('hM' + i).classList.toggle('on', tf >= i / 3 - 0.001 && t >= tl.jan));
+  K.pop($('hBar'), t, tl.jatah - 0.1);
+  K.pop($('hBarL'), t, tl.jatah - 0.1);
+  $('hAdly').style.opacity = t >= tl.rp800 - 0.1 ? 1 : 0.15;
+  K.pop($('hC1'), t, tl.rp800 - 0.1, Infinity, -2);
+  K.pop($('hC2'), t, tl.sisa - 0.05, Infinity, 2);
+  K.pop($('hMag'), t, tl.telus - 0.1, Infinity, -10);
+  const mg = $('hMag');
+  if (t >= tl.telus) mg.style.left = (16700 + 160 * Math.sin((t - tl.telus) * 2.2)) + 'px'; else mg.style.left = '16700px';
+
+  // Z8 — charges, not a verdict
+  K.pop($('iHd'), t, tl.jerat);
+  K.pop($('iC1'), t, tl.pen - 0.1, Infinity, -2);
+  K.pop($('iC2'), t, tl.meng - 0.1, Infinity, 2);
+  K.pop($('iSt'), t, tl.tsk2 - 0.1, Infinity, -2);
+
+  // screen-space
+  const dIn = 2.6, dOut = tl.ingat - 0.3;
+  $('disc').style.opacity = K.clamp((t - dIn) / 0.3) * (1 - K.clamp((t - dOut) / 0.3));
+  K.lower($('lower1'), t, Math.max(2.4, tl.kap), tl.puc - 0.2);
+  K.lower($('lower2'), t, tl.bar + 0.1, tl.pkt - 0.2);
+  K.lower($('lower3'), t, tl.kata + 0.1, tl.janji - 0.3);
   K.subtitles($('subs'), t);
   K.weekly(t);
 }
