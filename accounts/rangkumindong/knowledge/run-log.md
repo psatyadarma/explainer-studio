@@ -354,3 +354,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - No pick by 14:00 → default ⭐ #1. Writer reframed the hook (450 is cumulative, not "in a week"): #59 "BUMN dipangkas: dari 1.074 tinggal 70" (86.5 s; FC full 4 FIX; QA PASS after 1 FIX). User "Ok to post and add to list" (~14:20, before the video was sent) → scheduling at 14:35 **worked** (job 64c34c07) for 19:00.
 - Analyst (14:35): Kapolri 20 h IG 1,390 / 40.6% / hold 69.6%, YT 2,458 (best of the month); Minggu Depan 68 h IG 1,200 flat, YT 1,551.
 - Live 19:00 on slot: IG https://www.instagram.com/reel/DhAcqQho0lj/ · YT https://www.youtube.com/watch?v=t3wfXSgkjTg.
+
+## 2026-12-17 (Thu, politik; Pratama, story, block subs, standard, no B)
+- Sweeps 25 events (22 merged; no 17 Dec pages reachable in the morning). Ideas: ⭐ Aceh otsus 2,25% 9, BI-Rate 6,25% 10, makar Listyo 8, RUU pidana mati 9, Nvidia P4 9; light FC 2 FIX (plenary date unverified) applied.
+- No pick by 14:00 → default ⭐ #1. Writer confirmed DPR passed UU Pemerintahan Aceh 17 Dec: #60 "Dana otsus Aceh lanjut 20 tahun" (83.7 s; hook-critic PICK A story; FC full 1 FIX (quote card exact wording); Muzakir Manaf PD cut-out; QA PASS first try). User "Ok to post and add to list" arrived during production (no new domains) → scheduled ~14:32 for 19:00 (job ab0613d6), worked.
+- Analyst: BUMN 24 h IG 127 / 38.6% / hold 59.6%, YT 1,414; Kapolri ~48 h IG 1,397 / 40.4% / hold 69.6%, YT 2,790. YT Analytics quota exhausted (avg view % n/a).
+- Live 19:00 on slot: IG https://www.instagram.com/reel/DhDBWXVhZCp/ · YT https://www.youtube.com/watch?v=Whw62EOBYHU. New storyline aceh-otsus-uupa.
