@@ -1,0 +1,143 @@
+{
+ "direction": "[brisk, friendly, neutral, explaining to a friend]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "storyline": "survival-mode",
+ "part": 4,
+ "events": [
+  "E1757",
+  "E1600",
+  "E1675"
+ ],
+ "disclaimer": "",
+ "title_card": "KALAU PERTALITE NAIK / SEBULAN NAMBAH?",
+ "title_card_chip": "Belum diputuskan · keputusan di tangan Presiden",
+ "sensitivity_note": "MEDIUM. Subsidised fuel price is NOT decided (as of 18 Des 12:46 WIB). Always conditional ('kalau', 'menimbang', 'kalau jadi'). Rp2.000, ~20%, ~30% and 'keputusan akhir di tangan Presiden Prabowo' are from Reuters' three unnamed sources (via CNA 15 Des): attribute to Reuters, never to the government. Bakom 15 Des: 'belum ada diskusi' (not a flat denial); do NOT name the Bakom deputy (detik says Fadli Tri Hartono, Warta Ekonomi says Fithra Faisal Hastiadi). Airlangga's 'Belum' is ambiguous (Reuters: unclear if 'not yet decided' or rejection) - quote it, don't interpret. Monthly sums are illustrations ('misalnya') with stated litres, pure arithmetic on Rp2.000. Do NOT show 'Pertalite Rp12.000' as a fact; say 'kalau jadi'. Do NOT use DEN Rp14.600 or subsidy totals (sources conflict: Rp388,8 T, Rp475,3 T, >Rp800 T).",
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, direct]",
+   "text": "Kalau Pertalite naik Rp2.000, sebulan kamu nambah berapa?",
+   "say": "Kalau Pertalite naik dua ribu, sebulan kamu nambah berapa?"
+  },
+  {
+   "id": "h2",
+   "tag": "[quick, honest]",
+   "text": "Jawabannya di akhir. Tapi ingat, ini belum diputuskan."
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "l1",
+   "tag": "[explaining, quick]",
+   "text": "Jadi gini. Selasa, Reuters lapor: pemerintah menimbang naikkan BBM subsidi, mungkin mulai Januari 2027.",
+   "say": "Jadi gini. Selasa, Roiters lapor: pemerintah menimbang naikkan, Be Be Em subsidi, mungkin mulai Januari dua ribu dua puluh tujuh."
+  },
+  {
+   "id": "l2",
+   "tag": "[matter-of-fact]",
+   "text": "Kata tiga sumbernya: subsidi dipangkas Rp2.000 per liter.",
+   "say": "Kata tiga sumbernya: subsidi dipangkas dua ribu rupiah per liter."
+  },
+  {
+   "id": "l3",
+   "tag": "[emphatic]",
+   "text": "Pertalite naik sekitar 20%. Biosolar sekitar 30%.",
+   "say": "Pertalite naik sekitar dua puluh persen. Biosolar sekitar tiga puluh persen."
+  },
+  {
+   "id": "l4",
+   "tag": "[surprised, explaining]",
+   "text": "Kenapa? Pertalite Rp10.000 itu kira-kira separuh harga keekonomiannya.",
+   "say": "Kenapa? Pertalite sepuluh ribu itu kira-kira separuh harga keekonomiannya."
+  },
+  {
+   "id": "l5",
+   "tag": "[surprised]",
+   "text": "Biosolar Rp6.800? Bahkan kurang dari sepertiga.",
+   "say": "Biosolar enam ribu delapan ratus? Bahkan kurang dari sepertiga."
+  },
+  {
+   "id": "l6",
+   "tag": "[neutral, attributing]",
+   "text": "Respons pemerintah? Menko Airlangga, 10 Desember, ditanya soal 2027: \"Belum.\"",
+   "say": "Respons pemerintah? Menko Airlangga, sepuluh Desember, ditanya soal dua ribu dua puluh tujuh: Belum."
+  },
+  {
+   "id": "l7",
+   "tag": "[neutral, quick]",
+   "text": "Bakom, Badan Komunikasi Pemerintah: belum ada diskusi.",
+   "say": "Bakom, Badan Komunikasi Pemerintah: belum ada diskusi."
+  },
+  {
+   "id": "l8",
+   "tag": "[matter-of-fact]",
+   "text": "Pertamina: ikut apa pun keputusan pemerintah.",
+   "say": "Pertamina: ikut apa pun keputusan pemerintah."
+  },
+  {
+   "id": "l9",
+   "tag": "[serious]",
+   "text": "Menurut sumber Reuters, keputusan akhirnya di tangan Presiden Prabowo.",
+   "say": "Menurut sumber Roiters, keputusan akhirnya di tangan Presiden Prabowo."
+  },
+  {
+   "id": "l10",
+   "tag": "[lowering voice, leaning in]",
+   "text": "Tapi, yang kena bukan cuma tangki kamu."
+  },
+  {
+   "id": "l11",
+   "tag": "[explaining]",
+   "text": "Solar itu bahan bakar banyak truk dan bus. Ongkos angkut naik, harga barang bisa ikut.",
+   "say": "Solar itu bahan bakar banyak truk dan bus. Ongkos angkut naik, harga barang bisa ikut."
+  },
+  {
+   "id": "l12",
+   "tag": "[serious, clear]",
+   "text": "Ekonom yang dikutip Reuters: tiap BBM naik 10%, inflasi 2027 bisa nambah minimal 0,48 poin.",
+   "say": "Ekonom yang dikutip Roiters: tiap Be Be Em naik sepuluh persen, inflasi dua ribu dua puluh tujuh bisa nambah minimal nol koma empat delapan poin."
+  },
+  {
+   "id": "l13",
+   "tag": "[playful, back to the question]",
+   "text": "Nah, balik ke pertanyaan tadi. Misalnya motormu habis 1 liter sehari.",
+   "say": "Nah, balik ke pertanyaan tadi. Misalnya motormu habis satu liter sehari."
+  },
+  {
+   "id": "l14",
+   "tag": "[counting, punchy]",
+   "text": "Sebulan 30 liter, kali Rp2.000: nambah Rp60 ribu.",
+   "say": "Sebulan tiga puluh liter, kali dua ribu: nambah enam puluh ribu."
+  },
+  {
+   "id": "l15",
+   "tag": "[explaining, quick]",
+   "text": "Mobil, misalnya 100 liter sebulan: nambah Rp200 ribu.",
+   "say": "Mobil, misalnya seratus liter sebulan: nambah dua ratus ribu."
+  },
+  {
+   "id": "l16",
+   "tag": "[dramatic, slow on the number]",
+   "text": "Motor tadi, setahun? Rp720 ribu.",
+   "say": "Motor tadi, setahun? Tujuh ratus. Dua puluh. Ribu."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Menurut kamu: naik sekaligus, bertahap, atau ditahan dulu? Komen!"
+  },
+  {
+   "id": "end",
+   "tag": "[friendly, upbeat]",
+   "text": "Follow Rangkumin Dong, biar nggak ketinggalan!"
+  }
+ ],
+ "tail": 1.2
+}
