@@ -360,3 +360,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - No pick by 14:00 → default ⭐ #1. Writer confirmed DPR passed UU Pemerintahan Aceh 17 Dec: #60 "Dana otsus Aceh lanjut 20 tahun" (83.7 s; hook-critic PICK A story; FC full 1 FIX (quote card exact wording); Muzakir Manaf PD cut-out; QA PASS first try). User "Ok to post and add to list" arrived during production (no new domains) → scheduled ~14:32 for 19:00 (job ab0613d6), worked.
 - Analyst: BUMN 24 h IG 127 / 38.6% / hold 59.6%, YT 1,414; Kapolri ~48 h IG 1,397 / 40.4% / hold 69.6%, YT 2,790. YT Analytics quota exhausted (avg view % n/a).
 - Live 19:00 on slot: IG https://www.instagram.com/reel/DhDBWXVhZCp/ · YT https://www.youtube.com/watch?v=Whw62EOBYHU. New storyline aceh-otsus-uupa.
+
+## Fri 18 Dec 2026
+- Sweeps 39 events (11/10/9/9, all valid on first try; detik/CNN most-read were stale copies, Kompas/Tempo unreadable). Ideas: ⭐ Pertalite +Rp2.000 (11/12), BGN motor listrik, TikTok DSA Rp36,8 T, truk chip Nvidia, OJK scam 22%. Light FC 1 FIX (Nvidia dates).
+- #61 Pertalite naik Rp2.000 "sebulan nambah berapa?" (survival-mode PART 4; default pick 14:00; user "Ok to post ok to add to list" arrived during the draft, no new domains to add; question_reveal, block subs, 89.2 s; FC 3 FIX + QA PASS after 1 FIX (hook pump showed a concrete new price)) scheduled 14:22 → live 19:00 (IG https://www.instagram.com/reel/DhFmQMoN9fq/ · YT https://www.youtube.com/watch?v=h4vK83USKac).
+- Weekly #9 (12–18 Des, 8:18, YT only, folder weekly/2026-12-19): writer → FC 5 FIX (Puan misquote) → 9 chapter-builders → render 3×3 → editor READY (2 polish fixes). Fri closes not out at 16:15 → b4/b5 keep Thursday numbers labelled "Kamis". Sent ~16:20; Sat 07:00 news check + 07:40 default post wake-ups set.
+- Analyst: Kapolri 72 h IG 1,400 / 40.3% / hold 69.6%, YT 2,808 / 71.1%; Aceh otsus 24 h IG 1,408 / 45.6% / hold 64.5%, YT 779.
