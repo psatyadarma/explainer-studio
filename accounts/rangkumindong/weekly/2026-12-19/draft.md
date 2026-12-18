@@ -117,7 +117,7 @@
 
 ## RECHECK before render (Fri 18 Dec evening / Sat morning)
 1. **BI-Rate 6,25% (b1–b3b, g0, thumbnail):** RESOLVED by fact-check: confirmed by CNBC Indonesia, CNN Indonesia, Kontan, Media Indonesia, Harian Jogja quoting Gov. Destry Damayanti (DF 5,50%, LF 7,00%). bi.go.id release still not in the index (non-blocking).
-2. **Markets (b4, b5): OPEN, 16:00 update.** Add Friday 18 Dec closes. If IHSG fell again: "Turun enam hari beruntun" + new level; if it rose, rewrite b5 to "Lima hari turun, Jumat …". Rupiah: if Friday's close is past the record (E1732 lists Rp18.433 as the record close), say so; outlets may already call 18.448 a record, check before adding the word.
+2. **Markets (b4, b5): checked 16:15 WITA Fri 18 Dec: no Friday close published yet (rupiah spot/JISDOR or IHSG), so Thursday's numbers stay, already labelled "Kamis" in b4/b5 and dated 17/12 in the caption. No line changed.** Add Friday 18 Dec closes. If IHSG fell again: "Turun enam hari beruntun" + new level; if it rose, rewrite b5 to "Lima hari turun, Jumat …". Rupiah: if Friday's close is past the record (E1732 lists Rp18.433 as the record close), say so; outlets may already call 18.448 a record, check before adding the word.
 3. **Mentan (a5):** still vacant Fri 18 Dec morning (RMOL), a5 now says "Sampai Jumat, 18 Desember". If a minister or Plt is named before Saturday, replace a5–a7 with the appointment (who, when, said by whom). Reshuffle stays "belum ada konfirmasi resmi" unless the Palace speaks.
 4. **Makar (k1–k7):** any lawyer response from the three new suspects or Listyo's side (none found 18 Dec) → add one line after k6b for balance.
 5. **Maboy (m3–m7):** whether any of the 12 officers became suspects; BNN's tracing of the remaining Rp9,2 M (do not say who received it unless BNN names them).
@@ -168,3 +168,7 @@ Not applicable (weekly, YouTube only; no B since 9 Nov).
 4. **i2:** "Rabu sore" → "Rabu siang" (CNBC breaking 14:20 WIB).
 5. **Pinned comment:** BI item now cites CNBC Indonesia, CNN Indonesia, Kontan & Bisnis (decision, Gov. Destry), Bisnis/Harian Jogja (consensus), CNBC (Fed projection), Kontan (rupiah); Komisi III (Sahroni) and Puan (detik & Liputan6, 16/12) split; BNPB now ANTARA (16/12); RMOL (18/12) added for the Mentan seat.
 claims.json updated to match (statuses and sources for i2/b1, b2, b3, b4, a2b, a5, k7, d6, g3, g4). Lines to re-voice if already voiced: i2 (ch 0), b4 (ch 1), a5 (ch 2), k7 (ch 3). **Still open:** RECHECK 2 (Friday closes, b4/b5 + caption) at the 16:00 update.
+
+## 16:15 WITA update (Fri 18 Dec)
+- Friday closes: none published at check time (searches returned only 11 Dec and earlier closes), so b4/b5 keep Thursday 17 Dec figures, labelled "Kamis". If a close appears before render, apply the rule in RECHECK 2.
+- Fast-moving chapters rechecked: Mentan seat still vacant, no Plt (latest found: Amran 16 Dec, "hak prerogatif"; DPR still urging an appointment); makar/Garda Melati, Maboy/Adly Fairuz and the two DPR laws have no new development contradicting the script. **No lines changed** (script.json and chapters/01–06 untouched).
