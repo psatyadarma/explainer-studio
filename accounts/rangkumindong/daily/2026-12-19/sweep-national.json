@@ -1,0 +1,150 @@
+{
+  "area": "national",
+  "run_date": "2026-12-19",
+  "checked": ["detik terpopuler (snapshot 18 Dec)", "detik news berita", "CNN Indonesia nasional", "CNBC Indonesia news (popular block did not load)", "Antara terkini/cek fakta via search (fact-check tag page failed to fetch)", "watch list: disasters/BMKG/BNPB", "watch list: hoaxes", "watch list: viral incidents", "watch list: crime", "storyline searches: karhutla, kendari-papua-unrest, aceh-otsus-uupa"],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "category": "ENV",
+      "event": "Polda Sumsel said 20 corporations are under investigation over 2026 forest and land fires in South Sumatra, with 4 named suspects, alongside 63 individual suspects.",
+      "key_numbers": "69 police reports (49 individuals, 20 corporations) · 20 companies investigated, 4 suspects, 16 still in investigation · 63 individual suspects · PT BHP 9,091 ha · PT RAS 129 ha · PT BMI ~8.98 ha · PT SUJ ~2.7 ha · about 9,231 ha total for the 4 suspects",
+      "storyline": "karhutla",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detik", "url": "https://news.detik.com/berita/d-8803113/20-korporasi-diusut-buntut-karhutla-di-sumsel-4-jadi-tersangka"},
+        {"label": "Nagara.id", "url": "https://www.nagara.id/2026/12/17/kapolda-sumsel-ungkap-63-tersangka-perorangan-dan-4-korporasi-dalam-kasus-karhutla/"},
+        {"label": "Tirto", "url": "https://tirto.id/polda-sumsel-tetapkan-4-perusahaan-jadi-tersangka-karhutla-ieXK"}
+      ],
+      "why_it_matters": "Shows whether companies, not just small farmers, will be held to account for the haze that hits millions every dry season.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik terpopuler #5 (18 Dec snapshot)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "NEWS",
+      "event": "A video went viral showing dozens of newly sworn-in Secabasus graduates allegedly refusing deployment to Papua, and TNI AD spokesman Brigjen Donny Pramono called it a momentary emotional outburst by individual soldiers.",
+      "key_numbers": "'dozens' (puluhan) of soldiers, no exact count · Secabasus graduates · one soldier mentioned early retirement · TNI AD statement 17-18 Dec 2026",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261217224032-20-1440250/viral-prajurit-tolak-dikirim-ke-papua-ini-kata-tni-ad"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/news/read/8356880/prajurit-tni-ad-tolak-penugasan-di-papua-pangdam-ingatkan-loyalitas"},
+        {"label": "Republika", "url": "https://news.republika.co.id/berita/tq71qg393/mabes-tni-ad-akui-puluhan-prajurit-tolak-tugas-di-papua-disebut-emosi-sesaat"}
+      ],
+      "why_it_matters": "Soldier reluctance to go to Papua during the unrest shows the strain behind the large deployments.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNN Indonesia nasional #1 on 17 Dec; covered by 8+ outlets in search results",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "NEWS",
+      "event": "DJP Director General Bimo Wijayanto said a tax-bill email to Mahfud MD over a 2003 lecture fee did not come through official DJP channels, and detik reported it as fake.",
+      "key_numbers": "Rp1.2 million claimed bill · income from 2003 · statement 17 Dec 2026 · DJP declined to give figures, citing taxpayer confidentiality",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "VIVA", "url": "https://www.viva.co.id/berita/nasional/1951393-djp-tegaskan-email-tagihan-pajak-honor-ceramah-mahfud-md-bukan-dari-kanal-resmi"},
+        {"label": "RMOL", "url": "https://rmol.id/read/2026/12/18/732198/email-tagihan-pajak-rp1-2-juta-ke-mahfud-md-ternyata-bukan-dari-djp"},
+        {"label": "detik", "url": "https://www.detik.com/terpopuler"}
+      ],
+      "why_it_matters": "A fake tax email that fooled even a famous ex-minister is a warning to ordinary taxpayers, who get the same phishing.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik terpopuler #6 (18 Dec snapshot)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ENV",
+      "event": "BMKG put 16 provinces on Siaga status for extreme weather from 17 to 23 December ahead of Christmas and New Year, with heavy rain expected into January 2027.",
+      "key_numbers": "16 provinces on alert · 17-23 Dec 2026 · Java in peak rainy season · North Natuna waves 2.5-4 m · 191 BMKG technical units on duty · BNPB 'awas' status for 70 regencies/cities (earlier, E1783)",
+      "storyline": "",
+      "update_of": "E1783",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/teknologi/20261218143920-641-1440502/bmkg-sebut-16-wilayah-siaga-cuaca-ekstrem-jelang-nataru-cek-daftarnya"},
+        {"label": "Lombok Post", "url": "https://lombokpost.jawapos.com/nasional/2612170062/puncak-musim-hujan-saat-nataru-16-provinsi-berstatus-siaga-banjir-dan-longsor"},
+        {"label": "Okezone", "url": "https://news.okezone.com/read/2026/12/17/338/3260355/bmkg-peringatkan-ancaman-banjir-jakarta-saat-libur-nataru-waspadai-banjir-rob"}
+      ],
+      "why_it_matters": "Anyone travelling over the holidays, especially in Java, Sumatra and Jakarta, faces flood and landslide risk on the road.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Reported by CNN Indonesia, Okezone, Lombok Post and regional outlets; flooding in Jakarta also on CNBC Indonesia news list",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ENV",
+      "event": "Jakarta's BPBD mapped 206 neighbourhood units (RW) as flood-prone over the Nataru holidays and said weather modification will run to year-end.",
+      "key_numbers": "206 RW flood-prone · weather modification until end of December 2026",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "NU Online Jakarta", "url": "https://www.nu.or.id/jakarta/206-rw-di-jakarta-rawan-banjir-selama-libur-nataru-modifikasi-cuaca-digelar-hingga-akhir-tahun-6p8tH"}
+      ],
+      "why_it_matters": "Jakartans can check whether their RW is on the flood-prone list before holiday plans.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "NEWS",
+      "event": "Police said a Depok car-showroom owner identified as SS died of an apparent self-inflicted gunshot at a witness's house, not his own home, and are still probing the motive.",
+      "key_numbers": "incident ~22:00 WIB 17 Dec 2026 · about 6 witnesses questioned · soot/residue on victim's right hand per forensic lab · location Pesona Khayangan Mungil, Depok",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://cnnindonesia.com/nasional/20261218150942-12-1440511/fakta-baru-pengusaha-showroom-tewas-di-depok-tkp-bukan-rumah-korban"}
+      ],
+      "why_it_matters": "A police-investigated death that is drawing public speculation; low explainer value until motive is known.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "CNN Indonesia 'fakta baru' follow-up",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "NEWS",
+      "event": "Antara fact-checked as hoax a claim that Jakarta Governor Pramono allows residents to run loud exhaust pipes (knalpot brong) on New Year's Eve.",
+      "key_numbers": "Hoax rating by Antara · related Nataru-season hoaxes: Gibran 2029 support video, Prabowo letter on Aceh (E1729)",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Antara", "url": "https://antaranews.com/berita/5928227/hoaks-gubernur-pramono-izinkan-warga-jakarta-nyalakan-knalpot-brong-saat-tahun-baru"},
+        {"label": "Antara", "url": "https://www.antaranews.com/berita/5925077/hoaks-video-gibran-minta-dukungan-untuk-pemilu-2029"}
+      ],
+      "why_it_matters": "Holiday-season hoaxes about rules and fines spread fast and can lead people to break real regulations.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "NEWS",
+      "event": "CNN Indonesia reported Kapolri said firing 1,000 officers is better than keeping bad ones.",
+      "key_numbers": "1,000 officers (from headline only; not confirmed in full article)",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia (nasional page)", "url": "https://www.cnnindonesia.com/nasional"}
+      ],
+      "why_it_matters": "Signals how hard the new police chief intends to clean house amid the wiretapping and makar scandal.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "CNN Indonesia nasional list",
+      "sensitivity": "high"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia popular block did not load, so no most-read list from CNBC; detik terpopuler snapshot was from the morning of 18 Dec.",
+    "Antara fact-check tag page could not be fetched; hoax dates come from search results only (Pramono knalpot date unverified).",
+    "Kapolri '1,000 officers' quote seen only as a headline; worth opening the full article.",
+    "Headline seen but not researched: Constitutional Court judicial review cases up 66.99% to 474 in 2026; Komisi II bachelor-degree proposal for candidates; coal mine explosion with 33 dead (country unclear)."
+  ]
+}

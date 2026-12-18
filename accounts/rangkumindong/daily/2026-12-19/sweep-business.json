@@ -1,0 +1,83 @@
+{
+  "area": "business",
+  "run_date": "2026-12-19",
+  "checked": ["detikInet (inet.detik.com) front page + terpopuler", "CNBC Indonesia /tech (18 Dec list, most-read widget empty)", "Komdigi 18 Des search", "Bisnis.com cyberattack roundup", "storyline searches: nvidia-huang-probe, chip-ram-prices, anthropic-ipo, telco-ai-tokens, online-scams, crypto-hacks, google-youtube-channels", "watch list found: Komdigi rules (ojol RPM, child addiction), data leaks/ransomware (Bank Kalsel, FTL Gym, Sushi Tei, Biznet Gio), AI/chips (car prices), consumer tech prices (phone/laptop, car)", "katadata, dailysocial, cnnindonesia not fetched separately (no search result URLs)"],
+  "events": [
+    {
+      "date": "2026-12-18",
+      "category": "TECH",
+      "event": "Komdigi is drafting a ministerial regulation (RPM) on two-wheel ojol delivery of goods and food covering service-fee guidelines, a driver income guarantee, reporting duties and sanctions, with five working days of public consultation.",
+      "key_numbers": "Implements Perpres No. 27/2026 · deadline 31 Dec 2026 (Article 27) · public consultation 5 working days · fee and income-guarantee amounts not yet stated",
+      "storyline": "",
+      "update_of": "E1642",
+      "status": "partial",
+      "sources": [{"label": "detikInet", "url": "https://inet.detik.com/law-and-policy/d-8804319/komdigi-susun-aturan-ojol-bakal-atur-tarif-dan-jaminan-pendapatan-driver"}],
+      "why_it_matters": "It could set what you pay for GoFood-style delivery and whether ojol drivers get a guaranteed income, with rules due in under two weeks.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikInet terpopuler #5",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "TECH",
+      "event": "ABC News, citing sources and the WSJ, reported that the New York Attorney General's office is running a civil probe into Nvidia and CEO Jensen Huang over what the board knew about his relationship with Alice Huang, a suspected Chinese intelligence asset, and dealings with Megaspeed.",
+      "key_numbers": "Civil subpoena to Nvidia in Nov 2026 · early stage, not criminal · Huang testified to Senate Banking Committee 3 Dec · US AG Blanche said DOJ has 'absolutely' no evidence of a crime · Nvidia 10-Q cites 'multiple state authorities'",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1778",
+      "status": "partial",
+      "sources": [{"label": "ABC News", "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"}],
+      "why_it_matters": "The world's most valuable chipmaker faces a state-level probe, which affects Nvidia shares and the AI chip supply chain.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia covered the legal action on 18 Dec (item on /tech page)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "TECH",
+      "event": "Anthropic (ANT) is due to join the Nasdaq-100 before the market opens on 21 December, days after its first lock-up expired.",
+      "key_numbers": "JPMorgan est. US$12.7 billion index-tracking buying · lock-up freed up to 303 million shares (~2.2% of stock) · ANT premarket US$134.55 on 16 Dec, prior close US$129.22 · average analyst target US$148.81 (Citi US$185)",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1662",
+      "status": "upcoming",
+      "sources": [{"label": "Blockonomi", "url": "https://blockonomi.com/anthropic-ant-stock-climbs-as-lockup-ends-and-nasdaq-100-debut-nears/"}],
+      "why_it_matters": "Index funds must buy the stock on a set date, which can move the price of the most-watched AI IPO.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "TECH",
+      "event": "Bisnis.com compiled eight Indonesian companies hit by cyberattacks in 2026, including newly reported Bank Kalsel (7 Dec, about Rp3.6 billion, transfers and QRIS restricted until services reopened 17 Dec), FTL Gym (14 Dec, database and app down), Sushi Tei (11 Dec, member system) and Fore Coffee (about 5.7 million accounts, 28 Oct).",
+      "key_numbers": "Bank Jambi Rp144.82 billion from 6,609 accounts · Fore Coffee ~5.7 million accounts · Bank Kalsel ~Rp3.6 billion (bank's own escrow) · Cyble: 56 ransomware attacks on Indonesian organisations Jan to 23 Nov 2026 vs 30 in 2025 and 16 in 2024",
+      "storyline": "crypto-hacks",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "Bisnis.com", "url": "https://teknologi.bisnis.com/read/20261218/84/2030812/8-perusahaan-ri-yang-terkena-serangan-siber-2026-ftl-biznet-gio-hingga-mekari"}],
+      "why_it_matters": "Ransomware attacks on Indonesian organisations have almost quadrupled in two years, and they now hit banks, gyms and coffee chains that hold ordinary people's data.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported that car prices are expected to rise sharply in 2027 because AI data centres are absorbing global chip and DRAM supply, with automakers already stockpiling.",
+      "key_numbers": "Data-centre buyers reportedly pay up to 10x market price for chips · GM US$4.5 billion component reserve · Subaru halted its Lafayette, Indiana plant for three days in Oct-Nov · Ford and Honda spent hundreds of millions of dollars on chips (WSJ, 16 Dec) · no price percentage given",
+      "storyline": "chip-ram-prices",
+      "update_of": "",
+      "status": "partial",
+      "sources": [{"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261218074512-37-795254/siap-siap-harga-mobil-naik-gila-gilaan-2027-ini-penyebabnya"}],
+      "why_it_matters": "The memory-chip squeeze that raised phone and laptop prices is now expected to reach new car prices.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia 18 Dec: 'Instagram dan Facebook menyerah, aturan RI diterapkan di seluruh dunia' (Meta applying PP Tunas under-16 rule globally); body gave no new date or numbers and Meta first complied in April 2026, so not logged; worth a check for a real new announcement",
+    "detikInet 18 Dec: Menkomdigi urges platforms to take responsibility for child addiction, and Papua telecom services back to 100% (detik page blocked, see blocked-domains.txt); not opened",
+    "CNBC Indonesia 17 Dec: phone and laptop prices rising, 'when does the crisis end' (not opened); Danantara-Telkom national satellite industry collaboration not opened",
+    "CNBC most-read widget did not load, so spreading scores rely on detik terpopuler and coverage only"
+  ]
+}

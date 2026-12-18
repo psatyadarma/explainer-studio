@@ -1,0 +1,127 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-19",
+  "checked": [
+    "detik news front page (snapshot 18 Dec)",
+    "CNN Indonesia /nasional/politik (snapshot 17-18 Dec)",
+    "CNN Indonesia nasional search",
+    "Watch list: Presiden/Istana/reshuffle (Mentan vacancy found)",
+    "Watch list: DPR bills (S1 requirement, MD3 rector, Aceh and pidana mati already known)",
+    "Watch list: Polri big case (makar/Listyo, Ferli found)",
+    "Watch list: KPK (Unsoed found)",
+    "Watch list: Kejagung (Arif Kurniawan red notice found)",
+    "Watch list: MK, demonstrations (nothing new in headlines)",
+    "Storyline searches: listyo-sigit-penyadapan, gibran-ijazah-mk/reshuffle, corruption-cases (Djarum), mbg-food-safety, kendari-papua-unrest, UMP/labour",
+    "Not scanned (no URL handed by search): antaranews politik/hukum, tempo politik"
+  ],
+  "events": [
+    {
+      "date": "2026-12-18",
+      "category": "POL",
+      "event": "Bareskrim Polri named Kombes Pol Ferli Hidayat, ex-chief of the police leadership's personal staff, the 10th suspect in the makar (treason) case against President Prabowo, alleging he ordered Kombes Rio Wahyu Anggoro to gather information from the presidential inner circle and passed reports to ex-Kapolri Listyo Sigit.",
+      "key_numbers": "10 suspects total (was 9) · announced Fri 18 Dec evening by Dirtipidum Brigjen Susatyo Purnomo Condro · Ferli was a witness the day before · named in WhatsApp group 'Garda Melati' · 6 earlier suspects dismissed (PTDH), 5 of them appealing",
+      "storyline": "listyo-sigit-penyadapan",
+      "update_of": "E1725",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261218201454-12-1440677/bareskrim-tetapkan-kombes-ferli-tersangka-baru-kasus-makar"},
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8804450/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-baru-kasus-makar"}
+      ],
+      "why_it_matters": "The case keeps widening from a few generals to a chain of command that police say reported on the President's health and circle; all are allegations, none proven in court.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detik news front page: several of the top 30 items on Ferli/makar (18 Dec)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "POL",
+      "event": "Mensesneg Prasetyo Hadi said President Prabowo may name the replacement for Amran Sulaiman as Agriculture Minister within one to two days, and called BGN head Sudaryono's name as a candidate 'wajar'.",
+      "key_numbers": "Decision expected within 1-2 days (by about 19-20 Dec) · post vacant since Amran became Vice President (sworn in around 11-12 Dec) · Prabowo usually has no weekend schedule",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1765",
+      "status": "partial",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261218132100-32-1440445/prabowo-disebut-bakal-tentukan-mentan-pengganti-amran-besok-atau-lusa"}
+      ],
+      "why_it_matters": "The Agriculture Minister runs rice and food-supply policy, so who gets the job affects food prices and the wider cabinet balance.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "POL",
+      "event": "KPK said prosecutors declared complete the case file against six suspects, including ex-Unsoed rector Akhmad Sodiq, in the alleged extortion and gratification over new-student admissions, and the suspects and evidence were handed over for trial.",
+      "key_numbers": "6 suspects · Rp650 million asked from parents for a Medicine place (cluster 1) · Rp680 million allegedly received by the rector's nephew (cluster 2) · Rp1.12 billion allegedly received by the head of the academic section (cluster 3) · total reported by JawaPos up to Rp21 billion (not confirmed in detik)",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8804551/berkas-lengkap-eks-rektor-unsoed-dkk-segera-disidang-kasus-peras-calon-maba"},
+        {"label": "Republika", "url": "https://news.republika.co.id/berita/tq97eg1330000/berkas-6-tersangka-korupsi-penerimaan-mahasiswa-unsoed-dinyatakan-lengkap"}
+      ],
+      "why_it_matters": "Parents who pay for a university seat are the direct victims; the case shows how admissions routes (jalur mandiri) can be abused, according to KPK's allegations.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detik news front page items #1 and #20 (18 Dec)",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "POL",
+      "event": "Kejagung requested an Interpol red notice for nickel businessman Arif Kurniawan, a suspect in alleged corruption and money laundering in Southeast Sulawesi nickel governance, who is believed to be abroad and has ignored summons.",
+      "key_numbers": "Case period 2013-2025 · request filed via NCB-Interpol Indonesia (Polri Divhubinter), 'sedang berproses' · Arif is controller/beneficial owner of PT Bumi Sentosa Jaya · state loss not stated in the article",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8804280/kejagung-ajukan-red-notice-buru-arif-kurniawan-tersangka-korupsi-nikel"}
+      ],
+      "why_it_matters": "It shows how far Kejagung is going to chase a nickel-mining suspect who left the country.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "POL",
+      "event": "BGN head Sudaryono said MBG food-incident rates have fallen since October, before Listyo Sigit was named a suspect, and that he could not confirm President Prabowo's 11 December claim that poisonings dropped after Listyo's arrest.",
+      "key_numbers": "Incidents per million servings: 5.3 (2025) · 3.9 (Jan-Jul 2026) · 3.9 (Aug) · 2.2 (Oct) · 1.5 (Nov) · 0.5 (Dec) · Listyo named suspect 4 Nov · target zero incidents",
+      "storyline": "mbg-food-safety",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://cnnindonesia.com/ekonomi/20261218190524-92-1440651/kepala-bgn-respons-klaim-keracunan-mbg-turun-usai-listyo-ditangkap"},
+        {"label": "Jurnas", "url": "https://www.jurnas.com/badan-gizi-nasional/3071517/respons-kepala-bgn-soal-keracunan-mbg-turun-usai-lsp-ditangkap/"}
+      ],
+      "why_it_matters": "It tests a presidential claim against the agency's own numbers, on a free-meals program that feeds millions of children.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "POL",
+      "event": "Komisi II DPR chair Rifqinizami Karsayuda (NasDem) said the commission received a proposal to raise the minimum education requirement for presidential and vice-presidential candidates and legislative candidates from high school to a bachelor's degree (S1).",
+      "key_numbers": "Requirement from SLTA to S1 · proposal only, not a draft article · separate idea reported: DPR seats up to 662 (about +82) · stated at press conference Thu 17 Dec",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261217173540-32-1440140/komisi-ii-terima-usulan-syarat-minimal-pendidikan-capres-caleg-jadi-s1"},
+        {"label": "Sindonews", "url": "https://nasional.sindonews.com/read/1784575/12/komisi-ii-dpr-kaji-syarat-pendidikan-capres-cawapres-dan-caleg-minimal-s-1-1797509525"}
+      ],
+      "why_it_matters": "It would change who can run in 2029, and comes right after the diploma dispute over the former Vice President.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Ferli Hidayat: detention status, Propam process and any reply from Listyo Sigit or lawyers not found; detik headlines mention 5 firearms seized at his house, not opened.",
+    "Labour/UMP 2027: searches returned mixed 2025 and 2026 items, so the December 2026 demo date and organisers could not be verified (a 29 Dec demo is mentioned).",
+    "Kendari-Papua unrest: search snippets mention 17 suspects (Jurnas, Katakini); date and detail not verified, worth a check.",
+    "Djarum excise probe: monitorindonesia reported 8 witnesses skipped KPK summons on 30 Nov-3 Dec; no new KPK development found for 18 Dec.",
+    "Antara politik/hukum and Tempo politik pages were not scanned (no URL provided by search; Tempo article fetch blocked by robots).",
+    "Page snapshots were from 17-18 Dec, so 19 Dec morning news may be missing."
+  ]
+}
