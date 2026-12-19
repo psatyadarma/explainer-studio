@@ -1,0 +1,131 @@
+{
+  "area": "business",
+  "run_date": "2026-12-20",
+  "checked": ["detikInet (stored copy 18 Dec, most-read list)", "CNBC Indonesia tech (stored copy 19 Dec)", "Toyota/TMMIN hack", "Meta under-16 / PP Tunas", "Komdigi child-addiction statement", "Nvidia chip smuggling / US rule", "Anthropic Nasdaq-100 (no new development)", "chip-ram-prices / smartphone prices", "online-scams (OJK IASC)", "Danantara-Telkom satellite", "katadata/bisnis/cnnindonesia/dailysocial not fetched (no URL handed by search)"],
+  "events": [
+    {
+      "date": "2026-12-19",
+      "category": "TECH",
+      "event": "TMMIN President Director Nandi Julyanto told CNBC Indonesia that the data taken by the Everest group is internal 'operation' data such as meeting minutes, that Toyota Indonesia holds no customer database, and that it has informed Komdigi, the Transport Ministry and the Industry Ministry but not yet filed a police report.",
+      "key_numbers": "Everest claim 1.8 TB · listed on leak site 4 Dec 2026 · production and distribution not affected (company) · no police report yet",
+      "storyline": "cyber-threats-gov",
+      "update_of": "E1616",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261219143334-37-795624/heboh-toyota-ri-diserang-hacker-bos-tmmin-ungkap-data-yang-dicuri"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/otomotif/20261216161605-579-1439612/bos-pabrik-toyota-di-indonesia-respons-soal-peretasan-data"}
+      ],
+      "why_it_matters": "A top carmaker says only meeting minutes leaked, but the hackers claim 1.8 TB including engine and supplier data, and the gap between the two claims is the story.",
+      "signals": {"spreading": 2, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech list #4 (4 hrs) on 19 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "TECH",
+      "event": "Reports of AI-driven attack tools called Agentic Offensive Frameworks, led by one named Artex, say these let low-skill users turn chatbots into autonomous hackers and are behind a global surge in attacks since early November.",
+      "key_numbers": "One attacker: 166 short prompts triggered over 120,000 AI actions · UK ICO 3,270 incident reports by about Sep 2026, 49 short of the 2023 full-year record · Artex first shared Jul 2026, pulled Oct 2026 after South Korean bank attacks · surge from early Nov 2026",
+      "storyline": "cyber-threats-gov",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261219165219-37-795646/ternyata-alat-ini-biang-kerok-gurita-serangan-siber-hantam-perusahaan"},
+        {"label": "detikInet", "url": "https://inet.detik.com/"}
+      ],
+      "why_it_matters": "One person with a chatbot can now run attacks that used to need a team, which explains why so many companies are being hit at once.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "detikInet 'Dunia Dikepung Teror Siber AI' on front page; CNBC Indonesia tech 19 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "TECH",
+      "event": "US Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing that a rule requiring chipmakers to install location-verification software on AI chips will be issued in the coming weeks, after reports of large-scale Nvidia chip smuggling into China.",
+      "key_numbers": "Rule expected 'in the coming weeks' (no date) · Chip Security Act added to NDAA, passage timing unclear · Nvidia location-verification tech disclosed Dec 2025, currently optional",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia (citing Reuters)", "url": "https://www.cnbcindonesia.com/tech/20261219063410-37-795579/efek-kasus-chip-ai-nvidia-as-siapkan-aturan-baru-lawan-china"}
+      ],
+      "why_it_matters": "Washington wants every AI chip to report where it is, which could change who can buy chips and at what price, including in Southeast Asia.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "CNBC Indonesia tech list #7 (8 hrs) on 19 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "TECH",
+      "event": "Meta began rolling out new limits for US teen accounts on Instagram and Facebook (break reminders, default overnight blocking, muted notifications at school hours), while CNBC Indonesia's headline says Indonesia's under-16 rule is being applied worldwide, which the article body does not show.",
+      "key_numbers": "Rollout from 16 Dec 2026 · reminder after 15 min of use, alerts at 60 and 90 min · app blocked 00:00-06:00 by default · notifications muted 22:00-07:00 and 08:00-15:00 · two-hour daily cap next year · Meta US settlement up to US$18 billion (29 US states)",
+      "storyline": "social-media-age-limit",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261218110734-37-795326/instagram-dan-facebook-menyerah-aturan-ri-diterapkan-di-seluruh-dunia"},
+        {"label": "ANTARA", "url": "https://aceh.antaranews.com/berita/404344/meta-penuhi-regulasi-pembatasan-medsos-di-indonesia-pengguna-facebook-hingga-instagram-wajib-usia-16-tahun"}
+      ],
+      "why_it_matters": "Parents get a clear picture of what Meta now does for teens, but the claim that Indonesia's rule changed Meta globally is not proven.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech list #21 (1 day) on 19 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "TECH",
+      "event": "Communications and Digital Minister Meutya Hafid said digital platforms must also bear responsibility for children's device addiction, not only parents.",
+      "key_numbers": "Komdigi press release 18 Dec 2026, 08:00 WIB · no figures published in the release",
+      "storyline": "social-media-age-limit",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "Komdigi", "url": "https://www.komdigi.go.id/berita/siaran-pers/detail/anak-kecanduan-gawai-menkomdigi-platform-digital-juga-harus-bertanggung-jawab"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261218131206-37-795394/kecanduan-gadget-tak-cuma-salah-orang-tua-medsos-wajib-tanggung-jawab"}
+      ],
+      "why_it_matters": "The government is shifting blame for kids' screen addiction from parents to platforms, which points to tougher rules.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "TECH",
+      "event": "IDC forecast that smartphone prices could rise 10-30% in 2027 because of the memory crisis, with low-end Android hit hardest; CNBC Indonesia and detikInet again flagged rising phone and car prices on 18-19 Dec.",
+      "key_numbers": "Global average selling price +16.5% in 2027 to US$682 (2026: +28.7% to US$586) · 2027 shipments -12.6% to 953 million, lowest since 2012 · phones under US$200: 533 million (2025) to about 180 million (2027) · August forecast was about 7% price growth",
+      "storyline": "chip-ram-prices",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "JournalArta (IDC report)", "url": "https://journalarta.com/news/2026/12/08/harga-hp-diprediksi-naik-hingga-30-persen-2027/"},
+        {"label": "Warta Ekonomi", "url": "https://wartaekonomi.co.id/read653611/siap-siap-harga-smartphone-global-bisa-naik-hingga-30-pada-2027"}
+      ],
+      "why_it_matters": "A cheap Android phone could get much pricier next year, and the budget phones most Indonesians buy are the ones squeezed first.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech list #8 'smartphone prices to rise next year' (21 hrs) on 19 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "TECH",
+      "event": "Danantara and Telkom Indonesia held a 'Triple Helix' workshop in Jakarta to draft a roadmap for the national satellite industry and map domestic needs and capabilities.",
+      "key_numbers": "Workshop Wed 16 Dec 2026 at Telkom Landmark Tower · no budget, satellite count or signed deal disclosed",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "IDX Channel", "url": "https://www.idxchannel.com/market-news/telkom-tlkm-kolaborasi-dengan-danantara-petakan-kebutuhan-industri-satelit-nasional"},
+        {"label": "Suara Karya", "url": "https://www.suarakarya.id/ekonomi/26018061444/telkom-dan-danantara-perkuat-industri-satelit-untuk-buka-akses-internet-di-2000-desa"}
+      ],
+      "why_it_matters": "Thin on numbers so far, but it signals state money may go into satellites to connect remote villages.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 0, "visual": 0, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "detikInet front page item 21",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia 19 Dec lead 'Gerah Data Bocor, Pemerintah Ancam Hacker Penjara 20 Tahun' appears to be about South Korea (Antara), not Indonesia; not verified as an Indonesian rule.",
+    "CNBC Indonesia 19 Dec: 'Major bank warns customers of a threat to accounts' and 'WhatsApp calls without an account' seen in headlines only, not opened.",
+    "detikInet: Papua telecom services back to 100% operation and Komdigi ojol tariff/driver-income rule (RPM) seen as headlines; ojol already tracked as E1803/E1642.",
+    "Katadata, Bisnis, CNN Indonesia tech, DailySocial section pages not fetched (no URL handed by search); detikInet and CNBC pages were stored copies dated 18-19 Dec."
+  ]
+}

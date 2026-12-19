@@ -1,0 +1,142 @@
+{
+  "area": "politics",
+  "run_date": "2026-12-20",
+  "checked": [
+    "detikNews front page (news.detik.com, snapshot 19 Dec)",
+    "CNN Indonesia nasional (search listing only)",
+    "Antara politik/hukum (search snippets + 1 article)",
+    "Tempo politik (not reached)",
+    "Watch list found: Presiden/Istana/reshuffle (Mentan vacancy), DPR bills (Prolegnas 2027, RUU MD3/Tipikor), KPK (Unsoed, CSR BI-OJK), Polri big cases (makar/Listyo, Depok showroom), TNI (Secabasus), MPR/amendment (Jimly proposal)",
+    "Storyline searches: listyo-sigit-penyadapan, gibran-ijazah-mk, corruption-cases, aceh-otsus-uupa (via DPR items), kendari-papua-unrest, mbg-food-safety",
+    "Asset Forfeiture Bill: already passed 19 Nov per search, no new event"
+  ],
+  "events": [
+    {
+      "date": "2026-12-19",
+      "category": "POL",
+      "event": "Parties split over ex-MK chief Jimly Asshiddiqie's proposal that the presidential election choose only the president, with the vice president picked by the MPR from two names nominated by the president-elect.",
+      "key_numbers": "Proposal made at the 2026 National Constitution Conference on 17 Dec · Last constitutional amendment 2002 (24 years ago) · Would need a fifth amendment of UUD 1945 (MPR chair Muzani, 18 Dec) · PKB: 'masuk akal' (Jazilul Fawaid, 19 Dec) · PKS: needs study (Johan Rosihan, 19 Dec) · PDIP: 'step backward' (Komarudin Watubun, 17 Dec)",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8805410/partai-beda-pendapat-soal-jimly-usul-pilpres-hanya-pilih-presiden"},
+        {"label": "detikNews (Muzani)", "url": "https://news.detik.com/berita/d-8803452/wacana-pilpres-hanya-pilih-presiden-muzani-terbuka-soal-amendemen-uud"},
+        {"label": "detikNews (PKS)", "url": "https://news.detik.com/berita/d-8804668/pks-nilai-usulan-pilpres-hanya-pilih-presiden-perlu-kajian-bicara-dampaknya"}
+      ],
+      "why_it_matters": "Voters could stop choosing the vice president directly, which would change how Indonesian presidential tickets are formed.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Multiple detik pieces in the last 48h, Kompas and Beritasatu coverage",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "POL",
+      "event": "The DPR plenary set the 2027 priority legislation list (Prolegnas Prioritas) at 64 bills, adding the MD3 Law revision, the Corruption Law (Tipikor) revision, the Arbitration law revision and a textile bill.",
+      "key_numbers": "64 bills total (unchanged) · 4 added: RUU MD3, RUU Tipikor (2nd amendment of UU 31/1999), RUU Arbitrase, RUU Sandang dan Pertekstilan · 4 removed as finished or about to pass: Aceh, Pidana Mati, Statistik, Kadin · Baleg chair Bob Hasan, 14 Dec · MD3 to examine whether legislators can also be professor or rector · Deputy Law Minister Eddy Hiariej: Tipikor and Arbitrase support OECD membership target 2028, about 80% of 25 technical review areas done",
+      "storyline": "definisi-korupsi",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5920443/baleg-ruu-md3-hingga-tipikor-masuk-prolegnas-prioritas-2027"},
+        {"label": "Okezone", "url": "https://news.okezone.com/read/2026/12/17/337/3260434/dpr-tetapkan-64-ruu-dalam-prolegnas-prioritas-2027-ada-revisi-uu-md3-dan-tipikor"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/news/read/8355840/dpr-setujui-64-ruu-masuk-prolegnas-prioritas-2027"}
+      ],
+      "why_it_matters": "The corruption law and the rules for DPR members will be reopened next year.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "Covered by ANTARA, Okezone, Liputan6, Merdeka, Investortrust",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "POL",
+      "event": "KPK handed six suspects, including Unsoed rector Ahmad Sodiq, and the evidence to prosecutors, and said at least Rp21 billion was received through the independent admissions path (Jalur Mandiri) in 2022-2026.",
+      "key_numbers": "6 suspects · at least Rp21 miliar received 2022-2026 · Jalur Mandiri quota raised from 2,684 to 3,169 in 2026 · up to 20 affirmation points allowed by rector regulation (2026) · 6 procurement packages worth Rp1.5 miliar assigned to Mulyono (2026) · handover Fri 18 Dec, announced Sat 19 Dec by Jubir KPK Budi Prasetyo",
+      "storyline": "corruption-cases",
+      "update_of": "E1799",
+      "status": "verified",
+      "sources": [
+        {"label": "Periskop", "url": "https://periskop.id/hukum/20261219/kpk-rektor-unsoed-pelimpahan-jaksa-korupsi-pmb"},
+        {"label": "Republika", "url": "https://news.republika.co.id/berita/tq97eg1330000/berkas-6-tersangka-korupsi-penerimaan-mahasiswa-unsoed-dinyatakan-lengkap"},
+        {"label": "Liputan6", "url": "https://www.liputan6.com/news/read/8357102/berkas-lengkap-mantan-rektor-unsoed-tersangka-suap-maba-segera-disidang"}
+      ],
+      "why_it_matters": "It shows how much parents allegedly paid for university seats, and the Rp21 billion figure is now a KPK statement, not just a media estimate.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Reported by detik, Republika, Liputan6, tvOne, several regional outlets",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "NEWS",
+      "event": "Polri named Henry Baskoro Hendarso (Enji) a suspect for illegal possession of a firearm and ammunition in the Depok death of showroom owner SS, while the cause of death remains under investigation.",
+      "key_numbers": "Pasal 306 KUHP, up to 15 years · 133 bullets · Glock 26 pistol, 2 magazines, 1 holster, CCTV footage seized · victim SS, 26 · Dirreskrimum Kombes Imron Ermawan, press conference Sat 19 Dec",
+      "storyline": "",
+      "update_of": "E1813",
+      "status": "partial",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8805435/deretan-barang-bukti-kasus-bos-showroom-mobil-tewas-133-amunisi-senpi-ilegal"},
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8805444/enji-tersangka-senpi-ilegal-kasus-kematian-bos-showroom-masih-misterius"}
+      ],
+      "why_it_matters": "The earlier police line of an apparent self-inflicted shot is now unsettled, and the cause of death is still officially open.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikNews main headlines and video items, 19 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "NEWS",
+      "event": "Vice President Amran Sulaiman said he is monitoring the Secabasus soldiers who refused Papua postings and agreed with the TNI AD view that it was an individual outburst, while DPR Komisi I deputy chair Dave Laksono called for a review of TNI personnel management.",
+      "key_numbers": "'puluhan' (dozens) of newly commissioned Secabasus personnel, no exact count · Amran statement Fri 18 Dec · Kadispenad Brigjen Donny Pramono: rotation postings (TOD/TOA) are normal",
+      "storyline": "kendari-papua-unrest",
+      "update_of": "E1809",
+      "status": "verified",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8804723/heboh-prajurit-tni-tolak-penempatan-di-papua-jadi-pantauan-amran"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261217224032-20-1440250/viral-prajurit-tolak-dikirim-ke-papua-ini-kata-tni-ad"}
+      ],
+      "why_it_matters": "It is the first political reaction to soldiers openly resisting Papua deployment while the region is still tense.",
+      "signals": {"spreading": 2, "wallet": 0, "surprise": 1, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "detikNews main headline slot, 19 Dec",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "POL",
+      "event": "Komisi III member Nasir Djamil urged KPK to detain DPR members Satori and Heri Gunawan, suspects in the Bank Indonesia and OJK CSR fund case since August 2025, and KPK said every case has its own strategy and challenges.",
+      "key_numbers": "Suspects named 7 Aug 2025 · about 16 months without detention · Heri missed a 11 Jun 2026 examination · Satori missed a 31 Aug 2026 summons · funds 2020-2023 · KPK searched BI 16 Dec 2024 and OJK 19 Dec 2024",
+      "storyline": "corruption-cases",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Literasi Hukum", "url": "https://literasihukum.com/berita/kpk-tanggapi-desakan-penahanan-dua-tersangka-csr-bi-ojk"}
+      ],
+      "why_it_matters": "Two sitting lawmakers named as suspects have not been detained or tried for over a year.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "POL",
+      "event": "President Prabowo held a Saturday meeting at Hambalang with Vice President Amran, the Defence Minister, the Police and TNI chiefs and ministers on Christmas and New Year preparations and regional security; the Agriculture Minister post was still unannounced.",
+      "key_numbers": "Meeting ran afternoon to night, Sat 19 Dec · attendees: VP Amran Sulaiman, Mensesneg Prasetyo Hadi, Menhan Sjafrie, Kapolri Suyudi Ario Seto, Panglima TNI Agus Subiyanto, Seskab Teddy · no decisions published · Mensesneg said on 18 Dec the new Agriculture Minister could be named in 1-2 days",
+      "storyline": "gibran-ijazah-mk",
+      "update_of": "E1798",
+      "status": "partial",
+      "sources": [
+        {"label": "detikNews", "url": "https://news.detik.com/berita/d-8805486/prabowo-gelar-rapat-di-hambalang-bahas-kesiapan-nataru-dan-keamanan-daerah"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/nasional/20261218132100-32-1440445/prabowo-disebut-bakal-tentukan-mentan-pengganti-amran-besok-atau-lusa"}
+      ],
+      "why_it_matters": "The Agriculture Minister seat has been empty about a week, and the 1-2 day window the Istana gave closes this weekend.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Tempo politik and CNN Indonesia section pages not fetched (no handed URL); CNN seen only through search snippets",
+    "No search confirmation yet of who is named Agriculture Minister (Sudaryono floated; Bulog director also mentioned) as of 19 Dec evening",
+    "Listyo Sigit / makar case: 10 suspects per detik 19 Dec, but E1797 already covers the newest one (Ferli Hidayat); no further development found",
+    "Yaqut verdict hearing scheduled 22 Dec (E1630) not rechecked"
+  ]
+}

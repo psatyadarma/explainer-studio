@@ -1,0 +1,169 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-20",
+  "checked": ["CNBC Indonesia market page (18 Dec headlines; terpopuler list empty)", "detikFinance front page", "Bisnis market article", "BI/rupiah (Kontan, weekly)", "IHSG weekly close (detik, Okezone)", "OJK actions (Supra Sekuritas, bank rules)", "Danantara/BUMN closures", "fuel price/Pertalite (Bahlil)", "APBN/MBG budget cut", "BoJ/BoE (CNBC headlines)", "storylines: rupiah, msci-reclassification, survival-mode, bumn-penutupan, anthropic-ipo, chip-ram-prices", "Bloomberg Technoz page (fetch blocked)", "Bisnis/antaranews ekonomi section pages not fetched (no search-returned URL)"],
+  "events": [
+    {
+      "date": "2026-12-18",
+      "category": "MKT",
+      "event": "OJK froze PT Supra Sekuritas Indonesia's securities-broker business for two years over DSSA share transactions and sanctioned three individuals; BEI halted its trading.",
+      "key_numbers": "2-year business suspension (Supra, broker code SS) · violations 2024-2026 (POJK 8/2023 foreign-client orders, weak internal controls, acting director without approval) · Rudy: licenses revoked + 10-year industry ban · Maria Retnowulan: license revoked + 5-year ban · Binawati Junaedi: 6-month suspension · no fines reported · OJK says review ongoing",
+      "storyline": "msci-reclassification",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261218201958-17-795552/ojk-bekukan-supra-sekuritas-gegara-transaksi-saham-dssa"},
+        {"label": "Jawa Pos", "url": "https://www.jawapos.com/ekonomi/2612190308/ojk-bekukan-izin-supra-sekuritas-2-tahun-buntut-kasus-dssa?page=all"},
+        {"label": "Investor.id", "url": "https://investor.id/market/466439/buntut-kasus-saham-dssa-ojk-bekukan-supra-sekuritas-2-tahun"}
+      ],
+      "why_it_matters": "First hard enforcement on a broker over suspected manipulation of a stock, the exact concern MSCI cited when threatening to downgrade Indonesia.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 1, "fresh": 1, "rivals": 2},
+      "spreading_evidence": "Covered by CNBC, Jawa Pos, Investor.id, Suara Merdeka, Inilah and others; top of CNBC market page 18 Dec evening",
+      "sensitivity": "high"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "MKT",
+      "event": "The IHSG ended the week of 14-18 December at 5,191.499, down 0.06% on the week, after a 2.57% rebound on Friday; market cap fell to Rp8,643 trillion.",
+      "key_numbers": "IHSG 5,191.499 (week -0.06% from 5,194.490) · Friday +2.57% ending a five-day losing streak · market cap Rp8,643 T (-1.55% from Rp8,779 T) · average daily value Rp8.462 T (+15.49%) · Friday foreign net sell Rp315.17 B",
+      "storyline": "msci-reclassification",
+      "update_of": "E1791",
+      "status": "verified",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/bursa-dan-valas/d-8804925/ihsg-loyo-sepekan-terakhir-kapitalisasi-pasar-sisa-rp-8-643-t"},
+        {"label": "Okezone", "url": "https://economy.okezone.com/read/2026/12/19/278/3260820/ihsg-sepekan-melemah-ke-5-191-kapitalisasi-pasar-turun-jadi-rp8-643-triliun"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261218102020-17-795305/breaking-ihsg-melesat-2-ini-penyebabnya"}
+      ],
+      "why_it_matters": "Shows the stock market is still near its post-MSCI lows even after a big one-day bounce; foreigners kept selling.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "Weekly wrap carried by detik, Okezone, Kontan, others on 19 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "MKT",
+      "event": "The rupiah closed at Rp18,413 per US dollar on 18 December, stronger by 35 points, leaving the week roughly flat; an analyst sees Rp18,410-18,460 on Monday 21 December.",
+      "key_numbers": "Spot Rp18,413 (+Rp35 / 0.19% from Rp18,448) · JISDOR Rp18,423 (unchanged vs 11 Dec) · analyst Ibrahim Assuaibi: Monday Rp18,410-18,460, weekly range Rp18,350-18,500, year-end Rp18,500-18,550 · drivers: eight tankers hit in 24 hours in Middle East, Fed hawkish comments (Hammack)",
+      "storyline": "rupiah",
+      "update_of": "E1792",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/rupiah-menguat-menjadi-rp-18413-per-dolar-as-simak-proyeksi-pekan-depan-1"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market"}
+      ],
+      "why_it_matters": "Imported goods, fuel and overseas tuition stay expensive while the rupiah sits above Rp18,400.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 0, "visual": 2, "fresh": 1, "rivals": 0},
+      "spreading_evidence": "Daily rupiah coverage across Kontan, CNBC, detik; not on a most-read list",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "BIZ",
+      "event": "Danantara COO and BP BUMN head Dony Oskaria said closing 512 BUMN subsidiaries could produce Rp22 trillion in savings and gains, with about 400 of roughly 650 entities already closed.",
+      "key_numbers": "512 entities targeted for closure by end-2026 · ~650 in streamlining program, ~400 already closed · Rp22 T projected gain (quote: \"Begitu ini saya tutup, untung Rp22 triliun\"; method not explained) · Pertamina merger of 3 downstream units ~US$1 B (~Rp15 T) in 6 months · BUMN net profit target 2026 Rp332 T, tax Rp650 T; 2030 target at least Rp400 T",
+      "storyline": "bumn-penutupan",
+      "update_of": "E1796",
+      "status": "verified",
+      "sources": [
+        {"label": "Bisnis.com", "url": "https://market.bisnis.com/read/20261218/192/2030778/danantara-tutup-512-perusahaan-bumn-potensi-untung-rp22-triliun"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261218180424-17-795504/danantara-pangkas-512-anak-cucu-bumn-bisa-hemat-dan-cuan-rp22-t"},
+        {"label": "Katadata", "url": "https://katadata.co.id/finansial/korporasi/6b26126f6338a/pemerintah-sebut-penutupan-400-bumn-berpotensi-hasilkan-untung-rp-22-triliun"}
+      ],
+      "why_it_matters": "A first claimed money figure for the BUMN shutdown drive, but it is a government claim with no stated method.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "Reported by CNBC, Bisnis and Katadata within hours; we already have a video on the storyline (16 Dec)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ECO",
+      "event": "Badan Gizi Nasional head Sudaryono said BGN cut the 2026 free-meals (MBG) budget by Rp20.35 trillion and returned the money to the state treasury.",
+      "key_numbers": "Cut Rp20.35 T (Rp20.24 T from school meal assistance component) · budget Rp229.75 T -> Rp209.40 T · measures: allocation changes, new SPPG partner incentive scheme, capped kitchen operating costs, closing inactive SPPG accounts · Kontan analyst: unclear if net saving or reallocation",
+      "storyline": "",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8803418/bgn-hemat-anggaran-mbg-rp-20-t-duitnya-balik-ke-kas-negara"},
+        {"label": "Katadata", "url": "https://katadata.co.id/berita/nasional/6b25f8a378443/bgn-pangkas-lagi-anggaran-mbg-rp-20-3-triliun"},
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/rupiah-menguat-menjadi-rp-18413-per-dolar-as-simak-proyeksi-pekan-depan-1"}
+      ],
+      "why_it_matters": "One of the biggest government programmes loses about 9% of its budget, which affects fiscal room and bond yields.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "Several outlets (detik, Katadata, Akurat, IDN Times)",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ECO",
+      "event": "Energy Minister Bahlil Lahadalia said at a BPH Migas press conference that he cannot yet confirm whether subsidised fuel prices will stay unchanged in 2027, saying the government is still calculating.",
+      "key_numbers": "No 2027 Pertalite/Solar price decided · quotes: global prices \"fluktuatif sekali\", adjustment \"dengan kondisi keuangan negara\" · earlier reports: government weighing Rp2,000/litre subsidy cut from 2027 (E1795) · Pertalite currently Rp10,000/l",
+      "storyline": "survival-mode",
+      "update_of": "E1795",
+      "status": "verified",
+      "sources": [
+        {"label": "Okezone", "url": "https://economy.okezone.com/read/2026/12/18/320/3260739/bahlil-belum-bisa-pastikan-harga-bbm-tak-naik-di-2027"},
+        {"label": "Suara.com", "url": "https://www.suara.com/bisnis/2026/12/18/175905/pertalite-dan-solar-naik-di-2027-bahlil-lagi-kita-hitung-semua-demi-kebaikan"}
+      ],
+      "why_it_matters": "Pertalite price directly changes monthly costs for motorbike and car owners; the minister has stopped ruling out a rise.",
+      "signals": {"spreading": 2, "wallet": 2, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 0},
+      "spreading_evidence": "detikFinance headline 'Bahlil Buka Suara soal Harga BBM Naik atau Tidak'; many outlets ran it",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "MKT",
+      "event": "OJK issued two new rules on handling troubled banks, extending the bank recovery period to a maximum of two years and letting troubled banks request LPS placement funds.",
+      "key_numbers": "Recovery period max 2 years (per Investor.id/VOI headlines) · POJK 22/2026 cited by one source · two rules issued 18 Dec · rule numbers and LPS conditions not verified",
+      "storyline": "",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "VOI", "url": "https://voi.id/ekonomi/606726/ojk-terbitkan-dua-aturan-baru-masa-penyehatan-bank-bermasalah-jadi-maksimal-dua-tahun"},
+        {"label": "Investor.id", "url": "https://investor.id/finance/466362/ojk-perpanjang-masa-penyehatan-bank-bermasalah-jadi-dua-tahun"},
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market"}
+      ],
+      "why_it_matters": "Sets how long a shaky bank can be nursed before resolution, relevant to depositors' confidence.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 0, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "GLB",
+      "event": "The Bank of Japan raised its policy rate to 1.5%, the highest in 31 years, while the Bank of England held at 4%.",
+      "key_numbers": "BoJ 1.25% -> 1.50% (7-2 vote), highest in 31 years · BoE 4.00% hold · gold +4% (CNBC video headline) · Fed sentiment cited as a risk",
+      "storyline": "rupiah",
+      "update_of": "E1794",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market"}
+      ],
+      "why_it_matters": "Higher Japanese rates can pull money out of emerging markets, including Indonesia; this is background for the rupiah.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 1, "visual": 1, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "GLB",
+      "event": "Anthropic (ANT) is due to join the Nasdaq-100 before the market opens on Monday 21 December.",
+      "key_numbers": "Effective before open 21 Dec · IPO price US$83 · first lock-up expired 15 Dec (~303 M shares)",
+      "storyline": "anthropic-ipo",
+      "update_of": "E1733",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Known event E1733 (not re-verified today)", "url": "https://www.cnbcindonesia.com/market"}
+      ],
+      "why_it_matters": "Index inclusion forces funds that track the Nasdaq-100 to buy the stock.",
+      "signals": {"spreading": 0, "wallet": 0, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Why IHSG jumped 2.57% on 18 Dec: Bloomberg Technoz article blocked (https://www.bloombergtechnoz.com/detail-news/131117/penyebab-ihsg-ditutup-menguat-2-57-terbaik-di-bursa-asia-market was a URL I edited; not fetched), cause unverified",
+    "OJK new bank-handling rules: POJK numbers and LPS conditions unverified (Investor.id fetch failed); also OJK 'tokenisasi saham' study and Rp440 T/year funding need seen only as CNBC headlines",
+    "BRI Rp140 interim dividend and Mandiri Rp12 T dividend, BEI 'Rp101 T foreign return' claim: headlines only, numbers not opened",
+    "Nothing found dated 19-20 Dec beyond weekly wraps; 20 Dec is a Sunday. Bisnis, antaranews and BPS pages not scanned. Nasdaq-100 date for Anthropic taken from known event E1733, not re-checked"
+  ]
+}
