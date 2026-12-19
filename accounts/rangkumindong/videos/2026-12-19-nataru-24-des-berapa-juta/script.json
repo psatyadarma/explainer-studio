@@ -1,0 +1,86 @@
+{
+ "direction": "[clear, friendly, brisk, neutral, no advice]",
+ "voice": "male:Pratama",
+ "format": "chapter_cut",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "source_chapter": "weekly/2026-12-19 ch07 (MINGGU DEPAN, 'Catat tanggalnya') + intro question i1. Kept: BNPB awas (g4), cuti bersama/Natal (g5), payoff 20,95 juta (g6), total + arus balik (g7). Dropped: truck limit (g2, cut for length 19 Dec), last week's check-in (g0) and the Yaqut verdict (g3, off-topic for a travel cut). Added: why Thursday (4-day run, calendar), arus balik 18,97 juta (same Kemenhub release, already in weekly claims) and the seperenam share (derived: 20,95 / 127,78).",
+ "storyline": null,
+ "part": null,
+ "events": [
+  "E1649",
+  "E1219",
+  "E1783"
+ ],
+ "title_card": "24 DES / BERAPA JUTA?",
+ "title_card_chip": "Kamis, 24 Des 2026",
+ "reveal": "20,95 juta orang (Kemenhub prediction, peak departure Thu 24 Dec). Held back to p1 (~82 % of runtime); counter on screen only from p1.",
+ "disclaimer": null,
+ "sensitivity_note": "LOW. All travel numbers are Kemenhub PREDICTIONS: always 'perkiraan'/'diperkirakan', never 'akan'. Trucks: 'dibatasi', not 'dilarang' (exceptions exist). BNPB 'awas' for 70 kabupaten/kota: attribute to BNPB. No travel advice ('jangan berangkat Kamis' etc.).",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, hooking]",
+   "text": "Kamis depan, diprediksi jadi satu hari paling padat di jalan."
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing]",
+   "text": "Berapa juta orang berangkat bareng?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear]",
+   "text": "Kenapa Kamis? 24 Desember cuti bersama. Jumat, Natal. Lalu Sabtu, Minggu.",
+   "say": "Kenapa Kamis? Dua puluh empat Desember, cuti bersama. Jumat, Natal. Lalu Sabtu, Minggu."
+  },
+  {
+   "id": "b2",
+   "tag": "[brisk]",
+   "text": "Buat banyak orang, empat hari libur berturut-turut. Banyak yang berangkat di hari pertama.",
+   "say": "Buat banyak orang, empat hari libur berturut-turut. Banyak yang berangkat di hari pertama."
+  },
+  {
+   "id": "b4",
+   "tag": "[serious]",
+   "text": "Cuacanya juga dicek. BNPB menetapkan status awas di 70 kabupaten dan kota.",
+   "say": "Cuacanya juga dicek. Be En Pe Be menetapkan status awas di tujuh puluh kabupaten dan kota."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning point]",
+   "text": "Tapi yang sering dilupakan: pulangnya."
+  },
+  {
+   "id": "t2",
+   "tag": "[clear]",
+   "text": "Puncak arus balik, Minggu 3 Januari. Perkiraan Kemenhub: 18,97 juta orang.",
+   "say": "Puncak arus balik, Minggu tiga Januari. Perkiraan Kemenhub: delapan belas koma sembilan tujuh juta orang."
+  },
+  {
+   "id": "p1",
+   "tag": "[building, payoff]",
+   "text": "Dan jawaban pertanyaan tadi. Kamis, 24 Desember: diperkirakan 20,95 juta orang. Dalam. Satu. Hari.",
+   "say": "Dan jawaban pertanyaan tadi. Kamis, dua puluh empat Desember: diperkirakan dua puluh koma sembilan lima juta orang. Dalam. Satu. Hari."
+  },
+  {
+   "id": "p2",
+   "tag": "[explaining]",
+   "text": "Kira-kira seperenam dari total 127,78 juta orang yang diperkirakan bepergian selama Nataru.",
+   "say": "Kira-kira seperenam, dari total seratus dua puluh tujuh koma tujuh delapan juta orang yang diperkirakan bepergian selama Nataru."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Kamu berangkat tanggal berapa, atau pilih di rumah aja? Komen."
+  }
+ ],
+ "hook_note": "Hook-critic PICK A = h1+h2 (unchanged). hook_b empty."
+}
