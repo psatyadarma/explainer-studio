@@ -367,3 +367,10 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Weekly #9 (12–18 Des, 8:18, YT only, folder weekly/2026-12-19): writer → FC 5 FIX (Puan misquote) → 9 chapter-builders → render 3×3 → editor READY (2 polish fixes). Fri closes not out at 16:15 → b4/b5 keep Thursday numbers labelled "Kamis". Sent ~16:20; Sat 07:00 news check + 07:40 default post wake-ups set.
 - Analyst: Kapolri 72 h IG 1,400 / 40.3% / hold 69.6%, YT 2,808 / 71.1%; Aceh otsus 24 h IG 1,408 / 45.6% / hold 64.5%, YT 779.
 - Sat 19 Dec: weekly #9 07:00 news check clean (no Fri closes found; "Kamis" kept) → default-posted 07:40 (job 95c0726f) for YT 08:00.
+
+## 2026-12-19 (Sat)
+- Sweeps 26 events (24 new). Ideas 5+3; light FC 3 FIX applied. No pick by 14:00 → default ⭐ #1: chapter cut of weekly #9 "Minggu Depan", Nataru 24 Des 20,95 juta (question_reveal, block subs, 51.9 s, no B).
+- Full FC 3 FIX (perkiraan wording, cuti bersama = ASN, "puncak hujan"); QA: −600 ms sub shift after the hook (snapped timing.json to cached STT) + tagline safe zone + 7 s hold → PASS on round 3.
+- User live "Ok post and add to list" ~18:08 → scheduled, live 19:00 (IG DhIK8W4oRKl · YT ve-_G2BV9fo). "add to list": no new blocked domains (inet.detik.com already allowed).
+- Weekly #9 YouTube upload hit Upload-Post's project-wide YouTube daily quota at 08:00; auto-retried, live ~16:52 WITA (YT omJZ25pwjJI). Check weekly job status after Sat 08:00 in future.
+- Analyst: Pertalite 24 h IG 151 / hold 76.2% / 32.4%; BUMN 72 h IG 128 / 38.4%.
