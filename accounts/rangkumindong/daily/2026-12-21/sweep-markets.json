@@ -1,0 +1,149 @@
+{
+  "area": "markets",
+  "run_date": "2026-12-21",
+  "checked": [
+    "detik finance /finansial (cached copy only to 12 Dec, stale)",
+    "CNBC Indonesia market (article page 18 Dec; most-read list not loaded)",
+    "Bisnis market (search snippets, 17-18 Dec)",
+    "Antara ekonomi (search only)",
+    "IHSG close and weekly recap 14-18 Dec",
+    "foreign net sell",
+    "rupiah and BI-Rate (RDG 16 Dec)",
+    "OJK/BEI actions (Supra Sekuritas)",
+    "BPS inflation Nov 2026",
+    "fuel price / Pertalite 2027",
+    "PHK (KSPI)",
+    "Danantara/BUMN closures",
+    "Brent / Middle East tankers",
+    "BEI holiday calendar",
+    "storyline searches: msci-reclassification, rupiah, survival-mode, bumn-penutupan, pengadaan-480t"
+  ],
+  "events": [
+    {
+      "date": "2026-12-18",
+      "category": "GLB",
+      "event": "Brent crude closed at US$90.02 per barrel on 18 December, up about 6% on the week and rebounded from four-month lows, after Iran reportedly attacked at least eight oil tankers in 24 hours around the Strait of Hormuz.",
+      "key_numbers": "Brent US$90.02 (18 Dec, +36 cents on the day) · +6.2% week of 15-18 Dec (Reuters, via Legawa); CNBC Indonesia/Refinitiv US$90.6 (+6.9%) · Brent US$89.66 on 17 Dec · low of US$82.61 early in the week · WTI US$81.25 · at least 8 tankers attacked in 24 hours · Hormuz carried about 20% of global oil and LNG before the war",
+      "storyline": "survival-mode",
+      "update_of": "E1601",
+      "status": "partial",
+      "sources": [
+        {"label": "Liputan6", "url": "https://liputan6.com/bisnis/read/8356910/harga-minyak-menguat-serangan-kapal-tanker-picu-kekhawatiran"},
+        {"label": "Legawa Kilas Ekonomi", "url": "https://legawa.com/ekonomi/kilas-ekonomi-20-desember-2026/"}
+      ],
+      "why_it_matters": "Oil back near US$90 raises the cost of the fuel subsidy and the pressure on the rupiah, just as the government decides 2027 Pertalite prices.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ECO",
+      "event": "Reports circulated that subsidised Pertalite could rise from Rp10,000 to Rp12,000 per litre in January 2027, while Energy Minister Bahlil Lahadalia said on 18 December that 2027 prices have not been decided and National Energy Council member Kholid Syeirazi proposed a gradual rise of Rp1,000-2,000.",
+      "key_numbers": "Pertalite Rp10,000 now, Rp12,000 in the proposal (+20%) · Biosolar Rp6,800 now, Rp8,800 in the proposal (about +30%) · subsidy bill reported to have risen from about Rp400 trillion to over Rp800 trillion (unverified) · Rp50,000 buys 5 litres now vs about 4.16 litres at Rp12,000 · prices fixed to end-2026 · Bakom 15 Dec: no discussion yet",
+      "storyline": "survival-mode",
+      "update_of": "E1820",
+      "status": "partial",
+      "sources": [
+        {"label": "Journalarta", "url": "https://journalarta.com/news/2026/12/19/harga-bbm-subsidi-2027-pertalite-12000/"},
+        {"label": "Semarang iNews", "url": "https://semarang.inews.id/read/734528/heboh-kabar-harga-bbm-pertalite-naik-awal-2027-ini-kata-bahlil"}
+      ],
+      "why_it_matters": "A Rp2,000 jump in Pertalite hits every motorbike rider and pushes up transport and food costs.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "several outlets carried Bahlil's 'belum dibahas' line, 17-19 Dec; no most-read list seen",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "MKT",
+      "event": "Analyst Ibrahim Assuaibi forecast the rupiah to trade at Rp18,350-18,500 per US dollar in the week of 21 December and possibly reach Rp18,500-18,550 by year-end, citing geopolitical uncertainty and US rate policy.",
+      "key_numbers": "Monday 21 Dec range Rp18,410-18,460 · week range Rp18,350-18,500 · year-end Rp18,500-18,550 · last close Rp18,413 (18 Dec, Bloomberg spot; JISDOR Rp18,423) · weakest close Rp18,448 on 17 Dec · DXY near 106",
+      "storyline": "rupiah",
+      "update_of": "E1817",
+      "status": "partial",
+      "sources": [
+        {"label": "IDX Channel", "url": "https://www.idxchannel.com/market-news/rupiah-diproyeksi-melemah-ke-rp18500-pekan-depan-ini-faktor-pemicunya"},
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-berpotensi-technical-rebound-ini-sentimen-rekomendasi-saham-senin-2112"}
+      ],
+      "why_it_matters": "A weaker rupiah makes imported goods, fuel and overseas travel costlier into the year-end holidays.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "MKT",
+      "event": "Analysts said the IHSG's 2.57% jump on 18 December looks like a technical rebound rather than a confirmed reversal, with foreign investors still heavy net sellers for the year.",
+      "key_numbers": "IHSG 5,191.50 (18 Dec, +130.22 pts, +2.57%) · week range 5,029-5,246 · support 5,120-5,150 then 5,000-5,050 · resistance 5,250-5,300 · market cap Rp8,643 trillion · foreign net sell Rp1.35 trillion on the week · YTD foreign net sell about Rp105.97 trillion (BEI data; Kontan says about Rp133 trillion in the regular market)",
+      "storyline": "msci-reclassification",
+      "update_of": "E1816",
+      "status": "partial",
+      "sources": [
+        {"label": "Kontan", "url": "https://investasi.kontan.co.id/news/ihsg-berpotensi-technical-rebound-ini-sentimen-rekomendasi-saham-senin-2112"},
+        {"label": "Legawa Kilas Ekonomi", "url": "https://legawa.com/ekonomi/kilas-ekonomi-20-desember-2026/"},
+        {"label": "Detik Finance", "url": "https://finance.detik.com/bursa-dan-valas/d-8804925/ihsg-loyo-sepekan-terakhir-kapitalisasi-pasar-sisa-rp-8-643-t"}
+      ],
+      "why_it_matters": "Whether the rebound holds decides if small investors' portfolios keep shrinking into year-end.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "MKT",
+      "event": "The IDX (BEI) will be closed on 24, 25 and 31 December, with 30 December the last trading day of 2026 and 4 January 2027 the first trading day of the new year.",
+      "key_numbers": "Closed 24 Dec (cuti bersama), 25 Dec, 31 Dec · last trading day Wed 30 Dec · first trading day Mon 4 Jan 2027 · 5 Jan 2027 holiday (Isra Mikraj)",
+      "storyline": "",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Ajaib", "url": "https://ajaib.co.id/belajar/berita/jadwal-libur-bursa-desember-2026"},
+        {"label": "Kontan", "url": "https://stocksetup.kontan.co.id/news/jadwal-libur-perdagangan-bei-pada-natal-dan-tahun-baru-2026-cek-pembukaan-2027"}
+      ],
+      "why_it_matters": "Investors have only four trading days left (21-23 and 30 Dec) to rebalance before the year closes.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 2, "rivals": 0},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "ECO",
+      "event": "KSPI's cutoff for its 2026 layoff (PHK) count is 25 December, with Said Iqbal expecting the total to approach 100,000 workers, against Kemnaker's figure of about 80,000 for January-November.",
+      "key_numbers": "KSPI about 89,000 as of 7 Dec (about 70,000 Jan-Jun + about 19,000 Jul-7 Dec) · projection nearly 100,000 by 25 Dec · Kemnaker over 50,000 Jan-Jun, about 80,000 Jan-Nov · KSPI data is provisional questionnaire data from company unions",
+      "storyline": "survival-mode",
+      "update_of": "E1490",
+      "status": "upcoming",
+      "sources": [
+        {"label": "Viva", "url": "https://www.viva.co.id/bisnis/1949059-kspi-prediksi-hampir-100-ribu-buruh-kena-phk-sepanjang-2026-ini-rinciannya"},
+        {"label": "Detik Finance", "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8787794/100-ribu-buruh-diprediksi-kena-phk-tahun-ini"}
+      ],
+      "why_it_matters": "The gap between union and government layoff counts shows how hard it is to know how many people have lost their jobs.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 1, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "GLB",
+      "event": "The US releases November PCE inflation on 23 December, with markets watching for signs on whether the Fed will keep raising rates in 2027.",
+      "key_numbers": "PCE expected flat m/m after +0.3% in October · core PCE +0.2% expected · personal income and spending +0.3% each · Fed funds 4.00-4.25% after the 9 Dec hike · US markets close early 24 Dec and closed 25 Dec",
+      "storyline": "rupiah",
+      "update_of": "",
+      "status": "upcoming",
+      "sources": [
+        {"label": "TPFx", "url": "https://www.tpfx.co.id/jurnal/weekly-review-dan-outlook-21-25-desember-2026/"}
+      ],
+      "why_it_matters": "A hot US inflation print would strengthen the dollar and add pressure on the rupiah near Rp18,500.",
+      "signals": {"spreading": 0, "wallet": 1, "surprise": 0, "visual": 0, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "Section pages: the detik finance cache stopped at 12 Dec and CNBC's most-read list did not load, so spreading signals are mostly 1/0; no Sunday or Monday 21 Dec morning headlines seen.",
+    "BI-Rate framing conflicts: Legawa says the 16 Dec hike to 6.25% was the second in a row and 150 bp in 2026, while IDN Times says the fifth hike of 2026; not verified, check before any video.",
+    "YTD foreign net sell differs: Rp105.97 trillion (BEI) vs about Rp133 trillion (Kontan, regular market); Brent weekly gain is 5-6.9% by source.",
+    "BPS December inflation release date (early January 2027) and the Danantara DSI fee announcement (E1248) not confirmed.",
+    "The Rp12,000 Pertalite figure is single-source (Journalarta) and not an official proposal; the Rp400 to Rp800 trillion subsidy figure is unverified."
+  ]
+}

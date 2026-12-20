@@ -1,0 +1,96 @@
+{
+  "area": "business",
+  "run_date": "2026-12-21",
+  "checked": ["detik inet (section page)", "CNBC Indonesia tech (section page)", "Komdigi terbaru (search)", "katadata digital (via article)", "storyline searches: anthropic-ipo, nvidia-huang-probe, crypto-hacks, online-scams, chip-ram-prices, telco-ai-tokens", "watch list found: Komdigi rules, data leaks/ransomware, chips/AI data centres, consumer tech prices", "watch list not found: GoTo/Grab/Shopee shutdowns or funding, Coretax/INAPas/SATUSEHAT, app outages"],
+  "events": [
+    {
+      "date": "2026-12-18",
+      "category": "TECH",
+      "event": "The US Commerce Department added 47 companies to its Entity List, including two Indonesian firms, PT Megaspeed International Indonesia and PT Novagate Cloud Indonesia, over suspected diversion of advanced computing (Nvidia chips) to end users of US concern.",
+      "key_numbers": "47 companies in 12 countries/regions · 2 Indonesian entities (Megaspeed International Indonesia, Novagate Cloud Indonesia) · rule effective 18 Dec 2026 · Megaspeed's Singapore parent listed in late Nov",
+      "storyline": "nvidia-huang-probe",
+      "update_of": "E1547",
+      "status": "verified",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/research/20261219043729-128-795570/as-blacklist-47-perusahaan-megaspeed-indonesia-masuk-daftar-hitam"},
+        {"label": "CNN Indonesia", "url": "https://www.cnnindonesia.com/internasional/20261219084316-134-1440737/as-blacklist-47-perusahaan-megaspeed-indonesia-masuk-daftar"}
+      ],
+      "why_it_matters": "The Nvidia chip-diversion scandal now has Indonesian companies on the US blacklist, raising questions about Indonesia's data-centre and AI ambitions.",
+      "signals": {"spreading": 1, "wallet": 0, "surprise": 2, "visual": 1, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Covered by CNBC Indonesia, CNN Indonesia, Kontan; detikInet headline on 20-21 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "GLB",
+      "event": "Banks and financial institutions in Malaysia capped DuitNow Transfer, DuitNow QR and instant transfers at RM10,000 per transaction after the National Security Council raised the national cyber threat level from moderate to alert.",
+      "key_numbers": "RM10,000 per transaction (about Rp44 million) · threat level raised moderate to alert · effective immediately, until further notice · covers retail and corporate customers · alternatives: IBG, RENTAS",
+      "storyline": "crypto-hacks",
+      "update_of": "",
+      "status": "verified",
+      "sources": [
+        {"label": "detikFinance", "url": "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa"},
+        {"label": "ANTARA", "url": "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi"}
+      ],
+      "why_it_matters": "A neighbouring country throttled its payment rails over cyber risk, a signal for Indonesian users and banks amid the rise in ransomware here.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 2, "visual": 2, "fresh": 2, "rivals": 2},
+      "spreading_evidence": "Reported by detik, ANTARA, Inilah, CNBC Indonesia tech page on 20 Dec",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "TECH",
+      "event": "CNBC Indonesia reported, citing IDC, that global PC shipments fell to 62.7 million units in Q3 2026 and that laptop sellers in Indonesia are struggling as memory costs keep PC prices high.",
+      "key_numbers": "62.7 million PCs shipped in Q3 2026 · down 9.1% vs Q2 · down 20.1% year on year · IDC: prices stay high and may worsen for several quarters",
+      "storyline": "chip-ram-prices",
+      "update_of": "E1834",
+      "status": "partial",
+      "sources": [
+        {"label": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/tech/20261220160700-37-795758/komputer-tidak-laku-pedagang-sengsara-jualan-laptop-makin-susah"}
+      ],
+      "why_it_matters": "Anyone planning to buy a laptop or phone in 2027 faces higher prices because of the RAM shortage.",
+      "signals": {"spreading": 1, "wallet": 2, "surprise": 1, "visual": 2, "fresh": 2, "rivals": 1},
+      "spreading_evidence": "CNBC Indonesia tech front page 20 Dec; recurring series since Jan",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "TECH",
+      "event": "Katadata compiled Indonesia's 2026 cyber incidents (Bank Jambi, FORE Kopi, Mekari, Biznet Gio, Sushi Tei, FTL Gym) citing Cyble data that ransomware incidents in Indonesia reached 56 by 23 November versus 30 in all of 2025.",
+      "key_numbers": "56 ransomware incidents Jan-23 Nov 2026 vs 30 in 2025 · government agencies most targeted (9) · Bank Jambi 6,609 accounts, Rp144.82 billion loss · FORE 5.7 million accounts exposed · BSSN 278 advisories, 232 critical/high",
+      "storyline": "crypto-hacks",
+      "update_of": "E1806",
+      "status": "partial",
+      "sources": [
+        {"label": "Katadata", "url": "https://katadata.co.id/digital/teknologi/6b20e36645f3c/deretan-serangan-siber-di-indonesia-ftl-gym-bank-jambi-mekari-hingga-biznet"}
+      ],
+      "why_it_matters": "Ransomware attacks on Indonesian companies nearly doubled in a year, and customer data at everyday brands is at risk.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 1, "visual": 2, "fresh": 0, "rivals": 1},
+      "spreading_evidence": "",
+      "sensitivity": "normal"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "TECH",
+      "event": "CNBC Indonesia highlighted a Komdigi rule (Permenkomdigi 7/2026) under which mobile operators must block numbers suspected of fraud within 24 hours of a Komdigi request, with public reports via AduanNomor.id.",
+      "key_numbers": "block within 1x24 hours of Komdigi request · AduanNomor.id: 103,940 reports (15,292 scam, 17,631 impersonation, 19,422 extortion) · 67,578 online-fraud contents handled 20 Oct 2024-19 Nov 2026",
+      "storyline": "online-scams",
+      "update_of": "",
+      "status": "partial",
+      "sources": [
+        {"label": "Uzone.id", "url": "https://uzone.id/nomor-hp-penipu-bisa-diblokir-1x24-jam-ini-cara-lapor-ke-komdigi"}
+      ],
+      "why_it_matters": "Ordinary users can report scam numbers and get them blocked, but the 24-hour clock only starts after verification.",
+      "signals": {"spreading": 1, "wallet": 1, "surprise": 0, "visual": 1, "fresh": 1, "rivals": 0},
+      "spreading_evidence": "CNBC Indonesia tech front page 20 Dec",
+      "sensitivity": "normal"
+    }
+  ],
+  "gaps": [
+    "CNBC Indonesia 20 Dec headline on the 24-hour number-block rule not opened directly; figures taken from the 7 Dec Uzone article, and the rule dates from January 2026, so it may not be a genuinely new development.",
+    "detikInet 'Plh Dirjen Pengawasan Ruang Digital' headline: the article found was dated Nov 2024, so it was skipped; check whether a new appointment happened this week.",
+    "Telkom SEC/DOJ probe and Anthropic Nasdaq-100 entry (21 Dec) already known (E1774, E1805); no new numbers found.",
+    "No Indonesian startup or e-commerce news (GoTo, Grab, Shopee) surfaced in headlines; Achmad Zaky 'startups founders left' piece was not opened.",
+    "The 15-apps mobile-banking theft story recurs monthly on CNBC Indonesia and was treated as recycled content."
+  ]
+}
