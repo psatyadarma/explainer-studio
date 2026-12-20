@@ -374,3 +374,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - User live "Ok post and add to list" ~18:08 → scheduled, live 19:00 (IG DhIK8W4oRKl · YT ve-_G2BV9fo). "add to list": no new blocked domains (inet.detik.com already allowed).
 - Weekly #9 YouTube upload hit Upload-Post's project-wide YouTube daily quota at 08:00; auto-retried, live ~16:52 WITA (YT omJZ25pwjJI). Check weekly job status after Sat 08:00 in future.
 - Analyst: Pertalite 24 h IG 151 / hold 76.2% / 32.4%; BUMN 72 h IG 128 / 38.4%.
+
+### 2026-12-20 (Sun)
+- Sweeps 9/7/7/8 events, merged 27 new. Ideas: 5 + 3 runner-ups (Minggu Depan); light FC 2 FIX applied. No pick → default ⭐ #1 at 14:00.
+- User early "Ok to post ok to add to list" → bloombergtechnoz.com added to the WebFetch allowlist. User asked about permission prompts: mostly typed URLs on already-allowed sites (cnbcindonesia, idntimes); stockanalysis.com offered.
+- #63 Minggu Depan 21–27 Des "Mau mudik minggu ini? Ada tanggal yang lebih murah." (diskon tol 30% 21–22 Des; Oppo dropped, unconfirmed; question_reveal, block subs, 76.8 s; FC 1 FIX (Yaqut denial) + QA PASS after 1 sync FIX, SUB_LEAD 0.03 with timing.json set from transcript). Scheduled 14:32, live 19:00 (IG DhKvwZPBfPH · YT X7u6A2DECxE).
+- Analyst W51 review (reviews/2026-W51.md): IG 4,472 / YT 7,906 views on 5 dailies; 21–27 Dec schedule applied at 19:00 (12:30 Tue test, standard+block default and skipping weekly 26 Dec await the user's yes).
