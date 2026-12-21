@@ -1,0 +1,354 @@
+{
+ "area": "business",
+ "run_date": "2026-12-22",
+ "checked": [
+  "CNBC Indonesia tech (stored copy 21 Dec)",
+  "detikInet business/news/security",
+  "CNN Indonesia telekomunikasi",
+  "Bisnis telekomunikasi",
+  "katadata (search only)",
+  "dailysocial (search only)",
+  "watch: Komdigi, outages, e-commerce, scams, data leaks, AI/chips, telco, government digital services, startups, consumer prices",
+  "storylines: nvidia-huang-probe, anthropic-ipo, chip-ram-prices, telco-ai-tokens, online-scams, crypto-hacks"
+ ],
+ "events": [
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "Indonesian influencers selling Chinese goods by TikTok live shopping straight from factories and warehouses in China drew a government response: UMKM Minister Maman Abdurrahman said TikTok took down the reported streams and rules would be discussed, and Komdigi said it is still studying the matter.",
+   "key_numbers": "at least 3 influencer accounts taken down · no rule yet bans promoting Chinese products this way (minister, 18 Dec) · US$100 minimum per transaction for cross-border e-commerce imports · Komdigi response 21 Dec",
+   "storyline": "ecommerce-seller-rules",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/law-and-policy/d-8807184/marak-influencer-live-shopping-dari-pabrik-china-ini-kata-komdigi"
+    },
+    {
+     "label": "IDN Times",
+     "url": "https://www.idntimes.com/business/economy/heboh-influencer-live-tiktok-jual-produk-china-menteri-umkm-respons-00-3m8tp-sfrf8z"
+    },
+    {
+     "label": "Pontianak Post",
+     "url": "https://pontianakpost.jawapos.com/ekonomi/2612190008/tiktok-hapus-akun-influencer-indonesia-jualan-langsung-dari-pabrik-china-pemerintah-lakukan-hal-ini"
+    }
+   ],
+   "why_it_matters": "Local sellers and small producers face competition that buyers can order from their phones.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "viral on social media; covered by detik, CNBC Indonesia, IDN Times, Jawa Pos group",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "Google services including Search, Gmail, Drive and Gemini were disrupted for Indonesian users on Monday afternoon, with no explanation from Google at the time of reporting.",
+   "key_numbers": "Downdetector Indonesia at 16:45 WIB: Search nearly 1,300 reports · Gmail 200+ · Drive about 90 · Gemini about 80 · Sheets 48 · YouTube 36 · Docs 24",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261221171128-185-1441508/daftar-layanan-google-down-dan-tak-bisa-diakses-gmail-hingga-youtube"
+    },
+    {
+     "label": "Kompas (search result)",
+     "url": "https://tekno.kompas.com/read/2026/12/21/16543697/layanan-google-down-senin-sore-gmail-gemini-search-dan-drive-tidak-bisa-diakses"
+    }
+   ],
+   "why_it_matters": "Many people's work and school run on Google services; it follows the 14 December Meta and Azure outages.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "widely covered; users complaining on X and Threads",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "DJP said digital-economy tax receipts, including VAT collected by foreign and domestic online platforms (PMSE), reached Rp61.84 trillion as of 30 November 2026.",
+   "key_numbers": "total Rp61,84 T · PMSE VAT Rp47,46 T · government procurement (SIPP) Rp6,51 T · fintech Rp5,61 T · crypto Rp2,26 T · 280 PMSE collectors appointed, 253 remitting · PMSE VAT Jan-Nov 2026 Rp11,79 T vs Rp10,32 T full-year 2025",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/21/153209/setoran-pajak-ekonomi-digital-tembus-rp6184-triliun-siapa-paling-banyak-bayar"
+    },
+    {
+     "label": "IDXChannel",
+     "url": "https://www.idxchannel.com/economics/pajak-ekonomi-digital-capai-rp6184-triliun-setoran-pmse-rp4746-triliun"
+    }
+   ],
+   "why_it_matters": "Netflix-style subscriptions and app purchases carry VAT that goes to the state.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by several outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "TECH",
+   "event": "Lawmakers and industry figures debated a proposal to close licensed online lenders (pindar), with critics warning borrowers could turn to loan sharks or illegal lenders.",
+   "key_numbers": "outstanding Rp106,16 T as of October 2026, +14.25% yoy · 33.54% to UMKM · TWP90 default rate 5.93% in Oct 2026 vs 5.36% in Sep 2026 (2.82% in Sep 2025) · informal lenders up to 20% interest per day (Celios example)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/dpr-wacanakan-tutup-pindar-ojk-ungkap-pembiayaan-tembus-rp-106-triliun"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/20/110941/pindar-ditutup-masyarakat-dinilai-bisa-kembali-ke-rentenir"
+    }
+   ],
+   "why_it_matters": "Millions borrow from these apps, and default rates have roughly doubled in about a year.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by Kontan, Suara, Investor.id, CNBC Indonesia on 20-21 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-19",
+   "category": "TECH",
+   "event": "Komdigi opened national monitoring posts for the Christmas and New Year holidays and told mobile operators to fix network disruptions within three hours at most.",
+   "key_numbers": "11 posts, 18 Dec 2026 - 6 Jan 2027 · repair limit 3 hours, ideally 1 hour · 1,746 priority points · 156 mobile BTS · communication traffic up about 14-15% · 127.78 million travellers (44.49% of population)",
+   "storyline": "telco-ai-tokens",
+   "update_of": "E1660",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/teknologi/2612190160/komdigi-buka-11-posko-nataru-operator-diminta-tangani-gangguan-jaringan-maksimal-3-jam?page=all"
+    },
+    {
+     "label": "Uzone",
+     "url": "https://uzone.id/libur-nataru-komdigi-minta-operator-atasi-gangguan-maksimal-3-jam"
+    }
+   ],
+   "why_it_matters": "Holiday travellers depend on mobile signal for maps, payments and tickets.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "TECH",
+   "event": "Users of Surge's cheap home-internet service Internet Rakyat complained of late or missing modems, outages and unclear refunds, and its Google Play rating fell to 2 stars.",
+   "key_numbers": "Rp100,000 per month, up to 100 Mbps (fixed wireless) · rating 2.1 on 10 Dec, then 2 of 5 · 1 million+ downloads · one user waited 3 weeks for installation · company had not responded",
+   "storyline": "telco-ai-tokens",
+   "update_of": "E1661",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261218/101/2030651/rating-internet-rakyat-turun-jadi-2-bintang-masalah-modem-hingga-sulit-refund"
+    }
+   ],
+   "why_it_matters": "People who paid for the advertised cheap internet may not be getting it.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "four Bisnis articles on 18 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-17",
+   "category": "TECH",
+   "event": "Booking.com warned that a third-party identity-verification provider was breached, exposing data from ID documents and verification images.",
+   "key_numbers": "number affected not disclosed · provider not named · Booking.com says its own systems were not affected",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data"
+    },
+    {
+     "label": "detikInet (headline)",
+     "url": "https://inet.detik.com/security/d-8803190/jelang-libur-nataru-data-paspor-pengguna-booking-com-terancam-bocor"
+    }
+   ],
+   "why_it_matters": "Holiday bookers who uploaded passports should watch for phishing.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 0,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "Nvidia CEO Jensen Huang apologised to employees in a year-end note and promised tighter control over how the company protects its technology.",
+   "key_numbers": "note sent 21 Dec US time · Huang stepped down 11 Nov and returned 11 days later · $1 salary through fiscal 2028 · testified before Congress 3 times in December",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1778",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg"
+    },
+    {
+     "label": "Bloomberg (headline)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in"
+    }
+   ],
+   "why_it_matters": "The boss of the leading AI chip maker is publicly admitting fault.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by Bloomberg, CNBC, NBC, The National",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "Singapore appointed an inspector to look into Megaspeed, the distributor at the centre of the US chip-diversion case.",
+   "key_numbers": "appointed 21 Dec · Megaspeed's Indonesian unit was added to the US Entity List on 18 Dec",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1857",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg"
+    }
+   ],
+   "why_it_matters": "The same network has a company in Indonesia under US sanctions.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "The US House was due to vote on a chip export-control package that the Senate passed unanimously on 20 December; the result was not found at the time of the sweep.",
+   "key_numbers": "Senate passage 20 Dec · needs two-thirds in the House · bans top chips such as Blackwell to China · H200-class licensable with 15 days' notice to Congress · combines AI OVERWATCH, Chip Security and MATCH Acts",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1831",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+   ],
+   "why_it_matters": "It would reshape who can get AI chips, including data centres in Southeast Asia.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by ABC, Yahoo, Quartz, The National",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "Anthropic shares fell sharply on their first day in the Nasdaq-100, after a record close on 18 December; closing price not confirmed.",
+   "key_numbers": "Friday record close US$155.07 · intraday low US$136.66 (about -12%) · US$139.35 (-10.1%) at 10:49 ET · about US$144.7 (-7%) around 13:00 ET · market value about US$1.86 T at -10% vs US$2.07 T Friday · up to 303 million shares newly eligible for sale",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1805",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/anthropic-worst-day-since-ipo-below-2-trillion/"
+    },
+    {
+     "label": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/21/why-anthropic-stock-is-down-today/"
+    },
+    {
+     "label": "PiQ Markets",
+     "url": "https://piqmarkets.com/story/anthropic-falls-11-in-nasdaq-100-debut-after-claude-restrictions-backlash"
+    }
+   ],
+   "why_it_matters": "Roughly US$200 billion of value vanished in hours from a hyped AI stock.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by Bloomberg, Motley Fool and market sites",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "US House vote on chip export bills (21 Dec US time): result not found; check before using.",
+  "Anthropic 21 Dec closing price not found; use only after checking.",
+  "Google outage: cause and recovery time not found.",
+  "Four CNBC Indonesia article fetches were refused (unanswered permission prompt), see blocked-domains.txt.",
+  "No new Indonesian startup, GoTo/Grab/Shopee, Coretax/INAPas or HP/RAM price development found for 20-22 Dec.",
+  "Popular lists for CNBC/CNN/Bisnis tech gave little or no spreading signal."
+ ]
+}

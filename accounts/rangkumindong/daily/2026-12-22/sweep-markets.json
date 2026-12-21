@@ -1,0 +1,327 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-22",
+ "checked": [
+  "CNBC Indonesia market/news (article pages; most-read not loaded)",
+  "detik finance (article pages)",
+  "Bisnis market (article pages, Terpopuler)",
+  "Antara ekonomi (search)",
+  "IHSG close, foreign net sell",
+  "rupiah, BI rate",
+  "OJK/BEI (no new item beyond known)",
+  "APBN/tax, fuel prices, food prices",
+  "MSCI",
+  "trade/tariffs, oil",
+  "Danantara/BUMN, dividends",
+  "PHK, UMP (nothing new)",
+  "storyline searches: msci-reclassification, rupiah, survival-mode, bumn-penutupan, pengadaan-480t"
+ ],
+ "events": [
+  {
+   "date": "2026-12-21",
+   "category": "ECO",
+   "event": "President Prabowo gathered economic ministers and the Bank Indonesia governor at Hambalang on 21 December to discuss 2027 energy subsidy and compensation policy, including possible changes to subsidised fuel prices, with no decision announced.",
+   "key_numbers": "ICP average US$95/barrel vs US$70 assumed in APBN 2026 (Bahlil, 18 Dec) · subsidy and compensation burden up from about Rp400 trillion to Rp800 trillion (detikFinance) · reported, unconfirmed option: Pertalite about +20%, Solar about +30% · official status: 'sedang dilaporkan, sedang dibahas'",
+   "storyline": "survival-mode",
+   "update_of": "E1843",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261221151937-4-796040/prabowo-panggil-menteri-menteri-ke-hambalang-bahas-bbm-subsidi-2027"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/energi/d-8807643/prabowo-gelar-ratas-di-hambalang-bahas-bbm-subsidi-2027"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/21/192440/presiden-kumpulkan-sejumlah-menteri-di-hambalang-akan-naikkan-harga-pertalite"
+    }
+   ],
+   "why_it_matters": "Any change to Pertalite or Solar prices hits daily transport and food costs for most households.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "carried by CNBC, detik, Katadata, Antara, Okezone and Suara on 21 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "ECO",
+   "event": "Tapioca flour prices have more than doubled this year; Vice President Amran Sulaiman asked industry to be patient while cassava output rises, and the Deputy Trade Minister said imports are not closed but regulated.",
+   "key_numbers": "Tapioca about Rp8,000/kg early 2026 to Rp18,000-23,000/kg in December (+125% to +188%, Viva) · Suara: Rp7,000-10,000 to Rp16,000-24,000/kg · 25 kg sack Rp180,000 to Rp575,000 · cassava at farmgate Rp500-700/kg to about Rp3,000/kg · Pasar Anyar Tangerang Rp5,000 to Rp12,500 per 500 g · imports governed by Permendag 31/2025",
+   "storyline": "survival-mode",
+   "update_of": "E0629",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261221152846-92-1441455/wamendag-soal-harga-tapioka-mahal-impor-tak-ditutup-tapi-diatur"
+    },
+    {
+     "label": "Viva",
+     "url": "https://www.viva.co.id/bisnis/1951760-industri-tapioka-keluhkan-harga-singkong-amran-sabar-sedikit-ini-membuat-petani-sejahtera"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/21/082208/5-penyebab-harga-tepung-tapioka-naik-tajam-di-akhir-2026"
+    }
+   ],
+   "why_it_matters": "Tapioca is in cilok, pempek, bakso and many UMKM snacks, so prices or portions change for buyers and sellers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by CNN Indonesia, Bisnis, Kompas, Suara and Viva on 20-21 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "ECO",
+   "event": "Staple food prices rose ahead of Christmas and New Year, with 13 of 16 monitored items up over the past month, led by chillies, while the government said supplies are secure.",
+   "key_numbers": "13 of 16 items up, 3 down (20 Nov-21 Dec) · large red chilli Rp57,577 to Rp75,518/kg (+31%) · curly red chilli Rp67,278 to Rp81,812/kg (+21%) · bird's eye chilli Rp79,920/kg · medium rice Rp14,060/kg · premium rice Rp15,737/kg",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Databoks Katadata",
+     "url": "https://databoks.katadata.co.id/ekonomi-makro/statistik/6b28eb632db66/harga-bahan-pangan-naik-jelang-nataru-21-desember-2026"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8808338/pemerintah-jamin-pangan-nataru-aman-akui-harga-cabai-beras-naik"
+    }
+   ],
+   "why_it_matters": "Holiday cooking costs more, especially anything using chilli.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "ECO",
+   "event": "The government said Indonesia secured two trade deals in a week: a protocol with the US capping additional tariffs at 18% and European Parliament approval of the IEU-CEPA, targeted to apply provisionally from 1 January 2027.",
+   "key_numbers": "US protocol signed 15 Dec · additional tariff cap 18% (reciprocal tariff was 32% in Apr 2025, 19% in Feb 2026) · EU Parliament approved 16 Dec · 90.4% of Indonesian tariff lines at 0% from day one · exports to EU projected +30% in 2027 vs no deal · GSP ends 31 Dec 2026 · US trade surplus US$15.95 billion (Jan-Oct 2026)",
+   "storyline": "",
+   "update_of": "E1034",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261221063709-4-795810/prabowo-amankan-dua-kesepakatan-dagang-besar-ini-manfaatnya-bagi-ri"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8357064/indonesia-kantongi-kesepakatan-dagang-dengan-as-dan-uni-eropa-dalam-sepekan"
+    }
+   ],
+   "why_it_matters": "Cheaper access to Europe can support jobs in textiles, footwear, palm oil and fisheries.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "ECO",
+   "event": "The Trade Ministry published three regulations requiring coal, palm oil and ferroalloy exports to go through PT Danantara Sumberdaya Indonesia (DSI) and its NADI portal from 1 January 2027.",
+   "key_numbers": "Permendag 36 (coal), 37 (palm oil), 38 (ferroalloys) of 2026, enacted 16 Dec · mandatory from 1 Jan 2027 · about 110 exporters and 500+ sales contracts in two trials · extended trial 15-31 Dec · socialisation 22 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Indoposco",
+     "url": "https://indoposco.id/2026/12/21/kementerian-perdagangan-terbitkan-3-permendag-baru-ini-penjelasan-mendag/"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://cnbcindonesia.com/news/20261221084440-4-795852/jalan-1-januari-2027-110-eksportir-sudah-uji-coba-sistem-nadi-pt-dsi"
+    }
+   ],
+   "why_it_matters": "Indonesia's biggest export commodities will pass through one state gatekeeper, which affects export earnings, the rupiah and palm farmers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "MKT",
+   "event": "The IHSG closed almost flat at 5,191.83 on 21 December, up 0.33 points, with thin trading and foreign investors net sellers led by BBRI.",
+   "key_numbers": "IHSG 5,191.83 (+0.33 pts, +0.01%) · range 5,161-5,205 · foreign net sell Rp238.13 billion · BBRI net sold Rp175.45 billion, MDKA Rp129.44 billion, SRTG Rp119.12 billion · value Rp5.5-5.7 trillion · 197 down, 151 up",
+   "storyline": "msci-reclassification",
+   "update_of": "E1816",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/asing-net-sell-rp-238-miliar-simak-saham-yang-banyak-dijual-asing-senin-2112"
+    },
+    {
+     "label": "Viva",
+     "url": "https://www.viva.co.id/bisnis/1952011-ihsg-ditutup-menguat-tipis-ke-5191-saham-bank-mandiri-hingga-astra-jadi-penopang"
+    }
+   ],
+   "why_it_matters": "Very low turnover shows investors are holding back into the year-end.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "MKT",
+   "event": "The rupiah closed slightly stronger at Rp18,402 per US dollar on 21 December, helped by global risk appetite.",
+   "key_numbers": "Rp18,402/US$ (+11 pts, +0.06%) · previous close Rp18,413 (18 Dec)",
+   "storyline": "rupiah",
+   "update_of": "E1817",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://cnnindonesia.com/ekonomi/20261221160102-78-1441479/rupiah-ditutup-menguat-ke-rp18402-per-dolar-as-sore-ini"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-balik-arah-dan-ditutup-menguat-ke-rp-18402-per-dolar-as-hari-ini-2112"
+    }
+   ],
+   "why_it_matters": "The rupiah level drives import, fuel and travel costs.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "GLB",
+   "event": "Brent crude rose to US$90.50 a barrel on 21 December after its first weekly gain in three weeks, on Iranian attacks on tankers and Houthi attacks on Saudi Arabia.",
+   "key_numbers": "Brent US$90.50 (+0.53%, 01:16 GMT) · WTI US$81.19 · previous week Brent about +6%, WTI more than +5%",
+   "storyline": "survival-mode",
+   "update_of": "E1842",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://internasional.kontan.co.id/news/harga-minyak-brent-tembus-us-90-per-barel-senin-2112-ini-pemicunya"
+    }
+   ],
+   "why_it_matters": "Higher oil raises the fuel subsidy bill just as 2027 fuel prices are being discussed.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "BIZ",
+   "event": "Bank BRI (BBRI) declared an interim dividend for 2026 of Rp140 per share.",
+   "key_numbers": "Rp140/share · total Rp21.09 trillion · cum date 30 Dec 2026 · payment 15 Jan 2027",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8806825/dewa-pacu-produksi-aali-ekspansi-dan-bbri-tebar-dividen"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://finansial.bisnis.com/read/20261218/90/2030663/bri-bbri-bagikan-dividen-rp140-per-saham-cek-jadwalnya"
+    }
+   ],
+   "why_it_matters": "BBRI is one of the most widely held stocks among retail investors.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "BIZ",
+   "event": "BP BUMN head Dony Oskaria projected combined BUMN net profit of Rp332 trillion for 2026 and said 400 entities had been closed so far.",
+   "key_numbers": "2026 BUMN profit Rp332 trillion (projection) · tax contribution Rp650 trillion · 400 closed of 512 targeted by end-2026 · about Rp22 trillion profit gain from closures · 2030 target at least Rp400 trillion",
+   "storyline": "bumn-penutupan",
+   "update_of": "E1818",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261221/192/2031091/dony-oskaria-proyeksi-laba-bersih-bumn-tembus-rp332-triliun-pada-2026"
+    }
+   ],
+   "why_it_matters": "Shows whether closing state-company subsidiaries is paying off.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Result of the 21 Dec Hambalang meeting on 2027 Pertalite/Solar prices not announced at time of search; check again",
+  "Reported +20% Pertalite / +30% Solar is unconfirmed (single outlet framing)",
+  "Tapioca: national average price figure not found; outlet ranges differ; Kompas article not readable",
+  "IHSG/rupiah 22 Dec opening not available"
+ ]
+}
