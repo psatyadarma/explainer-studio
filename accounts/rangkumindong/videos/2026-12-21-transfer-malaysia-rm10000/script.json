@@ -1,0 +1,109 @@
+{
+ "direction": "[clear, friendly, brisk, neutral, no advice]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "storyline": "crypto-hacks (adjacent, new topic; no PART badge)",
+ "part": null,
+ "events": [
+  "E1858"
+ ],
+ "title_card": "TRANSFER DIBATASI / MAKSIMAL BERAPA?",
+ "title_card_chip": "Malaysia · berlaku sejak 19 Des 2026",
+ "reveal": "RM10.000 per transaksi (~Rp44 juta). Held back to p1 (~78 % of runtime); counter only from p1.",
+ "disclaimer": null,
+ "sensitivity_note": "LOW. NEVER say or show that an attack on the banks happened: the banks' joint statement names no attack and calls the cap a precaution. MKN announced on 18 Des that the threat level goes sederhana -> waspada EFFECTIVE 24 Des (announced, not yet in force on 21 Des). The MKN/PM announcement did mention recent cyberattacks on Malaysia, so always attribute 'no attack' to the BANKS' joint statement only. Rupiah approximate ('sekitar'). No advice.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, hooking]",
+   "text": "Bank di Malaysia mendadak batasi transfer."
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing]",
+   "text": "Maksimal berapa?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear, brisk]",
+   "text": "Akhir pekan lalu, asosiasi bank Malaysia dan PayNet keluarin pernyataan bersama.",
+   "say": "Akhir pekan lalu, asosiasi bank Malaysia dan Pei Net keluarin pernyataan bersama."
+  },
+  {
+   "id": "b2",
+   "tag": "[explaining]",
+   "text": "Yang dibatasi: DuitNow Transfer dan DuitNow QR. Kira-kira, BI-FAST dan QRIS-nya Malaysia.",
+   "say": "Yang dibatasi: Duit Nau Transfer, dan Duit Nau Kyu Ar. Kira-kira, Be I Fast dan Kris-nya Malaysia."
+  },
+  {
+   "id": "b3",
+   "tag": "[brisk]",
+   "text": "Plus transfer instan lewat jaringan ATM bersama. Berlaku buat semua nasabah, pribadi dan perusahaan.",
+   "say": "Plus transfer instan lewat jaringan, A Te Em bersama. Berlaku buat semua nasabah, pribadi dan perusahaan."
+  },
+  {
+   "id": "b4",
+   "tag": "[serious]",
+   "text": "Pemicunya? Dewan Keamanan Nasional Malaysia umumkan status ancaman siber dinaikkan.",
+   "say": "Pemicunya? Dewan Keamanan Nasional Malaysia umumkan status ancaman siber dinaikkan."
+  },
+  {
+   "id": "b5",
+   "tag": "[serious, punchy]",
+   "text": "Dari “sederhana”, jadi “waspada”, mulai 24 Desember.",
+   "say": "Dari sederhana, jadi waspada, mulai dua puluh empat Desember."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning point, careful]",
+   "text": "Tapi perhatikan kata-katanya: ancaman. Pernyataan bersama bank nggak nyebut ada serangan ke bank.",
+   "say": "Tapi perhatikan kata-katanya: ancaman. Pernyataan bersama bank nggak nyebut ada serangan ke bank."
+  },
+  {
+   "id": "t2",
+   "tag": "[reassuring]",
+   "text": "Bank nyebut ini langkah pencegahan. Transfer di atas batas tetap bisa, lewat IBG atau RENTAS.",
+   "say": "Bank nyebut ini langkah pencegahan. Transfer di atas batas tetap bisa, lewat, I Be Ge, atau Rentas."
+  },
+  {
+   "id": "t3",
+   "tag": "[matter-of-fact]",
+   "text": "Sampai kapan? Belum ada tanggalnya. Berlaku sampai pemberitahuan lebih lanjut."
+  },
+  {
+   "id": "p1",
+   "tag": "[building, payoff]",
+   "text": "Dan jawaban pertanyaan tadi: maksimal 10.000 ringgit. Per. Satu. Transaksi.",
+   "say": "Dan jawaban pertanyaan tadi: maksimal sepuluh ribu ringgit. Per. Satu. Transaksi."
+  },
+  {
+   "id": "p2",
+   "tag": "[emphatic]",
+   "text": "Dirupiahin, sekitar Rp44 juta.",
+   "say": "Dirupiahin, sekitar empat puluh empat juta rupiah."
+  },
+  {
+   "id": "p3",
+   "tag": "[explaining]",
+   "text": "Pembandingnya: batas BI-FAST di Indonesia Rp250 juta per transaksi. Hampir enam kali lipat.",
+   "say": "Pembandingnya: batas Be I Fast di Indonesia, dua ratus lima puluh juta rupiah per transaksi. Hampir enam kali lipat."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Kalau transfer instan di sini dibatasi Rp44 juta, apa yang paling bikin kamu repot? Komen.",
+   "say": "Kalau transfer instan di sini dibatasi empat puluh empat juta rupiah, apa yang paling bikin kamu repot? Komen."
+  }
+ ],
+ "hook_note": "Hook-critic PICK A = hooks.md #1 (12/14), used exactly as h1+h2. hook_b empty (no B since 9 Nov).",
+ "factcheck_note": "factcheck.md 21 Dec: FIX 1 (b4/b5 effective 24 Des), FIX 2 (t1 'pernyataan bersama bank ... ke bank'), FIX 3 (sources BI FAQ + The Star) applied."
+}

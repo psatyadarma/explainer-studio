@@ -1,0 +1,93 @@
+[
+ {
+  "lines": "h1, p1, title card, captions",
+  "claim": "Banks and financial institutions in Malaysia have put a temporary cap of RM10,000 per transaction on certain instant payment services.",
+  "numbers": "RM10.000 per transaksi",
+  "status": "detik + ANTARA (fetched 21 Dec). Note: ANTARA says 'sejumlah bank' / 'sejumlah layanan'; detik says all banks and financial institutions. Script says 'bank di Malaysia' (no 'semua bank').",
+  "sources": [
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa",
+   "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi"
+  ]
+ },
+ {
+  "lines": "b1, captions",
+  "claim": "The cap was announced in a joint statement by ABM, AIBIM, ADFIM and PayNet, issued Saturday 19 December 2026 ('akhir pekan lalu').",
+  "numbers": "19 Des 2026",
+  "status": "ANTARA gives the date (Sabtu 19/12); detik names the same four bodies. ideas.md said 'diumumkan 20 Des' (that is the news date).",
+  "sources": [
+   "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi",
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa"
+  ]
+ },
+ {
+  "lines": "b2, b3, captions",
+  "claim": "Covered services: DuitNow Transfer, DuitNow QR and Instant Transfer via the Shared ATM Network; applies to all retail and corporate customers.",
+  "numbers": "-",
+  "status": "detik names the services; ANTARA confirms all customers, individuals and companies. 'Kira-kira BI-FAST dan QRIS-nya Malaysia' is an explanatory analogy, not a sourced claim.",
+  "sources": [
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa",
+   "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi"
+  ]
+ },
+ {
+  "lines": "b4, b5, captions",
+  "claim": "On 18 December 2026 Malaysia's National Security Council (MKN) announced that the national cyber threat level is raised from 'sederhana' (moderate) to 'waspada' (caution/alert), effective 24 December 2026.",
+  "numbers": "sederhana → waspada; announced 18 Des, effective 24 Des",
+  "status": "FIX 1 applied (factcheck 21 Dec): announced, not yet in force on 21 Des; script says 'umumkan ... dinaikkan ... mulai 24 Desember'.",
+  "sources": [
+   "https://www.thestar.com.my/news/nation/2026/12/18/national-cyber-threat-level-raised-to-039caution039-effective-dec-24",
+   "https://thesun.my/news/malaysia-news/people-issues/why-malaysias-banks-just-threw-up-a-rm10000-speed-bump-and-should-you-worry/",
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa"
+  ]
+ },
+ {
+  "lines": "t1, captions",
+  "claim": "The banks' and PayNet's joint statement does not mention any attack on the banks; it calls the cap a precautionary measure.",
+  "numbers": "-",
+  "status": "FIX 2 applied (factcheck 21 Dec): attributed to the banks' joint statement only, because the MKN/PM announcement on 18 Des did mention recent cyberattacks on Malaysia.",
+  "sources": [
+   "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi",
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa",
+   "https://www.businesstoday.com.my/2026/12/19/paynet-to-temporarily-limit-duitnow-and-qr-transfers-to-rm10000-with-immediate-effect/"
+  ]
+ },
+ {
+  "lines": "t2, captions",
+  "claim": "Payments above the cap can still be made via Interbank GIRO (IBG) or RENTAS.",
+  "numbers": "-",
+  "status": "both sources",
+  "sources": [
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa",
+   "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi"
+  ]
+ },
+ {
+  "lines": "t3, captions",
+  "claim": "The cap is effective immediately and stays until further notice; no end date given (reviewed periodically per ANTARA).",
+  "numbers": "-",
+  "status": "both sources",
+  "sources": [
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa",
+   "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi"
+  ]
+ },
+ {
+  "lines": "p2, cta, captions",
+  "claim": "RM10,000 is about Rp44 million.",
+  "numbers": "±Rp44 juta (kurs ±Rp4.400/RM; ANTARA also gives ~US$2.390)",
+  "status": "both sources give ~Rp44 juta. Re-check the RM/IDR rate before render; keep 'sekitar'.",
+  "sources": [
+   "https://finance.detik.com/moneter/d-8806220/bank-di-malaysia-batasi-transaksi-nasabah-ada-apa",
+   "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi"
+  ]
+ },
+ {
+  "lines": "p3, captions",
+  "claim": "Bank Indonesia's maximum for a BI-FAST transfer is Rp250 million per transaction (banks may set lower limits); that is almost 6 times RM10,000 in rupiah.",
+  "numbers": "Rp250 juta; 250/44 ≈ 5,7 → 'hampir enam kali lipat'",
+  "status": "FIX 3 applied (factcheck 21 Dec): BI FAQ BI-FAST Q30 ('maksimal Rp250.000.000,- per transaksi'); OCBC/Bisnis dropped.",
+  "sources": [
+   "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/infrastruktur/Documents/FAQ_BI-FAST.pdf"
+  ]
+ }
+]
