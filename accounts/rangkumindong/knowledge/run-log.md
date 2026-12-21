@@ -380,3 +380,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - User early "Ok to post ok to add to list" → bloombergtechnoz.com added to the WebFetch allowlist. User asked about permission prompts: mostly typed URLs on already-allowed sites (cnbcindonesia, idntimes); stockanalysis.com offered.
 - #63 Minggu Depan 21–27 Des "Mau mudik minggu ini? Ada tanggal yang lebih murah." (diskon tol 30% 21–22 Des; Oppo dropped, unconfirmed; question_reveal, block subs, 76.8 s; FC 1 FIX (Yaqut denial) + QA PASS after 1 sync FIX, SUB_LEAD 0.03 with timing.json set from transcript). Scheduled 14:32, live 19:00 (IG DhKvwZPBfPH · YT X7u6A2DECxE).
 - Analyst W51 review (reviews/2026-W51.md): IG 4,472 / YT 7,906 views on 5 dailies; 21–27 Dec schedule applied at 19:00 (12:30 Tue test, standard+block default and skipping weekly 26 Dec await the user's yes).
+
+### 2026-12-21 (Mon)
+- Sweeps 7/9/5/10 events, merged 30 new. Ideas: 5 + 3 runner-ups (markets Monday); light FC 3 FIX applied. No pick → default ⭐ #1 at 14:00.
+- User live "Ok to post ok to add to list" (~14:05; no new domains today, nothing added). Early yes worked: scheduled ~14:18 right after QA PASS (job 977bb170).
+- #64 Malaysia batasi transfer RM10.000 (±Rp44 juta) vs BI-FAST Rp250 juta (question_reveal, block subs, 71.2 s; FC full 3 FIX: MKN level effective 24 Des, "pernyataan bank" not "pernyataan resmi", BI FAQ source; QA PASS, placeholder "RM 1.250" on hook phone replaced). 18:00 re-check: cap unchanged. Live 19:00 (IG DhNUirzhVLx · YT dspAfPcvlgM).
+- Analyst: Minggu Depan 20 Dec 24 h IG 216 / hold 43.5% / avg 53.6%; Pertalite 72 h IG 152 / hold 76.3%, YT 1,412.
