@@ -1,4 +1,4 @@
-VERDICT: FIX (1 issue)
+VERDICT: PASS (post-verdict re-check 22 Des; earlier FIX 1 applied)
 
 Checked 22 Des 2026, 07:45 WIB. MODE=full. Sensitivity HIGH.
 
@@ -33,3 +33,15 @@ Also matters because p2 says no increase in his wealth was found, and the dakwaa
 - **Caption / YouTube description / TikTok caption** (bullet 2): "Jaksa mendakwa kerugian negara Rp622 miliar (berdasarkan audit BPK) dan mendakwa Yaqut memperkaya diri US$271.500. Tuntutan: 7,5 tahun penjara dan denda Rp300 juta."
 - **Visual b6:** chip "didakwa memperkaya diri" (the "DIBANTAH" stamp at t1 stays).
 - t1 "Tapi, Yaqut membantah menerima uang." stays (his own words).
+
+## Post-verdict re-check, 22 Des 2026, ~16:45 WITA: PASS
+Scope: changed lines n1-n3, p3, cta, o1, t2, t4; captions, YouTube title, sources 9-13; planned on-screen texts. This supersedes "Verdict status" and rows n1/n2 above.
+
+| Claim | Verdict | What the source says | Source |
+|---|---|---|---|
+| n1, "HAKIM: BERSALAH" | OK | Guilty of korupsi bersama-sama, first count, Pasal 603 jo. 20 c UU 1/2023 | https://periskop.id/hukum/20261222/yaqut-divonis-6-tahun-penjara ; detik d-8809173 |
+| n2, "Vonis 6 tahun", "denda Rp300 juta", subsider 100 hari, lighter than 7,5 | OK | 6 years; Rp300 juta, 100 days if unpaid; demand was 7,5 years with the same fine | CNN, detik, Periskop, https://www.suara.com/news/2026/12/22/151542/gus-yaqut-divonis-6-tahun-penjara-lebih-ringan-15-tahun-dari-tuntutan-kpk |
+| p3, stamp "HAKIM: TIDAK CUKUP BUKTI DITERIMA" (keep US$271.500 on the same frame) | OK | "tidak terdapat cukup bukti bahwa uang sejumlah 271.500 nyata-nyata diterima oleh terdakwa". detik shows 201.500 in a "fee percepatan" breakdown; Liputan6 and Suara both quote the judge with 271.500 | https://www.liputan6.com/news/read/8358360/hakim-nyatakan-yaqut-tak-terbukti-terima-usd-271500 ; https://www.suara.com/news/2026/12/22/131055/hakim-nyatakan-yaqut-tak-terbukti-terima-usd-271500 |
+| n3, "masih bisa banding", "tingkat pertama", disclaimer | OK | No banding or pikir-pikir by either side reported in CNN, detik, Periskop, Suara, Aktual or two searches. Re-check if news lands before posting | same |
+| o1, t2, t4, cta | OK | Teaser / attributed to Yaqut / attributed to KPK / open question | as above |
+| Captions, YouTube title, sources 9-13 | OK | Match script and sources (publish times in sources 9-10 not re-checked) | as above |

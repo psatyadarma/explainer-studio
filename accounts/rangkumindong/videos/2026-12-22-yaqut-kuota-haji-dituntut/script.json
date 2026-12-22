@@ -15,10 +15,10 @@
   "E0928"
  ],
  "title_card": "KUOTA HAJI / 7,5 TAHUN?",
- "title_card_chip": "Eks Menag · tuntutan jaksa KPK",
- "reveal": "Loop opened in o1, paid off in p1 (~80 % of runtime): jaksa did not seek uang pengganti, saying no increase in Yaqut's wealth was found.",
- "disclaimer": "Tuntutan dan dakwaan jaksa, bukan putusan hakim.",
- "sensitivity_note": "HIGH. Written to stay true before and after the verdict: every allegation is 'menurut jaksa / didakwa / dituntut'; 7,5 tahun is the DEMAND, never a sentence. Yaqut's denial and his reasons always on screen when the allegation is. Jokowi appears ONLY as Yaqut's claim in his pleidoi, with KPK's response right after; name tag, no cut-out. If the verdict is read before render, swap n1/n2 for the verdict lines in draft.md. Re-check before render.",
+ "title_card_chip": "Eks Menag · vonis 22 Des: 6 tahun",
+ "reveal": "Loop opened in o1, paid off in p1-p3 (~70-80 %): jaksa did not seek uang pengganti (no increase in wealth found), and the judges found not enough evidence he received US$271.500.",
+ "disclaimer": "Putusan tingkat pertama, belum berkekuatan hukum tetap.",
+ "sensitivity_note": "HIGH. Written to stay true before and after the verdict: every allegation is 'menurut jaksa / didakwa / dituntut'; 7,5 tahun is the DEMAND, never a sentence. Yaqut's denial and his reasons always on screen when the allegation is. Jokowi appears ONLY as Yaqut's claim in his pleidoi, with KPK's response right after; name tag, no cut-out. Verdict read 22 Des (6 tahun + denda Rp300 juta, guilty; judges: US$271.500 not proven received) per CNN, detik, Suara, Periskop; lines n1-n3, p3, cta updated. Appeal stance of either side not yet reported: say only 'masih bisa banding'. Re-check before render.",
  "tail": 1.2,
  "hook_b": "",
  "lines": [
@@ -47,7 +47,7 @@
   {
    "id": "o1",
    "tag": "[teasing, quick]",
-   "text": "Ada satu detail yang jarang dibahas. Tunggu di akhir."
+   "text": "Ada satu detail penting di akhir."
   },
   {
    "id": "b2",
@@ -88,8 +88,7 @@
   {
    "id": "t2",
    "tag": "[neutral, explaining]",
-   "text": "Katanya, bagi 50:50 itu demi keselamatan jemaah, karena tempat di Arab Saudi terbatas.",
-   "say": "Katanya, bagi lima puluh banding lima puluh itu demi keselamatan jemaah, karena tempat di Arab Saudi terbatas."
+   "text": "Katanya, itu demi keselamatan jemaah, karena tempat di Saudi terbatas."
   },
   {
    "id": "t3",
@@ -100,8 +99,8 @@
   {
    "id": "t4",
    "tag": "[neutral]",
-   "text": "KPK menjawab: itu nota pembelaan, mereka ikuti fakta sidang.",
-   "say": "Ka Pe Ka menjawab: itu nota pembelaan, mereka ikuti fakta sidang."
+   "text": "KPK: itu nota pembelaan.",
+   "say": "Ka Pe Ka: itu nota pembelaan."
   },
   {
    "id": "p1",
@@ -115,20 +114,32 @@
    "text": "Alasannya, kata jaksa, tidak ditemukan pertambahan kekayaannya."
   },
   {
+   "id": "p3",
+   "tag": "[matter-of-fact]",
+   "text": "Hakim juga menilai, tidak cukup bukti uang dolar tadi dia terima.",
+   "say": "Hakim juga menilai, tidak cukup bukti uang dolar tadi dia terima."
+  },
+  {
    "id": "n1",
-   "tag": "[clear]",
-   "text": "Putusan hakim dijadwalkan Selasa, 22 Desember.",
-   "say": "Putusan hakim dijadwalkan Selasa, dua puluh dua Desember."
+   "tag": "[clear, measured]",
+   "text": "Hasilnya? Hakim nyatakan Yaqut bersalah.",
+   "say": "Hasilnya? Hakim nyatakan Yakut bersalah."
   },
   {
    "id": "n2",
+   "tag": "[neutral, clear]",
+   "text": "Vonis 6 tahun penjara, denda Rp300 juta. Lebih ringan dari tuntutan.",
+   "say": "Vonis enam tahun penjara, denda tiga ratus juta rupiah. Lebih ringan dari tuntutan."
+  },
+  {
+   "id": "n3",
    "tag": "[neutral]",
-   "text": "Bisa sesuai tuntutan, lebih ringan, lebih berat, atau bebas."
+   "text": "Putusan ini masih bisa banding."
   },
   {
    "id": "cta",
    "tag": "[curious, asking the viewer]",
-   "text": "Kalau kamu hakimnya, bukti apa yang paling ingin kamu lihat? Komen!"
+   "text": "Menurutmu, vonis ini adil? Kenapa? Komen!"
   },
   {
    "id": "end",
