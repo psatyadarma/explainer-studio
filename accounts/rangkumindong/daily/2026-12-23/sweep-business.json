@@ -1,0 +1,270 @@
+{
+ "area": "business",
+ "run_date": "2026-12-23",
+ "checked": [
+  "cnbcindonesia.com/tech (read)",
+  "inet.detik.com/business (stored copy)",
+  "katadata digital (search only)",
+  "teknologi.bisnis.com (search only)",
+  "cnnindonesia teknologi (search + articles)",
+  "dailysocial.id (not read)",
+  "Watch: kuota internet/telco, TikTok Shop tax and fees, Google outage, judol, data leaks, AI/chips/Nvidia, Anthropic, Oppo Reno 17 (no price found), ojol rules",
+  "Storylines: chip-ram-prices, anthropic-ipo, nvidia-huang-probe, online-scams, telco-ai-tokens, crypto-hacks, ecommerce-seller-rules"
+ ],
+ "events": [
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Komdigi reported its evaluation of how mobile operators apply SE Menkomdigi 4/2026 on leftover internet quota, said operators may not charge extra for it and that rollover is not the only allowed protection, and asked operators to inform customers more clearly.",
+   "key_numbers": "Rollover Telkomsel (Simpati): 19 dari 95 paket · XLSmart akumulasi: 95 dari 101 paket · Indosat Ooredoo Hutchison: 23 dari 94 paket · laporan operator akhir Okt-Nov 2026 · dasar SE Menkomdigi 4/2026 (terbit Agu 2026; Suara menyebut SE 1.5a)",
+   "storyline": "kuota-internet-hangus",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261222163819-213-1441940/komdigi-soroti-kuota-internet-hangus-operator-diminta-berbenah"
+    },
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/tekno/2026/12/22/190022/sisa-kuota-internet-hangus-komdigi-evaluasi-operator-seluler-dan-larang-pungutan-tambahan"
+    },
+    {
+     "label": "Komdigi",
+     "url": "https://www.komdigi.go.id/berita/siaran-pers/detail/menkomdigi-keluarkan-se-operator-dilarang-hilangkan-sisa-kuota-internet-dan-tarik-biaya-tambahan"
+    }
+   ],
+   "why_it_matters": "Nearly every phone user buys data packages and can check whether theirs keeps leftover quota.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia, CNN Indonesia, Suara, Jawa Pos, IDX Channel on 22 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "DJP said TikTok Shop affiliate commissions are not an object of PPh Pasal 22 under PMK 37/2025, contradicting TikTok's notice that it will withhold 0.5% from creators' commissions from 1 January 2027; the commissions remain taxable under other income-tax articles.",
+   "key_numbers": "TikTok: potongan 0,5% mulai 1 Jan 2027 · bebas jika omzet ≤Rp500 juta/tahun dengan surat pernyataan (unggah sejak 10 Des) · DJP: orang pribadi kena PPh 21, badan PPh 23, asing PPh 26 (20%) · pengumuman TikTok diperbarui 18 Des",
+   "storyline": "ecommerce-seller-rules",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261222091727-4-796219/tiktok-mau-pungut-pajak-afiliator-05-djp-beri-klarifikasi"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://cnnindonesia.com/ekonomi/20261222154949-532-1441903/komisi-afiliasi-kreator-tiktok-dipotong-pajak-05-persen-mulai-2027"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://nasional.kontan.co.id/news/pajak-afiliasi-tiktok-mulai-2027-djp-bisa-bongkar-penghasilan-kreator"
+    }
+   ],
+   "why_it_matters": "Millions of affiliate creators face conflicting information on how their commissions are taxed from January.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC, CNN Indonesia, Kontan, Harian Jogja 20-22 Dec; Tokopedia/TikTok say 8 juta+ kreator (Kontan)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "TECH",
+   "event": "The US House passed the chip export-control package 331-0, sending it to President Trump, who has not said whether he will sign it.",
+   "key_numbers": "331-0 · menggabungkan AI Overwatch Act, Chip Security Act, MATCH Act · Senat lolos bulat 20 Des",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1897",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/us-house-chip-export-control-bill-331-0/"
+    },
+    {
+     "label": "Reuters via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/us-house-representatives-approves-chips-213655396.html"
+    }
+   ],
+   "why_it_matters": "Tighter US chip rules affect the AI supply chain, including Southeast Asian data centres.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Anthropic shares extended their slide on 22 December US time, the second session after joining the Nasdaq-100, as chip-linked stocks including Nvidia also fell.",
+   "key_numbers": "Intraday 22 Des: ANT turun ~7-9% (belum harga penutupan) · turun 13% dalam 2 sesi (Quartz) · Nvidia turun ~5% intraday · 21 Des tutup US$148,50 (-4,24%) · IPO US$83",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1898",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Quartz",
+     "url": "https://qz.com/anthropic-stock-nasdaq-100-debut-ai-chip-curbs-122226"
+    },
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+    },
+    {
+     "label": "24/7 Wall St",
+     "url": "https://247wallst.com/investing/2026/12/22/i-o-funds-beth-kindig-flagged-a-roughly-200-fold-jump-in-anthropics-agent-work-today-its-dropping-7-as-its-nasdaq-100-slide-continues/"
+    }
+   ],
+   "why_it_matters": "Shows how fast AI stocks can swing after index inclusion.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Komdigi said Google services had returned to normal after the 21 December disruption, during which some users were redirected to the Internet Positif block page, and that it is still analysing the cause.",
+   "key_numbers": "21 Des: laporan mulai ~15.30 WIB · 801 laporan di Downdetector pukul 16.17 WIB · Google belum memberi pernyataan resmi soal penyebab",
+   "storyline": "",
+   "update_of": "E1890",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5932796/respons-kemkomdigi-terkait-akses-google-indonesia-yang-sempat-down"
+    },
+    {
+     "label": "Inilah.com",
+     "url": "https://www.inilah.com/google-down-disebut-karena-internet-positif-begini-penjelasan-komdigi"
+    }
+   ],
+   "why_it_matters": "Gmail and Drive are daily tools, and users want to know whether a government block caused it.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by CNBC, ANTARA, IDN Times; users on X and Threads",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Bareskrim Polri and Polres Metro Jakarta Utara named 87 suspects in five online-gambling cases and one online-loan debt-collection threat case.",
+   "key_numbers": "87 tersangka (39 Bareskrim, 48 Polres Jakut) · 6 kasus sejak Okt 2026 · 152 rekening dan 29 situs diblokir · ancaman maks 15 tahun",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261222183054-38-796468/penampakan-puluhan-tersangka-judol-pinjol-terancam-15-tahun-penjara"
+    }
+   ],
+   "why_it_matters": "Online gambling and abusive loan collection hit many households.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Tokopedia and TikTok Shop were due to adjust seller fees (platform commission, dynamic commission and commission discounts) from 22 December, with new per-category rates published only in the seller centres.",
+   "key_numbers": "Berlaku 22 Des · sebelumnya: komisi platform ~2,5%-12,2%, komisi dinamis 3%-8% maks Rp60.000/item · tarif baru tidak ditemukan",
+   "storyline": "ecommerce-seller-rules",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "SocioDigitals",
+     "url": "https://sociodigitals.com/id/resources/tokopedia-tiktok-shop-penyesuaian-biaya-seller-22-desember-2026-hitung-margin-umkm"
+    },
+    {
+     "label": "Brandformance",
+     "url": "https://brandformance.id/2026/12/02/biaya-komisi-tiktok-shop-dan-tokopedia-2026/"
+    }
+   ],
+   "why_it_matters": "Seller fees affect small shops' margins and can feed into prices.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Cyble's Annual Threat Landscape Report 2026 ranked Indonesia among the top five countries for stolen-data offers and illegal network-access sales, along with the US, France, India and Mexico.",
+   "key_numbers": "Global 15.250 penawaran data curian/akses ilegal · 12 korban ransomware di instansi pemerintah/penegak hukum RI · korban leak-site global 10.387 (+64%)",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Telset",
+     "url": "https://telset.id/news/indonesia-masuk-lima-negara-sumber-data-curian-terbanyak-2026"
+    }
+   ],
+   "why_it_matters": "Stolen data feeds scams that target ordinary users.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused several CNBC URLs after an unanswered permission prompt (see blocked-domains.txt), including the operator rollover package prices article",
+  "Kuota SE number: CNN says 4/2026, Suara says 1.5a; verify and check the MK ruling behind it",
+  "DJP vs TikTok: no TikTok response to the DJP clarification found",
+  "TikTok Shop/Tokopedia new 22 Dec fee rates not published in any page read",
+  "Anthropic/Nvidia 22 Dec closing prices not confirmed",
+  "CNBC headlines unread: Rp4,3 T bank hack, scam losses, data centre opposition",
+  "No new development found for google-youtube-channels, telco-ai-tokens, crypto-hacks, listyo (politics)",
+  "Oppo Reno 17 Indonesia launch 23 Des: price not yet found (known E1781)"
+ ]
+}

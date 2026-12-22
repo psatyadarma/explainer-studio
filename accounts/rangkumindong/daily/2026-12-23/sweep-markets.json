@@ -1,0 +1,317 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-23",
+ "checked": [
+  "CNBC Indonesia market/news articles",
+  "market.bisnis.com articles",
+  "detikFinance",
+  "Antara (search)",
+  "IHSG/foreign flow",
+  "rupiah/BI",
+  "OJK/IPO",
+  "APBN/subsidy/fuel",
+  "MSCI",
+  "Fed/oil/tariffs",
+  "Danantara/BUMN",
+  "PHK/bankruptcy",
+  "UMP",
+  "storylines: rupiah, msci-reclassification, survival-mode, bumn-penutupan, anthropic-ipo"
+ ],
+ "events": [
+  {
+   "date": "2026-12-22",
+   "category": "MKT",
+   "event": "The rupiah closed weaker at Rp18,446 per US dollar on 22 December, with reports citing fiscal concerns and renewed Middle East tensions.",
+   "key_numbers": "Rp18,446 · -44 points (-0.24%) from Rp18,402 · 22 Dec",
+   "storyline": "rupiah",
+   "update_of": "E1878",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Investortrust",
+     "url": "https://investortrust.id/macro/126426/rupiah-ditutup-melemah-ke-rp-18446-per-dolar-as-hari-ini"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-melemah-ke-rp-18446-per-dolar-as-hari-ini-2212-won-terkapar"
+    }
+   ],
+   "why_it_matters": "A weaker rupiah raises the cost of imported goods.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "MKT",
+   "event": "The IHSG closed down 0.10% at 5,186.45 on 22 December, with foreign investors net selling in thin trading ahead of the holiday break.",
+   "key_numbers": "5,186.45 (-5.38 points, -0.10%) · value Rp8.34 T (all markets, Katadata) · foreign net sell Rp140.11 B · BREN net sell Rp93.45 B · BBRI net sell Rp82.84 B",
+   "storyline": "msci-reclassification",
+   "update_of": "E1877",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261222160336-17-796410/ihsg-ditutup-melemah-010-ke-level-518645"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/finansial/bursa/6b2a574fd66f0/ihsg-loyo-jelang-natal-asing-net-sell-rp140-m-saham-bbri-dan-brpt-ramai-dijual"
+    }
+   ],
+   "why_it_matters": "Market mood for retail investors before the holidays.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "Coordinating Minister Airlangga said subsidised fuel price changes were not discussed at President Prabowo's 21 December Hambalang meeting, and that B50 biodiesel will be discussed for next year.",
+   "key_numbers": "Meeting 21 Dec · statement 22 Dec: 'Tidak dibahas' · fuel prices held to 31 Dec 2026 (earlier pledge) · B50 planned 2027",
+   "storyline": "survival-mode",
+   "update_of": "E1872",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261222124929-4-796331/airlangga-ungkap-hasil-rapat-hambalang-harga-bbm-subsidi-tak-dibahas"
+    }
+   ],
+   "why_it_matters": "Pertalite's 2027 price is still undecided with about a week left in the year.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "ECO",
+   "event": "The government issued Perpres 115/2026 detailing the 2027 state budget, including Rp261.5 trillion in energy subsidies.",
+   "key_numbers": "APBN 2027: revenue Rp3,435.1 T · spending Rp4,106.3 T · deficit Rp671.2 T (2.40% GDP) · energy subsidy Rp261.5 T (+24.49% vs Rp210 T in 2026) · electricity Rp130.1 T · LPG 3 kg Rp103.05 T · JBT fuel Rp28.34 T · note: the Rp261.5 T figure was already public in Sep 2026",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261221125144-4-795969/perpres-apbn-2027-terbit-cek-isinya-di-sini"
+    },
+    {
+     "label": "CNBC Indonesia (subsidi)",
+     "url": "https://www.cnbcindonesia.com/news/20261221153157-4-796046/pemerintah-tetapkan-subsidi-bbm-lpg-rp261-t-pada-2027-naik-245"
+    }
+   ],
+   "why_it_matters": "It sets how much is budgeted for LPG 3 kg, electricity and fuel subsidies in 2027.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "Danantara Sumberdaya Indonesia (DSI) set its fees for the single-gate export of coal, palm oil and ferroalloy, which starts on 1 January 2027.",
+   "key_numbers": "Rp2.5 juta per contract upload · plus 0.5% of export value (FOB per PEB) · from 1 Jan 2027 · CPO surveyor report required from 1 Mar 2027 · Permendag 36-38/2026",
+   "storyline": "",
+   "update_of": "E1248",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261222132249-92-1441792/ekspor-batu-bara-sawit-via-danantara-bayar-rp25-juta-per-kontrak"
+    },
+    {
+     "label": "Investortrust",
+     "url": "https://investortrust.id/business/126356/ekspor-sawit-batu-bara-dan-ferroalloy-lewat-dsi-berapa-biaya-yang-dikenakan"
+    }
+   ],
+   "why_it_matters": "A new cut on Indonesia's biggest export commodities goes through a state company.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "BIZ",
+   "event": "Pertamina said it targets cutting 77 subsidiaries by the end of December 2026.",
+   "key_numbers": "77 subsidiaries · deadline end Dec 2026",
+   "storyline": "bumn-penutupan",
+   "update_of": "E1760",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/22/320/3261463/pertamina-targetkan-pangkas-77-anak-usaha-hingga-akhir-desember-2026"
+    }
+   ],
+   "why_it_matters": "Part of the wider BUMN consolidation.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "Antam gold fell Rp20,000 to Rp2,438,000 per gram on 22 December.",
+   "key_numbers": "Rp2,438,000/g (-Rp20,000) · buyback Rp2,159,000 (-Rp28,000) · week ago level Rp2,471,000 · a month ago Rp2,495,000",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8808528/harga-emas-antam-anjlok-sedalam-ini"
+    },
+    {
+     "label": "RRI",
+     "url": "https://rri.co.id/bisnis/3000180/harga-emas-antam-kembali-turun-setelah-tak-berubah-selama-tiga-hari"
+    }
+   ],
+   "why_it_matters": "Many households save in gold.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "GLB",
+   "event": "Brent crude rose to about US$94 a barrel on 22 December as tanker attacks and Houthi strikes on Saudi export terminals raised supply fears.",
+   "key_numbers": "Brent ~US$94 (about +US$10 in a week, per OilPrice) · other 22 Dec reports ~US$90-91",
+   "storyline": "survival-mode",
+   "update_of": "E1879",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "OilPrice",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+    }
+   ],
+   "why_it_matters": "Costlier oil raises pressure on the 2027 fuel subsidy bill.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "GLB",
+   "event": "Anthropic (ANT) shares fell 4.24% to US$148.50 on 21 December, its first day in the Nasdaq-100.",
+   "key_numbers": "US$148.50 (-4.24%) · intraday -12% at low · still ~79% above US$83 IPO price · ~US$12.8 B passive buying estimate (JPMorgan)",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1733",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html"
+    },
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+    }
+   ],
+   "why_it_matters": "Shows that joining a big index does not guarantee a price rise.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-18",
+   "category": "BIZ",
+   "event": "OJK revoked the licence of BPR Wira Ardana Sejahtera in Sukoharjo, and LPS began its deposit verification and claims process.",
+   "key_numbers": "Licence revoked 18 Dec (KEP-137/D.03/2026) · LPS deadline 12 May 2027 (90 working days) · about the 20th bank closed in 2026 (per Bisnis/Okezone list)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261222081012-17-796194/ada-bpr-di-jateng-tutup-lps-beri-pengumuman-penting-buat-nasabah"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://finansial.bisnis.com/read/20261219/90/2030859/daftar-terbaru-20-bank-bangkrut-ditutup-ojk-di-2026-teranyar-dari-solo"
+    }
+   ],
+   "why_it_matters": "Small-bank savers should know their deposits are covered only within LPS terms.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Section pages (cnbcindonesia/market, bisnis, antaranews/ekonomi) not surfaced by search; used individual articles.",
+  "22 Dec US close and Brent settle not confirmed; Brent ~US$94 rests on one source.",
+  "Unilever RUPS in January 2027 on the food-business sale: date not fetched.",
+  "14 Indonesian stocks removed from FTSE/S&P indices from 21 Dec (CNBC Research newsletter only).",
+  "US November PCE due 23 Dec (already E1847)."
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "area": "politics",
+ "run_date": "2026-12-23",
+ "checked": [
+  "detik berita indeks (stored copy 21 Dec)",
+  "CNN Indonesia peristiwa",
+  "ANTARA politik/hukum via search",
+  "Tempo politik via search",
+  "Presiden/Istana",
+  "reshuffle/Mentan",
+  "DPR/RUU Perampasan Aset",
+  "MK",
+  "KPK",
+  "Kejagung",
+  "Polri",
+  "UMP 2027",
+  "demonstrations",
+  "Komnas HAM",
+  "storyline: corruption-cases",
+  "storyline: definisi-korupsi",
+  "storyline: aceh-otsus-uupa",
+  "storyline: gibran-ijazah-mk",
+  "storyline: listyo-sigit-penyadapan"
+ ],
+ "events": [
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "The Jakarta Tipikor court sentenced ex-Religious Affairs Minister Yaqut Cholil Qoumas to 6 years in prison for corruption in the 2023-2024 additional hajj quota; prosecutors still have time to decide on next legal steps.",
+   "key_numbers": "6 years prison (prosecutors sought 7.5) · fine Rp300 million or 100 days · state loss Rp622.09 billion (BPK audit) · no replacement payment because he received no money (KPK) · quota split 50:50 vs 92:8 agreed with DPR Komisi VIII on 27 Nov 2023 · prosecutors have 7 days",
+   "storyline": "corruption-cases",
+   "update_of": "E1882",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://cnnindonesia.com/nasional/20261222103850-12-1441715/mantan-menag-yaqut-divonis-6-tahun-penjara-di-kasus-korupsi-haji"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5933120/kpk-apresiasi-majelis-hakim-atas-vonis-6-tahun-penjara-untuk-yaqut"
+    },
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/kasuistika/2612220330/vonis-6-tahun-untuk-yaqut-hakim-tegaskan-skema-kuota-haji-5050-keputusan-pribadi?page=all"
+    }
+   ],
+   "why_it_matters": "Hajj queues affect millions of families; the case is about how extra quota was divided.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "Antara terpopuler; widely covered",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "Satgas PKH, the forest-area enforcement task force, handed Rp23.97 trillion to the state treasury and 445,416.80 hectares of reclaimed land at the Attorney General's Office, with President Prabowo attending.",
+   "key_numbers": "Rp23.97 T (stage IX): forestry fines Rp2.34 T + special-crime recovery Rp3.18 T + tax Rp18.45 T · 445,416.80 ha land · cumulative since 2025 about Rp80.2 T and 7.07 million ha (government figures) · Prabowo's own rough estimate US$7-14 billion a year potential",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://berita.liputan6.com/peristiwa/read/8358873/sudah-kembalikan-rp-802-triliun-satgas-pkh-dapat-pr-lagi-dari-prabowo"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5933435/prabowo-tak-ragu-proses-hukum-jenderal-yang-pernah-dibinanya"
+    }
+   ],
+   "why_it_matters": "Money recovered from forest-use violations goes to the state budget; most of this round is tax revenue, not fines.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara terpopuler; detik photo story of cash stacks",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "In a speech at the Attorney General's Office, President Prabowo said that less than a month after taking office someone tried to bribe him with US$1 billion; he did not name who.",
+   "key_numbers": "US$1 billion offer claimed · another official allegedly had US$5 million cash and was moved quickly · within first month in office (Oct-Nov 2024)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261222173620-4-796448/prabowo-belum-sebulan-jadi-presiden-saya-mau-disogok-us--1-m"
+    }
+   ],
+   "why_it_matters": "A president publicly claiming a huge bribe attempt raises the question of who and what was done.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by CNBC, detik, Viva, JPNN",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "President Prabowo said the BGN corruption case should proceed even though it involves a three-star general he once mentored and promoted; he did not name the general.",
+   "key_numbers": "Three-star general (unnamed in the speech report) · speech 22 Dec at Kejagung",
+   "storyline": "mbg-food-safety",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5933435/prabowo-tak-ragu-proses-hukum-jenderal-yang-pernah-dibinanya"
+    }
+   ],
+   "why_it_matters": "The case concerns money for the free-meals programme for children and pregnant women.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "The Police ethics commission dishonourably dismissed Irjen Dedy Murti, a suspect in the alleged treason (makar) and wiretapping case against President Prabowo; he reportedly accepted the ruling.",
+   "key_numbers": "3 ethics violations · 20 days special detention served · 10 suspects in the case including ex-Kapolri Listyo Sigit · equipment involved: Cellebrite",
+   "storyline": "listyo-sigit-penyadapan",
+   "update_of": "E1885",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8809679/polri-pecat-irjen-dedy-murti-buntut-kasus-makar-prabowo"
+    },
+    {
+     "label": "MerahPutih",
+     "url": "https://www.merahputih.com/post/read/hasil-sidang-etik-pecat-jenderal-terduga-makar-irjen-dm-terbukti-langgar-3-pelanggaran"
+    }
+   ],
+   "why_it_matters": "A two-star police general is fired while the criminal case is still unproven in court.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara terpopuler (ethics hearing)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "The Constitutional Court (MK) partly granted a challenge to the 2025 TNI Law, ruling that the provisions on military operations other than war for assistance tasks apply only until a special law on TNI assistance is made; the challenge on military officers in civilian posts was rejected.",
+   "key_numbers": "Case 197/PUU-XXIII/2025 · UU 3/2025 · Pasal 7(2)b and 7(4) conditionally binding · Pasal 47(1) challenge rejected",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "IDN Times",
+     "url": "https://www.idntimes.com/news/indonesia/k-kabulkan-sebagian-uji-uu-tni-soal-omsp-soroti-perlunya-uu-khusus-00-jkxzp-lxd4hq"
+    },
+    {
+     "label": "SINDOnews",
+     "url": "https://nasional.sindonews.com/read/1786175/13/dikabulkan-sebagian-mk-sebut-perbantuan-tni-untuk-omsp-harus-diatur-dalam-uu-khusus-1797923574"
+    }
+   ],
+   "why_it_matters": "It shapes when soldiers may help with civilian matters such as strikes or local conflicts.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "POL",
+   "event": "Kejagung investigators searched East Kalimantan Governor Rudy Mas'ud's official residence, the governor's office and his Jakarta home in the medical-equipment procurement case in which his younger brother is a suspect; the governor has not been named a suspect.",
+   "key_numbers": "3 locations · 3 suspects detained 19 Dec 2026-7 Jan 2027 · Rp1 billion handover caught 18 Dec · Rp150 billion tender · alleged 30% fee · Rp4.67 billion cash, 4 cars, 51 documents, 15 electronic items seized",
+   "storyline": "corruption-cases",
+   "update_of": "E1884",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kaltimedia",
+     "url": "https://kaltimedia.com/2026/12/22/tidak-hanya-di-samarinda-rumah-rudi-masud-di-jakarta-juga-digeledah/"
+    }
+   ],
+   "why_it_matters": "The case is about alleged rigging of hospital equipment purchases paid with public money.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara terpopuler (Kaltim governor office searched)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "KPK reported in its year-end briefing that it ran 23 sting operations (OTT) in 2026, 15 of them involving regional heads.",
+   "key_numbers": "23 OTT · 15 regional heads · 8 other state officials · Rp642 billion assets recovered in 2026 · Rp6.77 trillion cumulative",
+   "storyline": "corruption-cases",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8809165/kpk-gelar-23-ott-sepanjang-2026-15-kepala-daerah-ditangkap"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5932748/kpk-lakukan-23-ott-selama-2026-termasuk-tangkap-15-kepala-daerah"
+    }
+   ],
+   "why_it_matters": "Most of this year's stings hit the local leaders that voters chose.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "Komnas HAM said it received 2,416 complaints from January to November 2026, with the police the most-reported party.",
+   "key_numbers": "2,416 complaints (Jan-Nov 2026) · Polri 662 · corporations 376",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Tirto",
+     "url": "https://tirto.id/polri-jadi-pihak-terbanyak-diadukan-ke-komnas-ham-sepanjang-2026-ie4k"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5931851/komnas-ham-catat-beragam-tantangan-penegakan-ham-selama-2026"
+    }
+   ],
+   "why_it_matters": "Shows which institutions the public most often complains about on rights.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "Mentan replacement not announced; reshuffle talk is speculation only",
+  "Aceh UUPA: no presidential signature found",
+  "definisi-korupsi: no new development found",
+  "Yaqut: appeal decision by defence/prosecutors not reported",
+  "US$1 billion bribe claim: single outlet opened, no name or follow-up",
+  "MK TNI ruling: dissent details in IDN Times look inconsistent, check mkri.id before using",
+  "UMP 2027: nothing new in window found",
+  "detik index was a stored copy from 21 Dec; several ANTARA article fetches refused (blocked-domains.txt)"
+ ]
+}

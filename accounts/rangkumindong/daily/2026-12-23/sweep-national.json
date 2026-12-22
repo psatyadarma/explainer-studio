@@ -1,0 +1,312 @@
+{
+ "area": "national",
+ "run_date": "2026-12-23",
+ "checked": [
+  "detik news (stored copy 22 Dec ~20:42 WIB, terpopuler)",
+  "CNN Indonesia nasional (stored copy 22 Dec ~07:00)",
+  "Antara humaniora/home (stored copy 21 Dec)",
+  "CNBC Indonesia home (stored copy 22 Dec ~21:00)",
+  "Liputan6 terpopuler (stored copy 22 Dec)",
+  "hoax search",
+  "watch list found: power outage, floods, Nataru transport, judol/pinjol, Malang police sanction, MBG, hoaxes",
+  "storylines searched: mbg-food-safety, aceh-banjir-bener-meriah (nothing new), kendari-papua-unrest (nothing new verified), karhutla, kartel-maboy-samarinda (nothing new), tentara-bayaran-rusia (nothing new)"
+ ],
+ "events": [
+  {
+   "date": "2026-12-22",
+   "category": "ENV",
+   "event": "Satgas PKH and the Attorney General's Office handed about Rp23.97 trillion to the state in front of President Prabowo and returned 445,416.80 hectares to forest area.",
+   "key_numbers": "Rp23,970,953,298,840 total · Rp2.33 T forestry administrative fines · Rp3.18 T AGO special-crimes recovery · Rp18.45 T tax receipts · 445,416.80 ha returned (319,746.06 ha from RAPP's revoked PBPH; 125,670.74 ha managed by Agrinas Palma) · 1,292 ha social forestry for 450 households · 22 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/berita/nasional/6b2a6e35ae77d/prabowo-saksikan-penyerahan-denda-rp-23-9-triliun-ini-adalah-bagian-dari-perang"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261222162237-12-1441928/penampakan-tumpukan-uang-rp239-triliun-hasil-denda-di-kejagung"
+    }
+   ],
+   "why_it_matters": "Only about Rp2.3 T of the displayed money is forestry fines; most is tax receipts.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Liputan6 terpopuler #8; detik, CNBC, CNN coverage of the cash stack",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "A mobile transformer exploded at PLN's Sentul substation in Bogor on the evening of 22 December, cutting power to parts of Bogor and surrounding areas.",
+   "key_numbers": "about 18:59 WIB, 22 Dec · supply partly restored by rerouting · cause under investigation · number of customers not published",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8358854/trafo-gardu-induk-sentul-meledak-pln-minta-maaf"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261222203749-4-796521/listrik-di-bogor-dan-sekitarnya-padam-selasa-malam-ini-penjelasan-pln"
+    }
+   ],
+   "why_it_matters": "A blackout just before the Christmas holiday affects households in Greater Jakarta's south.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "detik news feed and CNBC latest; many outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "Police named 87 suspects across six online-gambling and pinjol loan-threat cases investigated since October.",
+   "key_numbers": "87 suspects (39 Bareskrim, 48 Polres Jakarta Utara/Polda Metro Jaya) · 6 cases · 20 Indonesians arrested in Kuching on 4 Dec · Rp21.6 miliar frozen in one case · gambling up to 15 years, debt threats up to 6 years",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://kabar24.bisnis.com/read/20261222/16/2031637/bareskrim-tetapkan-87-tersangka-dari-kasus-judol-dan-teror-pinjol"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/news/2026/12/22/213158/polri-sikat-sindikat-judol-internasional-dan-teror-pinjol-87-orang-jadi-tersangka"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261222183054-38-796468/penampakan-puluhan-tersangka-judol-pinjol-terancam-15-tahun-penjara"
+    }
+   ],
+   "why_it_matters": "Online gambling and abusive debt collection reach many households.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC latest #3; Liputan6, Okezone coverage",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "NEWS",
+   "event": "Korlantas Polri projects 23 December as the first peak of holiday traffic leaving Jakarta, coinciding with work-from-anywhere.",
+   "key_numbers": "about 205,000 vehicles leaving on 23 Dec · 3,122,765 outbound over Nataru · 3,106,387 inbound · return peak about 207,000 on 3 Jan 2027 · figures presented 16 Dec",
+   "storyline": "",
+   "update_of": "E1905",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "IDN Times",
+     "url": "https://www.idntimes.com/news/indonesia/puncak-arus-kendaraan-nataru-2026-keluar-jakarta-pada-23-desember-00-sbfjr-cgflgd"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/news/read/8355281/31-juta-kendaraan-diprediksi-tinggalkan-jakarta-saat-libur-nataru"
+    }
+   ],
+   "why_it_matters": "Anyone travelling today faces the busiest outbound day.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "widely covered by outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ENV",
+   "event": "BNPB said Rp2.85 trillion in home-repair aid for disaster-damaged houses in Aceh, North Sumatra and West Sumatra has been fully disbursed to local governments, while few permanent replacement homes are finished.",
+   "key_numbers": "Rp2.85 T · 126,638 houses (76,553 light, 45,085 moderate, 5,000 heavy) · permanent homes: 38,086 proposed, 1,119 completed, 3,082 under construction · data 22 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA (BNPB)",
+     "url": "https://antaranews.com/berita/5933306/bnpb-salurkan-rp285-triliun-bantuan-stimulan-rumah-rusak-di-sumatera"
+    }
+   ],
+   "why_it_matters": "Shows how far disaster victims in Sumatra are from permanent homes; disbursed to regions is not the same as received by residents.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "ENV",
+   "event": "Floods and landslides in Limapuluh Kota, West Sumatra, affected 952 families and killed two people, and the regency declared an emergency response status.",
+   "key_numbers": "952 KK / 2,669 jiwa · 2 dead · BPBD Limapuluh Kota data, 21 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Koran Jakarta",
+     "url": "https://koran-jakarta.com/2026-12-22/bencana-hidrometeorologi-landa-limapuluh-kota-2669-jiwa-terdampak"
+    },
+    {
+     "label": "Forum Sumbar (BNPB)",
+     "url": "https://forumsumbar.com/berita/61905/bnpb-2-orang-meninggal-akibat-banjir-dan-longsor-di-kabupaten-limapuluh-kota/"
+    }
+   ],
+   "why_it_matters": "Flooding continues in Sumatra during the holiday period.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara photo feature, CNN, Suara photo coverage",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "A police ethics panel demoted former Malang police chief AKBP Rulian Syauri for seven years over his handling of the riot linked to the death of a bullied SMAN 7 Malang student, including alleged use of an etomidate vape; he is appealing.",
+   "key_numbers": "7-year demotion · 15 days special placement · appeal filed · former Malang City police chief got 5 years on 18 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5933285/polri-sanksi-demosi-tujuh-tahun-eks-kapolres-malang-akbp-rs"
+    },
+    {
+     "label": "JawaPos",
+     "url": "https://jawapos.com/nasional/2612220538/gagal-tangani-kerusuhan-di-malang-akbp-rulian-syauri-dihukum-demosi-7-tahun"
+    }
+   ],
+   "why_it_matters": "A police chief sanctioned over a viral school bullying case and riot.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik news featured; CNN, Antara, iNews coverage",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "The free-meals agency (BGN) reported that its MBG food-safety index fell, while education monitor JPPI called the decline claim misleading and published its own victim counts.",
+   "key_numbers": "BGN IPMS: 5.3 (2025), 2.2 (Oct 2026), 0.5 (Dec 2026) · JPPI: 2,225 victims Oct, 266 victims 1-17 Dec, 33,940 victims in 2026 · different methods",
+   "storyline": "mbg-food-safety",
+   "update_of": "E1801",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Owrite",
+     "url": "https://www.owrite.id/nasional/2026/12/22/bgn-sebut-angka-keracunan-mbg-menyusut-jppi-klaim-menyesatkan/"
+    }
+   ],
+   "why_it_matters": "Parents want to know whether school meals are getting safer.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "BGN MBG item in Liputan6 terpopuler #5",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "ENV",
+   "event": "Bareskrim chief Asep Safrudin said at Polri's year-end release that police have named individuals and corporations as suspects over the September-October forest and land fires.",
+   "key_numbers": "264 individuals and 25 corporations (the same article also lists 20 corporations) · 415 police reports · 23 companies recommended for licence revocation",
+   "storyline": "karhutla",
+   "update_of": "E1808",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261221144955-4-796016/25-korporasi-ditetapkan-jadi-tersangka-karhutla-264-orang-ditangkap"
+    }
+   ],
+   "why_it_matters": "Shows who police are pursuing for this year's haze; no one has been found guilty.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "Liputan6 fact-check flagged a Facebook post offering a Rp5 million Kemensos business grant registration link as a hoax.",
+   "key_numbers": "Rp5 juta claimed · post dated 21 Dec",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Liputan6 Cek Fakta",
+     "url": "https://www.liputan6.com/cek-fakta/read/8358347/ragam-hoaks-catut-kemensos-dari-mbg-hingga-bantuan-umkm"
+    }
+   ],
+   "why_it_matters": "Fake aid links can steal personal data.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Section pages were stored copies from 21-22 Dec; nothing dated 23 Dec was seen",
+  "Sidoarjo floods: 412 KK / 1,344 jiwa (Antara, 22 Dec), not listed as event",
+  "Pesisir Selatan floods (4,507 KK, 1 dead) seen in search only; page not fetchable",
+  "Prabowo's Rp/US$1 billion bribe-offer claim and request to review laws (22 Dec) are trending; left to politics",
+  "Enji/Depok showroom death: pre-reconstruction 21 Dec, about 14 witnesses; no major new status",
+  "Judol: 'Romanov' name in international network (Liputan6), not opened"
+ ]
+}
