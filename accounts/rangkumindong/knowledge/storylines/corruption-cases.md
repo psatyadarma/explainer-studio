@@ -33,3 +33,8 @@ Status: **ACTIVE** · Category: politics/law · Started: 28 Oct 2026 · Sensitiv
 - Any suspect named under the October sprindik umum; summons/examinations of Djarum or Bea Cukai officials.
 - Djarum statements beyond "menghormati dan menaati hukum".
 - Follow-up: next video is PART 2 (this one counts as PART 1 for viewers); link the 30 Oct video in its pinned comment.
+
+## Kuota haji / eks Menag Yaqut (video 22 Dec 2026)
+- 22 Dec: Pengadilan Tipikor Jakarta Pusat: Yaqut bersalah korupsi bersama-sama, 6 tahun + denda Rp300 juta (subsider 100 hari); tuntutan 7,5 tahun; hakim: tidak cukup bukti US$271.500 diterima; dakwaan kerugian Rp622 miliar (BPK); kuota tambahan 20.000 dibagi 50:50 vs 92:8 (UU). Sources: CNN, detik, Periskop, Liputan6, Suara (22/12).
+- Video live 22 Dec 19:00 (IG DhP5UWrwIXa · YT Nq0rSDJLffk), folder videos/2026-12-22-yaqut-kuota-haji-dituntut.
+- Watch: banding / pikir-pikir by jaksa KPK or Yaqut (7 days); verdicts for the 3 co-defendants; any KPK move on the Jokowi pleidoi claim → PART 2.

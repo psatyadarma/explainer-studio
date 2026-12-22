@@ -386,3 +386,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - User live "Ok to post ok to add to list" (~14:05; no new domains today, nothing added). Early yes worked: scheduled ~14:18 right after QA PASS (job 977bb170).
 - #64 Malaysia batasi transfer RM10.000 (±Rp44 juta) vs BI-FAST Rp250 juta (question_reveal, block subs, 71.2 s; FC full 3 FIX: MKN level effective 24 Des, "pernyataan bank" not "pernyataan resmi", BI FAQ source; QA PASS, placeholder "RM 1.250" on hook phone replaced). 18:00 re-check: cap unchanged. Live 19:00 (IG DhNUirzhVLx · YT dspAfPcvlgM).
 - Analyst: Minggu Depan 20 Dec 24 h IG 216 / hold 43.5% / avg 53.6%; Pertalite 72 h IG 152 / hold 76.3%, YT 1,412.
+
+### 2026-12-22 (Tue)
+- Sweeps 10/7/11/9 events, merged 36 new. Ideas: 5 + 3 runner-ups (tech Tuesday); light FC 2 FIX applied. User picked ⭐ #1 (Yaqut) ~08:37 + early "ok to post and add to list" → allowlist + ekbis.sindonews.com, sindonews.com, investor.id, money.kompas.com.
+- Fetch refusals on allowlisted CNBC/CNN/Antara: researcher-common now logs the reason and re-finds stories on other outlets; report daily (HANDOFF open item).
+- #65 Yaqut kuota haji (person_collage, licensed Kemenag photo; block subs; FC 1 FIX "memperkaya diri"). Rendered "true either way" and scheduled 12:48; verdict read ~15:07 WIB (6 tahun + Rp300 juta, US$271.500 not proven) → 8 lines re-voiced, FC + QA PASS, old job cancelled, rescheduled. Live 19:00 (IG DhP5UWrwIXa · YT Nq0rSDJLffk).
