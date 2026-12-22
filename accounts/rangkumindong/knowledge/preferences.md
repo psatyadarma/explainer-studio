@@ -50,7 +50,7 @@ _Written by the analyst each Sunday from real IG/YT numbers (W51, 20 Dec). The w
 
 ## What the picks show
 
-_Recomputed by engine/prefs.py from 65 days of offers, 25 picks._
+_Recomputed by engine/prefs.py from 66 days of offers, 26 picks._
 
 - 2026-10-20: picked #3  "Rupiah Rp18.046: besok BI putuskan, tahan 5,75% atau naik ke 6%?", storyline rupiah
 - 2026-10-21: picked #?  "Karhutla: siapa yang tanggung jawab atas asap? (Lutfi vs Singapura)", storyline karhutla
@@ -116,8 +116,9 @@ _Recomputed by engine/prefs.py from 65 days of offers, 25 picks._
 - 2026-12-20: no pick by the deadline (default #1 used; not counted)
 - 2026-12-21: no pick by the deadline (default #1 used; not counted)
 - 2026-12-22: picked #1 (recommended) "Eks Menag Yaqut dituntut 7,5 tahun. Soal apa sebenarnya?", score 10/12, storyline corruption-cases
+- 2026-12-23: picked #1 (recommended) "Uang Rp23,97 triliun dipajang di Kejagung: isinya apa?", score 11/12, storyline -
 
-- Picks the recommended idea 7/25 times; average pick rank 2.3.
+- Picks the recommended idea 8/26 times; average pick rank 2.2.
 - Storylines picked often when offered: definisi-korupsi, crypto-hacks.
 - Offered 3+ times, never picked: tax-policy, msci-reclassification, ai-data-centres, ump-2027, minggu-depan, chip-ram-prices, jokowi-ijazah-roy-suryo, cyber-threats-gov, nvidia-huang-probe, danantara, online-scams, kendari-papua-unrest, anthropic-ipo (lower priority unless big news).
-- Sensitivity of picks: {'medium': 1, '?': 24}.
+- Sensitivity of picks: {'medium': 1, '?': 25}.
