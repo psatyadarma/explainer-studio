@@ -1,7 +1,10 @@
 # Draft · 22 Des 2026 · Eks Menag Yaqut dituntut 7,5 tahun. Soal apa sebenarnya?
 **Arm:** Pratama · 19:00 WITA · hook person_collage (A only, no B) · subs block · format standard · storyline #corruption-cases (new case, no PART badge) · sensitivity **HIGH**
 
-## Verdict status (checked 22 Des, during drafting)
+## Verdict status
+**Update 15:16 WITA:** the reading began early (Republika 13:17 WIB: the judges read only the legal considerations in full, because 4 case files are due today). Suara 13:10 WIB, mid-reading: judges said "tidak terdapat cukup bukti bahwa uang sejumlah 271.500 nyata-nyata diterima oleh terdakwa". **No reputable source reports the amar putusan yet** (guilty or not, sentence, fine, uang pengganti, appeal). The aggregator's "dipidana 7,5 tahun" is unconfirmed. **Script not changed.** When the verdict lands, apply the swap below and fix b6 (judges' finding on US$271.500).
+
+(Checked earlier, while drafting:)
 **Not read yet in any source found.** Latest items are previews: Media Indonesia 07:18 WIB and Liputan6 07:31 WIB say the verdict hearing is today at **10.00 WIB** (11.00 WITA, Ruang Hatta Ali, Tipikor Jakarta Pusat). One headline (Harian Pelita, 1 Des, "dijatuhi hukuman 7,5 tahun") is about the **demand**, not a verdict; don't let it confuse the re-check.
 The script is written **true either way**: every allegation is "menurut jaksa / didakwa / dituntut", and the ending says the verdict is "dijadwalkan" with all four outcomes possible.
 
