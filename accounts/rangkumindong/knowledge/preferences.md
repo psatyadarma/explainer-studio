@@ -35,6 +35,7 @@ _One dated line per piece of feedback about topics or angles. The coordinator ap
 - 2026-12-03: Picked #5 (rupiah tembus Rp18.400, 8/12, wallet) over the ⭐ #1 (Kendari hoax, 10/12) on politics Thursday. Said: "focus on the impact" and "we got traction whenever it's related to important things about the govt" — favour impact on people + what the government/BI does about it.
 - 2026-12-07: Picked #2 (Bitcoin jatuh 12% sehari / komputer kuantum, crypto/tech explainer, 10/12) over the recommended #1 (tahu-tempe mogok, kedelai, 11/12) on markets Monday, and said "ok to post" in the same reply (~early morning). Crypto topics picked again (cf. Binance, Ledger).
 - 2026-12-13: No pick by 14:00 (default ⭐ #1 Minggu Depan 14-20 Des used, not a preference). ~14:28 said "Ok post and add to list" on the finished video (nothing new to add: only tempo.co was blocked, already allowed).
+- 2026-12-22: Picked #1 (recommended, Yaqut kuota haji, corruption-cases, sensitivity high) with an early "ok to post"; approved adding ekbis.sindonews.com, investor.id, money.kompas.com to the allowlist.
 
 ## What the audience shows
 _Written by the analyst each Sunday from real IG/YT numbers (W51, 20 Dec). The writer weighs this next to the user's picks; it is a tiebreaker, not an override._
@@ -49,7 +50,7 @@ _Written by the analyst each Sunday from real IG/YT numbers (W51, 20 Dec). The w
 
 ## What the picks show
 
-_Recomputed by engine/prefs.py from 61 days of offers, 24 picks._
+_Recomputed by engine/prefs.py from 65 days of offers, 25 picks._
 
 - 2026-10-20: picked #3  "Rupiah Rp18.046: besok BI putuskan, tahan 5,75% atau naik ke 6%?", storyline rupiah
 - 2026-10-21: picked #?  "Karhutla: siapa yang tanggung jawab atas asap? (Lutfi vs Singapura)", storyline karhutla
@@ -111,8 +112,12 @@ _Recomputed by engine/prefs.py from 61 days of offers, 24 picks._
 - 2026-12-16: no pick by the deadline (default #1 used; not counted)
 - 2026-12-17: no pick by the deadline (default #1 used; not counted)
 - 2026-12-18: no pick by the deadline (default #1 used; not counted)
+- 2026-12-19: no pick by the deadline (default #1 used; not counted)
+- 2026-12-20: no pick by the deadline (default #1 used; not counted)
+- 2026-12-21: no pick by the deadline (default #1 used; not counted)
+- 2026-12-22: picked #1 (recommended) "Eks Menag Yaqut dituntut 7,5 tahun. Soal apa sebenarnya?", score 10/12, storyline corruption-cases
 
-- Picks the recommended idea 6/24 times; average pick rank 2.4.
+- Picks the recommended idea 7/25 times; average pick rank 2.3.
 - Storylines picked often when offered: definisi-korupsi, crypto-hacks.
-- Offered 3+ times, never picked: tax-policy, msci-reclassification, ai-data-centres, ump-2027, minggu-depan, chip-ram-prices, corruption-cases, jokowi-ijazah-roy-suryo, nvidia-huang-probe, danantara, kendari-papua-unrest (lower priority unless big news).
-- Sensitivity of picks: {'medium': 1, '?': 23}.
+- Offered 3+ times, never picked: tax-policy, msci-reclassification, ai-data-centres, ump-2027, minggu-depan, chip-ram-prices, jokowi-ijazah-roy-suryo, cyber-threats-gov, nvidia-huang-probe, danantara, online-scams, kendari-papua-unrest, anthropic-ipo (lower priority unless big news).
+- Sensitivity of picks: {'medium': 1, '?': 24}.
