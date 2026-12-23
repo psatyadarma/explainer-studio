@@ -1,0 +1,365 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-24",
+ "checked": [
+  "detikFinance index (stored copy 22 Dec 23:13 UTC)",
+  "CNBC Indonesia (article pages/search)",
+  "Kontan",
+  "IHSG close and foreign flows",
+  "rupiah",
+  "OJK/BEI actions",
+  "MSCI",
+  "subsidy/fuel prices",
+  "APBN/debt",
+  "US PCE, oil, China",
+  "BUMN/Danantara",
+  "PHK",
+  "gold",
+  "UMP/electricity tariffs",
+  "storylines: msci-reclassification, rupiah, survival-mode, bumn-penutupan, anthropic-ipo"
+ ],
+ "events": [
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "MPR deputy chair Eddy Soeparno said the government is studying a subsidised fuel price rise for 2027 and that room for adjustment must be opened, citing a Dewan Energi Nasional study that the public could bear about Rp4,000 per litre more on Pertalite; no decision has been announced.",
+   "key_numbers": "Pertalite Rp10,000/litre now · hypothetical Rp14,000 (+Rp4,000) · subsidies and compensation above Rp800 trillion, projected up to Rp900 trillion by end-2026 · initial 2026 APBN allocation about Rp350 trillion",
+   "storyline": "survival-mode",
+   "update_of": "E1910",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/energi/d-8809690/wakil-ketua-mpr-ungkap-data-den-soal-pertalite-muncul-angka-rp-14-000"
+    },
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/22/192531/harga-pertalite-diusulkan-rp14000liter-mulai-2027-naik-rp4000"
+    }
+   ],
+   "why_it_matters": "A Pertalite rise would hit almost every motorist and push up other prices.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "Satgas PKH handed Rp23.97 trillion in fines, recovered state losses and tax receipts to the state treasury, plus another tranche of reclaimed forest land, at a ceremony attended by President Prabowo.",
+   "key_numbers": "Rp23.97 trillion total · tax receipts Rp18.45 trillion · special-crime recoveries Rp3.18 trillion · administrative fines Rp2.33 trillion · cumulative Rp80.2 trillion · 445,416.8 ha in the ninth stage · 7,067,032.68 ha cumulative",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8809876/rincian-gunungan-uang-nyaris-rp-24-triliun-hasil-satgas-pkh-masuk-kas-negara"
+    }
+   ],
+   "why_it_matters": "A very large cash pile with a clear question of where the money and land go.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "President Prabowo told state (Himbara) bank executives that the funds they manage are the people's money and said all their directors might need to be sent to a camp for patriotism training.",
+   "key_numbers": "Speech at Kejaksaan Agung, 22 Dec 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/moneter/d-8809758/prabowo-minta-bos-bank-himbara-patriotik-mungkin-harus-masuk-kamp-kita-didik"
+    }
+   ],
+   "why_it_matters": "State banks hold many Indonesians' savings and loans.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "Finance Minister Suahasil Nazara said the government and Bank Indonesia discussed a debt switch for Covid-era government bonds maturing in 2027, and that the fate of Rp200 trillion of government cash placed in banks is still under review.",
+   "key_numbers": "Rp200 trillion left in banks (from Rp282.3 trillion in October; Rp82.3 trillion returned by December) · debt switching planned from July 2027 · Covid SBN tenors 5-7 years",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261223060336-4-796552/menkeu-beberkan-2-poin-penting-isi-pertemuan-akhir-tahun-dengan-bos-bi"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://nasional.kontan.co.id/news/kemenkeu-sudah-tarik-sebagian-sal-dari-himbara-sisa-rp-200-triliun-per-desember-2026"
+    }
+   ],
+   "why_it_matters": "Shows how the state is delaying Covid debt bills and managing bank liquidity that affects lending rates.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "MKT",
+   "event": "The IHSG closed slightly higher at 5,189.20 on 23 December, the last trading day before the Christmas holiday closure.",
+   "key_numbers": "5,189.20 · +0.05% (+2.61 points) · net sell led by BREN Rp159.86 billion and BRPT Rp84.72 billion · BEI closed 24-25 Dec",
+   "storyline": "msci-reclassification",
+   "update_of": "E1909",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/cek-saham-net-sell-terbesar-asing-saat-ihsg-menguat-005-ke-5189-rabu-2312"
+    },
+    {
+     "label": "Journal Arta",
+     "url": "https://journalarta.com/news/2026/12/23/ihsg-hari-ini-23-desember-2026/"
+    }
+   ],
+   "why_it_matters": "Stock investors go into the long holiday with the index near its lows and MSCI risk open.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "MKT",
+   "event": "The rupiah closed slightly stronger at Rp18,436 per US dollar on 23 December.",
+   "key_numbers": "Rp18,436/US$ · previous Rp18,446 · +0.05%",
+   "storyline": "rupiah",
+   "update_of": "E1908",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-ke-rp-18436-per-dolar-as-hari-ini-2312"
+    },
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/23/162936/jelang-libur-panjang-rupiah-ditutup-menguat-tipis-ke-level-rp18436"
+    }
+   ],
+   "why_it_matters": "Affects prices of imports and foreign travel over the holidays.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "MKT",
+   "event": "BEI lifted the suspension on Waskita Karya (WSKT) shares after more than three years, and the stock hit the lower auto-rejection limit at the open.",
+   "key_numbers": "Suspended since 8 May 2023 · -6.93% to Rp188 · net loss Rp2.87 trillion (to Q3 2026) · liabilities Rp72.03 trillion · equity Rp1.03 trillion · one restructured bond: maturity to 2034, coupon 9.75% to 5%",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Monitor Indonesia",
+     "url": "https://monitorindonesia.com/ekonomi/read/2026/12/640714/tiga-tahun-disuspensi-saham-wskt-kembali-dibuka-malah-langsung-arb"
+    },
+    {
+     "label": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read656805/suspensi-3-tahun-dicabut-waskita-karya-wskt-masih-terbelit-rugi-rp287-triliun"
+    }
+   ],
+   "why_it_matters": "Retail holders stuck for three years can finally sell a state builder that is still deep in debt.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-16",
+   "category": "MKT",
+   "event": "OJK fined and banned two people for 10 years over manipulation of LUCY, RONY and POLL shares.",
+   "key_numbers": "Illegal gains about Rp1.16 billion · fund flows about Rp401.24 billion · 10-year capital-market ban · 15 accounts to be closed",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Journal Arta",
+     "url": "https://journalarta.com/news/2026/12/23/saham-lima-dua-lima-tiga-merosot-476-ojk-tagih-rp116-miliar"
+    }
+   ],
+   "why_it_matters": "Shows how stock manipulation that traps retail investors is punished.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "GLB",
+   "event": "US November PCE inflation eased to 3.8% year on year while core PCE rose to 3.4%.",
+   "key_numbers": "PCE 3.8% y/y (Oct 3.9%) · core 3.4% y/y (Oct 3.3%) · +0.1% m/m · core +0.2% m/m",
+   "storyline": "rupiah",
+   "update_of": "E1847",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+    },
+    {
+     "label": "Kitco (Reuters wire)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gasoline-tempers-monthly-us-pce-inflation-price-pressures-remain"
+    }
+   ],
+   "why_it_matters": "Sticky US inflation keeps US rates high and pressures the rupiah.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "GLB",
+   "event": "Brent crude fell to about US$90 a barrel on 23 December after President Trump said the US had no immediate plans for further military action against Iran.",
+   "key_numbers": "Brent -3.68% to US$90.44 · WTI -3.79% to US$81.14 · Brent up about 50% in 2026",
+   "storyline": "survival-mode",
+   "update_of": "E1915",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Invezz",
+     "url": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/"
+    }
+   ],
+   "why_it_matters": "Oil prices drive Indonesia's fuel subsidy bill and the Pertalite debate.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "GLB",
+   "event": "China is considering wider rare earth export restrictions, possibly a ban, in response to a US chip bill, according to a Reuters report citing people familiar with the talks.",
+   "key_numbers": "China: 91% of refined magnet rare earths and 94% of sintered magnets (IEA 2024) · current suspension expires 10 January 2027",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Invezz",
+     "url": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/"
+    }
+   ],
+   "why_it_matters": "A renewed US-China fight could disrupt electronics and EV supply chains, including prices in Indonesia.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "ECO",
+   "event": "Antam gold fell again to Rp2,430,000 per gram on 23 December.",
+   "key_numbers": "Rp2,430,000/gram · -Rp8,000 from Rp2,438,000",
+   "storyline": "",
+   "update_of": "E1914",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://finansial.kontan.co.id/news/harga-emas-antam-hari-ini-23-desember-2026-makin-terperosok-turun-lagi-segini"
+    }
+   ],
+   "why_it_matters": "Many households save in gold.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Foreign net flow on 23 Dec conflicts: Kontan body says net buy Rp31.16 billion, Pluang says net sell (figure implausible); headline numbers omitted.",
+  "CNBC, Bisnis and Antara section pages and most-read lists were not fetched or showed no items, so spreading signals are estimates.",
+  "Electricity tariffs for Q1 2027 and any official Pertalite 2027 decision: nothing confirmed.",
+  "No new MSCI, Danantara/BUMN closure or PHK development verified for 23 Dec; Anthropic price move for 22-23 Dec not verified."
+ ]
+}

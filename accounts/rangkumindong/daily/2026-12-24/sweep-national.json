@@ -1,0 +1,337 @@
+{
+ "area": "national",
+ "run_date": "2026-12-24",
+ "checked": [
+  "detik terpopuler (stored copy 23 Dec 08:18)",
+  "CNN Indonesia nasional (stored copy 23 Dec)",
+  "Liputan6 home/terpopuler (stored copy 23 Dec)",
+  "CNBC Indonesia news (stored copy 23 Dec; popular list not loaded)",
+  "ANTARA via search and articles",
+  "hoax search",
+  "watch list found: Nataru transport, weather/disasters, MBG, school bullying, haji case, hoaxes, crime",
+  "storylines searched: mbg-food-safety, aceh-banjir-bener-meriah, karhutla, kendari-papua-unrest, tentara-bayaran-rusia, kartel-maboy-samarinda (last three: nothing new verified)"
+ ],
+ "events": [
+  {
+   "date": "2026-12-23",
+   "category": "NEWS",
+   "event": "The BGN head said the ratio of free-meals (MBG) poisoning victims per million portions fell more than 90% from September to provisional December data, while BGN data compiled by Periskop show 2026 victims already more than double the 2025 total.",
+   "key_numbers": "IPMS (victims per 1 million portions): 5.4 Sep · 2.2 Oct · 1.5 Nov · 0.5 Dec (provisional) · 266 victims from about 580 million portions in December · Periskop sum of BGN data: 30,330 victims 1 Jan-17 Dec 2026 vs 14,599 in 2025 (+107.8%) · 2025 ratio 5.3",
+   "storyline": "mbg-food-safety",
+   "update_of": "E1941",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5934758/bgn-catat-rasio-keracunan-mbg-turun-lebih-dari-90-persen-di-akhir-2026"
+    },
+    {
+     "label": "Periskop",
+     "url": "https://periskop.id/nasional/20261223/bgn-klaim-rasio-keracunan-mbg-turun-90-tetapi-korban-2026-tembus-30-ribu"
+    }
+   ],
+   "why_it_matters": "A 90% drop and a doubled victim count can both be true; parents need to know the difference.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "ANTARA, Metro TV, Republika, Beritasatu, Viva coverage on 23 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "Passenger arrivals in Bali via the Java crossings on H-3 before Christmas were about 20% lower than a year earlier, after long truck queues and a driver blockade on the Ketapang-Gilimanuk route.",
+   "key_numbers": "22 Dec (H-3): 20,558 passengers vs 25,704 (-20%) · vehicles 5,447 vs 6,733 (-19.1%) · cars -31.4% · cumulative H-7 to H-3 passengers 115,213 vs 115,002 (+0.2%) · queues are the suspected cause, not confirmed",
+   "storyline": "",
+   "update_of": "E1899",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Suara Indonesia",
+     "url": "https://suaraindonesia.co.id/news/peristiwa-daerah/6b2b8c6dc7063/h-3-nataru-penumpang-ketapang-gilimanuk-turun-20-persen"
+    },
+    {
+     "label": "Perspectives News",
+     "url": "https://www.perspectivesnews.com/2026/12/imbas-macet-panjang-h-3-nataru.html"
+    }
+   ],
+   "why_it_matters": "Affects holiday travellers and Bali's year-end tourism income; the one-day drop does not show in the five-day total.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "NEWS",
+   "event": "Under a joint decree dated 21 December, Kemenhub is moving some trucks to alternative ports and restricting freight vehicles in set time windows on the Merak-Bakauheni and Ketapang-Gilimanuk crossings over Nataru.",
+   "key_numbers": "SKB 21 Dec · freight windows: 25 Dec 06:00-26 Dec 12:00 · 28 Dec 06:00-30 Dec 12:00 · 5 Jan 2027 all day (WIB) · Ketapang-Gilimanuk ticket sales limited to 2.65 km and 2 km from the outer ports",
+   "storyline": "",
+   "update_of": "E1899",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8810916/truk-dialihkan-ke-pelabuhan-alternatif-buat-cegah-penumpukan-saat-nataru"
+    }
+   ],
+   "why_it_matters": "Holiday crossing rules for drivers to Sumatra and Bali.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "ENV",
+   "event": "BMKG issued extreme-weather warnings for 12 provinces on 24 December, with the highest level for Nusa Tenggara Timur.",
+   "key_numbers": "12 provinces · 1 'awas' (NTT, very heavy to extreme rain) · 11 'siaga': Sumbar, Babel, Bengkulu, Lampung, Banten, DKI Jakarta, Jabar, Jateng, Jatim, Kalteng, Sultra",
+   "storyline": "",
+   "update_of": "E1903",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Arina",
+     "url": "https://www.arina.id/berita/ar-2qwvp/bmkg-keluarkan-peringatan-cuaca-ekstrem-di-12-provinsi-sehari-jelang-natal-2026"
+    }
+   ],
+   "why_it_matters": "Rain risk for people travelling or gathering on Christmas Eve.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Several weather items for 24 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "ENV",
+   "event": "BMKG warned coastal residents of possible tidal flooding (rob) as a full supermoon coincides with Christmas Eve.",
+   "key_numbers": "24 Dec · Moon closest at 15:29 WIB, about 356,651 km · visible from about 18:33 WIB (Jakarta)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "BMKG",
+     "url": "https://www.bmkg.go.id/berita/fenomena-supermoon-jelang-natal-bmkg-imbau-masyarakat-pesisir-tingkatkan-kewaspadaan"
+    },
+    {
+     "label": "detikEdu",
+     "url": "https://www.detik.com/edu/detikpedia/d-8808586/supermoon-24-desember-bisa-picu-banjir-rob-bmkg-minta-warga-pesisir-waspada"
+    }
+   ],
+   "why_it_matters": "Coastal households may face flooding on Christmas Eve.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC, detik, Media Indonesia coverage",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ENV",
+   "event": "Mount Merapi sent a hot pyroclastic flow about 2 km toward the upper Boyong River on the night of 22 December; its alert status stays at Level III (Siaga).",
+   "key_numbers": "about 2 km · Kali Boyong · Level III (Siaga) · night of 22 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Radar Semarang",
+     "url": "https://radarsemarang.jawapos.com/jateng/2612230014/gunung-merapi-kembali-luncurkan-awan-panas-2-km-wisata-kalitalang-waspada"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261223062525-20-1442082/merapi-erupsi-lagi-muntahkan-awan-panas-selasa-malam"
+    }
+   ],
+   "why_it_matters": "Relevant to residents and holiday visitors around Yogyakarta and Central Java.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNN Indonesia nasional featured",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ENV",
+   "event": "Aceh Tengah extended its flood and landslide emergency response status by 14 days while six villages remain cut off.",
+   "key_numbers": "22 Dec 2026 - 4 Jan 2027 (14 days) · 6 isolated villages in 3 subdistricts",
+   "storyline": "aceh-banjir-bener-meriah",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Journal Arta",
+     "url": "https://journalarta.com/news/2026/12/23/tanggap-darurat-aceh-tengah-diperpanjang/"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261222153646-20-1441885/6-desa-masih-terisolir-aceh-tengah-perpanjang-status-tanggap-darurat"
+    }
+   ],
+   "why_it_matters": "Residents in the Gayo highlands remain isolated over the holidays.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "The death of an 8-year-old pupil of SD Negeri Tajem in Sleman, whose family alleges he was bullied by an older pupil, is drawing police attention; the school denies bullying and no cause of death has been established.",
+   "key_numbers": "victim aged 8, grade 1 · died 14 Dec · alleged incident July 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Suara Jogja",
+     "url": "https://jogja.suara.com/read/2026/12/22/071818/siswa-sd-di-sleman-meninggal-setelah-diduga-alami-perundungan"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/regional/read/8359159/kisah-tragis-bocah-sd-di-sleman-meninggal-diduga-dirundung-kakak-kelas"
+    }
+   ],
+   "why_it_matters": "School safety concerns many parents. Involves children; do not identify them.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Widely covered (Liputan6, kumparan, Metro TV, Harian Jogja)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "POL",
+   "event": "The Jakarta Tipikor court sentenced Ishfah Abidal Aziz (Gus Alex), former aide to ex-Religious Affairs Minister Yaqut, to six years in prison in the hajj quota corruption case.",
+   "key_numbers": "6 years (prosecutors sought 7.5) · fine Rp300 juta · remaining restitution US$71,000 · state loss Rp622.09 miliar · two other defendants got 3 and 2 years",
+   "storyline": "corruption-cases",
+   "update_of": "E1918",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5933636/terbukti-korupsi-kuota-haji-eks-stafsus-yaqut-divonis-6-tahun-penjara"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261222232411-12-1442067/gus-alex-divonis-6-tahun-penjara-di-kasus-korupsi-kuota-haji"
+    }
+   ],
+   "why_it_matters": "Concerns how extra hajj places were allocated.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNN, ANTARA, Okezone coverage",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "NEWS",
+   "event": "ANTARA fact-checked as a hoax a doctored article screenshot claiming Golkar chair Bahlil Lahadalia was implicated in the wiretapping of President Prabowo.",
+   "key_numbers": "Facebook post · edited screenshot using a February 2025 photo · no police statement links him",
+   "storyline": "listyo-sigit-penyadapan",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA Cek Fakta",
+     "url": "https://www.antaranews.com/berita/5934857/hoaks-artikel-bahlil-terseret-kasus-penyadapan-golkar-siapkan-langkah-hukum"
+    }
+   ],
+   "why_it_matters": "Fake headlines are spreading around the wiretapping case.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Facebook post flagged by ANTARA",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "NEWS",
+   "event": "Liputan6 fact-checked as a hoax a Facebook link offering 'digital' registration for PKH social aid that collects personal data.",
+   "key_numbers": "posted 18 Dec · asks for full name and Telegram number · Kemensos says it has no registration links",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Liputan6 Cek Fakta",
+     "url": "https://www.liputan6.com/cek-fakta/read/8358338/cek-fakta-hoaks-link-pendaftaran-bansos-digital-pkh"
+    }
+   ],
+   "why_it_matters": "Fake aid links can steal personal data.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "No section page showed 24 Dec items",
+  "Sleman: police reportedly opened a model A report and questioned 8-9 witnesses (search snippets only; koropak client_error, joglonews robots_disallowed)",
+  "Enji/Depok showroom death: detik most-read #1 and #3 (complaint to Propam against a Kapolres); article not opened",
+  "JPPI counts in E1941 (33,940) differ from Periskop's BGN sum (30,330)",
+  "blocked-domains.txt not written (caller limited edits to this file)"
+ ]
+}

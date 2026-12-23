@@ -1,0 +1,300 @@
+{
+ "area": "business",
+ "run_date": "2026-12-24",
+ "checked": [
+  "detikInet Business (salinan 22 Des)",
+  "CNBC Indonesia Tech (salinan 22 Des)",
+  "teknologi.bisnis.com (salinan 22 Des)",
+  "CNN Indonesia Teknologi (salinan 23 Des)",
+  "Katadata Digital (pencarian)",
+  "DailySocial (tidak dipindai)",
+  "Komdigi / kuota hangus",
+  "harga internet",
+  "GoTo/Grab/Shopee/TikTok Shop",
+  "data leak/scam/OJK",
+  "app outage",
+  "AI/data centre/chips/telco",
+  "Coretax/SATUSEHAT/INAPas",
+  "consumer tech prices",
+  "storyline: anthropic-ipo, nvidia-huang-probe, chip-ram-prices, telco-ai-tokens, google-youtube-channels, online-scams, crypto-hacks"
+ ],
+ "events": [
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Komdigi acknowledged that internet prices in Indonesia are higher than in neighbouring countries, citing the archipelago geography, and said an open-access rule for passive infrastructure is planned for next year.",
+   "key_numbers": "Internet 4,8% dari pendapatan per kapita (GNI) vs 0,7%-4,7% di negara ASEAN lain (laporan Algoresearch) · kecepatan rata-rata RI ~41 Mbps vs Singapura 401 Mbps (biaya 0,7% GNI)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b2a581b9436d/kondisi-geografis-jadi-tantangan-komdigi-akui-harga-internet-indonesia-mahal"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261223/101/2031645/harga-internet-ri-lebih-mahal-dari-tetangga-di-asean-begini-kata-komdigi"
+    }
+   ],
+   "why_it_matters": "Orang Indonesia membayar lebih besar (relatif terhadap pendapatan) untuk internet yang jauh lebih lambat.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "OJK asked banks to stay on 24-hour alert against cyberattacks over the Christmas and New Year holidays and to be able to stop suspicious transactions, as Singapore and Malaysia raised their cyber alert levels.",
+   "key_numbers": "Siaga 24 jam · periode libur Nataru 2026/2027",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261222073850-78-1441656/ojk-minta-bank-siaga-24-jam-hadapi-serangan-siber"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://finansial.bisnis.com/read/20261222/90/2031521/ojk-minta-bank-siapkan-rem-darurat-transaksi-antisipasi-kejahatan-siber-jelang-nataru"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b2b780331f5c/singapura-dan-malaysia-naikkan-status-siaga-siber-ojk-ri-minta-bank-waspada"
+    }
+   ],
+   "why_it_matters": "Transaksi nasabah bisa ditunda bank saat liburan jika dianggap mencurigakan.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "OJK data show 55.5% of scam victims who reported to the Indonesia Anti-Scam Centre are women.",
+   "key_numbers": "55,5% perempuan vs 44,5% laki-laki · 780.706 laporan · 1.583.947 rekening dilaporkan · 22 Nov 2024-30 Nov 2026",
+   "storyline": "online-scams",
+   "update_of": "E1790",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://cnnindonesia.com/ekonomi/20261222205541-78-1442047/ojk-555-persen-korban-scam-yang-dilaporkan-ke-iasc-perempuan"
+    }
+   ],
+   "why_it_matters": "Penipuan keuangan menyasar banyak orang biasa; kenali modus tenggat waktu palsu.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Apple released iOS 27.3.1 and warned that the patched iPhone flaw may have been used in an extremely sophisticated attack.",
+   "key_numbers": "iOS 27.3.1 · rilis 22 Des waktu AS",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/"
+    },
+    {
+     "label": "Forbes",
+     "url": "https://www.forbes.com/sites/davidphelan/2026/12/22/ios-2731-apple-pushes-unprecedented-pre-holiday-iphone-update-with-3-key-fixes/"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261223103225-185-1442146/apple-peringatkan-pengguna-iphone-ada-ancaman-serangan-hacker"
+    }
+   ],
+   "why_it_matters": "Pengguna iPhone disarankan segera update.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Oppo launched and began selling the Reno17 series in Indonesia.",
+   "key_numbers": "Harga hingga Rp12,999 juta (dari judul; belum dibaca artikelnya)",
+   "storyline": "chip-ram-prices",
+   "update_of": "E1744",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/tekno/2026/12/23/112715/harga-oppo-reno17-tembus-rp129-juta-ini-fitur-yang-ditawarkan"
+    },
+    {
+     "label": "Gadgetren",
+     "url": "https://gadgetren.com/2026/12/23/oppo-reno17-series-resmi-dijual-di-indonesia-343821/"
+    }
+   ],
+   "why_it_matters": "Gambaran harga HP kelas menengah di tengah mahalnya chip memori.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "A tipster forecast that wholesale chip prices could rise 20-30% or more in Q1 2027, a far steeper figure than TrendForce's late-November forecast for DRAM contracts.",
+   "key_numbers": "Rumor: +20-30% Q1 2027 · TrendForce: DRAM +3-8%, NAND turun hingga 5% · IDC: harga jual rata-rata smartphone global +16,5% pada 2027 · Xiaomi naikkan harga 14 model di China",
+   "storyline": "chip-ram-prices",
+   "update_of": "E1807",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/tekno/2026/12/22/082055/siap-siap-dompet-menjerit-harga-hp-terancam-naik-hingga-30-persen-pada-2027"
+    }
+   ],
+   "why_it_matters": "Harga HP baru kemungkinan naik lagi tahun depan.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Media reported that Nvidia chips were found in Iranian drones used to attack US forces, adding to scrutiny of chip smuggling.",
+   "key_numbers": "Angka tidak dibaca (hanya judul)",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1857",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261223101842-185-1442143/chip-nvidia-ditemukan-di-drone-iran-yang-serang-tentara-as"
+    }
+   ],
+   "why_it_matters": "Chip AI yang diselundupkan bisa berakhir di senjata.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Jensen Huang said Nvidia will keep ownership of AI chips when it doubts a buyer, so that such customers effectively rent them and Nvidia can track them.",
+   "key_numbers": "Disampaikan di podcast No Priors · Huang bersaksi di Senat AS 3 Des",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1896",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says"
+    },
+    {
+     "label": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261223/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go"
+    }
+   ],
+   "why_it_matters": "Cara raksasa chip AI mencegah barangnya diselundupkan.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Anthropic shares rebounded on 23 December US time after two sessions of declines, with reports linking the jump to a US$5.2 billion data-centre lease.",
+   "key_numbers": "~US$149,59, naik ~8,5% (intraday; bukan harga penutupan) · sebelumnya turun 7,17% · sewa data center US$5,2 miliar 15 tahun (dari judul; keterkaitan ke Anthropic belum dikonfirmasi)",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1929",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bloomingbit",
+     "url": "https://en.bloomingbit.io/feed/news/127218"
+    },
+    {
+     "label": "24/7 Wall St",
+     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-holds-anthropic-in-four-funds-today-ant-is-jumping-10-as-vanecks-matthew-sigel-ties-it-to-a-5-2-billion-data-center-lease/"
+    }
+   ],
+   "why_it_matters": "Saham AI naik-turun tajam dan memengaruhi sentimen pasar global.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch diblokir (PROVENANCE_REQUIRED, permintaan izin tidak dijawab) di tengah run; setelah itu hanya snippet. URL: cnnindonesia.com (YouTube monetisasi AI, Oppo Reno17, chip Nvidia di drone Iran, bank vs serangan siber, peringatan Apple), cnbcindonesia.com bank Rp4,3 triliun. 247wallst.com kena rate limit. blocked-domains.txt tidak ditulis (instruksi: jangan ubah file lain).",
+  "Halaman seksi detik/CNBC/Bisnis adalah salinan tersimpan 22 Des; berita 23-24 Des mungkin terlewat.",
+  "YouTube stop monetisasi konten AI (CNN 23 Des) tampaknya sama dengan E1587 (musik AI); isi artikel belum dibaca.",
+  "Bank Rp4,3 triliun kemungkinan Credit Mutuel Arkea (E0667/E0688), bukan insiden baru.",
+  "Tidak ada perkembangan baru yang ditemukan untuk telco-ai-tokens, startup/e-commerce, Coretax."
+ ]
+}
