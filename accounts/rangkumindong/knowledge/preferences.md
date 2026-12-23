@@ -36,6 +36,7 @@ _One dated line per piece of feedback about topics or angles. The coordinator ap
 - 2026-12-07: Picked #2 (Bitcoin jatuh 12% sehari / komputer kuantum, crypto/tech explainer, 10/12) over the recommended #1 (tahu-tempe mogok, kedelai, 11/12) on markets Monday, and said "ok to post" in the same reply (~early morning). Crypto topics picked again (cf. Binance, Ledger).
 - 2026-12-13: No pick by 14:00 (default ⭐ #1 Minggu Depan 14-20 Des used, not a preference). ~14:28 said "Ok post and add to list" on the finished video (nothing new to add: only tempo.co was blocked, already allowed).
 - 2026-12-22: Picked #1 (recommended, Yaqut kuota haji, corruption-cases, sensitivity high) with an early "ok to post"; approved adding ekbis.sindonews.com, investor.id, money.kompas.com to the allowlist.
+- 2026-12-23: Picked #1 (recommended, Satgas PKH Rp23,97 T, viral Wednesday) with an early "ok to post and add to list"; approved suara, jawapos, rri, komdigi, inilah, beritasatu, goodstats for the allowlist. Wants agents to reach all allowlisted sources without per-fetch approvals.
 
 ## What the audience shows
 _Written by the analyst each Sunday from real IG/YT numbers (W51, 20 Dec). The writer weighs this next to the user's picks; it is a tiebreaker, not an override._
