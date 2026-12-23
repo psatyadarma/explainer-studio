@@ -391,3 +391,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 10/7/11/9 events, merged 36 new. Ideas: 5 + 3 runner-ups (tech Tuesday); light FC 2 FIX applied. User picked ⭐ #1 (Yaqut) ~08:37 + early "ok to post and add to list" → allowlist + ekbis.sindonews.com, sindonews.com, investor.id, money.kompas.com.
 - Fetch refusals on allowlisted CNBC/CNN/Antara: researcher-common now logs the reason and re-finds stories on other outlets; report daily (HANDOFF open item).
 - #65 Yaqut kuota haji (person_collage, licensed Kemenag photo; block subs; FC 1 FIX "memperkaya diri"). Rendered "true either way" and scheduled 12:48; verdict read ~15:07 WIB (6 tahun + Rp300 juta, US$271.500 not proven) → 8 lines re-voiced, FC + QA PASS, old job cancelled, rescheduled. Live 19:00 (IG DhP5UWrwIXa · YT Nq0rSDJLffk).
+
+### 2026-12-23 (Wed)
+- Sweeps 10/9/8/10 events, merged 36 new. Ideas: 5 + 3 runner-ups (viral Wednesday); light FC 5 PASS. User picked ⭐ #1 + early "ok to post and add to list" ~07:30 → scheduled ~07:57 right after QA PASS (job 0db42625).
+- #66 Satgas PKH Rp23,97 T "isinya apa?" (story, block subs, 80.7 s; FC full 3 FIX: pile ≠ full amount, YT title, caption opener; QA PASS after 1 layout FIX). 18:00 re-check: no change. Live 19:00 (IG DhSeHMgMNgg · YT mkxwvSmJ60k).
+- Fetch refusals: 17 (PROVENANCE_REQUIRED cascade in politics agent; robots; site errors), 0 stories lost. User "ok situs" → +suara, jawapos, rri, komdigi, inilah, beritasatu, goodstats; researcher-common: provenance check before WebFetch, stop fetching after first refusal.
