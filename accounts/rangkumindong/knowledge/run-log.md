@@ -396,3 +396,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 10/9/8/10 events, merged 36 new. Ideas: 5 + 3 runner-ups (viral Wednesday); light FC 5 PASS. User picked ⭐ #1 + early "ok to post and add to list" ~07:30 → scheduled ~07:57 right after QA PASS (job 0db42625).
 - #66 Satgas PKH Rp23,97 T "isinya apa?" (story, block subs, 80.7 s; FC full 3 FIX: pile ≠ full amount, YT title, caption opener; QA PASS after 1 layout FIX). 18:00 re-check: no change. Live 19:00 (IG DhSeHMgMNgg · YT mkxwvSmJ60k).
 - Fetch refusals: 17 (PROVENANCE_REQUIRED cascade in politics agent; robots; site errors), 0 stories lost. User "ok situs" → +suara, jawapos, rri, komdigi, inilah, beritasatu, goodstats; researcher-common: provenance check before WebFetch, stop fetching after first refusal.
+
+### 2026-12-24 (Thu)
+- Sweeps 12/12/9/11 events, merged 43 new. Ideas: 5 + 3 runner-ups (politics Thursday); light FC 1 FIX (hook #1: one summons only). No pick by 14:00 → default ⭐ #1; user "Ok to post and add to list" ~14:05 (no new domains to add; tempo refusal is robots.txt).
+- #67 Gubernur Kaltim / alkes "minta ditunda, sampai tanggal berapa?" (question_reveal, block subs, 86.3 s, voice 1.07× retime; Rudy name tag only, "Saksi, bukan tersangka" chip; FC full 3 FIX: SE Mendagri wording, OTT "di Kaltim", search 21 Des; QA PASS, optional RM-header overlap fixed). Scheduled 14:33 (job 3bdf618e), 18:00 re-check no change, live 19:00 (IG DhVC7LCQoyq · YT n9BFMb-lm-Y).
+- Fetch: business agent hit an unanswered permission prompt mid-run; fact-checker fetch timeouts; 0 stories lost. Analyst: Rp23,97 T 20 h IG 135 / hold 59.2%; Malaysia 68 h IG 759 / 29.9%, YT 311 (low). YT quota hit for analytics.
