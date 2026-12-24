@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* shared look for weekly #10 (same kit as weekly #9) */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .a { color: var(--accent); }
+  .big { font-weight: 900; font-size: 170px; letter-spacing: -7px; line-height: .92; color: var(--accent); white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; }
+  .big small { display: block; font-size: 44px; letter-spacing: -1px; color: var(--ink); margin-top: 12px; }
+  .hl { font-weight: 900; font-size: 84px; letter-spacing: -3px; line-height: 1.04; text-align: center; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-size: 90px; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .att { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .3px; white-space: nowrap; }
+  .cal { width: 240px; background: #fff; border-radius: 26px; overflow: hidden; text-align: center; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 36px; padding: 10px 0 12px; letter-spacing: .5px; }
+  .cal .dd { font-weight: 900; font-size: 96px; letter-spacing: -3px; padding: 16px 0 4px; line-height: 1; }
+  .cal .mm { font-weight: 800; font-size: 32px; color: var(--slate); padding-bottom: 18px; }
+  .bar { height: 64px; border-radius: 14px; background: var(--slate); transform-origin: 0 50%; }
+  .bar.hi { background: var(--accent); }
+  .note { font-weight: 800; font-size: 40px; color: var(--slate); white-space: nowrap; text-align: center; }
+  .card { background: #fff; border-radius: 30px; padding: 26px 40px 30px; }
+  .xline { position: absolute; left: -6%; width: 112%; top: 46%; height: 16px; background: var(--ink); border-radius: 8px; transform-origin: 0 50%; }
+  .arrowR { width: 110px; height: 70px; }
+  /* BAB 4 · Dua sidang etik. Neutral: attributed to Bareskrim / Polri / DKPP / pelapor; no faces, no party colours.
+     Numbers on screen (all spoken): 9 → 10 tersangka, 2024, 4 anggota lain. */
+  .flow { display: flex; align-items: center; gap: 26px; }
+  .cnt { font-weight: 900; font-size: 260px; letter-spacing: -10px; line-height: .9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .m { width: 300px; background: #fff; border-radius: 26px; padding: 22px 18px 24px; text-align: center; box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.16); }
+  .m svg { width: 110px; height: 110px; }
+  .m b { display: block; font-weight: 900; font-size: 36px; letter-spacing: -.5px; line-height: 1.1; white-space: nowrap; margin-top: 8px; }
+  .m span { display: block; font-weight: 800; font-size: 26px; color: var(--slate); line-height: 1.2; margin-top: 8px; white-space: nowrap; }
+  .m span.a { color: var(--accent); }
+  .row4 { display: flex; gap: 12px; }
+  .row4 .m { width: 200px; padding: 22px 10px 24px; }
+  .row4 .m span { font-size: 24px; }
+  #eM1 span { font-size: 24px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): correction 9 → 10 -->
+    <div id="aTag" class="abs stampx" style="left:960px; top:185px; font-size:64px;">Koreksi kecil</div>
+    <div id="aLab" class="abs hl" style="left:960px; top:300px; font-size:56px;">Tersangka kasus dugaan makar</div>
+    <div id="a9" class="abs cnt" style="left:640px; top:470px; color:var(--slate);"><span style="position:relative; display:inline-block;">9<span class="xline" id="aX"></span></span></div>
+    <svg id="aArr" class="abs" viewBox="0 0 120 80" style="left:960px; top:470px; width:160px;"><path d="M10 40 H90 M65 12 L95 40 L65 68" stroke="#FF5A36" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div id="a10" class="abs cnt a" style="left:1300px; top:470px;">10</div>
+    <div id="aBy" class="abs att" style="left:960px; top:660px; font-size:36px;">Jumat malam · Bareskrim tetapkan satu lagi</div>
+
+    <!-- ZONE B (2960): Ferli -->
+    <div id="bTag" class="abs tag sticker" style="left:2960px; top:170px;">Menurut Bareskrim</div>
+    <div id="bName" class="abs chip sticker" style="left:2960px; top:310px; font-size:64px;">Kombes Ferli Hidayat<small>tersangka ke-10</small></div>
+    <div id="bFlow" class="abs flow" style="left:2960px; top:560px;">
+      <div class="chip" id="bf1" style="font-size:40px;">menyuruh <span class="a">Kombes Rio</span><small>cari informasi lingkar presiden</small></div>
+      <svg class="arrowR" viewBox="0 0 120 80" id="bf2"><path d="M10 40 H90 M65 12 L95 40 L65 68" stroke="#FF5A36" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="chip" id="bf3" style="font-size:40px;">laporan diteruskan<small>ke eks Kapolri Listyo Sigit</small></div>
+    </div>
+
+    <!-- ZONE C (4960): Polri ethics hearing -->
+    <div id="cTag" class="abs day sticker" style="left:4960px; top:170px;">Selasa · sidang etik Polri</div>
+    <div id="cName" class="abs chip sticker" style="left:4960px; top:320px; font-size:64px;">Irjen Dedy Murti<small>salah satu tersangka</small></div>
+    <div id="cS" class="abs stampx" style="left:4960px; top:500px; font-size:62px;">diberhentikan tidak dengan hormat</div>
+    <div id="cP" class="abs att" style="left:4960px; top:630px; font-size:36px;">Polri: penyidikan kasusnya terus berjalan</div>
+    <div id="cNote" class="abs card sticker" style="left:4960px; top:400px; text-align:center;">
+      <div class="hl" style="font-size:80px;">Tersangka <span class="a">belum tentu</span> bersalah</div>
+      <div class="note" style="margin-top:12px;">belum ada putusan pengadilan</div>
+    </div>
+
+    <!-- ZONE D (6960): DKPP -->
+    <div id="dTag" class="abs day sticker" style="left:6960px; top:170px;">Senin · sidang etik kedua · DKPP</div>
+    <div id="dKPU" class="abs hl" style="left:6960px; top:380px; font-size:150px; letter-spacing:-6px;">KPU</div>
+    <div id="dDoc" class="abs chip sticker" style="left:6960px; top:600px;">berkas pencalonan Gibran<small>cawapres 2024</small></div>
+
+    <!-- ZONE E (8960): sanctions -->
+    <div id="eTag" class="abs tag accent sticker" style="left:8500px; top:170px;">Putusan DKPP</div>
+    <div id="eM1" class="abs m" style="left:8300px; top:500px; width:420px;"></div>
+    <div id="eM2" class="abs m" style="left:8720px; top:500px;"></div>
+    <div id="eM3" class="abs row4" style="left:9390px; top:500px;"></div>
+    <div id="eM3l" class="abs chip sticker" style="left:9390px; top:300px; font-size:40px;">4 anggota lain<small>peringatan keras</small></div>
+
+    <!-- ZONE F (10960): what it was about, what DKPP did not rule on -->
+    <div id="fTag" class="abs tag sticker" style="left:10960px; top:170px;">Soalnya</div>
+    <div id="f1" class="abs chip sticker" style="left:10560px; top:300px; font-size:42px;">aturan syarat pendidikan calon</div>
+    <div id="f2" class="abs chip sticker" style="left:11420px; top:300px; font-size:42px;">pemeriksaan dokumen</div>
+    <div id="f3" class="abs card sticker" style="left:10960px; top:480px; text-align:center;">
+      <div class="hl" style="font-size:54px;">DKPP <span class="a">tidak menilai</span> sah atau tidaknya pencalonan</div>
+      <div class="note" style="margin-top:10px; font-size:34px;">menurut DKPP: tidak cukup bukti aturan dibuat untuk menguntungkan calon tertentu</div>
+    </div>
+    <div id="f4" class="abs stampx" style="left:10960px; top:680px; font-size:52px;">Pelapor: sanksi terlalu ringan</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = 4;
+
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+const W = (id, w, n) => K.word(id, w, n);
+const P = (t, list) => list.forEach(([id, a, b, r]) => K.pop($(id), t, a, b ?? Infinity, r || 0));
+const fmt = (v, d = 0) => v.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d });
+const count = (id, t, t0, v, d = 0, dur = 1.0) => { $(id).textContent = fmt(v * K.easeOut(K.prog(t, t0, dur)), d); };
+const grow = (id, t, t0, k = 1, dur = 0.7) => { $(id).style.transform = `scaleX(${k * K.easeOut(K.prog(t, t0, dur))})`; };
+const strike = (id, t, t0) => { $(id).style.transform = `rotate(-6deg) scaleX(${K.easeOut(K.prog(t, t0, 0.35))})`; };
+
+const person = (c) => `<svg viewBox="0 0 110 110"><circle cx="55" cy="34" r="24" fill="${c}"/><path d="M12 110 Q12 66 55 66 Q98 66 98 110 Z" fill="${c}"/></svg>`;
+$('eM1').innerHTML = person('#FF5A36') + '<b>Mochammad Afifuddin</b><span class="a">dicopot dari kursi ketua</span><span>peringatan keras terakhir</span><span>tetap anggota</span>';
+$('eM2').innerHTML = person('#1B2430') + '<b>Idham Holik</b><span class="a">diberhentikan tetap</span>';
+for (let i = 0; i < 4; i++) { const d = document.createElement('div'); d.className = 'm'; d.innerHTML = person('#3E5568'); $('eM3').appendChild(d); }
+const m4 = [...$('eM3').children];
+
+const tB = K.at('e2', -0.2), tC = K.at('e3', -0.2), tD = K.at('e5', -0.2), tE = K.at('e6', -0.2), tF = K.at('e7', -0.2);
+const t10 = W('e1', 'jadi');
+
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 440, z: 1 }, { t: tC, x: 4960, y: 430, z: 1 },
+    { t: tD, x: 6960, y: 430, z: 1 }, { t: tE, x: 8960, y: 520, z: 1 }, { t: tF, x: 10960, y: 440, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  P(t, [['aTag', 2.05, Infinity, -4], ['aLab', W('e1', 'tersangka')], ['a9', W('e1', '9')], ['aBy', W('e1', 'jumat')],
+        ['aArr', W('e1', 'satu')], ['a10', t10]]);
+  strike('aX', t, W('e1', 'satu'));
+  // B
+  P(t, [['bTag', K.at('e2')], ['bName', W('e2', 'kombes')], ['bFlow', W('e2', 'menyuruh')]]);
+  $('bf2').style.opacity = $('bf3').style.opacity = t >= W('e2', 'meneruskan') ? 1 : 0;
+  // C
+  const tN = K.at('e4');
+  P(t, [['cTag', K.at('e3'), tN - 0.1], ['cName', W('e3', 'irjen'), tN - 0.1], ['cS', W('e3', 'memberhentikan'), tN - 0.1, -3],
+        ['cP', W('e3', 'kata'), tN - 0.1], ['cNote', tN + 0.1]]);
+  // D
+  P(t, [['dTag', K.at('e5')], ['dKPU', W('e5', 'kpu')], ['dDoc', W('e5', 'berkas')]]);
+  // E
+  P(t, [['eTag', K.at('e6')], ['eM1', W('e6', 'mochammad')], ['eM2', W('e6', 'idham')], ['eM3', W('e6', 'empat') - 0.1], ['eM3l', W('e6', 'peringatan', 1)]]);
+  m4.forEach((d, i) => { d.style.transform = `scale(${K.spring(t - W('e6', 'empat') - i * 0.1)})`; });
+  // F
+  P(t, [['fTag', K.at('e7')], ['f1', W('e7', 'penyusunan')], ['f2', W('e7', 'pemeriksaan')], ['f3', W('e8', 'dkpp')], ['f4', W('e9', 'pelapor'), Infinity, -3]]);
+
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+
+window.seek = seek;
+</script>
+</body>
+</html>

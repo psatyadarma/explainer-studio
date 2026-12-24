@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* shared look for weekly #10 (same kit as weekly #9) */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .a { color: var(--accent); }
+  .big { font-weight: 900; font-size: 170px; letter-spacing: -7px; line-height: .92; color: var(--accent); white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; }
+  .big small { display: block; font-size: 44px; letter-spacing: -1px; color: var(--ink); margin-top: 12px; }
+  .hl { font-weight: 900; font-size: 84px; letter-spacing: -3px; line-height: 1.04; text-align: center; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-size: 90px; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .att { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .3px; white-space: nowrap; }
+  .cal { width: 240px; background: #fff; border-radius: 26px; overflow: hidden; text-align: center; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 36px; padding: 10px 0 12px; letter-spacing: .5px; }
+  .cal .dd { font-weight: 900; font-size: 96px; letter-spacing: -3px; padding: 16px 0 4px; line-height: 1; }
+  .cal .mm { font-weight: 800; font-size: 32px; color: var(--slate); padding-bottom: 18px; }
+  .bar { height: 64px; border-radius: 14px; background: var(--slate); transform-origin: 0 50%; }
+  .bar.hi { background: var(--accent); }
+  .note { font-weight: 800; font-size: 40px; color: var(--slate); white-space: nowrap; text-align: center; }
+  .card { background: #fff; border-radius: 30px; padding: 26px 40px 30px; }
+  .xline { position: absolute; left: -6%; width: 112%; top: 46%; height: 16px; background: var(--ink); border-radius: 8px; transform-origin: 0 50%; }
+  .arrowR { width: 110px; height: 70px; }
+  /* BAB 5 · Siaga siber. No logos (PayNet, OJK, BI); drawn phones. Numbers on screen (all spoken):
+     RM10.000, Rp44 juta, Rp250 juta, ~6×, 24 Desember, 24 jam, 780.706, 55,5%. */
+  .phone { width: 260px; height: 440px; }
+  .pair { display: flex; align-items: center; gap: 24px; }
+  .pair .eq { font-weight: 900; font-size: 64px; color: var(--slate); }
+  .hb { display: flex; align-items: center; gap: 26px; width: 1500px; }
+  .hb .lab { width: 300px; text-align: right; font-weight: 800; font-size: 38px; white-space: nowrap; line-height: 1.1; }
+  .hb .lab small { display: block; font-size: 28px; color: var(--slate); font-weight: 700; }
+  .hb .val { font-weight: 900; font-size: 56px; letter-spacing: -1.5px; white-space: nowrap; }
+  .meter { width: 1100px; display: flex; gap: 14px; }
+  .meter div { flex: 1; height: 90px; border-radius: 18px; background: #E7E2D6; display: flex; align-items: center; justify-content: center;
+               font-weight: 900; font-size: 40px; color: rgba(27,36,48,.35); box-shadow: 0 0 0 7px #fff; }
+  .meter div.on { color: #fff; }
+  .lst { display: flex; flex-direction: column; gap: 18px; }
+  .lst .row { width: 1240px; display: flex; gap: 20px; align-items: center; font-weight: 800; font-size: 44px; background: #fff; border-radius: 20px;
+              padding: 14px 28px; box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.16); transform-origin: 0 50%; white-space: nowrap; }
+  .lst .row b { background: var(--accent); color: #fff; border-radius: 12px; padding: 2px 14px 6px; font-size: 36px; }
+  .pct { width: 760px; height: 70px; border-radius: 16px; background: var(--slate); overflow: hidden; box-shadow: 0 0 0 8px #fff; }
+  .pct div { height: 100%; background: var(--accent); transform-origin: 0 50%; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): Malaysia limits instant transfers -->
+    <div id="aTag" class="abs day sticker" style="left:960px; top:170px;">Sabtu lalu · Malaysia</div>
+    <div id="aWho" class="abs chip sticker" style="left:620px; top:420px;">Asosiasi bank Malaysia<small>+ PayNet</small></div>
+    <svg id="aPhone" class="abs phone sticker-svg" viewBox="0 0 260 440" style="left:1360px; top:470px;">
+      <rect x="10" y="10" width="240" height="420" rx="40" fill="#1B2430"/><rect x="28" y="50" width="204" height="340" rx="16" fill="#fff"/>
+      <rect x="54" y="90" width="152" height="40" rx="10" fill="#E7E2D6"/><rect x="54" y="150" width="110" height="40" rx="10" fill="#E7E2D6"/>
+      <g id="aLock" transform="translate(130 280)"><rect x="-50" y="-24" width="100" height="84" rx="16" fill="#FF5A36"/>
+        <path d="M-30 -24 V-46 A30 30 0 0 1 30 -46 V-24" fill="none" stroke="#FF5A36" stroke-width="16"/></g>
+    </svg>
+    <div id="aLim" class="abs stampx" style="left:620px; top:620px; font-size:60px;">transfer instan dibatasi</div>
+
+    <!-- ZONE B (2960): DuitNow, RM10.000 -->
+    <div id="bTag" class="abs tag sticker" style="left:2960px; top:170px;">Yang kena</div>
+    <div id="bP1" class="abs pair" style="left:2560px; top:330px;"><div class="chip">DuitNow Transfer</div><div class="eq">≈</div><div class="chip a">BI-FAST</div></div>
+    <div id="bP2" class="abs pair" style="left:2560px; top:500px;"><div class="chip">DuitNow QR</div><div class="eq">≈</div><div class="chip a">QRIS</div></div>
+    <div id="bBig" class="abs big" style="left:3500px; top:400px; font-size:130px;">RM10.000<small>per transaksi</small></div>
+    <div id="bRp" class="abs chip sticker" style="left:3500px; top:620px; font-size:56px;">≈ <span class="a">Rp44 juta</span></div>
+
+    <!-- ZONE C (4960): vs BI-FAST -->
+    <div id="cTag" class="abs tag sticker" style="left:4960px; top:170px;">Batas per transaksi</div>
+    <div id="cB1" class="abs hb" style="left:4960px; top:340px;"><div class="lab">Malaysia<small>DuitNow</small></div><div class="bar" id="cBar1" style="width:176px;"></div><div class="val">Rp44 juta</div></div>
+    <div id="cB2" class="abs hb" style="left:4960px; top:470px;"><div class="lab">Indonesia<small>BI-FAST</small></div><div class="bar hi" id="cBar2" style="width:900px;"></div><div class="val a">Rp250 juta</div></div>
+    <div id="c6" class="abs stampx" style="left:4960px; top:640px; font-size:70px;">hampir 6× lipat</div>
+
+    <!-- ZONE D (6960): threat level -->
+    <div id="dTag" class="abs tag sticker" style="left:6960px; top:170px;">Pemicunya: status ancaman siber Malaysia</div>
+    <div id="dMeter" class="abs meter" style="left:6960px; top:330px;"><div id="m1">sederhana</div><div id="m2">waspada</div></div>
+    <div id="dDate" class="abs cal sticker" style="left:6200px; top:330px; width:200px;"><div class="top">MULAI</div><div class="dd" style="font-size:80px;">24</div><div class="mm">Desember</div></div>
+    <div id="dQ" class="abs card sticker" style="left:6960px; top:560px; text-align:center;">
+      <div class="hl" style="font-size:52px;">Tidak menyebut ada <span class="a">serangan ke bank</span></div>
+      <div class="note" style="margin-top:8px;">pernyataan bersama bank: "langkah pencegahan"</div>
+    </div>
+
+    <!-- ZONE E (8960): Indonesia — OJK asks banks to stand by -->
+    <div id="eTag" class="abs tag accent sticker" style="left:8960px; top:170px;">Di sini: permintaan siaga</div>
+    <div class="abs lst" id="eL" style="left:8960px; top:430px;">
+      <div class="row" id="e0"><b>OJK</b>Bank siaga 24 jam selama libur Nataru</div>
+      <div class="row" id="e1"><b>OJK</b>Siap menunda transaksi mencurigakan</div>
+      <div class="row" id="e2"><b>OJK</b>Bahkan menutup sementara kanal pembayaran</div>
+    </div>
+    <div id="eWhy" class="abs att" style="left:8960px; top:660px; font-size:34px;">alasannya: transaksi naik saat libur, modus makin canggih</div>
+
+    <!-- ZONE F (10960): scam reports -->
+    <div id="fTag" class="abs tag sticker" style="left:10960px; top:170px;">Kata OJK · sampai akhir November</div>
+    <div id="fBig" class="abs big" style="left:10960px; top:320px;"><span id="fNum">780.706</span><small>laporan penipuan ke Indonesia Anti-Scam Centre</small></div>
+    <div id="fPct" class="abs" style="left:10960px; top:570px; display:flex; gap:30px; align-items:center;">
+      <div class="pct"><div id="fBar" style="width:55.5%"></div></div>
+      <div class="hl" style="font-size:52px; text-align:left;"><span class="a">55,5%</span> korban<br><span style="font-size:40px; color:var(--slate);">yang melapor: perempuan</span></div>
+    </div>
+
+    <!-- ZONE G (12960): check the source -->
+    <svg id="gPhone" class="abs phone sticker-svg" viewBox="0 0 260 440" style="left:12560px; top:470px;">
+      <rect x="10" y="10" width="240" height="420" rx="40" fill="#1B2430"/><rect x="28" y="50" width="204" height="340" rx="16" fill="#fff"/>
+      <rect x="46" y="110" width="168" height="120" rx="18" fill="#FFD23F"/>
+      <path d="M70 150 H190 M70 185 H160" stroke="#1B2430" stroke-width="12" stroke-linecap="round"/>
+      <rect x="46" y="250" width="120" height="36" rx="10" fill="#E7E2D6"/></svg>
+    <div id="gMsg" class="abs chip sticker" style="left:13280px; top:330px; font-size:50px;">link promo · "bantuan Natal"</div>
+    <div id="gStamp" class="abs stampx" style="left:13280px; top:540px; font-size:96px;">Cek dulu<small>sumbernya</small></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = 5;
+
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+const W = (id, w, n) => K.word(id, w, n);
+const P = (t, list) => list.forEach(([id, a, b, r]) => K.pop($(id), t, a, b ?? Infinity, r || 0));
+const fmt = (v, d = 0) => v.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d });
+const count = (id, t, t0, v, d = 0, dur = 1.0) => { $(id).textContent = fmt(v * K.easeOut(K.prog(t, t0, dur)), d); };
+const grow = (id, t, t0, k = 1, dur = 0.7) => { $(id).style.transform = `scaleX(${k * K.easeOut(K.prog(t, t0, dur))})`; };
+const strike = (id, t, t0) => { $(id).style.transform = `rotate(-6deg) scaleX(${K.easeOut(K.prog(t, t0, 0.35))})`; };
+
+const tB = K.at('s2', -0.2), tC = K.at('s3', -0.2), tD = K.at('s4', -0.2), tE = K.at('s5', -0.2), tF = K.at('s8', -0.2), tG = K.at('s9', -0.2);
+const tW = W('s4', 'waspada');
+
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 440, z: 1 }, { t: tC, x: 4960, y: 450, z: 1 },
+    { t: tD, x: 6960, y: 440, z: 1 }, { t: tE, x: 8960, y: 470, z: 1 }, { t: tF, x: 10960, y: 450, z: 1 }, { t: tG, x: 12960, y: 460, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  P(t, [['aTag', 2.05, Infinity, -2], ['aWho', Math.max(2.2, W('s1', 'asosiasi'))], ['aPhone', W('s1', 'membatasi') - 0.1, Infinity, 3], ['aLim', W('s1', 'transfer'), Infinity, -3]]);
+  $('aLock').setAttribute('transform', `translate(130 280) scale(${K.spring(t - W('s1', 'transfer') - 0.2)})`);
+  // B
+  P(t, [['bTag', K.at('s2')], ['bP1', W('s2', 'duitnow')], ['bP2', W('s2', 'duitnow', 1)], ['bBig', W('s2', 'batasnya')], ['bRp', W('s2', 'sekitar'), Infinity, -2]]);
+  // C
+  P(t, [['cTag', K.at('s3')], ['cB1', K.at('s3') + 0.2], ['cB2', W('s3', 'rp250')], ['c6', W('s3', 'hampir'), Infinity, -4]]);
+  grow('cBar1', t, K.at('s3') + 0.3); grow('cBar2', t, W('s3', 'rp250'), 1, 1.0);
+  // D
+  P(t, [['dTag', K.at('s4')], ['dMeter', W('s4', 'dari')], ['dDate', W('s4', '24'), Infinity, -5], ['dQ', W('s4', 'pernyataan')]]);
+  const on1 = t >= W('s4', 'sederhana'), on2 = t >= tW;
+  $('m1').classList.toggle('on', on1 && !on2); $('m1').style.background = on1 && !on2 ? 'var(--slate)' : '#E7E2D6';
+  $('m2').classList.toggle('on', on2); $('m2').style.background = on2 ? 'var(--accent)' : '#E7E2D6';
+  // E
+  K.pop($('eTag'), t, K.at('s5'), Infinity, -2);
+  [W('s6', 'ojk'), W('s6', 'siap'), W('s6', 'bahkan')].forEach((tr, i) => {
+    const el = $('e' + i), s = K.spring(t - tr + 0.05, 240, 20);
+    el.style.opacity = t < tr - 0.05 ? 0 : 1; el.style.transform = `translateX(${(1 - s) * -120}px) scaleX(${0.85 + 0.15 * s})`;
+  });
+  $('eWhy').style.opacity = 0;   // reason is in the subtitle; the 4-line block needs the bottom band
+  // F
+  P(t, [['fTag', K.at('s8')], ['fBig', W('s8', '780706')], ['fPct', W('s8', '555')]]);
+  count('fNum', t, W('s8', '780706'), 780706, 0, 1.2);
+  grow('fBar', t, W('s8', '555') + 0.2, 1, 0.9);
+  // G
+  P(t, [['gPhone', K.at('s9'), Infinity, -3], ['gMsg', W('s9', 'link')], ['gStamp', W('s9', 'cek'), Infinity, -4]]);
+
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+
+window.seek = seek;
+</script>
+</body>
+</html>

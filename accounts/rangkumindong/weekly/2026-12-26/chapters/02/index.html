@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* shared look for weekly #10 (same kit as weekly #9) */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .a { color: var(--accent); }
+  .big { font-weight: 900; font-size: 170px; letter-spacing: -7px; line-height: .92; color: var(--accent); white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; }
+  .big small { display: block; font-size: 44px; letter-spacing: -1px; color: var(--ink); margin-top: 12px; }
+  .hl { font-weight: 900; font-size: 84px; letter-spacing: -3px; line-height: 1.04; text-align: center; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-size: 90px; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .att { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .3px; white-space: nowrap; }
+  .cal { width: 240px; background: #fff; border-radius: 26px; overflow: hidden; text-align: center; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 36px; padding: 10px 0 12px; letter-spacing: .5px; }
+  .cal .dd { font-weight: 900; font-size: 96px; letter-spacing: -3px; padding: 16px 0 4px; line-height: 1; }
+  .cal .mm { font-weight: 800; font-size: 32px; color: var(--slate); padding-bottom: 18px; }
+  .bar { height: 64px; border-radius: 14px; background: var(--slate); transform-origin: 0 50%; }
+  .bar.hi { background: var(--accent); }
+  .note { font-weight: 800; font-size: 40px; color: var(--slate); white-space: nowrap; text-align: center; }
+  .card { background: #fff; border-radius: 30px; padding: 26px 40px 30px; }
+  .xline { position: absolute; left: -6%; width: 112%; top: 46%; height: 16px; background: var(--ink); border-radius: 8px; transform-origin: 0 50%; }
+  .arrowR { width: 110px; height: 70px; }
+  /* BAB 2 · Rp23,97 triliun. Drawn cash pile, no photos/logos. Numbers on screen (all spoken): Rp100 ribu, 2 m, 4 m, Rp23,97 triliun,
+     445 ribu hektare, 7×, Rp2,34 / Rp3,18 / Rp18,45 triliun, 8 dari 10, 10%, tahap 9. Breakdown sums to 23,97 (2,34 + 3,18 + 18,45). */
+  .stack { width: 1600px; height: 120px; border-radius: 22px; overflow: hidden; display: flex; box-shadow: 0 0 0 9px #fff, 0 18px 28px rgba(27,36,48,.2); background: #E7E2D6; }
+  .stack div { height: 100%; transform-origin: 0 50%; }
+  .seg { position: absolute; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; }
+  .seg b { display: block; font-weight: 900; font-size: 58px; letter-spacing: -2px; }
+  .seg span { font-weight: 800; font-size: 30px; color: var(--slate); }
+  .tick { position: absolute; width: 6px; height: 46px; background: var(--ink); border-radius: 3px; transform: translate(-50%, 0); }
+  .jk { display: grid; grid-template-columns: repeat(4, 150px); gap: 22px; }
+  .jk div { width: 150px; height: 120px; border-radius: 18px; background: #2E8B57; box-shadow: 0 0 0 7px #fff, 0 10px 18px rgba(27,36,48,.16); transform-origin: 50% 50%; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): the pile -->
+    <div id="aTag" class="abs tag sticker" style="left:960px; top:170px;">Selasa · Kejaksaan Agung</div>
+    <svg id="aPile" class="abs sticker-svg" viewBox="0 0 900 420" style="left:960px; top:470px; width:900px;">
+      <g id="aBills"></g>
+      <g stroke="#1B2430" stroke-width="6" fill="none" stroke-linecap="round">
+        <path id="aDimH" d="M40 40 V380 M28 40 H52 M28 380 H52"/>
+        <path id="aDimW" d="M100 405 H860 M100 393 V417 M860 393 V417"/>
+      </g>
+    </svg>
+    <div id="aH" class="abs chip sticker" style="left:390px; top:470px;">± 2 m<small>tinggi</small></div>
+    <div id="aW" class="abs chip sticker" style="left:1560px; top:700px;">4 m<small>panjang</small></div>
+    <div id="aDen" class="abs tag accent sticker" style="left:1560px; top:300px;">pecahan Rp100 ribu</div>
+
+    <!-- ZONE B (2960): the total -->
+    <div id="bTag" class="abs tag sticker" style="left:2960px; top:170px;">Diserahkan ke kas negara</div>
+    <div id="bBig" class="abs big" style="left:2960px; top:390px; font-size:190px;">Rp<span id="bNum">23,97</span> triliun</div>
+    <div id="bSat" class="abs chip sticker" style="left:2700px; top:620px;">Satgas PKH<small>penertiban kawasan hutan</small></div>
+    <div id="bPres" class="abs att" style="left:3330px; top:620px; font-size:38px;">disaksikan Presiden Prabowo</div>
+
+    <!-- ZONE C (4960): land -->
+    <div id="cTag" class="abs tag sticker" style="left:4960px; top:170px;">Lahan dikuasai kembali</div>
+    <div id="cBig" class="abs big" style="left:4520px; top:400px;">445 ribu<small>hektare</small></div>
+    <div id="cJk" class="abs jk" style="left:5430px; top:420px;"></div>
+    <div id="cJkL" class="abs note" style="left:5430px; top:610px; color:var(--ink);">hampir <span class="a">7×</span> luas Jakarta</div>
+    <div id="cTo1" class="abs chip sticker" style="left:4600px; top:690px; font-size:42px;">→ Kementerian Kehutanan</div>
+    <div id="cTo2" class="abs chip sticker" style="left:5400px; top:690px; font-size:42px;">sebagian: BUMN Agrinas Palma</div>
+
+    <!-- ZONE D (6960): breakdown -->
+    <div id="dTag" class="abs tag accent sticker" style="left:6960px; top:170px;">Rinciannya, menurut Jaksa Agung</div>
+    <div id="dStack" class="abs stack" style="left:6960px; top:400px;">
+      <div id="s1" style="width:9.76%; background:#2E8B57;"></div>
+      <div id="s2" style="width:13.27%; background:var(--slate);"></div>
+      <div id="s3" style="width:76.97%; background:var(--accent);"></div>
+    </div>
+    <div id="l1" class="seg" style="left:6238px; top:270px;"><b style="color:#2E8B57">Rp2,34 T</b><span>denda kehutanan</span></div>
+    <div id="l2" class="seg" style="left:6420px; top:545px;"><b>Rp3,18 T</b><span>pidana khusus Kejagung</span></div>
+    <div id="l3" class="seg" style="left:7300px; top:545px;"><b class="a">Rp18,45 T</b><span>pajak</span></div>
+    <div id="d8" class="abs chip sticker" style="left:6700px; top:670px; font-size:44px;">hampir <span class="a">8 dari 10</span> rupiah: pajak</div>
+    <div id="d10" class="abs chip sticker" style="left:7480px; top:670px; font-size:44px;">denda hutan &lt; 10%</div>
+    <div id="dT9" class="abs stampx" style="left:7590px; top:265px; font-size:52px;">tahap ke-9</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = 2;
+
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+const W = (id, w, n) => K.word(id, w, n);
+const P = (t, list) => list.forEach(([id, a, b, r]) => K.pop($(id), t, a, b ?? Infinity, r || 0));
+const fmt = (v, d = 0) => v.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d });
+const count = (id, t, t0, v, d = 0, dur = 1.0) => { $(id).textContent = fmt(v * K.easeOut(K.prog(t, t0, dur)), d); };
+const grow = (id, t, t0, k = 1, dur = 0.7) => { $(id).style.transform = `scaleX(${k * K.easeOut(K.prog(t, t0, dur))})`; };
+const strike = (id, t, t0) => { $(id).style.transform = `rotate(-6deg) scaleX(${K.easeOut(K.prog(t, t0, 0.35))})`; };
+
+// bill pile: 6 rows of bundles, built bottom-up
+const bills = [];
+for (let r = 0; r < 6; r++) for (let c = 0; c < 6; c++) {
+  const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  const x = 100 + c * 127, y = 330 - r * 56;
+  g.innerHTML = `<rect x="${x}" y="${y}" width="120" height="50" rx="8" fill="#F28B82" stroke="#1B2430" stroke-width="5"/>
+    <rect x="${x + 48}" y="${y}" width="22" height="50" fill="#fff" opacity=".85"/><circle cx="${x + 24}" cy="${y + 25}" r="10" fill="#fff" opacity=".6"/>`;
+  $('aBills').appendChild(g); bills.push({ g, r, c });
+}
+const jk = []; for (let i = 0; i < 7; i++) { const d = document.createElement('div'); $('cJk').appendChild(d); jk.push(d); }
+
+const tB = K.at('r2', -0.2), tC = K.at('r3', -0.2), tD = K.at('r4', -0.2);
+const t1 = W('r5', 'denda'), t2 = W('r5', 'uang'), t3 = W('r6', 'pajak');
+
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: W('r1', 'tinggi') - 0.3, x: 960, y: 470, z: 1.04, dur: 0.8 },
+    { t: tB, x: 2960, y: 430, z: 1 }, { t: tC, x: 4960, y: 450, z: 1 }, { t: tD, x: 6960, y: 460, z: 1 },
+    
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+
+  // A
+  P(t, [['aTag', 2.05, Infinity, -2], ['aPile', 2.1], ['aDen', W('r1', 'rp100'), Infinity, 3], ['aH', W('r1', 'tinggi'), Infinity, -3], ['aW', W('r1', 'panjang'), Infinity, 2]]);
+  bills.forEach(({ g, r, c }) => { const s = K.spring(t - 2.3 - r * 0.25 - c * 0.04, 260, 18); g.style.opacity = K.clamp(s * 2);
+    g.setAttribute('transform', `translate(0 ${(1 - K.clamp(s)) * -60})`); });
+  $('aDimH').style.opacity = K.clamp((t - W('r1', 'tinggi')) / 0.3); $('aDimW').style.opacity = K.clamp((t - W('r1', 'panjang')) / 0.3);
+  // B
+  const tN = W('r2', 'rp2397');
+  P(t, [['bTag', K.at('r2')], ['bBig', tN], ['bSat', W('r2', 'satgas')], ['bPres', W('r2', 'disaksikan'), Infinity, -2]]);
+  count('bNum', t, tN, 23.97, 2, 1.1);
+  // C
+  P(t, [['cTag', K.at('r3')], ['cBig', W('r3', '445')], ['cJk', W('r3', 'hampir') - 0.1], ['cJkL', W('r3', 'jakarta')],
+        ['cTo1', W('r3b', 'kementerian'), Infinity, -2], ['cTo2', W('r3b', 'bumn'), Infinity, 2]]);
+  jk.forEach((d, i) => { const s = K.spring(t - W('r3', 'hampir') - i * 0.12, 260, 16); d.style.transform = `scale(${s})`; d.style.opacity = i === 6 ? 0.55 : 1; });
+  // D
+  P(t, [['dTag', K.at('r4')], ['dStack', K.at('r4') + 0.4]]);
+  grow('s1', t, t1); grow('s2', t, t2); grow('s3', t, t3, 1, 1.0);
+  P(t, [['l1', W('r5', 'rp234')], ['l2', W('r5', 'rp318')], ['l3', W('r6', 'rp1845')],
+        ['d8', W('r7', 'hampir')], ['d10', W('r7', 'denda')], ['dT9', W('r7', 'kesembilan'), Infinity, -5]]);
+
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+
+window.seek = seek;
+</script>
+</body>
+</html>

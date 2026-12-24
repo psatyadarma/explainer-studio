@@ -1,0 +1,365 @@
+{
+ "area": "business",
+ "run_date": "2026-12-25",
+ "checked": [
+  "CNBC Indonesia tech (stored copy 24 Dec)",
+  "detikinet business (stored copy 22 Dec)",
+  "Bisnis telekomunikasi + terpopuler",
+  "CNN Indonesia telekomunikasi",
+  "katadata (search only)",
+  "dailysocial (not found)",
+  "Storylines: anthropic-ipo, nvidia-huang-probe, chip-ram-prices, telco-ai-tokens, kuota-internet-hangus, ecommerce-seller-rules, online-scams, cyber-threats-gov, social-media-age-limit, ojol"
+ ],
+ "events": [
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Australian government agencies including ASIC and Treasury took some online services offline over the Christmas holidays amid rising cyber threats.",
+   "key_numbers": "ASIC online services offline until 4 January 2027 (per headline, confirm before use)",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9413670/several-australian-government-services-go-offline-over-christmas/"
+    },
+    {
+     "label": "Quartz",
+     "url": "https://qz.com/australia-asic-treasury-online-services-cyberattacks-122326"
+    },
+    {
+     "label": "Broker Daily",
+     "url": "https://www.brokerdaily.au/technology/22405-asic-suspends-online-services-as-cyber-threats-mount"
+    }
+   ],
+   "why_it_matters": "A government switching off its own services to avoid hackers is a warning for Indonesian users during the same holidays.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Bank Indonesia asked the payment-system industry to guard against cyberattacks and digital fraud during the Christmas and New Year holidays, when transactions are expected to rise.",
+   "key_numbers": "Periode Nataru 2026/2027",
+   "storyline": "online-scams",
+   "update_of": "E1968",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/24/085151/bi-soroti-ancaman-siber-dan-penipuan-digital-saat-libur-nataru"
+    },
+    {
+     "label": "Pikiran Rakyat",
+     "url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110630106/bi-waspada-serangan-siber-saat-nataru-industri-sistem-pembayaran-diminta-perkuat-keamanan"
+    }
+   ],
+   "why_it_matters": "Holiday transfers and QRIS payments are a prime time for fraud.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Komdigi asked electronic system operators and mobile operators to watch for cyberattacks during the Christmas and New Year holidays, naming DDoS, ransomware, web defacement, phishing, fake promos and malicious APK files.",
+   "key_numbers": "Letters on National Data Center (PDN-1) and Government Cloud sent 17 Dec 2026 · letter to public-sector system operators 23 Dec 2026 · BSSN 8 preparedness steps",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261224/101/2032018/komdigi-wanti-wanti-telkomsel-indosat-cs-waspadai-serangan-siber-saat-nataru-2026"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5936615/kemkomdigi-minta-penyelenggara-layanan-digital-waspadai-ancaman-siber"
+    },
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/teknologi/2612240553/libur-panjang-nataru-komdigi-minta-operator-seluler-waspadai-serangan-siber"
+    }
+   ],
+   "why_it_matters": "Fake holiday promos and APK files can drain bank accounts.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Surge (WIFI) promised Internet Rakyat customers who complained about late modems a refund within three days after data verification.",
+   "key_numbers": "Refund 3x24 jam · installation target 2x24 jam · Rp100,000 per month up to 100 Mbps · more than 4,500 sites in 100+ cities/regencies, over 4.5 million households (end Nov 2026) · one customer paid Rp105,000 with no modem · another waited 3 weeks",
+   "storyline": "telco-ai-tokens",
+   "update_of": "E1894",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261223/101/2031709/pelanggan-internet-rakyat-mengeluh-wifi-janjikan-refund-maksimal-3-hari"
+    }
+   ],
+   "why_it_matters": "Many households signed up for the Rp100,000 home internet and want service or their money back.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "China said it would take countermeasures if the US enacts the new chip and AI export controls passed by Congress.",
+   "key_numbers": "US House vote 331-0 (E1928) · US-China trade truce reported to expire 10 January 2027 (headline only, confirm)",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1928",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "SCMP",
+     "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
+    },
+    {
+     "label": "Bloomberg Government",
+     "url": "https://news.bgov.com/international-trade/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill"
+    },
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
+    }
+   ],
+   "why_it_matters": "A renewed US-China fight could hit chip and gadget prices.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "A structure partly collapsed at Nscale's West Virginia AI data-center project built for Anthropic, adding to the developer's financing troubles.",
+   "key_numbers": "Project value about US$45 billion (headlines; CNBC Indonesia wrote Rp830 triliun) · exact collapse date and cause not confirmed",
+   "storyline": "anthropic-ipo",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/partial-collapse-45-billion-anthropic-122014659.html"
+    },
+    {
+     "label": "Silicon UK",
+     "url": "https://www.silicon.co.uk/cloud/datacenter/nscale-monarch-collapse-632761"
+    },
+    {
+     "label": "DIGITIMES",
+     "url": "https://digitimes.com/news/a20261222VL220/data-center-equipment-anthropic-ipo-financing.html"
+    }
+   ],
+   "why_it_matters": "It shows how fragile the money and construction behind the AI boom can be.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNBC Indonesia tech front page",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "TECH",
+   "event": "Italy's antitrust regulator opened investigations into Google and Microsoft over unilateral changes to digital subscriptions, including AI features and Xbox gaming.",
+   "key_numbers": "2 investigations",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261224/101/2031939/italia-tuding-google-dan-microsoft-ubah-layanan-sepihak-hingga-pelanggan-rugi"
+    }
+   ],
+   "why_it_matters": "Subscribers elsewhere also see prices rise when AI features are bundled in.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "Bisnis terpopuler #5",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "The US Federal Trade Commission and two states sued Roblox and CEO David Baszucki, alleging parents were misled about child safety.",
+   "key_numbers": "FTC plus 2 states · exact filing date not confirmed",
+   "storyline": "social-media-age-limit",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "ABC7",
+     "url": "https://abc7.com/story/ftc-sues-roblox-alleging-misled-parents-child-safety/20188040/"
+    },
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/ftc-sues-roblox-ceo-child-safety/"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261224/84/2031953/roblox-digugat-karena-fitur-parental-control-gagal-lindungi-anak-dari-predator"
+    }
+   ],
+   "why_it_matters": "Roblox is widely played by Indonesian children, especially during school holidays.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Bisnis terpopuler #4",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "US Senate Democratic leader Chuck Schumer accused Nvidia CEO Jensen Huang of violating export law on chips to China.",
+   "key_numbers": "No figures confirmed; article not opened, date to confirm",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1974",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Jerusalem Post",
+     "url": "http://www.jpost.com/business-and-innovation/tech-and-start-ups/article-919324"
+    },
+    {
+     "label": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/schumer-accuses-nvidia-ceo-jensen-huang-of-breaking-us-chip-export-law"
+    }
+   ],
+   "why_it_matters": "The head of the world's key AI chip maker faces growing political and legal pressure.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Media warned that illegal film-streaming sites such as LK21 carry phishing and malware risks during the holiday, and CNBC Indonesia reported that LK21 and IndoXXI apps reappeared on Google Play.",
+   "key_numbers": "No confirmed figures",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261224/84/2031952/jangan-tergiur-nonton-situs-ilegal-lk21-cs-saat-libur-natal-ada-risiko-phishing"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261223122427-37-796724/lk21-indoxxi-berisiko-tinggi-ini-20-link-nonton-film-gratis-aman"
+    }
+   ],
+   "why_it_matters": "Many people stream free films on holiday and can lose data or money.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Bisnis terpopuler #1",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "PGEO and Lintasarta agreed to explore supplying geothermal power to a data center.",
+   "key_numbers": "5 MW (headline)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261223/101/2031726/pgeo-dan-lintasarta-garap-peluang-pasok-listrik-panas-bumi-5-mw-untuk-data-center"
+    }
+   ],
+   "why_it_matters": "AI data centers need power, and Indonesia has large geothermal reserves.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused after unanswered permission prompts midway; later items rest on search headlines and links only",
+  "No 25 Dec tech headlines found; section pages for detik and CNBC were stored copies",
+  "WhatsApp case after blocking users (CNBC Indonesia 23 Dec) not opened or confirmed",
+  "Tokopedia/TikTok Shop fee change due 22 Dec (E1932) still unconfirmed",
+  "Ojol implementing rules due before 31 Dec (E1642): nothing new found",
+  "Apple / iPhone flaw item on CNBC front page is taken as E1970"
+ ]
+}

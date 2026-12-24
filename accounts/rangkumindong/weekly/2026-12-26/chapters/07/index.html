@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* shared look for weekly #10 (same kit as weekly #9) */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .a { color: var(--accent); }
+  .big { font-weight: 900; font-size: 170px; letter-spacing: -7px; line-height: .92; color: var(--accent); white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; }
+  .big small { display: block; font-size: 44px; letter-spacing: -1px; color: var(--ink); margin-top: 12px; }
+  .hl { font-weight: 900; font-size: 84px; letter-spacing: -3px; line-height: 1.04; text-align: center; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-size: 90px; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .att { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .3px; white-space: nowrap; }
+  .cal { width: 240px; background: #fff; border-radius: 26px; overflow: hidden; text-align: center; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 36px; padding: 10px 0 12px; letter-spacing: .5px; }
+  .cal .dd { font-weight: 900; font-size: 96px; letter-spacing: -3px; padding: 16px 0 4px; line-height: 1; }
+  .cal .mm { font-weight: 800; font-size: 32px; color: var(--slate); padding-bottom: 18px; }
+  .bar { height: 64px; border-radius: 14px; background: var(--slate); transform-origin: 0 50%; }
+  .bar.hi { background: var(--accent); }
+  .note { font-weight: 800; font-size: 40px; color: var(--slate); white-space: nowrap; text-align: center; }
+  .card { background: #fff; border-radius: 30px; padding: 26px 40px 30px; }
+  .xline { position: absolute; left: -6%; width: 112%; top: 46%; height: 16px; background: var(--ink); border-radius: 8px; transform-origin: 0 50%; }
+  .arrowR { width: 110px; height: 70px; }
+  /* OUTRO (same layout as weekly #9). Numbers on screen: 2 (sidang etik), 2027 — both spoken in o1. */
+  .card3 { width: 470px; height: 470px; background: #fff; border-radius: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }
+  .card3 .ic { width: 240px; height: 200px; }
+  .card3 .t { font-weight: 900; font-size: 54px; letter-spacing: -1.5px; text-align: center; line-height: 1.05; }
+  .card3 .t em { font-style: normal; color: var(--accent); }
+  .q { font-weight: 900; font-size: 96px; line-height: 1.04; letter-spacing: -3px; text-align: center; width: 1500px; }
+  .q .acc { color: var(--accent); display: inline-block; }
+  .cbox { width: 1080px; height: 150px; background: #fff; border-radius: 34px; display: flex; align-items: center; gap: 26px; padding: 0 34px; }
+  .cbox .av { width: 86px; height: 86px; border-radius: 50%; background: var(--slate); flex: none; }
+  .cbox .ph { font-weight: 700; font-size: 46px; color: var(--ink); white-space: nowrap; overflow: hidden; flex: 1; }
+  .cbox .cur { display: inline-block; width: 4px; height: 52px; background: var(--accent); vertical-align: middle; margin-left: 4px; }
+  .cbox .send { flex: none; background: var(--accent); color: #fff; font-weight: 900; font-size: 38px; border-radius: 20px; padding: 14px 26px; }
+  .subbtn { display: flex; align-items: center; gap: 26px; background: #E8322B; color: #fff; font-weight: 900; font-size: 84px; letter-spacing: 1px;
+    border-radius: 999px; padding: 30px 70px 34px 50px; white-space: nowrap; }
+  .subbtn.done { background: var(--ink); }
+  .subbtn .play { width: 0; height: 0; border-left: 54px solid #fff; border-top: 34px solid transparent; border-bottom: 34px solid transparent; }
+  .wk { font-weight: 900; font-size: 120px; letter-spacing: -4px; white-space: nowrap; }
+  .wk .acc { color: var(--accent); }
+  .calx { width: 300px; height: 300px; background: #fff; border-radius: 34px; overflow: hidden; display: flex; flex-direction: column; }
+  .calx .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 64px; text-align: center; padding: 18px 0 22px; }
+  .calx .sun { flex: 1; display: flex; align-items: center; justify-content: center; }
+  .calx .lbl { font-weight: 900; font-size: 50px; text-align: center; padding-bottom: 22px; }
+  .xm { font-weight: 900; font-size: 150px; letter-spacing: -5px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): the week's three stories, as named in o1 -->
+    <div id="a1" class="abs card3 sticker" style="left:400px; top:470px;">
+      <svg class="ic" viewBox="0 0 240 200"><g transform="rotate(-30 120 100)">
+        <rect x="50" y="30" width="140" height="70" rx="16" fill="#8B5A3C" stroke="#1B2430" stroke-width="7"/>
+        <rect x="108" y="96" width="24" height="100" rx="10" fill="#C9A26B" stroke="#1B2430" stroke-width="7"/></g>
+        <rect x="120" y="168" width="110" height="26" rx="8" fill="#3E5568" stroke="#1B2430" stroke-width="6"/></svg>
+      <div class="t"><em>Vonis</em></div>
+    </div>
+    <div id="a2" class="abs card3 sticker" style="left:960px; top:470px;">
+      <svg class="ic" viewBox="0 0 240 200"><g stroke="#1B2430" stroke-width="6">
+        <rect x="30" y="140" width="80" height="34" rx="6" fill="#F28B82"/><rect x="120" y="140" width="80" height="34" rx="6" fill="#F28B82"/>
+        <rect x="75" y="100" width="80" height="34" rx="6" fill="#F28B82"/><rect x="165" y="100" width="60" height="34" rx="6" fill="#F28B82"/>
+        <rect x="45" y="60" width="80" height="34" rx="6" fill="#F28B82"/><rect x="120" y="20" width="80" height="34" rx="6" fill="#F28B82"/></g></svg>
+      <div class="t">Tumpukan<br><em>uang</em></div>
+    </div>
+    <div id="a3" class="abs card3 sticker" style="left:1520px; top:470px;">
+      <svg class="ic" viewBox="0 0 240 200"><g stroke="#1B2430" stroke-width="7">
+        <rect x="20" y="30" width="95" height="140" rx="12" fill="#fff"/><rect x="125" y="30" width="95" height="140" rx="12" fill="#fff"/></g>
+        <g stroke="#3E5568" stroke-width="8" stroke-linecap="round"><path d="M40 70 H95 M40 100 H95 M145 70 H200 M145 100 H200"/></g>
+        <path d="M45 140 L60 152 L90 124 M150 140 L165 152 L195 124" fill="none" stroke="#FF5A36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="t"><em>2</em> sidang etik</div>
+    </div>
+    <!-- ZONE B (2960): the question to the viewer -->
+    <div id="q" class="abs q" style="left:2960px; top:330px;">Menurut kamu, <span class="acc">kabar mana</span> yang paling perlu terus diikuti di 2027?</div>
+    <div id="cb" class="abs cbox sticker" style="left:2960px; top:660px;"><div class="av"></div><div class="ph" id="cbTxt"></div><div class="send">Kirim</div></div>
+    <!-- ZONE C (4960): subscribe + weekly slot -->
+    <div id="sb" class="abs subbtn sticker" style="left:4720px; top:330px;"><div class="play"></div><span id="sbTxt">SUBSCRIBE</span></div>
+    <div id="wk" class="abs wk" style="left:4720px; top:590px;">Rangkumin <span class="acc">Seminggu</span></div>
+    <div id="cal" class="abs calx sticker" style="left:5570px; top:460px;"><div class="top">SABTU</div>
+      <div class="sun"><svg width="130" height="110" viewBox="0 0 130 110"><path d="M10 95 H120" stroke="#1B2430" stroke-width="8" stroke-linecap="round"/>
+        <path d="M25 95 A40 40 0 0 1 105 95" fill="#FFD23F" stroke="#1B2430" stroke-width="7"/>
+        <path d="M65 12 V30 M18 45 L32 55 M112 45 L98 55" stroke="#FF5A36" stroke-width="8" stroke-linecap="round"/></svg></div>
+      <div class="lbl">pagi</div></div>
+    <!-- ZONE D (6960): new year greeting -->
+    <svg id="fw1" class="abs sticker-svg" viewBox="0 0 300 300" style="left:6500px; top:230px; width:240px;">
+      <g stroke="#FFD23F" stroke-width="12" stroke-linecap="round"><path d="M150 150 L150 40 M150 150 L245 95 M150 150 L245 205 M150 150 L150 260 M150 150 L55 205 M150 150 L55 95"/></g>
+      <g stroke="#FF5A36" stroke-width="10" stroke-linecap="round"><path d="M150 150 L208 50 M150 150 L262 150 M150 150 L208 250 M150 150 L92 250 M150 150 L38 150 M150 150 L92 50"/></g></svg>
+    <svg id="fw2" class="abs sticker-svg" viewBox="0 0 300 300" style="left:7480px; top:640px; width:200px;">
+      <g stroke="#FF5A36" stroke-width="12" stroke-linecap="round"><path d="M150 150 L150 40 M150 150 L245 95 M150 150 L245 205 M150 150 L150 260 M150 150 L55 205 M150 150 L55 95"/></g>
+      <g stroke="#3E5568" stroke-width="10" stroke-linecap="round"><path d="M150 150 L208 50 M150 150 L262 150 M150 150 L208 250 M150 150 L92 250 M150 150 L38 150 M150 150 L92 50"/></g></svg>
+    <div id="xm" class="abs xm" style="left:7000px; top:430px;">Selamat <span class="a">tahun baru</span></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = 7;
+
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+const W = (id, w, n) => K.word(id, w, n);
+const P = (t, list) => list.forEach(([id, a, b, r]) => K.pop($(id), t, a, b ?? Infinity, r || 0));
+const fmt = (v, d = 0) => v.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d });
+const count = (id, t, t0, v, d = 0, dur = 1.0) => { $(id).textContent = fmt(v * K.easeOut(K.prog(t, t0, dur)), d); };
+const grow = (id, t, t0, k = 1, dur = 0.7) => { $(id).style.transform = `scaleX(${k * K.easeOut(K.prog(t, t0, dur))})`; };
+const strike = (id, t, t0) => { $(id).style.transform = `rotate(-6deg) scaleX(${K.easeOut(K.prog(t, t0, 0.35))})`; };
+
+const DATA = { comment: 'Tulis di komentar…' };
+const tA1 = 2.25, tA2 = Math.max(2.5, W('o1', 'tumpukan')), tA3 = W('o1', 'dua');
+const tB = W('o1', 'menurut') - 0.3, tQ = W('o1', 'menurut'), tKabar = W('o1', 'kabar'), tCB = W('o1', 'tulis');
+const tC = K.at('o2') - 0.35, tSB = K.at('o2'), tWK = W('o2', 'rangkumin', 1), tCal = W('o2', 'sabtu'), tClick = W('o2', 'tiap');
+const tD = W('o2', 'selamat') - 0.3, tX = W('o2', 'selamat');
+
+function seek(t) {
+  K.cam16($('world'), [{ t: 0, x: 960, y: 540, z: 1 }, { t: tB, x: 2960, y: 540, z: 1 }, { t: tC, x: 4960, y: 540, z: 1 }, { t: tD, x: 6960, y: 500, z: 1 }], t);
+  K.titleCard($('card'), t, 2.0);
+  K.pop($('a1'), t, tA1, Infinity, -3);
+  K.pop($('a2'), t, tA2, Infinity, 2);
+  K.pop($('a3'), t, tA3, Infinity, -2);
+  K.pop($('q'), t, tQ);
+  $('q').querySelector('.acc').style.transform = `scale(${1 + 0.12 * Math.sin(Math.PI * K.clamp((t - tKabar) / 0.5))})`;
+  K.pop($('cb'), t, tCB - 0.15);
+  const n = Math.round(DATA.comment.length * K.prog(t, tCB, 0.8));
+  $('cbTxt').innerHTML = DATA.comment.slice(0, n) + '<span class="cur" style="opacity:' + (Math.floor(t * 2.5) % 2 ? 0 : 1) + '"></span>';
+  K.pop($('sb'), t, tSB, Infinity, -2);
+  const press = K.prog(t, tClick, 0.15), rel = K.spring(t - tClick - 0.15, 300, 16), done = t >= tClick + 0.15;
+  $('sb').classList.toggle('done', done); $('sbTxt').textContent = done ? 'SUBSCRIBED' : 'SUBSCRIBE';
+  if (t >= tClick) $('sb').style.transform += ` scale(${done ? 0.9 + 0.1 * rel : 1 - 0.1 * press})`;
+  K.pop($('wk'), t, tWK);
+  K.pop($('cal'), t, tCal, Infinity, 4);
+  K.pop($('fw1'), t, tX - 0.1); $('fw1').style.transform += ` scale(${0.9 + 0.1 * Math.sin(t * 6)}) rotate(${t * 25}deg)`;
+  K.pop($('fw2'), t, tX + 0.3); $('fw2').style.transform += ` scale(${0.9 + 0.1 * Math.cos(t * 6)}) rotate(${-t * 25}deg)`;
+  K.pop($('xm'), t, tX, Infinity, -2);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+
+window.seek = seek;
+</script>
+</body>
+</html>

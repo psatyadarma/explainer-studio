@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* shared look for weekly #10 (same kit as weekly #9) */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .a { color: var(--accent); }
+  .big { font-weight: 900; font-size: 170px; letter-spacing: -7px; line-height: .92; color: var(--accent); white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; }
+  .big small { display: block; font-size: 44px; letter-spacing: -1px; color: var(--ink); margin-top: 12px; }
+  .hl { font-weight: 900; font-size: 84px; letter-spacing: -3px; line-height: 1.04; text-align: center; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-size: 90px; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .att { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .3px; white-space: nowrap; }
+  .cal { width: 240px; background: #fff; border-radius: 26px; overflow: hidden; text-align: center; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 36px; padding: 10px 0 12px; letter-spacing: .5px; }
+  .cal .dd { font-weight: 900; font-size: 96px; letter-spacing: -3px; padding: 16px 0 4px; line-height: 1; }
+  .cal .mm { font-weight: 800; font-size: 32px; color: var(--slate); padding-bottom: 18px; }
+  .bar { height: 64px; border-radius: 14px; background: var(--slate); transform-origin: 0 50%; }
+  .bar.hi { background: var(--accent); }
+  .note { font-weight: 800; font-size: 40px; color: var(--slate); white-space: nowrap; text-align: center; }
+  .card { background: #fff; border-radius: 30px; padding: 26px 40px 30px; }
+  .xline { position: absolute; left: -6%; width: 112%; top: 46%; height: 16px; background: var(--ink); border-radius: 8px; transform-origin: 0 50%; }
+  .arrowR { width: 110px; height: 70px; }
+  /* BAB 1 · Vonis Yaqut. High sensitivity: no face, name tags only; every claim attributed (jaksa / hakim / KPK / pengacara).
+     Numbers on screen (all spoken): 22 Desember, 2024, 20.000, 92:8, 50:50, 10.000, 1.600, Rp622 miliar, 6 tahun, Rp300 juta, 7,5 tahun, 271.500 dolar AS. */
+  .split { width: 1240px; height: 92px; border-radius: 20px; overflow: hidden; display: flex; box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); }
+  .split div { height: 100%; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 50px; color: #fff; white-space: nowrap; overflow: hidden; }
+  .split .r { background: var(--slate); } .split .k { background: var(--accent); }
+  .slab { font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; }
+  .lg { display: flex; gap: 36px; font-weight: 800; font-size: 36px; white-space: nowrap; }
+  .lg i { display: inline-block; width: 34px; height: 34px; border-radius: 8px; vertical-align: -6px; margin-right: 10px; }
+  .hb { display: flex; align-items: center; gap: 26px; width: 1500px; }
+  .hb .lab { width: 330px; text-align: right; font-weight: 800; font-size: 38px; white-space: nowrap; line-height: 1.1; }
+  .hb .lab small { display: block; font-size: 28px; color: var(--slate); font-weight: 700; }
+  .hb .val { font-weight: 900; font-size: 56px; letter-spacing: -1.5px; white-space: nowrap; }
+  .dots { display: grid; grid-template-columns: repeat(10, 64px); gap: 14px; }
+  .dots svg { width: 64px; height: 64px; }
+  .quote { width: 1150px; background: #fff; border-radius: 26px; padding: 20px 36px 24px; font-weight: 800; font-size: 46px; white-space: nowrap;
+           box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.16); transform-origin: 0 50%; }
+  .quote b { color: var(--accent); }
+  .ink { color: var(--ink); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): the date and the court -->
+    <div id="aNote" class="abs tag sticker" style="left:960px; top:170px;">Minggu lalu kami catat</div>
+    <div id="aCal" class="abs cal sticker" style="left:520px; top:470px;"><div class="top">SELASA</div><div class="dd">22</div><div class="mm">Desember</div></div>
+    <div id="aCourt" class="abs chip sticker" style="left:1200px; top:340px;">Pengadilan Tipikor<small>Jakarta Pusat</small></div>
+    <div id="aName" class="abs chip sticker" style="left:1200px; top:580px; font-size:64px;">Yaqut Cholil Qoumas<small>eks Menteri Agama · vonis dibacakan</small></div>
+
+    <!-- ZONE B (2960): 20.000 extra quota -->
+    <div id="bTag" class="abs tag accent sticker" style="left:2960px; top:170px;">Kasusnya: kuota haji</div>
+    <div id="bYear" class="abs chip sticker" style="left:2340px; top:400px; font-size:80px;">2024<small>dari Saudi</small></div>
+    <div id="bBig" class="abs big" style="left:3180px; top:380px;"><span id="bNum">20.000</span><small>kuota tambahan</small></div>
+    <div id="bDots" class="abs dots" style="left:2960px; top:650px;"></div>
+
+    <!-- ZONE C (4960): 92:8 vs 50:50 -->
+    <div id="cTag" class="abs tag sticker" style="left:4960px; top:170px;">Menurut jaksa</div>
+    <div id="cL1" class="abs slab" style="left:4960px; top:290px;">Undang-undang</div>
+    <div id="cS1" class="abs split" style="left:4960px; top:380px;"><div class="r" style="width:92%">92</div><div class="k" style="width:8%">8</div></div>
+    <div id="cL2" class="abs slab" style="left:4960px; top:510px;">Keputusan menteri <span class="a">(tambahan)</span></div>
+    <div id="cS2" class="abs split" style="left:4960px; top:600px;"><div class="r" id="cR2" style="width:92%">50</div><div class="k" id="cK2" style="width:8%">50</div></div>
+    <div id="cLg" class="abs lg" style="left:4960px; top:720px;"><span><i style="background:var(--slate)"></i>reguler</span><span><i style="background:var(--accent)"></i>haji khusus</span></div>
+
+    <!-- ZONE D (6960): 10.000 vs 1.600, Rp622 miliar -->
+    <div id="dTag" class="abs tag sticker" style="left:6960px; top:170px;">Jatah haji khusus</div>
+    <div id="dB1" class="abs hb" style="left:6960px; top:300px;"><div class="lab">kalau 92:8</div><div class="bar" id="dBar1" style="width:144px;"></div><div class="val">1.600</div></div>
+    <div id="dB2" class="abs hb" style="left:6960px; top:410px;"><div class="lab">dibagi 50:50</div><div class="bar hi" id="dBar2" style="width:900px;"></div><div class="val a">10.000</div></div>
+    <div id="dBig" class="abs big" style="left:6960px; top:610px; font-size:150px;">Rp622 miliar<small>kerugian negara, kata jaksa · audit BPK</small></div>
+
+    <!-- ZONE E (8960): the defence -->
+    <div id="eTag" class="abs tag sticker" style="left:8960px; top:170px;">Kata Yaqut</div>
+    <div id="eQ1" class="abs quote" style="left:8960px; top:300px;">Membantah <b>menerima uang</b></div>
+    <div id="eQ2" class="abs quote" style="left:8960px; top:420px;">Pembagian itu demi <b>keselamatan jemaah</b></div>
+    <div id="eQ3" class="abs quote" style="left:8960px; top:540px;">Pleidoi: <b>arahan Presiden</b> saat itu, Jokowi</div>
+    <div id="eKPK" class="abs chip sticker" style="left:9200px; top:680px; font-size:44px;">KPK: <span class="a">itu nota pembelaan</span></div>
+
+    <!-- ZONE F (10960): the verdict -->
+    <div id="fStamp" class="abs stampx" style="left:10960px; top:190px; font-size:80px;">BERSALAH<small>kata hakim</small></div>
+    <div id="fBig" class="abs big" style="left:10560px; top:440px; font-size:190px;">6 tahun<small>penjara</small></div>
+    <div id="fFine" class="abs chip sticker" style="left:10560px; top:680px;">denda <span class="a">Rp300 juta</span></div>
+    <div id="fCmp" class="abs" style="left:11520px; top:470px; width:560px; height:440px;">
+      <div class="bar" id="fT" style="position:absolute; left:60px; bottom:90px; width:170px; height:330px; transform-origin:50% 100%;"></div>
+      <div class="bar hi" id="fV" style="position:absolute; left:320px; bottom:90px; width:170px; height:264px; transform-origin:50% 100%;"></div>
+      <div class="slab" style="position:absolute; left:145px; bottom:20px; transform:translateX(-50%); font-size:36px;">tuntutan</div>
+      <div class="slab a" style="position:absolute; left:405px; bottom:20px; transform:translateX(-50%); font-size:36px;">vonis</div>
+      <div class="slab" id="fTv" style="position:absolute; left:145px; top:-64px; transform:translateX(-50%);">7,5</div>
+      <div class="slab a" id="fVv" style="position:absolute; left:405px; top:2px; transform:translateX(-50%);">6</div>
+    </div>
+
+    <!-- ZONE G (12960): what is rarely discussed -->
+    <div id="gTag" class="abs tag accent sticker" style="left:12960px; top:170px;">Yang jarang dibahas</div>
+    <div id="gMoney" class="abs hl" style="left:12960px; top:330px; font-size:120px; position:absolute;"><span style="position:relative; display:inline-block;">271.500 dolar AS<span class="xline" id="gX"></span></span></div>
+    <div id="gStamp" class="abs stampx" style="left:13420px; top:480px; font-size:58px;">tidak cukup bukti<small>kata hakim</small></div>
+    <div id="gUP" class="abs chip sticker" style="left:12560px; top:500px;">Uang pengganti<small>tidak dituntut jaksa</small></div>
+    <div id="gWhy" class="abs chip sticker" style="left:12960px; top:680px; font-size:44px;">Kata jaksa: <span class="a">tidak ditemukan pertambahan kekayaan</span></div>
+
+    <!-- ZONE H (14960): the former special staffer -->
+    <div id="hTag" class="abs tag sticker" style="left:14960px; top:170px;">Hari yang sama</div>
+    <div id="hName" class="abs chip sticker" style="left:14560px; top:440px; font-size:64px;">Ishfah Abidal Aziz<small>Gus Alex · eks staf khusus</small></div>
+    <div id="hBig" class="abs big" style="left:15420px; top:440px;">6 tahun<small>juga divonis</small></div>
+
+    <!-- ZONE I (16960): what's next -->
+    <div id="iA" class="abs chip sticker" style="left:16560px; top:330px; font-size:56px;">Pengacara Yaqut<small>akan banding</small></div>
+    <div id="iB" class="abs chip sticker" style="left:17380px; top:330px; font-size:56px;">KPK<small>masih pikir-pikir</small></div>
+    <div id="iC" class="abs card sticker" style="left:16960px; top:580px; text-align:center;">
+      <div class="hl" style="font-size:64px;">Putusan <span class="a">tingkat pertama</span></div>
+      <div class="note" style="margin-top:10px;">belum berkekuatan hukum tetap</div>
+    </div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = 1;
+
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+const W = (id, w, n) => K.word(id, w, n);
+const P = (t, list) => list.forEach(([id, a, b, r]) => K.pop($(id), t, a, b ?? Infinity, r || 0));
+const fmt = (v, d = 0) => v.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d });
+const count = (id, t, t0, v, d = 0, dur = 1.0) => { $(id).textContent = fmt(v * K.easeOut(K.prog(t, t0, dur)), d); };
+const grow = (id, t, t0, k = 1, dur = 0.7) => { $(id).style.transform = `scaleX(${k * K.easeOut(K.prog(t, t0, dur))})`; };
+const strike = (id, t, t0) => { $(id).style.transform = `rotate(-6deg) scaleX(${K.easeOut(K.prog(t, t0, 0.35))})`; };
+
+// 20 person icons = 20.000 (1 icon = 1.000); split 50:50 later
+const person = (c) => `<svg viewBox="0 0 64 64"><circle cx="32" cy="18" r="12" fill="${c}"/><path d="M10 60 Q10 34 32 34 Q54 34 54 60 Z" fill="${c}"/></svg>`;
+const dots = []; for (let i = 0; i < 20; i++) { const d = document.createElement('div'); d.innerHTML = person('#3E5568'); $('bDots').appendChild(d); dots.push(d); }
+
+const tB = K.at('y2', -0.2), tC = K.at('y3', -0.2), tD = K.at('y4', -0.2), tE = K.at('y5', -0.2), tF = K.at('y6', -0.2), tG = K.at('y7', -0.2);
+const tH = W('y8', 'hari') - 0.3, tI = K.at('y9', -0.2);
+const t50 = W('y3', 'lewat'), t622 = W('y4', 'kata');
+
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 450, z: 1 }, { t: tC, x: 4960, y: 450, z: 1 },
+    { t: tD, x: 6960, y: 430, z: 1 }, { t: t622 - 0.3, x: 6960, y: 450, z: 1.03, dur: 0.6 },
+    { t: tE, x: 8960, y: 440, z: 1 }, { t: tF, x: 10960, y: 450, z: 1 }, { t: tG, x: 12960, y: 450, z: 1 },
+    { t: tH, x: 14960, y: 450, z: 1 }, { t: tI, x: 16960, y: 460, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+
+  // A
+  P(t, [['aNote', 2.1, Infinity, -2], ['aCal', W('y1', 'selasa'), Infinity, -5], ['aCourt', W('y1', 'hakim')], ['aName', W('y1', 'yaqut')]]);
+  // B
+  P(t, [['bTag', W('y2', 'kasusnya')], ['bYear', W('y2', '2024'), Infinity, -3], ['bBig', W('y2', '20000')]]);
+  count('bNum', t, W('y2', '20000'), 20000, 0, 0.9);
+  K.pop($('bDots'), t, W('y2', 'kuota', 1) - 0.1);
+  dots.forEach((d, i) => { const s = K.spring(t - W('y2', 'kuota', 1) - i * 0.03, 260, 16); d.style.transform = `scale(${s})`;
+    d.querySelectorAll('circle,path').forEach((p) => p.setAttribute('fill', t >= t50 && i % 10 >= 5 ? '#FF5A36' : '#3E5568')); });
+  // C
+  P(t, [['cTag', K.at('y3')], ['cL1', W('y3', 'undangundang')], ['cS1', W('y3', '92')], ['cL2', t50], ['cS2', t50 + 0.1], ['cLg', W('y3', 'reguler')]]);
+  const k = K.easeInOut(K.prog(t, W('y3', '5050'), 0.8));
+  $('cR2').style.width = (92 - 42 * k) + '%'; $('cK2').style.width = (8 + 42 * k) + '%';
+  $('cR2').textContent = k > 0.5 ? '50' : ''; $('cK2').textContent = k > 0.5 ? '50' : '';
+  // D
+  P(t, [['dTag', K.at('y4')], ['dB2', W('y4', '10000')], ['dB1', W('y4', 'kalau')], ['dBig', W('y4', 'rp622')]]);
+  grow('dBar2', t, W('y4', '10000')); grow('dBar1', t, W('y4', '1600'));
+  // E
+  K.pop($('eTag'), t, K.at('y5'), Infinity, -2);
+  [['eQ1', W('y5', 'membantah')], ['eQ2', W('y5', 'pembagian')], ['eQ3', W('y5', 'pleidoinya')]].forEach(([id, tr]) => {
+    const el = $(id), s = K.spring(t - tr + 0.05, 240, 20);
+    el.style.opacity = t < tr - 0.05 ? 0 : 1; el.style.transform = `translate(-50%,-50%) translateX(${(1 - s) * -120}px) scaleX(${0.85 + 0.15 * s})`;
+  });
+  K.pop($('eKPK'), t, W('y5', 'kpk'), Infinity, -2);
+  // F
+  P(t, [['fStamp', W('y6', 'bersalah'), Infinity, -4], ['fBig', W('y6', '6')], ['fFine', W('y6', 'denda')], ['fCmp', W('y6', 'lebih')]]);
+  const sT = K.spring(t - W('y6', 'lebih') - 0.1), sV = K.spring(t - W('y6', '75') - 0.1);
+  $('fT').style.transform = `scaleY(${sT})`; $('fV').style.transform = `scaleY(${K.clamp(sT)})`;
+  $('fTv').style.opacity = K.clamp(sT); $('fVv').style.opacity = K.clamp(sT);
+  // G
+  P(t, [['gTag', K.at('y7')], ['gMoney', W('y7', '271500')], ['gStamp', W('y7', 'tidak'), Infinity, -5], ['gUP', W('y7', 'jaksa')], ['gWhy', W('y8', 'tidak')]]);
+  strike('gX', t, W('y7', 'tidak') + 0.1);
+  // H
+  P(t, [['hTag', W('y8', 'hari')], ['hName', W('y8', 'ishfah')], ['hBig', W('y8', 'juga')]]);
+  // I
+  P(t, [['iA', W('y9', 'pengacara'), Infinity, -2], ['iB', W('y9', 'kpk'), Infinity, 2], ['iC', W('y9', 'ini')]]);
+
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+
+window.seek = seek;
+</script>
+</body>
+</html>

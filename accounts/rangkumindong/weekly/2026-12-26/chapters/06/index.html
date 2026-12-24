@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* shared look for weekly #10 (same kit as weekly #9) */
+  .chip { background: #fff; border-radius: 24px; padding: 14px 28px 18px; font-weight: 900; font-size: 48px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; }
+  .chip small { display: block; font-weight: 700; font-size: 28px; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .a { color: var(--accent); }
+  .big { font-weight: 900; font-size: 170px; letter-spacing: -7px; line-height: .92; color: var(--accent); white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; }
+  .big small { display: block; font-size: 44px; letter-spacing: -1px; color: var(--ink); margin-top: 12px; }
+  .hl { font-weight: 900; font-size: 84px; letter-spacing: -3px; line-height: 1.04; text-align: center; white-space: nowrap; }
+  .day { background: var(--ink); color: #fff; font-weight: 900; font-size: 44px; letter-spacing: -1px; padding: 10px 28px 14px; border-radius: 16px; white-space: nowrap; }
+  .day b { color: var(--hi); }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 30px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-size: 90px; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .att { background: var(--slate); color: #fff; font-weight: 800; font-size: 32px; padding: 6px 18px 9px; border-radius: 12px; letter-spacing: .3px; white-space: nowrap; }
+  .cal { width: 240px; background: #fff; border-radius: 26px; overflow: hidden; text-align: center; }
+  .cal .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 36px; padding: 10px 0 12px; letter-spacing: .5px; }
+  .cal .dd { font-weight: 900; font-size: 96px; letter-spacing: -3px; padding: 16px 0 4px; line-height: 1; }
+  .cal .mm { font-weight: 800; font-size: 32px; color: var(--slate); padding-bottom: 18px; }
+  .bar { height: 64px; border-radius: 14px; background: var(--slate); transform-origin: 0 50%; }
+  .bar.hi { background: var(--accent); }
+  .note { font-weight: 800; font-size: 40px; color: var(--slate); white-space: nowrap; text-align: center; }
+  .card { background: #fff; border-radius: 30px; padding: 26px 40px 30px; }
+  .xline { position: absolute; left: -6%; width: 112%; top: 46%; height: 16px; background: var(--ink); border-radius: 8px; transform-origin: 0 50%; }
+  .arrowR { width: 110px; height: 70px; }
+  /* MINGGU DEPAN · Catat tanggalnya. Answer to the hook (7%, not 35) only at g7. No logos (BEI, Danantara, Kemenhub).
+     Numbers on screen (all spoken): 6 tahun, 3 Januari, 28/29/30/31 Desember, 2026, 4 Januari, 1 Januari 2027, Rp2,5 juta, 0,5%, 3 sumbu, 7%, 35%, 30 Juni 2027, Rp14. */
+  .chk { display: flex; flex-direction: column; gap: 20px; }
+  .chk .row { width: 1200px; display: flex; gap: 22px; align-items: center; font-weight: 800; font-size: 46px; background: #fff; border-radius: 20px;
+              padding: 16px 28px; box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.16); transform-origin: 0 50%; white-space: nowrap; }
+  .chk .row i { flex: none; width: 54px; height: 54px; border-radius: 14px; background: #2E8B57; color: #fff; font-style: normal; font-weight: 900; font-size: 40px;
+                display: flex; align-items: center; justify-content: center; }
+  .chk .row .q { color: var(--slate); }
+  .cal.l { width: 280px; }
+  .cal.l .dd { font-size: 120px; }
+  .info { display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+  .info .chip { text-align: left; }
+  .ok { color: #2E8B57; } .no { color: var(--accent); }
+  .rev { font-weight: 900; font-size: 300px; letter-spacing: -12px; line-height: .9; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): last week's promises -->
+    <div id="aTag" class="abs tag sticker" style="left:960px; top:170px;">Cek janji minggu lalu</div>
+    <div class="abs chk" id="aL" style="left:960px; top:450px;">
+      <div class="row" id="a0"><i>✓</i><span class="q">Vonis Yaqut?</span><span><span class="a">6 tahun</span> · Bab 1</span></div>
+      <div class="row" id="a1"><i>✓</i><span class="q">Malam Natal?</span><span>kata Polri: <span class="ok">aman</span></span></div>
+      <div class="row" id="a2"><i>✓</i><span class="q">Operasi Lilin</span><span>jalan sampai <span class="a">3 Januari</span></span></div>
+    </div>
+
+    <!-- ZONE B (2960): next week -->
+    <div id="bH" class="abs hl" style="left:2960px; top:380px; font-size:150px; letter-spacing:-6px;">Minggu depan</div>
+    <div id="bS" class="abs stampx" style="left:2960px; top:580px; font-size:90px;">Catat tanggalnya</div>
+
+    <!-- ZONE C (4960): Mon 28 Dec toll discount -->
+    <div id="cCal" class="abs cal l sticker" style="left:4300px; top:450px;"><div class="top">SENIN</div><div class="dd">28</div><div class="mm">Desember</div></div>
+    <div id="cI" class="abs info" style="left:5180px; top:450px;">
+      <div class="chip" id="c1" style="font-size:60px;">Diskon tol <span class="a">arah Jakarta</span><small>ruas Trans Jawa dan Bandung</small></div>
+      <div class="chip" id="c2">Ruas Medan: <span class="a">tanggal 29</span></div>
+    </div>
+
+    <!-- ZONE D (6960): last trading day -->
+    <div id="dCal" class="abs cal l sticker" style="left:6300px; top:450px;"><div class="top">RABU</div><div class="dd">30</div><div class="mm">Desember</div></div>
+    <div id="dI" class="abs info" style="left:7180px; top:450px;">
+      <div class="chip" id="d1" style="font-size:60px;">Hari bursa <span class="a">terakhir 2026</span></div>
+      <div class="chip" id="d2">Kamis 31: <span class="no">bursa libur</span></div>
+      <div class="chip" id="d3">Buka lagi: <span class="ok">Senin, 4 Januari</span></div>
+    </div>
+
+    <!-- ZONE E (8960): New Year's Eve in Jakarta -->
+    <div id="eTag" class="abs tag sticker" style="left:8960px; top:170px;">Malam tahun baru · Jakarta</div>
+    <svg id="eFw" class="abs sticker-svg" viewBox="0 0 300 300" style="left:8460px; top:450px; width:300px;">
+      <g stroke="#FFD23F" stroke-width="12" stroke-linecap="round"><path d="M150 150 L150 40 M150 150 L245 95 M150 150 L245 205 M150 150 L150 260 M150 150 L55 205 M150 150 L55 95"/></g>
+      <g stroke="#FF5A36" stroke-width="10" stroke-linecap="round"><path d="M150 150 L208 50 M150 150 L262 150 M150 150 L208 250 M150 150 L92 250 M150 150 L38 150 M150 150 L92 50"/></g>
+      <circle cx="150" cy="150" r="22" fill="#fff" stroke="#1B2430" stroke-width="6"/></svg>
+    <div id="eI" class="abs info" style="left:9260px; top:430px;">
+      <div class="chip" id="e1" style="font-size:56px;">Kembang api: <span class="ok">boleh</span><small>dengan syarat · kata Gubernur Pramono</small></div>
+      <div class="chip" id="e2" style="font-size:56px;">Petasan: <span class="no">tetap dilarang</span></div>
+    </div>
+
+    <!-- ZONE F (10960): 1 January 2027 — export rule -->
+    <div id="fCal" class="abs cal l sticker" style="left:10260px; top:400px;"><div class="top">JUMAT</div><div class="dd">1</div><div class="mm">Januari 2027</div></div>
+    <div id="fNY" class="abs att" style="left:10260px; top:600px; font-size:36px;">Tahun Baru</div>
+    <div id="fI" class="abs info" style="left:11180px; top:400px;">
+      <div class="chip" id="f1" style="font-size:46px;">Ekspor <span class="a">batu bara, sawit, ferroalloy</span><small>wajib lewat Danantara Sumberdaya Indonesia</small></div>
+      <div class="chip" id="f2" style="font-size:56px;"><span class="a">Rp2,5 juta</span> per kontrak<small>biaya</small></div>
+      <div class="chip" id="f3" style="font-size:56px;">+ <span class="a">0,5%</span> nilai ekspor</div>
+    </div>
+
+    <!-- ZONE G (12960): return flow + trucks -->
+    <div id="gTag" class="abs tag sticker" style="left:12960px; top:170px;">Arus balik · perkiraan Kemenhub</div>
+    <div id="gCal" class="abs cal l sticker" style="left:12300px; top:430px;"><div class="top">MINGGU</div><div class="dd">3</div><div class="mm">Januari · puncak</div></div>
+    <svg id="gTruck" class="abs sticker-svg" viewBox="0 0 360 200" style="left:13260px; top:300px; width:360px;">
+      <rect x="10" y="30" width="220" height="120" rx="14" fill="#3E5568" stroke="#1B2430" stroke-width="7"/>
+      <path d="M230 70 H300 L345 115 V150 H230 Z" fill="#FFD23F" stroke="#1B2430" stroke-width="7" stroke-linejoin="round"/>
+      <g fill="#1B2430"><circle cx="60" cy="160" r="24"/><circle cx="130" cy="160" r="24"/><circle cx="290" cy="160" r="24"/></g>
+      <g fill="#fff"><circle cx="60" cy="160" r="9"/><circle cx="130" cy="160" r="9"/><circle cx="290" cy="160" r="9"/></g></svg>
+    <div id="g1" class="abs chip sticker" style="left:13260px; top:490px; font-size:44px;">Truk 3 sumbu atau lebih<small><span class="ok">boleh lewat</span> 28 sampai 30 Desember siang</small></div>
+    <div id="g2" class="abs chip sticker" style="left:13260px; top:630px; font-size:44px;"><span class="no">dibatasi lagi</span> sampai 4 Januari</div>
+
+    <!-- ZONE H (14960): the answer -->
+    <div id="hTag" class="abs tag accent sticker" style="left:14960px; top:170px;">Jawaban pertanyaan di awal</div>
+    <div id="hLab" class="abs hl" style="left:14960px; top:290px; font-size:56px;">Batas turun harian saham, mulai 1 Januari</div>
+    <div id="h35" class="abs rev" style="left:14400px; top:520px; color:var(--slate);"><span style="position:relative; display:inline-block;">35%<span class="xline" id="hX"></span></span></div>
+    <div id="h7" class="abs rev a" style="left:15420px; top:520px;">7%</div>
+    <div id="hT" class="abs stampx" style="left:14960px; top:520px; font-size:56px;">tetap</div>
+    <div id="hI" class="abs card sticker" style="left:14960px; top:450px; text-align:center;">
+      <div class="hl" style="font-size:60px;">Aturan lama diperpanjang <span class="a">sampai 30 Juni 2027</span></div>
+      <div class="note" style="margin-top:12px;">untuk saham di atas Rp14 · batas naik tidak berubah</div>
+    </div>
+
+    <!-- ZONE I (16960): disclaimer -->
+    <div id="iD" class="abs card sticker" style="left:16960px; top:460px;"><div class="hl" style="font-size:72px;">Bukan ajakan <span class="a">jual beli saham</span></div></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>
+window.CHAPTER = 6;
+
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING; window.DURATION = T.duration;
+const ch = (window.WEEK?.chapters || []).find((c) => c.n === window.CHAPTER) || {};
+$('cKick').textContent = ch.kicker || ''; $('cTitle').textContent = ch.title || ''; $('cSub').textContent = window.WEEK?.dates || '';
+const W = (id, w, n) => K.word(id, w, n);
+const P = (t, list) => list.forEach(([id, a, b, r]) => K.pop($(id), t, a, b ?? Infinity, r || 0));
+const fmt = (v, d = 0) => v.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d });
+const count = (id, t, t0, v, d = 0, dur = 1.0) => { $(id).textContent = fmt(v * K.easeOut(K.prog(t, t0, dur)), d); };
+const grow = (id, t, t0, k = 1, dur = 0.7) => { $(id).style.transform = `scaleX(${k * K.easeOut(K.prog(t, t0, dur))})`; };
+const strike = (id, t, t0) => { $(id).style.transform = `rotate(-6deg) scaleX(${K.easeOut(K.prog(t, t0, 0.35))})`; };
+
+const tB = K.at('g1', -0.2), tC = K.at('g2', -0.2), tD = K.at('g3', -0.2), tE = K.at('g4', -0.2), tF = K.at('g5', -0.2), tG = K.at('g6', -0.2);
+const tH = K.at('g7', -0.2), tH2 = K.at('g8', -0.1), tI = K.at('g9', -0.2);
+const rows = (ids, ts, t) => ids.forEach((id, i) => { const el = $(id), tr = ts[i], s = K.spring(t - tr + 0.05, 240, 20);
+  el.style.opacity = t < tr - 0.05 ? 0 : 1; el.style.transform = `translateX(${(1 - s) * -100}px) scaleX(${0.85 + 0.15 * s})`; });
+
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 480, z: 1 }, { t: tC, x: 4960, y: 450, z: 1 }, { t: tD, x: 6960, y: 450, z: 1 },
+    { t: tE, x: 8960, y: 450, z: 1 }, { t: tF, x: 10960, y: 440, z: 1 }, { t: tG, x: 12960, y: 450, z: 1 },
+    { t: tH, x: 14960, y: 440, z: 1 }, { t: tI, x: 16960, y: 480, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  K.pop($('aTag'), t, 2.05, Infinity, -2);
+  rows(['a0', 'a1', 'a2'], [Math.max(2.3, W('g0', 'vonis')), W('g0', 'malam'), W('g0', 'operasi')], t);
+  // B
+  P(t, [['bH', W('g1', 'minggu')], ['bS', W('g1', 'catat'), Infinity, -4]]);
+  // C
+  P(t, [['cCal', K.at('g2'), Infinity, -4]]); rows(['c1', 'c2'], [W('g2', 'diskon'), W('g2', 'untuk')], t);
+  // D
+  P(t, [['dCal', K.at('g3'), Infinity, -4]]); rows(['d1', 'd2', 'd3'], [W('g3', 'hari'), W('g3', 'kamis'), W('g3', 'buka')], t);
+  // E
+  P(t, [['eTag', K.at('g4')], ['eFw', W('g4', 'kembang')]]);
+  $('eFw').style.transform += ` scale(${0.9 + 0.1 * Math.sin(t * 5)}) rotate(${t * 20}deg)`;
+  rows(['e1', 'e2'], [W('g4', 'kembang'), W('g4', 'petasan')], t);
+  // F
+  P(t, [['fCal', K.at('g5'), Infinity, -4], ['fNY', W('g5', 'tahun')]]);
+  rows(['f1', 'f2', 'f3'], [W('g5', 'ekspor'), W('g5', 'biayanya'), W('g5', 'plus')], t);
+  // G
+  P(t, [['gTag', K.at('g6')], ['gCal', W('g6', 'puncaknya'), Infinity, -4], ['gTruck', W('g6', 'truk')], ['g1', W('g6', 'boleh')], ['g2', W('g6', 'dibatasi')]]);
+  $('gTruck').style.transform += ` translateX(${Math.sin(t * 3) * 6}px)`;
+  // H
+  P(t, [['hTag', K.at('g7'), tH2], ['hLab', W('g7', 'batas'), tH2], ['h7', W('g7', '7'), tH2], ['hT', W('g7', 'tetap'), tH2, -5],
+        ['h35', W('g7', 'bukan'), tH2], ['hI', K.at('g8')]]);
+  strike('hX', t, W('g7', '35'));
+  // I
+  K.pop($('iD'), t, K.at('g9'));
+
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+
+window.seek = seek;
+</script>
+</body>
+</html>

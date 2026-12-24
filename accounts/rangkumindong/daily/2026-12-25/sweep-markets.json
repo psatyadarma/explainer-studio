@@ -1,0 +1,272 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-25",
+ "checked": [
+  "detik finance indeks (stale, 22 Dec)",
+  "Bisnis IHSG weekly article",
+  "CNBC/Antara section pages (search only)",
+  "IHSG/foreign flow",
+  "IPO/suspension/ARB",
+  "rupiah/BI",
+  "OJK",
+  "BPS",
+  "APBN/pajak/BBM",
+  "MSCI",
+  "global: Wall Street/oil/gold/trade",
+  "BUMN/PHK/akuisisi",
+  "survival-mode",
+  "rupiah",
+  "msci-reclassification",
+  "anthropic-ipo",
+  "bumn-penutupan",
+  "UMP 2027",
+  "TikTok pajak afiliator",
+  "Satgas PKH"
+ ],
+ "events": [
+  {
+   "date": "2026-12-24",
+   "category": "MKT",
+   "event": "BEI extended the 7% auto rejection bawah (ARB) limit to 30 June 2027, instead of widening it to up to 35% on 1 January 2027 as its September decision had scheduled.",
+   "key_numbers": "ARB 7% for shares above Rp14 on Utama, Pengembangan and Ekonomi Baru boards · valid 1 Jan-30 Jun 2027 · SK Direksi Kep-00186/BEI/12-2026 · September plan (Kep-00136/BEI/09-2026): ARB 35% (Rp11-200), 25% (Rp200-5.000), 20% (above Rp5.000) · ARA unchanged at 35%/25%/20% · Rp11-14 shares: ARB Rp1",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "IDN Times",
+     "url": "https://www.idntimes.com/business/economy/bei-perpanjang-ketentuan-batas-arb-saham-hingga-juni-2027-00-gshdq-1nzfs0"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261224/7/2031925/ihsg-sepekan-melemah-004-net-sell-asing-tercatat-rp6978-miliar"
+    },
+    {
+     "label": "Katadata (September schedule)",
+     "url": "https://katadata.co.id/finansial/bursa/6ab10d458e4d5/bei-ubah-aturan-auto-rejection-batas-arb-makin-lebar-jadi-35-mulai-2027"
+    }
+   ],
+   "why_it_matters": "Retail investors' shares can still only fall 7% a day through mid-2027.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "MKT",
+   "event": "OJK fined three securities firms and eight individuals over trading in DSSA shares, suspending the licences of six individuals.",
+   "key_numbers": "Total fines Rp10,075 miliar · 3 firms: Aldiracita Sekuritas, Amantara Sekuritas, Waterfront Sekuritas · 8 individuals, 6 licences suspended · some barred up to 1 year",
+   "storyline": "msci-reclassification",
+   "update_of": "E1815",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "The Jakarta Post",
+     "url": "http://www.thejakartapost.com/business/2026/12/24/ojk-sanctions-brokerages-individuals-linked-to-dssa-trading-probe"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://money.kompas.com/read/2026/12/24/094902126/ojk-denda-3-perusahaan-sekuritas-rp-10075-miliar-terkait-transaksi-saham-dssa"
+    }
+   ],
+   "why_it_matters": "It shows the regulator's crackdown on stock manipulation that global index providers are watching.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "MKT",
+   "event": "OJK data showed Indonesia's weight in the MSCI Emerging Markets index shrank to 0.43% as of October 2026.",
+   "key_numbers": "Weight 1,16% → 0,43% (Oct 2026) · foreign outflow Rp97,92 triliun YTD to end-Oct 2026 · MSCI Indonesia 2025 return -2,75% vs MSCI EM +33,57%",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261223133403-17-796756/bobot-saham-ri-di-indeks-msci-tinggal-043-ini-biang-keroknya"
+    }
+   ],
+   "why_it_matters": "Less weight means less global money automatically flowing into Indonesian stocks.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "MKT",
+   "event": "The IHSG ended the shortened week of 21-23 December down 0.04% at 5,189.20, with thinner trading and continued foreign net selling.",
+   "key_numbers": "IHSG -0,04% to 5.189,20 · market cap Rp8.639 triliun · average daily value Rp7,63 triliun (from Rp8,46 triliun) · volume -20,20% · foreign net sell Rp697,8 miliar (previous week Rp1,35 triliun) · IDX closed 24-25 Dec",
+   "storyline": "msci-reclassification",
+   "update_of": "E1816",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261224/7/2031925/ihsg-sepekan-melemah-004-net-sell-asing-tercatat-rp6978-miliar"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/24/278/3261720/ihsg-sepekan-melemah-ke-level-5-189-kapitalisasi-pasar-jadi-rp8-639-triliun"
+    }
+   ],
+   "why_it_matters": "The market goes into year end quiet, with only a few trading days left.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "ECO",
+   "event": "Finance Minister Suahasil Nazara said the government's Rp200 trillion of excess budget funds (SAL) placed in Himbara state banks will stay there until July 2027 and will be reviewed.",
+   "key_numbers": "Rp200 triliun SAL · placed since late 2025 · stays until July 2027",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/finansial/keuangan/6b2a942bcd1e5/suahasil-ungkap-nasib-rp-200-triliun-uang-negara-mengendap-di-bank-plat-merah"
+    }
+   ],
+   "why_it_matters": "The money affects how much state banks can lend and at what cost.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "GLB",
+   "event": "The United States and China agreed to extend their trade truce for another six months.",
+   "key_numbers": "6 months, until July 2027",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "label": "The National",
+     "url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/"
+    },
+    {
+     "label": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/24/us-china-agree-extend-trade-truce-six-months/"
+    }
+   ],
+   "why_it_matters": "A pause in the trade war lowers one global risk for Indonesia's exports and the rupiah.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "GLB",
+   "event": "Wall Street rallied on 23 December, led by AI and chip stocks, as Nvidia and Anthropic shares jumped.",
+   "key_numbers": "Nasdaq +1,14% to 25.028,96 · S&P 500 +0,82% to 7.378,44 · Dow +0,65% to 50.106,46 · Nvidia +4,36% to US$140,81 · Anthropic +10,92% to US$152,91",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1916",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Industry.co.id",
+     "url": "https://www.industry.co.id/read/161167/saham-as-hari-ini-24-desember-2026-nasdaq-naik-1-14-ke-25-028-nvidia-melonjak-4-36"
+    }
+   ],
+   "why_it_matters": "Global AI-stock mood spills over into Asian markets when they reopen.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "ECO",
+   "event": "Antam gold rose Rp10,000 to Rp2,440,000 per gram on 24 December after earlier declines.",
+   "key_numbers": "Rp2.440.000/gram (+Rp10.000) · buyback Rp2.166.000 (+Rp17.000) · record Rp3.168.000 on 29 January 2026 (about 23% below)",
+   "storyline": "",
+   "update_of": "E1954",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Industry.co.id",
+     "url": "https://www.industry.co.id/read/161161/harga-emas-hari-ini-24-desember-2026-antam-naik-rp10-000-ke-rp2-440-000-buyback-rp2-166-000"
+    },
+    {
+     "label": "tvOneNews",
+     "url": "https://www.tvonenews.com/ekonomi/485330-harga-emas-antam-hari-ini-24-desember-2026-jadi-rp2440000-per-gram-naik-tipis-jelang-natal"
+    }
+   ],
+   "why_it_matters": "Many households save in gold, now far below January's record.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch stopped after one provenance/permission refusal; CNBC, Bisnis, Antara section pages not read",
+  "Rupiah on 24 Dec (around Rp18,430) seen only on minor outlets on a holiday; not reported as a close",
+  "Bahlil/Airlangga answers on Pertalite 2027 (Radar Solo, 24 Dec) not opened",
+  "Brent about US$90 early 24 Dec; no confirmed close",
+  "KSPI year-end PHK count (cutoff 25 Dec) not yet published",
+  "BBNI acquiring BRI Danareksa Sekuritas for Rp770.5 bn (Industry.co.id) not opened"
+ ]
+}

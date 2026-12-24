@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — thumbnail</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<style>
+  html, body { width: 1280px; height: 720px; }
+  #stage { background: radial-gradient(circle at 1px 1px, rgba(62,85,104,.16) 1.6px, transparent 0) 0 0 / 30px 30px, var(--paper); }
+  .num { position: absolute; left: 50px; top: 300px; font-weight: 900; font-size: 108px; letter-spacing: -5px; color: var(--ink); line-height: 1; white-space: nowrap; }
+  .bar { position: absolute; left: 60px; top: 440px; background: var(--hi); color: var(--ink); font-weight: 900; font-size: 44px; letter-spacing: -1.5px; padding: 6px 20px; transform: rotate(-2deg); white-space: nowrap; }
+  .label { position: absolute; left: 66px; top: 535px; font-weight: 800; font-size: 28px; color: var(--slate); }
+  .dates { position: absolute; left: 60px; top: 644px; background: var(--ink); color: #fff; font-weight: 900; font-size: 26px; padding: 8px 16px; border-radius: 10px; }
+  .title { position: absolute; right: 60px; top: 112px; width: 760px; white-space: nowrap; text-align: right; font-weight: 900; font-size: 92px; letter-spacing: -5px; line-height: .95; color: var(--accent); }
+  .stk { position: absolute; right: 60px; top: 360px; width: 590px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px 30px; }
+  .stk div { background: #fff; border-radius: 20px; padding: 8px 14px; text-align: center; white-space: nowrap; font-weight: 900; font-size: 34px; letter-spacing: -1px; color: var(--ink); box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2); }
+  .stk div small { display: block; font-size: 20px; font-weight: 800; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stk div:nth-child(1) { transform: rotate(-4deg); } .stk div:nth-child(2) { transform: rotate(3deg); }
+  .stk div:nth-child(3) { transform: rotate(2deg); } .stk div:nth-child(4) { transform: rotate(-3deg); }
+  .pile { position: absolute; left: 56px; top: 92px; width: 330px; }
+  .kick { position: absolute; right: 60px; top: 60px; font-weight: 900; font-size: 36px; color: var(--ink); letter-spacing: 1px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- drawn cash pile (pecahan Rp100 ribu), no photo -->
+  <svg class="pile" viewBox="0 0 330 190">
+    <g stroke="#1B2430" stroke-width="5">
+      <rect x="10" y="140" width="96" height="40" rx="7" fill="#F28B82"/><rect x="112" y="140" width="96" height="40" rx="7" fill="#F28B82"/><rect x="214" y="140" width="96" height="40" rx="7" fill="#F28B82"/>
+      <rect x="40" y="96" width="96" height="40" rx="7" fill="#F28B82"/><rect x="142" y="96" width="96" height="40" rx="7" fill="#F28B82"/><rect x="230" y="96" width="80" height="40" rx="7" fill="#F28B82"/>
+      <rect x="70" y="52" width="96" height="40" rx="7" fill="#F28B82"/><rect x="172" y="52" width="96" height="40" rx="7" fill="#F28B82"/>
+      <rect x="120" y="8" width="96" height="40" rx="7" fill="#F28B82"/>
+    </g>
+    <g fill="#fff" opacity=".85"><rect x="48" y="140" width="18" height="40"/><rect x="150" y="140" width="18" height="40"/><rect x="252" y="140" width="18" height="40"/>
+      <rect x="78" y="96" width="18" height="40"/><rect x="180" y="96" width="18" height="40"/><rect x="262" y="96" width="16" height="40"/>
+      <rect x="108" y="52" width="18" height="40"/><rect x="210" y="52" width="18" height="40"/><rect x="158" y="8" width="18" height="40"/></g>
+  </svg>
+  <div class="num" id="num">Rp23,97 T</div>
+  <div class="bar">diserahkan ke negara</div>
+  <div class="label">Kejagung · Sel 22 Des</div>
+  <div class="dates" id="dates">19–25 DES 2026</div>
+  <div class="kick">+ SAHAM 1 JANUARI: 7% ATAU 35%?</div>
+  <div class="title" id="title">UANG SEGUNUNG,<br>ISINYA?</div>
+  <div class="stk" id="stk">
+    <div>6 tahun<small>vonis kuota haji · Yaqut</small></div>
+    <div>SAKSI<small>Gubernur Kaltim minta ditunda</small></div>
+    <div>2 sidang etik<small>makar &amp; KPU</small></div>
+    <div>RM10.000<small>transfer dibatasi</small></div>
+  </div>
+</div>
+<script>
+// One big verified number (claims r1–r2), 3–4 word title, 4 topic stickers — per thumbnail-idea.md.
+window.FRAME = { w: 1280, h: 720 }; window.DURATION = 0.1; window.seek = () => {};
+</script>
+</body>
+</html>

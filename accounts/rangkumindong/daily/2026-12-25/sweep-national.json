@@ -1,0 +1,400 @@
+{
+ "area": "national",
+ "run_date": "2026-12-25",
+ "checked": [
+  "detik terpopuler/news (stored copy 22 Dec)",
+  "news.detik.com/berita (stored copy 24 Dec)",
+  "detik.com front + terpopuler (24 Dec)",
+  "cnbcindonesia.com (stored copy 24 Dec)",
+  "antaranews tag 25-desember + terpopuler",
+  "ASDP article",
+  "search: cek fakta",
+  "search: Nataru, weather, floods, quake, volcano",
+  "storylines: aceh-banjir, kendari-papua, MBG, karhutla, online-scams, tentara-bayaran-rusia, kartel/enji",
+  "search: BPJS, haji/umrah, BTS, Christmas security"
+ ],
+ "events": [
+  {
+   "date": "2026-12-23",
+   "category": "NEWS",
+   "event": "Polda Metro Jaya concluded that car-showroom owner Steven, found dead at the house of Henry Baskoro Hendarso (Enji), died by suicide.",
+   "key_numbers": "25 witnesses and 6 experts examined (detik headline)",
+   "storyline": "enji-showroom-depok",
+   "update_of": "E1966",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8811523/polda-metro-pastikan-steven-tewas-di-rumah-enji-karena-bunuh-diri"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://megapolitan.kompas.com/read/2026/12/23/20003631/polda-metro-sebut-bos-showroom-bunuh-diri-di-rumah-enji-sempat-tanya"
+    }
+   ],
+   "why_it_matters": "A widely followed case involving a former police chief's son, with public questions about impartial policing.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "detik.com/berita list dominated by the case on 24 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "NEWS",
+   "event": "BPJS Kesehatan and media reports said JKN contribution rates do not rise under the new Perpres 117/2026 on health insurance.",
+   "key_numbers": "Perpres 117/2026 · contribution rates unchanged",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5934851/bpjs-kesehatan-pastikan-iuran-jkn-tak-naik-usai-perpres-baru-berlaku"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://nasional.kompas.com/read/2026/12/24/12040691/perpres-117-2026-pastikan-iuran-bpjs-kesehatan-tak-naik-ini-rincian-iuran"
+    }
+   ],
+   "why_it_matters": "Almost every household pays or relies on BPJS, and many expect a new rule to mean higher fees.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik.com front page 24 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "NEWS",
+   "event": "ASDP reported that Java-to-Sumatra ferry passengers on H-2 of Christmas (23 December) were up sharply from a year earlier.",
+   "key_numbers": "44,233 passengers on 23 Dec (+22.1% from 36,226) · 10,606 vehicles (+15.3%) · motorcycles +44.2% to 1,308 · H-7 to H-2: 241,310 passengers (+12.2%)",
+   "storyline": "",
+   "update_of": "E1905",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://antaranews.com/berita/5936708/dirut-asdp-penumpang-nataru-rute-jawa-sumatera-naik-221-persen"
+    }
+   ],
+   "why_it_matters": "Holiday travellers crossing Merak-Bakauheni face heavier traffic, including on the return leg.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "NEWS",
+   "event": "A Pelita Air flight (IP213) returned to Juanda airport after smoke in the cabin, which reports link to a lithium battery; Kemenhub reminded passengers of power bank rules.",
+   "key_numbers": "flight IP213",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261224134546-92-1442640/kabin-pelita-air-berasap-kemenhub-awasi-penanganan-teknis-pesawat"
+    },
+    {
+     "label": "tvOneNews",
+     "url": "https://www.tvonenews.com/berita/nasional/485391-baterai-lithium-jadi-pemicu-asap-di-kabin-pelita-air"
+    }
+   ],
+   "why_it_matters": "Holiday flyers carry power banks, and there are rules on how to bring them.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik.com terpopuler 24 Dec (Kemenhub handling story)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "NEWS",
+   "event": "Saudi authorities arrested an Indonesian citizen accused of working as a paid broker for access to kiss the Hajar Aswad at Masjidil Haram.",
+   "key_numbers": "1 WNI arrested",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Media Indonesia",
+     "url": "https://mediaindonesia.com/humaniora/971231/wni-calo-cium-hajar-aswad-ditangkap"
+    },
+    {
+     "label": "kumparan",
+     "url": "https://kumparan.com/kumparannews/wni-calo-cium-hajar-aswad-yang-diduga-intimidasi-wn-malaysia-ditangkap-28pKZdTd2so"
+    }
+   ],
+   "why_it_matters": "Millions of Indonesians go on umrah and may be offered such paid services.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik.com Berita Terpopuler #1 on 24 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "NEWS",
+   "event": "Jakarta Governor Pramono Anung allows fireworks for New Year 2027 celebrations, with conditions; firecrackers stay banned.",
+   "key_numbers": "New Year's Eve 31 Dec 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "kumparan",
+     "url": "https://kumparan.com/amp/kumparannews/pramono-izinkan-pesta-kembang-api-saat-malam-tahun-baru-2027-di-jakarta-28i8jHVqhkT"
+    },
+    {
+     "label": "VOI",
+     "url": "https://voi.id/berita/605196/tahun-baru-2027-jakarta-izinkan-kembang-api-petasan-tetap-dilarang"
+    }
+   ],
+   "why_it_matters": "Affects how Jakarta residents and businesses plan New Year's Eve.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik.com front page 24 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "ENV",
+   "event": "BMKG warned of heavy rain on Christmas Day and into the holiday, with West Java and Bogor on alert (siaga).",
+   "key_numbers": "25-26 Dec Jabodetabek early warning · Bogor: Siaga",
+   "storyline": "",
+   "update_of": "E1979",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8812452/hujan-ringan-hingga-lebat-berpotensi-guyur-jabodetabek-saat-natal"
+    },
+    {
+     "label": "Disway",
+     "url": "https://disway.id/read/986369/bmkg-peringatkan-hujan-lebat-hingga-ekstrem-saat-natal-2026-bogor-dan-depok-masuk-wilayah-waspada"
+    }
+   ],
+   "why_it_matters": "Holiday travel and outings in flood and landslide prone areas are at risk.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "ENV",
+   "event": "A river overflow flooded the GPPS Bait-San church in Trosobo, Sidoarjo, and the congregation postponed its Christmas celebration.",
+   "key_numbers": "1 church",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261224164928-20-1442707/banjir-rendam-gereja-di-sidoarjo-perayaan-natal-ditunda"
+    },
+    {
+     "label": "detikJatim",
+     "url": "https://www.detik.com/jatim/berita/d-8812897/jemaat-gpps-bait-san-sidoarjo-tunda-perayaan-natal-gegara-banjir"
+    }
+   ],
+   "why_it_matters": "Seasonal flooding is disrupting holiday worship.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "ENV",
+   "event": "Mount Merapi, still at Siaga level, recorded repeated lava avalanches reaching about 2 km on 24 December.",
+   "key_numbers": "139 avalanches · up to 2 km (Radar Jogja headline only)",
+   "storyline": "",
+   "update_of": "E1981",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Radar Jogja",
+     "url": "https://radarjogja.jawapos.com/sleman/2612250011/merapi-masih-siaga-139-kali-guguran-dan-lava-meluncur-2-km-pada-24-desember-2026"
+    }
+   ],
+   "why_it_matters": "Holiday visitors around Yogyakarta and Magelang should keep out of the danger zone.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "NEWS",
+   "event": "Bali Governor Wayan Koster rejected viral claims that Bali is empty because tourists chose Thailand, citing a projection of foreign arrivals.",
+   "key_numbers": "projected 7.5 million foreign tourists (headlines of Antara, kumparan, Inilah)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5932235/koster-bantah-bali-sepi-sebab-wisman-diproyeksi-tembus-75-juta"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261222130532-20-1441806/viral-bali-sepi-ditinggal-turis-ke-thailand-koster-bantah-lewat-data"
+    }
+   ],
+   "why_it_matters": "A viral belief about Indonesia's main tourism economy that data may contradict.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNN Indonesia and detik describe the claim as viral",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "NEWS",
+   "event": "Polri said it dismantled five international online gambling syndicates and blocked linked bank accounts and sites.",
+   "key_numbers": "5 syndicates · 152 accounts · 29 sites blocked (detik headline only)",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8811334/polri-bongkar-5-sindikat-judol-internasional-152-rekening-29-situs-diblokir"
+    }
+   ],
+   "why_it_matters": "Online gambling drains household money.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "NEWS",
+   "event": "ANTARA fact-checked as a hoax a claim that the World Bank said President Prabowo got Indonesia's poverty figure wrong at the G20 summit.",
+   "key_numbers": "",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5936636/hoaks-bank-dunia-sebut-prabowo-keliru-soal-angka-kemiskinan-indonesia-di-ktt-g20"
+    }
+   ],
+   "why_it_matters": "Poverty figures are contested and fake attributions to the World Bank spread easily.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "NEWS",
+   "event": "Police are investigating a hoax news item claiming three Batam residents had applied for euthanasia.",
+   "key_numbers": "3 residents named in the false report",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5935475/hoaks-pemberitaan-permohonan-suntik-mati-tiga-warga-batam-polisi-lakukan-penyelidikan"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8811618/hoax-soal-permohonan-suntik-mati-3-warga-batam-polisi-selidiki"
+    }
+   ],
+   "why_it_matters": "A fabricated news story spread widely enough for police to act.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "Antara terpopuler #7",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused (PROVENANCE_REQUIRED) on detik article pages after the ASDP fetch; later items rest on headlines and links only.",
+  "BPJS Perpres 117/2026: class-by-class rates and the '54 juta peserta nonaktif' figure seen only in headlines; verify before use.",
+  "BTS Jakarta concert: MRT/LRT reported running to 02.00, concert dates not confirmed.",
+  "Aceh Bener Meriah, Kendari-Papua, MBG, karhutla, tentara bayaran: no clear new development found; search returned no confirmed new figures.",
+  "Gempa M5,6 Pulau Karatung on 24 Dec (journalarta headline only), not verified.",
+  "Hajar Aswad and Koster items: article text not opened."
+ ]
+}
