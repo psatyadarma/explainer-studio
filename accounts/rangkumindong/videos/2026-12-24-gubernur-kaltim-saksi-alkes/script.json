@@ -1,0 +1,150 @@
+{
+ "direction": "[calm, clear, brisk, strictly neutral, no opinion]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "storyline": "corruption-cases (new case in the storyline; no PART badge)",
+ "part": null,
+ "events": [
+  "E1863",
+  "E1884",
+  "E1923",
+  "E1957"
+ ],
+ "title_card": "GUBERNUR DIPANGGIL / MINTA DITUNDA",
+ "title_card_chip": "Saksi, bukan tersangka · kasus alkes Kaltim",
+ "reveal": "Loop opened in h2 (which date?), paid off in p1 (~77 %): Rabu, 6 Januari 2027 is the date Rudy proposed; Kejagung has not set one (p2). Turn 'Tapi…' at t1 (~62 %).",
+ "disclaimer": "Rudy Mas'ud berstatus saksi, bukan tersangka. Semua dugaan menurut Kejagung; belum ada putusan pengadilan.",
+ "sensitivity_note": "HIGH. Rudy Mas'ud is a WITNESS. Never 'mangkir' (he sent a postponement letter dated 22 Des). 'RM' = Kejagung's initial only; b8-b10 say Kejagung only gave initials and called his involvement 'materi penyidikan'. Every allegation is 'kata/menurut Kejagung' or 'diduga'. His stated reason (SE Mendagri) always follows the absence. No suspect faces; Rudy = name tag unless the user approves a licensed official portrait. Re-check before render: new summons date, any status change, any statement from Rudy on the case. Factcheck FIX 24 Des applied: OTT location = Kalimantan Timur (no city); t2 = the letter's reason (siaga Nataru s.d. 3 Jan), not the SE's content (SE 9943 = foreign-travel postponement 20 Des-6 Jan per CNBC); Jakarta house search 21 Des.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[serious, hooking]",
+   "text": "Adiknya ditahan. Gubernur ini dipanggil jadi saksi."
+  },
+  {
+   "id": "h2",
+   "tag": "[curious]",
+   "text": "Dia tidak datang, minta ditunda. Sampai tanggal berapa?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear, brisk]",
+   "text": "Ini Rudy Mas'ud, Gubernur Kalimantan Timur. Statusnya saksi, bukan tersangka.",
+   "say": "Ini Rudi Mas'ud, Gubernur Kalimantan Timur. Statusnya saksi, bukan tersangka."
+  },
+  {
+   "id": "b2",
+   "tag": "[explaining]",
+   "text": "18 Desember, Kejagung gelar OTT di Kalimantan Timur.",
+   "say": "Delapan belas Desember, Kejagung gelar, O Te Te, di Kalimantan Timur."
+  },
+  {
+   "id": "b3",
+   "tag": "[matter-of-fact]",
+   "text": "Menurut Kejagung, vendor alat kesehatan diduga menyerahkan Rp1 miliar.",
+   "say": "Menurut Kejagung, vendor alat kesehatan diduga menyerahkan satu miliar rupiah."
+  },
+  {
+   "id": "b4",
+   "tag": "[serious]",
+   "text": "Tiga tersangka ditahan. Salah satunya Hijrah Mas'ud, adik sang gubernur."
+  },
+  {
+   "id": "b5",
+   "tag": "[explaining]",
+   "text": "Proyeknya: alkes RSUD di Samarinda, Rp150 miliar.",
+   "say": "Proyeknya: alat kesehatan rumah sakit daerah di Samarinda, seratus lima puluh miliar rupiah."
+  },
+  {
+   "id": "b6",
+   "tag": "[matter-of-fact, emphatic on 30]",
+   "text": "Kata Kejagung, tendernya diatur. Pemenangnya diduga dimintai fee 30% dari kontrak.",
+   "say": "Kata Kejagung, tendernya diatur. Pemenangnya diduga dimintai fi, tiga puluh persen dari kontrak."
+  },
+  {
+   "id": "b8",
+   "tag": "[measured]",
+   "text": "Lalu, Kejagung menyebut sosok berinisial RM.",
+   "say": "Lalu, Kejagung menyebut sosok berinisial, Er Em."
+  },
+  {
+   "id": "b9",
+   "tag": "[neutral, explaining]",
+   "text": "Saat kepala dinas kesehatan menolak permintaan sang adik, RM diduga menghubunginya agar permintaan itu diakomodasi.",
+   "say": "Saat kepala dinas kesehatan menolak permintaan sang adik, Er Em diduga menghubunginya agar permintaan itu diakomodasi."
+  },
+  {
+   "id": "b10",
+   "tag": "[neutral]",
+   "text": "Soal keterlibatan gubernur, Kejagung bilang itu materi penyidikan."
+  },
+  {
+   "id": "b11",
+   "tag": "[matter-of-fact]",
+   "text": "Rumah dinasnya di Samarinda digeledah, juga rumahnya di Jakarta."
+  },
+  {
+   "id": "b12",
+   "tag": "[clear]",
+   "text": "Rabu, 23 Desember, dia dipanggil jadi saksi. Tidak hadir.",
+   "say": "Rabu, dua puluh tiga Desember, dia dipanggil jadi saksi. Tidak hadir."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning, measured]",
+   "text": "Tapi, sehari sebelumnya, dia sudah kirim surat minta penundaan."
+  },
+  {
+   "id": "t2",
+   "tag": "[neutral, explaining]",
+   "text": "Alasannya, menurut suratnya: kepala daerah harus siaga di daerah selama Nataru, sampai 3 Januari.",
+   "say": "Alasannya, menurut suratnya: kepala daerah harus siaga di daerah selama Nataru, sampai tiga Januari."
+  },
+  {
+   "id": "t4",
+   "tag": "[neutral]",
+   "text": "Soal kasus adiknya, dia belum berkomentar."
+  },
+  {
+   "id": "p1",
+   "tag": "[revealing, slower]",
+   "text": "Nah, tanggal yang dia minta: Rabu, 6 Januari 2027.",
+   "say": "Nah, tanggal yang dia minta: Rabu, enam Januari dua ribu dua puluh tujuh."
+  },
+  {
+   "id": "p2",
+   "tag": "[matter-of-fact]",
+   "text": "Kejagung: jadwal baru belum ditetapkan."
+  },
+  {
+   "id": "n1",
+   "tag": "[clear, measured]",
+   "text": "Penahanan pertama tiga tersangka: sampai 7 Januari.",
+   "say": "Penahanan pertama tiga tersangka: sampai tujuh Januari."
+  },
+  {
+   "id": "n2",
+   "tag": "[neutral]",
+   "text": "Semua ini masih dugaan. Belum ada putusan pengadilan."
+  },
+  {
+   "id": "cta",
+   "tag": "[curious, asking the viewer]",
+   "text": "Menurutmu, apa yang paling perlu dijawab di pemeriksaan nanti? Komen!"
+  },
+  {
+   "id": "end",
+   "tag": "[friendly, upbeat]",
+   "text": "Follow Rangkumin Dong, biar nggak ketinggalan!"
+  }
+ ]
+}
