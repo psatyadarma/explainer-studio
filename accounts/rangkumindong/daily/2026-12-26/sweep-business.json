@@ -1,0 +1,179 @@
+{
+ "area": "business",
+ "run_date": "2026-12-26",
+ "checked": [
+  "cnbcindonesia.com/tech (stored copy 25 Dec)",
+  "inet.detik.com/business (stored copy 22 Dec)",
+  "WebSearch: katadata digital, teknologi.bisnis",
+  "Kitabisa",
+  "Megaspeed",
+  "Canada ATM cyber",
+  "Komdigi Nataru",
+  "Tokopedia/GoTo/Shopee/Grab",
+  "car sales Gaikindo",
+  "Coretax/INAPas/SATUSEHAT",
+  "Singapore cyber alert",
+  "operator traffic Nataru",
+  "storylines: ojol/kuota/Internet Rakyat, Anthropic, Nvidia, chip prices, cyber threats",
+  "Starlink Mentawai reseller (Aug story resurfaced)"
+ ],
+ "events": [
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "Canadians rushed to withdraw cash from ATMs after government warnings that cyberattacks could disrupt daily life including the financial system, and the Bank of Canada reported a sharp rise in cash requests.",
+   "key_numbers": "Banknotes in circulation +1,5% as of 16 Dec vs early Nov 2026 · 2 bank branches ran out of C$5-or-smaller notes at ATMs · Bank of Canada statement 23 Dec 2026",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/internasional/20261224094254-134-1442564/ancaman-serangan-siber-warga-kanada-ramai-ramai-tarik-tunai-atm"
+    },
+    {
+     "label": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read657127/warga-kanada-tarik-uang-tunai-usai-peringatan-serangan-siber-sejumlah-atm-dan-bank-kehabisan-stok"
+    }
+   ],
+   "why_it_matters": "Raises the question of whether you should keep some cash if banking systems go down, while BI and OJK have also told Indonesian banks to stay alert.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by CNBC Indonesia, CNN Indonesia and many other outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-20",
+   "category": "TECH",
+   "event": "Donation platform Kitabisa shut down donation, fundraising and disbursement services after detecting unauthorised access to its systems, and CEO Vikra Ijas said donated money is safe.",
+   "key_numbers": "Down since 20 Dec 2026 · briefly reactivated 21 Dec then shut again · CEO letter dated 22 Dec · automatic donations still run if balance is sufficient",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "kumparan",
+     "url": "https://kumparan.com/kevin-kurnianto/platform-donasi-online-kitabisa-down-kena-serangan-siber-ceo-pastikan-uang-donasi-tetap-aman-28owd9YX5ez"
+    },
+    {
+     "label": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read656878/kitabisa-jadi-sasaran-serangan-siber-layanan-donasi-dibekukan-sementara"
+    }
+   ],
+   "why_it_matters": "Many Indonesians donate through Kitabisa and campaign owners cannot withdraw funds while disbursement is off.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by CNBC Indonesia, kumparan and several other outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Singapore raised its national cyber threat alert level amid a surge in digital attacks, with detikInet reporting Malaysia also raised its status.",
+   "key_numbers": "Reported 24-25 Dec 2026",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kompas",
+     "url": "https://tekno.kompas.com/read/2026/12/24/07010037/singapura-naikkan-status-siaga-siber-ke-waspada-tinggi"
+    },
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/security/d-8813128/singapura-malaysia-naikkan-status-serangan-siber-gila-gilaan"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261225140839-37-797192/singapura-naikkan-status-siaga-siber-ada-ancaman-apa"
+    }
+   ],
+   "why_it_matters": "Indonesia's closest neighbours are on higher cyber alert during the holidays.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by Kompas, detik, CNBC Indonesia, kumparan",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "TECH",
+   "event": "WhatsApp was taken to court in India after blocking access for rival AI agents, according to CNBC Indonesia and other outlets.",
+   "key_numbers": "Reported 23 Dec 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261223120150-37-796706/whatsapp-kena-kasus-setelah-seenaknya-blokir-akses-pengguna"
+    },
+    {
+     "label": "Qoo10 Teknologi",
+     "url": "https://teknologi.qoo10.co.id/773141/whatsapp-digugat-india-blokir-agen-ai-pesaing"
+    }
+   ],
+   "why_it_matters": "It affects which AI assistants people may be able to use inside WhatsApp.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Anthropic shares reportedly hit a new high in the Christmas Eve session in the US while chip stocks were under pressure.",
+   "key_numbers": "24 Dec 2026 US session (price not verified)",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1975",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-under-pressure"
+    }
+   ],
+   "why_it_matters": "A sharp reversal for the newly listed AI company that only days earlier was sliding.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "After an unanswered permission prompt no more WebFetch calls; CNN/Kompas/Bisnis/Katadata/dailysocial section pages not read, so Indonesian tech coverage for 25-26 Dec is thin.",
+  "Singapore alert level, WhatsApp India case and Anthropic high rest on headlines only; open before use.",
+  "Outside window, not re-reported: MGLV (NexAI, Boy Thohir-affiliated) data-centre deal with blacklisted Megaspeed under scrutiny, Katadata 21 Dec https://katadata.co.id/finansial/bursa/6b28f57006fd6/megaspeed-masuk-daftar-hitam-perdagangan-nasib-kontrak-pusat-data-mglv-disorot",
+  "Smartphone price rise in 2027 (investortrust, TIMES) seen as headlines only; related to E1972.",
+  "November car sales (Kontan, about +19.2% YTD per headline) is mid-December data, not verified."
+ ]
+}

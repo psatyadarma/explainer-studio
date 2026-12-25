@@ -1,0 +1,363 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-26",
+ "checked": [
+  "CNBC Indonesia market page (stored 24 Dec)",
+  "detikFinance home + terpopuler (stored 24 Dec)",
+  "ANTARA ekonomi page 2",
+  "IHSG/rupiah (market closed 24-25 Dec)",
+  "OJK",
+  "BI",
+  "BPS",
+  "APBN/tax/cukai",
+  "BBM/subsidy",
+  "MSCI",
+  "PHK/KSPI",
+  "BUMN/Danantara",
+  "oil/Fed/China",
+  "anthropic-ipo",
+  "rupiah",
+  "survival-mode",
+  "bumn-penutupan",
+  "msci-reclassification"
+ ],
+ "events": [
+  {
+   "date": "2026-12-25",
+   "category": "ECO",
+   "event": "National PIHPS data showed bird's-eye chilli (cabai rawit) at Rp90,200/kg and chicken eggs at Rp29,500/kg on Christmas Day.",
+   "key_numbers": "cabai rawit Rp90.200/kg · telur ayam ras Rp29.500/kg · PIHPS, 25 Dec 2026 (headline figures; article not opened)",
+   "storyline": "survival-mode",
+   "update_of": "E1874",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5936783/pihps-catat-harga-cabai-rawit-rp90200-kg-telur-ayam-rp29500-kg"
+    },
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/ekonomi/2612250088/harga-pangan-meroket-pada-libur-nataru-cabai-rawit-capai-rp-90200-telor-ayam-rp-29500"
+    }
+   ],
+   "why_it_matters": "Holiday kitchen costs for nearly every household.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "ANTARA ekonomi terpopuler list",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "ECO",
+   "event": "The government said it will set the export levy on CPO shipped to the EU at Rp0 within an IEU-CEPA quota from 1 January 2027.",
+   "key_numbers": "Rp0/ton (in quota) · 2027 quota 1.9 juta ton CPO + 140.000 ton CPKO · quota +3%/year to year 10 · without the deal levy 9-18% ≈ Rp5 triliun (Airlangga) · PMK 30/2025 to be amended",
+   "storyline": "",
+   "update_of": "E1875",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8812545/ekspor-sawit-ke-eropa-bebas-pungutan-lewat-ieu-cepa-segini-kuotanya"
+    },
+    {
+     "label": "Investortrust",
+     "url": "https://investortrust.id/macro/126604/komite-pengarah-bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa-dan-penguatan-ispo"
+    }
+   ],
+   "why_it_matters": "Indonesia's biggest farm export gets cheaper access to Europe, which affects palm producers and farmers.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "detikFinance terpopuler #2",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "MKT",
+   "event": "Bank Indonesia said selected exporters who sell foreign currency domestically will be able to buy it back without underlying documents, with rules due in February 2027.",
+   "key_numbers": "Rules issued Feb 2027 · no nominal limit or time window announced yet",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/moneter/d-8812407/bi-beri-kemudahan-eksportir-terpilih-beli-valas-di-2027"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5936045/bi-eksportir-terpilih-bisa-beli-valas-lagi-tanpa-underlying-usai-jual"
+    }
+   ],
+   "why_it_matters": "It is meant to get exporters to sell dollars at home and support the rupiah.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "detikFinance terpopuler #3",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "ECO",
+   "event": "Coordinating Minister Airlangga said a January 2027 wage subsidy (BSU) payment is still being discussed with the Finance Minister.",
+   "key_numbers": "BSU Rp600.000 for Oct-Nov 2026 (cut from Rp900.000 Oct-Dec) · Jan 2027 undecided · PPN DTP 100% for homes up to Rp5 miliar (VAT covered on first Rp2 miliar) · free account with Rp50.000 starting balance moved to 2027",
+   "storyline": "survival-mode",
+   "update_of": "E1567",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5934977/menko-airlangga-sebut-kelanjutan-bsu-januari-2027-masih-dibahas"
+    }
+   ],
+   "why_it_matters": "Low-wage workers do not yet know whether the cash aid continues.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "ECO",
+   "event": "BPS said a viral video of its head saying Rp22,000 a day is not poor was AI-manipulated, and explained that the poverty line cannot simply be divided by 30.",
+   "key_numbers": "Garis kemiskinan ~Rp669 ribu per kapita per bulan · viral claim Rp22 ribu/hari",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261223075329-4-796571/bps-bantah-video-viral-rp22-ribu-sehari-tak-miskin-ini-penjelasannya"
+    },
+    {
+     "label": "Tempo",
+     "url": "https://www.tempo.co/politik/bps-video-garis-kemiskinan-rp22-ribu-sehari-hasil-rekayasa-ai-2311621"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8811461/bps-soal-garis-kemiskinan-tak-sesederhana-membagi-rp-669-ribu-dengan-30-hari"
+    }
+   ],
+   "why_it_matters": "Many people wrongly read the poverty line as what one person can live on per day.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "viral video reported by Kompas, Tempo, CNBC",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "MKT",
+   "event": "A record 19 companies have been delisted from the Indonesia Stock Exchange in 2026, the most in five years.",
+   "key_numbers": "19 delistings in 2026 (18 on 10 Nov, incl. Sritex/SRIL; CNTX 30 Jul) · 2025: 13 · 2024: 1 · 2023: 1 · 2022: 0",
+   "storyline": "msci-reclassification",
+   "update_of": "E0673",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261224090133-17-796976/cetak-rekor-terbanyak-ini-daftar-saham-delisting-dari-bei-tahun-2026"
+    }
+   ],
+   "why_it_matters": "Retail investors holding delisted shares can be stuck with their money.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "BIZ",
+   "event": "Refunds to LRT City apartment buyers from Adhi Commuter Properti began, with Danantara backing the repayments.",
+   "key_numbers": "Rp456 miliar Danantara support · ~2.400 konsumen · 3 refunded first, 15 scheduled 28 Dec (headline figures; articles not opened)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read657013/usai-penantian-panjang-refund-konsumen-lrt-city-akhirnya-mulai-dibayarkan"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8359855/bos-danantara-janji-refund-100-konsumen-lrt-city"
+    },
+    {
+     "label": "inilah.com",
+     "url": "https://www.inilah.com/danantara-siap-guyur-adcp-rp456-miliar-proses-refund-2400-konsumen-lrt-city-bulan-depan-jalan"
+    }
+   ],
+   "why_it_matters": "Buyers of unfinished state-linked apartments are starting to get money back.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "detikFinance terpopuler #1",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "BIZ",
+   "event": "BP BUMN and Pertamina are preparing to merge gas companies PGN (PGAS) and Pertagas.",
+   "key_numbers": "2 perusahaan gas jadi 1 · no date or value confirmed",
+   "storyline": "bumn-penutupan",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261222142348-4-796374/pgn-pertagas-bakal-merger-danantara-pertamina-bahas-peta-jalan"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261223/44/2031857/bp-bumn-siapkan-penggabungan-pgn-pgas-dan-pertagas"
+    }
+   ],
+   "why_it_matters": "Part of the state-company slimming drive and relevant to PGAS shareholders.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "BIZ",
+   "event": "BP BUMN said it is finalising Waskita Karya's restructuring around asset clean-up and debt, targeting recovery in 2027.",
+   "key_numbers": "Target pemulihan 2027 · liabilities Rp72,03 triliun (from E1950)",
+   "storyline": "bumn-penutupan",
+   "update_of": "E1950",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261225122316-92-1442872/bp-bumn-matangkan-restrukturisasi-waskita-karya-fokus-penataan-aset"
+    },
+    {
+     "label": "ANTARA English",
+     "url": "https://en.antaranews.com/news/451421/bp-bumn-focuses-waskita-karya-restructuring-on-asset-arrangement"
+    }
+   ],
+   "why_it_matters": "A large indebted state builder whose shares have just resumed trading.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "GLB",
+   "event": "Anthropic (ANT) shares closed at a record US$157.05 on 24 December, valuing the company above US$2 trillion, as US indexes rose.",
+   "key_numbers": "ANT US$157.05 (+2.71%) · intraday US$161.87 · market cap US$2,04 triliun · S&P 500 +0.74% · Nasdaq +0.63%",
+   "storyline": "anthropic-ipo",
+   "update_of": "E1993",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+    },
+    {
+     "label": "MLQ",
+     "url": "https://mlq.ai/news/anthropic-closes-at-a-record-15705-in-christmas-eve-half-day/"
+    }
+   ],
+   "why_it_matters": "One AI company's market value can be compared with Indonesia's whole economy.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "ECO",
+   "event": "Antam gold was priced at Rp2,442,000 per gram on Christmas Day.",
+   "key_numbers": "Rp2.442.000/gram (25 Dec) · Rp2.440.000 on 24 Dec",
+   "storyline": "",
+   "update_of": "E1994",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detik",
+     "url": "https://www.detik.com/jatim/berita/d-8813300/harga-emas-antam-25-desember-2026-naik-saat-natal"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/25/100633/harga-emas-antam-terus-melonjak-di-hari-natal-jadi-rp2442000gram"
+    }
+   ],
+   "why_it_matters": "Many households save in gold.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused after ANTARA article requests (PROVENANCE_REQUIRED); cabai, LRT City, Waskita, PGN, gold rely on search results",
+  "No KSPI year-end PHK figure seen yet (cutoff was 25 Dec, see E1846)",
+  "cnbcindonesia /news and Bisnis section pages not read",
+  "Rupiah 24 Dec reports came only from minor outlets; not logged",
+  "Pertalite 2027: no new development seen"
+ ]
+}
