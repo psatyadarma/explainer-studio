@@ -1,0 +1,135 @@
+{
+ "direction": "[warm, clear, brisk, friendly explainer, neutral]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "shock_number",
+ "subs": "block",
+ "storyline": "new (bpjs-kris)",
+ "part": null,
+ "events": [
+  "E2014"
+ ],
+ "title_card": "KELAS BPJS DIGANTI / IURAN NAIK?",
+ "title_card_chip": "Perpres 117/2026 · KRIS mulai Des 2027",
+ "reveal": "Loop opened in h2 ('satu tagihan yang tetap nagih'), paid off at t3-p1 (~75-86 %): tunggakan lama wajib lunas paling lama 12 bulan setelah pindah segmen. Turn 'Tapi…' at t1 (~67 %).",
+ "disclaimer": "Iuran = peserta mandiri (PBPU/BP), per orang per bulan. KRIS dijadwalkan mulai Desember 2027; aturan teknis menyusul.",
+ "sensitivity_note": "MEDIUM. Always 'bakal' for KRIS (scheduled Desember 2027, technical rules via Permenkes still to come). 'Tidak ada kenaikan iuran' = BPJS Kesehatan's statement (Humas Rizzky Anugerah, 23 Des), attributed in b8. Iuran figures are for mandiri (PBPU/BP) only; workers' (PPU) percentages not covered. Tunggakan example in t2 is labelled 'misalnya'. Left out for length: bayi baru lahir 28 hari (3 sources; caption only). Left out (single source, periskop only): Rp4 juta wage threshold for KRIS A/B, 'naik kelas tanpa selisih biaya' when full, cicilan 36 bulan, 54 juta peserta nonaktif.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[surprised, hooking]",
+   "text": "Kelas BPJS 1, 2, 3 bakal diganti.",
+   "say": "Kelas, Be Pe Je Es satu, dua, tiga, bakal diganti."
+  },
+  {
+   "id": "h2",
+   "tag": "[playful, then lowering voice]",
+   "text": "Iuranmu naik berapa? Rp0. Tapi ada satu tagihan yang tetap nagih.",
+   "say": "Iuranmu naik berapa? Nol rupiah. Tapi ada satu tagihan yang tetap nagih."
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear, brisk]",
+   "text": "Jadi gini. Perpres 117 tahun 2026 sudah berlaku, sejak 1 Desember.",
+   "say": "Jadi gini. Perpres seratus tujuh belas tahun dua ribu dua puluh enam sudah berlaku, sejak satu Desember."
+  },
+  {
+   "id": "b2",
+   "tag": "[explaining]",
+   "text": "Isinya: kelas rawat inap 1, 2, 3 bakal diganti KRIS A, B, C.",
+   "say": "Isinya: kelas rawat inap satu, dua, tiga, bakal diganti kris A, Be, Ce."
+  },
+  {
+   "id": "b3",
+   "tag": "[explaining]",
+   "text": "KRIS itu Kelas Rawat Inap Standar.",
+   "say": "Kris itu Kelas Rawat Inap Standar."
+  },
+  {
+   "id": "b4",
+   "tag": "[matter-of-fact]",
+   "text": "Standarnya? Satu kamar maksimal 4 tempat tidur, plus 12 kriteria ruangan.",
+   "say": "Standarnya? Satu kamar maksimal empat tempat tidur, plus dua belas kriteria ruangan."
+  },
+  {
+   "id": "b5",
+   "tag": "[clear]",
+   "text": "Nah, iurannya. Peserta mandiri, per orang per bulan:"
+  },
+  {
+   "id": "b6",
+   "tag": "[punchy]",
+   "text": "KRIS A, Rp150 ribu. KRIS B, Rp100 ribu.",
+   "say": "Kris A, seratus lima puluh ribu. Kris Be, seratus ribu."
+  },
+  {
+   "id": "b7",
+   "tag": "[punchy]",
+   "text": "KRIS C, Rp42 ribu: kamu bayar Rp35 ribu, Rp7 ribu dibantu pemerintah.",
+   "say": "Kris Ce, empat puluh dua ribu: kamu bayar tiga puluh lima ribu, tujuh ribu dibantu pemerintah."
+  },
+  {
+   "id": "b8",
+   "tag": "[reassuring]",
+   "text": "Sama persis kayak sebelumnya. Kata BPJS Kesehatan: tidak ada kenaikan iuran.",
+   "say": "Sama persis kayak sebelumnya. Kata, Be Pe Je Es Kesehatan: tidak ada kenaikan iuran."
+  },
+  {
+   "id": "b9",
+   "tag": "[clear]",
+   "text": "Kapan mulai? Bukan sekarang. KRIS dijadwalkan mulai Desember 2027.",
+   "say": "Kapan mulai? Bukan sekarang. Kris dijadwalkan mulai Desember dua ribu dua puluh tujuh."
+  },
+  {
+   "id": "b10",
+   "tag": "[reassuring]",
+   "text": "Sebelum itu ada uji coba dulu. Layanan sekarang tetap jalan."
+  },
+  {
+   "id": "t1",
+   "tag": "[serious, slower]",
+   "text": "Tapi, ini yang sering kelewat."
+  },
+  {
+   "id": "t2",
+   "tag": "[explaining]",
+   "text": "Punya tunggakan, terus pindah segmen? Misalnya dari peserta mandiri jadi pekerja kantoran."
+  },
+  {
+   "id": "t3",
+   "tag": "[emphatic]",
+   "text": "Utangnya nggak hilang. Wajib lunas, sekaligus atau dicicil, paling lama 12 bulan.",
+   "say": "Utangnya nggak hilang. Wajib lunas, sekaligus atau dicicil, paling lama dua belas bulan."
+  },
+  {
+   "id": "t4",
+   "tag": "[matter-of-fact]",
+   "text": "Sebelum beres, layananmu cuma faskes pertama dan rawat jalan di rumah sakit.",
+   "say": "Sebelum beres, layananmu cuma faskes pertama, dan rawat jalan di rumah sakit."
+  },
+  {
+   "id": "p1",
+   "tag": "[clear, wrapping up]",
+   "text": "Jadi: iuran naik Rp0. Tapi tunggakan lama tetap nagih.",
+   "say": "Jadi: iuran naik nol rupiah. Tapi tunggakan lama tetap nagih."
+  },
+  {
+   "id": "cta",
+   "tag": "[curious, asking the viewer]",
+   "text": "Kalau kamu yang ngatur, apa yang dibenerin duluan dari BPJS? Komen!",
+   "say": "Kalau kamu yang ngatur, apa yang dibenerin duluan dari, Be Pe Je Es? Komen!"
+  },
+  {
+   "id": "end",
+   "tag": "[friendly, upbeat]",
+   "text": "Follow Rangkumin Dong, biar nggak ketinggalan!"
+  }
+ ]
+}
