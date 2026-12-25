@@ -401,3 +401,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 12/12/9/11 events, merged 43 new. Ideas: 5 + 3 runner-ups (politics Thursday); light FC 1 FIX (hook #1: one summons only). No pick by 14:00 → default ⭐ #1; user "Ok to post and add to list" ~14:05 (no new domains to add; tempo refusal is robots.txt).
 - #67 Gubernur Kaltim / alkes "minta ditunda, sampai tanggal berapa?" (question_reveal, block subs, 86.3 s, voice 1.07× retime; Rudy name tag only, "Saksi, bukan tersangka" chip; FC full 3 FIX: SE Mendagri wording, OTT "di Kaltim", search 21 Des; QA PASS, optional RM-header overlap fixed). Scheduled 14:33 (job 3bdf618e), 18:00 re-check no change, live 19:00 (IG DhVC7LCQoyq · YT n9BFMb-lm-Y).
 - Fetch: business agent hit an unanswered permission prompt mid-run; fact-checker fetch timeouts; 0 stories lost. Analyst: Rp23,97 T 20 h IG 135 / hold 59.2%; Malaysia 68 h IG 759 / 29.9%, YT 311 (low). YT quota hit for analytics.
+
+### 2026-12-25 (Fri, Natal)
+- Sweeps 8/7/11/13 events, merged 39 new. Ideas: 5 + 3 runner-ups (wildcard); light FC 4 FIX applied. User early "Ok to post and add to list" ~10:30 with no number → ⭐ #1 taken as default pick (not counted); washingtontimes.com added to the allowlist.
+- #68 BPJS kelas 1/2/3 bakal jadi KRIS, "iuran naik Rp0" (shock_number, block subs, standard, 86.4 s; FC full 2 FIX; QA PASS after 3 visual FIX). Scheduled ~11:13 (job 019663b0), 16:30 re-check no change, live 19:00 (IG DhXntRLhIZy · YT odo5YGItbEI).
+- Weekly #10 (19–25 Des, 8:13, YT only, weekly/2026-12-26): writer → FC full 3 FIX + 2 unverified cut → producer built chapters itself → editor PASS. Sent ~16:35; Sat 07:00 check + 07:40 default-post wake-ups set.
+- Fetch: 11 refusals (unanswered permission prompts on cnbc/detik, kompas robots, bisnis provenance); 0 stories lost. Analyst: alkes 24 h IG 1,271 / hold 68.5% / 46.9%; Yaqut 72 h IG 1,230 / 39.8%, YT 1,863.
