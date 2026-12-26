@@ -407,3 +407,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - #68 BPJS kelas 1/2/3 bakal jadi KRIS, "iuran naik Rp0" (shock_number, block subs, standard, 86.4 s; FC full 2 FIX; QA PASS after 3 visual FIX). Scheduled ~11:13 (job 019663b0), 16:30 re-check no change, live 19:00 (IG DhXntRLhIZy · YT odo5YGItbEI).
 - Weekly #10 (19–25 Des, 8:13, YT only, weekly/2026-12-26): writer → FC full 3 FIX + 2 unverified cut → producer built chapters itself → editor PASS. Sent ~16:35; Sat 07:00 check + 07:40 default-post wake-ups set.
 - Fetch: 11 refusals (unanswered permission prompts on cnbc/detik, kompas robots, bisnis provenance); 0 stories lost. Analyst: alkes 24 h IG 1,271 / hold 68.5% / 46.9%; Yaqut 72 h IG 1,230 / 39.8%, YT 1,863.
+
+### 2026-12-26 (Sat)
+- Sweeps 11/7/5/12 events, merged 35 new. Ideas: 5 + 3 runner-ups (Saturday chapter cut ⭐); light FC 2 FIX applied. No pick by 14:00 → ⭐ #1 default; user live "Ok to post and add to list" mid-production → infopublik.id added to the allowlist.
+- #69 ARB tetap 7%, bukan 35% (chapter cut weekly #10 "Catat tanggalnya"; question_reveal, block subs, 81.6 s; FC full 2 FIX; QA PASS after 2 rounds: −685 ms timing leak + 4-line pages, stamp over "31"). Scheduled 14:38 (job bccf1a33), live 19:00 (IG DhaMho8QvgE · YT NvSzMg7e_2c).
+- Weekly #10 default-posted 08:00 by Friday's session (YT). Fetch: 14 refusals (mostly unanswered permission prompts); stories re-found via search, but most-read lists unchecked → not fully solved.
+- Weekly #10 actually went live ~16:50 WITA (YT quota delay). Analyst: BPJS 24 h IG 131 / hold 46.5% / 31.6%, YT 2,022; Satgas PKH 72 h IG 138 / 59.3% / 34.7%, YT 1,414. Weekly #10 YT shows 0 views at ~11 h (likely API lag).
