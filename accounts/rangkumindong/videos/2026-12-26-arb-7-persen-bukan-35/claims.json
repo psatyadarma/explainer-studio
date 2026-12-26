@@ -1,0 +1,77 @@
+[
+ {
+  "lines": "h1, h2, b7, b8, t1, p1, p2, caption, title",
+  "claim": "BEI extended the 7% auto-rejection-bawah (ARB) limit for shares above Rp14 (Utama, Pengembangan, Ekonomi Baru boards) to 30 June 2027 (SK Kep-00186/BEI/12-2026, decision 23 Dec, reported 24 Dec, effective 1 Jan 2027), instead of widening it on 1 Jan 2027 as scheduled in September (Kep-00136/BEI/09-2026): ARB 35% for Rp11-200, 25% for >Rp200-5.000, 20% above Rp5.000. ARA (upper limit) unchanged. Rp11-14 shares: ARB Rp1.",
+  "numbers": "7% · s.d. 30 Jun 2027 · di atas Rp14 · rencana: 35% (Rp11-200), 25% (s.d. Rp5.000), 20% (di atas Rp5.000) · batas naik tetap",
+  "sensitivity": "low (market: disclaimer required)",
+  "status": "weekly #10 factcheck 25 Dec: OK (i1, g7, g8). 'Minggu ini' in t1 = 23/24 Dec: fact-checker confirm the decision date. b8 text says 'Sampai Rp5.000' for the >Rp200-5.000 tier (follows from the previous tier).",
+  "sources": [
+   "https://www.idntimes.com/business/economy/bei-perpanjang-ketentuan-batas-arb-saham-hingga-juni-2027-00-gshdq-1nzfs0",
+   "https://market.bisnis.com/read/20261224/7/2031925/ihsg-sepekan-melemah-004-net-sell-asing-tercatat-rp6978-miliar",
+   "https://katadata.co.id/finansial/bursa/6ab10d458e4d5/bei-ubah-aturan-auto-rejection-batas-arb-makin-lebar-jadi-35-mulai-2027"
+  ]
+ },
+ {
+  "lines": "b1, b2",
+  "claim": "ARB (auto rejection bawah) is the exchange's daily lower price limit: within one trading day an order below the limit is rejected, so a stock's price cannot fall further than the limit that day.",
+  "numbers": "",
+  "sensitivity": "low",
+  "status": "definition; same framing as weekly #10 g7 ('batas turun harian saham')",
+  "sources": [
+   "https://market.bisnis.com/read/20261019/7/2013651/bei-pangkas-batas-auto-rejection-bawah-arb-jadi-asimetris-7",
+   "https://www.idntimes.com/business/economy/bei-perpanjang-ketentuan-batas-arb-saham-hingga-juni-2027-00-gshdq-1nzfs0"
+  ]
+ },
+ {
+  "lines": "b3",
+  "claim": "Fri 16 Oct 2026: IHSG fell 11.57% (-678.67 pts) in one day, from 5,863.78 to 5,185.11, after MSCI's Standalone proposal; the largest one-day drop since 1998 (comparison only, never 'rekor').",
+  "numbers": "16 Okt · -11,57% · 5.863,78 → 5.185,11 · -678,67 poin · sejak 1998",
+  "sensitivity": "low",
+  "status": "event DB verified (E0051, storyline msci-reclassification, posted 19 Oct video). 'Terdalam sejak 1998' is from Bisnis 19 Oct (E0051): fact-checker add a 2nd source or soften to 'salah satu yang terdalam'.",
+  "sources": [
+   "https://market.bisnis.com/read/20261016/7/2013245/ihsg-ditutup-ambles-1157-ke-5185-usai-peringatan-msci",
+   "https://market.bisnis.com/read/20261019/7/2013651/bei-pangkas-batas-auto-rejection-bawah-arb-jadi-asimetris-7"
+  ]
+ },
+ {
+  "lines": "b4, b6",
+  "claim": "Mon 19 Oct 2026 (three days after the crash) BEI, with OJK support, cut the ARB from 15% to an asymmetric 7% for shares priced above Rp10 (Kep-00157/BEI/10-2026), valid 19 Oct to 31 Dec 2026, then to be re-evaluated.",
+  "numbers": "19 Okt · 15% → 7% · s.d. 31 Des 2026",
+  "sensitivity": "low",
+  "status": "event DB verified (E0051, E0120)",
+  "sources": [
+   "https://market.bisnis.com/read/20261019/7/2013651/bei-pangkas-batas-auto-rejection-bawah-arb-jadi-asimetris-7",
+   "https://finance.detik.com/bursa-dan-valas/d-8713663/bos-bursa-buka-bukaan-alasan-pangkas-batas-arb"
+  ]
+ },
+ {
+  "lines": "b5",
+  "claim": "BEI president director Jeffrey Hendrik explained the ARB cut to 7% as a way to keep investors from making decisions in panic.",
+  "numbers": "",
+  "sensitivity": "low (attributed quote paraphrase)",
+  "status": "FIXED per factcheck: 'trading halt' attribution dropped",
+  "sources": [
+   "https://finance.detik.com/bursa-dan-valas/d-8713663/bos-bursa-buka-bukaan-alasan-pangkas-batas-arb",
+   "https://finance.detik.com/bursa-dan-valas/d-8713703/bos-bursa-pede-ri-bertahan-di-emerging-market"
+  ]
+ },
+ {
+  "lines": "t2",
+  "claim": "IDX closed 31 Dec 2026 and 1 Jan 2027; Wed 30 Dec is the last trading day of 2026; first trading day Mon 4 Jan 2027 (also closed Tue 5 Jan, Isra Mikraj, not mentioned).",
+  "numbers": "30 Des · 4 Jan",
+  "sensitivity": "low",
+  "status": "weekly #10 factcheck 25 Dec: OK (g3)",
+  "sources": [
+   "https://ajaib.co.id/belajar/berita/jadwal-libur-bursa-desember-2026",
+   "https://stocksetup.kontan.co.id/news/jadwal-libur-perdagangan-bei-pada-natal-dan-tahun-baru-2026-cek-pembukaan-2027"
+  ]
+ },
+ {
+  "lines": "disc, caption",
+  "claim": "Disclaimer 'Bukan ajakan jual/beli saham' on screen and spoken; CTA asks for an opinion on the rule, no trading advice.",
+  "numbers": "",
+  "sensitivity": "low",
+  "status": "playbook rule",
+  "sources": []
+ }
+]

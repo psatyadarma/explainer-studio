@@ -1,0 +1,124 @@
+{
+ "direction": "[clear, friendly, brisk, neutral, no advice]",
+ "voice": "male:Pratama",
+ "format": "chapter_cut",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "source_chapter": "weekly/2026-12-26 ch06 (MINGGU DEPAN, 'Catat tanggalnya') + intro question i1. Kept: the payoff g7 (7%, bukan 35) and g8 (s.d. 30 Juni 2027, di atas Rp14, batas naik tetap), g3 (30 Des last trading day, reopens 4 Jan) as the bridge to the payoff, and g9 (disclaimer). Dropped: g0 (check-in), g2 (toll discount), g4 (fireworks), g5 (DSI exports), g6 (arus balik/trucks): off-topic for a stock cut. Added for context: the 16 Oct crash (-11,57%, deepest since 1998) and the 19 Oct cut from 15% to 7% with the BEI president director's reason (E0051, E0120, storyline msci-reclassification), and the September tier plan 35/25/20% (Katadata, already in weekly claims).",
+ "storyline": "msci-reclassification",
+ "part": null,
+ "events": [
+  "E1987",
+  "E0051",
+  "E0120",
+  "E1845"
+ ],
+ "title_card": "ANJLOK BERAPA? / SEHARI, MULAI 1 JAN",
+ "title_card_chip": "Batas turun harian saham (per hari) · BEI",
+ "reveal": "Tetap 7% (bukan 35%), diperpanjang s.d. 30 Juni 2027 untuk saham di atas Rp14. Held back to p1 (~80 % of runtime); the big '7%' stamp only from p1. The 35/25/20% tier bars appear in b7-b8 as the plan, crossed out at p1.",
+ "disclaimer": "Bukan ajakan jual/beli saham",
+ "sensitivity_note": "LOW. Market topic: 'Bukan ajakan jual/beli saham' on screen from b1 to the end card and spoken in disc. No buy/sell or timing advice; the CTA asks for opinions on the rule, not on stocks. Say 'batas turun harian' (a price limit per stock per day), never 'batas rugi'. The 19 Oct reason is attributed to Jeffrey Hendrik (detikFinance). 'Minggu ini' = the BEI decision of 23 Dec, reported 24 Dec.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, hooking]",
+   "text": "Saham boleh anjlok berapa persen, mulai 1 Januari?",
+   "say": "Saham boleh anjlok berapa persen, mulai satu Januari?"
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing]",
+   "text": "Rencananya sampai 35 persen sehari. Jadinya berapa?",
+   "say": "Rencananya sampai tiga puluh lima persen sehari. Jadinya berapa?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear]",
+   "text": "Jadi gini. Bursa punya rem harian: ARB, auto rejection bawah.",
+   "say": "Jadi gini. Bursa punya rem harian, A Er Be: auto rejection bawah."
+  },
+  {
+   "id": "b2",
+   "tag": "[explaining]",
+   "text": "Sehari, harga saham tidak bisa turun melewati batas itu."
+  },
+  {
+   "id": "b3",
+   "tag": "[serious]",
+   "text": "Ingat 16 Oktober? IHSG anjlok 11,57 persen sehari. Terdalam sejak 1998.",
+   "say": "Ingat enam belas Oktober? I Ha Es Ge anjlok sebelas koma lima tujuh persen sehari. Terdalam sejak sembilan belas sembilan puluh delapan."
+  },
+  {
+   "id": "b4",
+   "tag": "[clear]",
+   "text": "Tiga hari kemudian, bursa mengencangkan remnya. Dari 15 persen, jadi 7 persen.",
+   "say": "Tiga hari kemudian, bursa mengencangkan remnya. Dari lima belas persen, jadi tujuh persen."
+  },
+  {
+   "id": "b5",
+   "tag": "[even]",
+   "text": "Kata Dirut BEI Jeffrey Hendrik: biar investor tidak ambil keputusan dalam kondisi panik.",
+   "say": "Kata Dirut, Be E I, Jeffrey Hendrik: biar investor tidak ambil keputusan dalam kondisi panik."
+  },
+  {
+   "id": "b6",
+   "tag": "[building]",
+   "text": "Masalahnya, rem itu cuma sampai 31 Desember.",
+   "say": "Masalahnya, rem itu cuma sampai tiga puluh satu Desember."
+  },
+  {
+   "id": "b7",
+   "tag": "[explaining]",
+   "text": "Sesuai jadwal dari September, mulai 1 Januari batasnya dilebarkan.",
+   "say": "Sesuai jadwal dari September, mulai satu Januari batasnya dilebarkan."
+  },
+  {
+   "id": "b8",
+   "tag": "[brisk]",
+   "text": "Saham Rp11 sampai Rp200: boleh turun 35 persen. Sampai Rp5.000: 25. Di atasnya: 20.",
+   "say": "Saham sebelas sampai dua ratus rupiah: boleh turun tiga puluh lima persen. Sampai lima ribu rupiah: dua puluh lima. Di atasnya: dua puluh."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning point]",
+   "text": "Tapi minggu ini, bursa berubah pikiran."
+  },
+  {
+   "id": "t2",
+   "tag": "[clear]",
+   "text": "Bursa tutup tahun Rabu, 30 Desember. Buka lagi Senin, 4 Januari.",
+   "say": "Bursa tutup tahun Rabu, tiga puluh Desember. Buka lagi Senin, empat Januari."
+  },
+  {
+   "id": "p1",
+   "tag": "[building, payoff]",
+   "text": "Dan jawabannya: mulai 1 Januari, batas turunnya tetap 7 persen. Bukan. 35.",
+   "say": "Dan jawabannya: mulai satu Januari, batas turunnya tetap tujuh persen. Bukan. Tiga puluh lima."
+  },
+  {
+   "id": "p2",
+   "tag": "[explaining]",
+   "text": "Aturan lama diperpanjang sampai 30 Juni 2027, untuk saham di atas Rp14. Batas naiknya tetap.",
+   "say": "Aturan lama diperpanjang sampai tiga puluh Juni dua ribu dua puluh tujuh, untuk saham di atas empat belas rupiah. Batas naiknya tetap."
+  },
+  {
+   "id": "disc",
+   "tag": "[calm]",
+   "text": "Bukan ajakan jual beli saham."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Menurutmu, rem 7 persen ini bikin tenang, atau malah bikin susah jual? Komen.",
+   "say": "Menurutmu, rem tujuh persen ini bikin tenang, atau malah bikin susah jual? Komen."
+  }
+ ],
+ "hook_note": "Hook-critic PICK A = h1 'Saham boleh anjlok berapa persen, mulai 1 Januari?' (unchanged) + h2; 'sehari' added to title card and chip. PICK B none, hook_b empty."
+}
