@@ -1,0 +1,315 @@
+{
+ "area": "national",
+ "run_date": "2026-12-27",
+ "checked": [
+  "detik.com/today-recap (stored copy 25 Dec)",
+  "news.detik.com/berita/indeks (stored copy 26 Dec 00:04 UTC)",
+  "antaranews.com/humaniora + terpopuler",
+  "cnnindonesia.com/nasional/peristiwa (stored copy 26 Dec)",
+  "search: cek fakta/hoaks",
+  "search: banjir/longsor/BMKG",
+  "search: arus balik",
+  "watch: BTS, transport, MBG, education, crime",
+  "storylines: kendari-papua, aceh-banjir, karhutla, online-scams, tentara-bayaran-rusia, kartel/enji"
+ ],
+ "events": [
+  {
+   "date": "2026-12-26",
+   "category": "NEWS",
+   "event": "Jakarta announced an integrated public transport tariff taking effect on 2 January 2027, with Transjakarta at Rp5,000 per 3 hours and a cap of Rp10,000 per trip across modes.",
+   "key_numbers": "Effective 2 January 2027 · Transjakarta Rp5,000 per 3 hours · integrated cap Rp10,000 per trip · Mikrotrans reported no longer free (periskop headline, unconfirmed)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027"
+    }
+   ],
+   "why_it_matters": "Changes what Jakarta commuters pay every day from next week.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Carried by CNN Indonesia, CNBC, detik, RRI, tvOne on 26 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "NEWS",
+   "event": "The head of BGN said MBG kitchens (SPPG) without a hygiene certificate (SLHS) will be permanently closed.",
+   "key_numbers": "Certificate required: SLHS · no kitchen count or deadline verified",
+   "storyline": "mbg-food-safety",
+   "update_of": "E1976",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261226144618-20-1443115/kepala-bgn-dapur-sppg-tak-punya-sertifikat-higiene-ditutup-permanen"
+    },
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5937899"
+    }
+   ],
+   "why_it_matters": "Affects the safety of free meals eaten by schoolchildren.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara terpopuler #1 on humaniora, 26 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "NEWS",
+   "event": "Antara reported that 1,500 new MBG kitchens (SPPG) are set to start operating in early 2027.",
+   "key_numbers": "1,500 new SPPG · early 2027",
+   "storyline": "mbg-food-safety",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5938268"
+    }
+   ],
+   "why_it_matters": "The free-meals programme keeps expanding while kitchen hygiene is under scrutiny.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "NEWS",
+   "event": "The Social Affairs Minister temporarily suspended 13 educators of a Sekolah Rakyat in Banyuwangi while investigating the death of a student who drowned in a river.",
+   "key_numbers": "13 educators and staff suspended · 1 student dead",
+   "storyline": "",
+   "update_of": "E2059",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261226081154-20-1443029/13-pendidik-sekolah-rakyat-banyuwangi-diberhentikan-sementara"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8813987/usut-kematian-siswa-gus-ipul-nonaktifkan-13-tendik-sekolah-rakyat"
+    }
+   ],
+   "why_it_matters": "Tests supervision at the government's boarding schools for poor children.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNN Indonesia and detik 26 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "NEWS",
+   "event": "Thousands of BTS fans without tickets gathered outside GBK during the Jakarta concert, while the Palace denied reports that President Prabowo would speak at the opening.",
+   "key_numbers": "Concerts 26, 27, 29 December · thousands outside GBK (no exact count)",
+   "storyline": "",
+   "update_of": "E2050",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5938361/tidak-kebagian-tiket-ribuan-army-ramaikan-konser-bts-di-luar-gbk"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/lifestyle/20261226215906-34-797419/ribuan-army-tak-kebagian-tiket-konser-bts-tetap-heboh-di-luar-gbk"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261226143214-20-1443113/istana-bantah-kabar-prabowo-pidato-buka-konser-bts"
+    }
+   ],
+   "why_it_matters": "A national-scale event with traffic and spending effects in Jakarta.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "Antara top news and video, CNBC, detik 26 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "NEWS",
+   "event": "Police said a teenager in Tangerang was killed in an acid attack by a former partner who had repeatedly stalked the victim.",
+   "key_numbers": "1 victim dead · police say cause was inhaled liquid",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8813935/penyiram-air-keras-tewaskan-remaja-di-tangerang-adalah-mantan-pacar"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8814020/polisi-korban-penyiraman-air-keras-di-tangerang-tewas-karena-cairan-terhirup"
+    }
+   ],
+   "why_it_matters": "Raises concern about stalking and access to corrosive chemicals.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Several detik follow-ups on 25-26 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "NEWS",
+   "event": "detik reported that a man in Lampung killed a student while collecting a Rp75,000 debt.",
+   "key_numbers": "Rp75,000 · 1 victim dead",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8814084/teganya-pria-di-lampung-bunuh-pelajar-saat-tagih-rp-75-ribu"
+    }
+   ],
+   "why_it_matters": "A violent crime over a very small debt.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "NEWS",
+   "event": "InfoPublik rated as hoax a video claiming to show non-Papuan residents fleeing Papua en masse after the December 2026 unrest.",
+   "key_numbers": "1 video claim · December 2026",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "InfoPublik",
+     "url": "https://infopublik.id/kategori/cek-fakta/1002560/hoaks-video-warga-pendatang-eksodus-dari-papua-pascakerusuhan-desember-2026"
+    }
+   ],
+   "why_it_matters": "Misleading footage can inflame tension after the unrest.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "Hoax video circulating per InfoPublik",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "NEWS",
+   "event": "Liputan6 fact-checked as hoax a link offering a complete guide to CPNS 2026 registration.",
+   "key_numbers": "1 fake registration link",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/cek-fakta/read/8359158/cek-fakta-hoaks-link-panduan-lengkap-pendaftaran-cpns-2026"
+    }
+   ],
+   "why_it_matters": "Fake job-registration links can steal jobseekers' personal data.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "Link circulating on social media per Liputan6",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "ENV",
+   "event": "BNPB reported floods and landslides in several areas over the Christmas holiday and asked local governments to stay on alert.",
+   "key_numbers": "6 areas (iNews headline) · hundreds of houses affected (Javasatu headline, 7 areas)",
+   "storyline": "",
+   "update_of": "E2019",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "BNPB",
+     "url": "https://bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-26-desember-2026"
+    },
+    {
+     "label": "iNews",
+     "url": "https://www.inews.id/news/nasional/banjir-hingga-longsor-terjang-6-wilayah-saat-libur-natal-bnpb-minta-pemda-siaga"
+    }
+   ],
+   "why_it_matters": "Holiday travellers and residents face flood and landslide risk.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused (permission not answered, PROVENANCE_REQUIRED) on two cnnindonesia.com articles and antaranews.com/berita/5938268; no further fetches. blocked-domains.txt not written (caller limited changes to this file).",
+  "Numbers come from fetched headline lists and search titles, not full articles: check the fare rules (MRT/LRT cap, Mikrotrans) and MBG kitchen count before scripting.",
+  "detik terpopuler and CNBC latest/popular pages not read.",
+  "No new development found for aceh-banjir, karhutla, tentara-bayaran-rusia, kartel/enji."
+ ]
+}
