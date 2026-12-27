@@ -1,0 +1,116 @@
+{
+ "direction": "[clear, quick, neutral, no advice]",
+ "voice": "male:Pratama",
+ "format": "minggu_depan",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "storytelling": false,
+ "storyline": "minggu-depan",
+ "part": null,
+ "disclaimer": "Bukan ajakan jual/beli saham",
+ "title_card_a": "TRANSJAKARTA 2 JAN / PALING MAHAL BERAPA?",
+ "reveal": "Sabtu 2 Jan 2027: TransJakarta dalam kota (BRT, non-BRT, Mikrotrans) paling mahal Rp5.000 per 3 jam, dulu Rp3.500 setiap tap (tidak berubah sejak 2005). Second payoff: Mikrotrans saja, gratis sampai sekarang, jadi Rp2.000. Revealed at t1-r4 (~62-80 % of runtime).",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, quick]",
+   "text": "Mulai 2 Januari, TransJakarta paling mahal berapa?",
+   "say": "Mulai dua Januari, TransJakarta paling mahal berapa?"
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing]",
+   "text": "Satu lagi: ada yang tadinya gratis, mulai bayar.",
+   "say": "Satu lagi: ada yang tadinya gratis, mulai bayar."
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "i1",
+   "tag": "[leaning in]",
+   "text": "Kita cek dulu tanggal penting minggu ini. Tarifnya di akhir.",
+   "say": "Kita cek dulu tanggal penting minggu ini. Tarifnya di akhir."
+  },
+  {
+   "id": "b1",
+   "tag": "[matter-of-fact, quick]",
+   "text": "Rabu, 30 Desember: hari terakhir bursa saham tahun ini. Buka lagi Senin, 4 Januari.",
+   "say": "Rabu, tiga puluh Desember: hari terakhir bursa saham tahun ini. Buka lagi Senin, empat Januari."
+  },
+  {
+   "id": "n1",
+   "tag": "[upbeat]",
+   "text": "Kamis, 31 Desember, dan Jumat, 1 Januari: TransJakarta, MRT, dan LRT Jakarta kembali Rp1.",
+   "say": "Kamis, tiga puluh satu Desember, dan Jumat, satu Januari: TransJakarta, em er te, dan el er te Jakarta kembali satu rupiah."
+  },
+  {
+   "id": "u1",
+   "tag": "[explaining]",
+   "text": "Tanggal 1 Januari juga, UMP baru berlaku. Jakarta naik 7,1 persen, jadi Rp6,1 juta.",
+   "say": "Tanggal satu Januari juga, U Em Pe baru berlaku. Jakarta naik tujuh koma satu persen, jadi enam koma satu juta rupiah."
+  },
+  {
+   "id": "a1",
+   "tag": "[matter-of-fact]",
+   "text": "Minggu, 3 Januari: puncak arus balik, menurut prediksi Kemenhub. Puncak keduanya, 5 Januari.",
+   "say": "Minggu, tiga Januari: puncak arus balik, menurut prediksi Kemenhub. Puncak keduanya, lima Januari."
+  },
+  {
+   "id": "t1",
+   "tag": "[shift, leaning in]",
+   "text": "Tapi yang paling kerasa buat ongkos harian: Sabtu, 2 Januari.",
+   "say": "Tapi... yang paling kerasa buat ongkos harian: Sabtu, dua Januari."
+  },
+  {
+   "id": "r1",
+   "tag": "[reveal, slower]",
+   "text": "TransJakarta dalam kota: paling mahal Rp5.000. Untuk tiga jam.",
+   "say": "TransJakarta dalam kota: paling mahal lima ribu rupiah. Untuk tiga jam."
+  },
+  {
+   "id": "r2",
+   "tag": "[surprised]",
+   "text": "Sekarang masih Rp3.500 setiap tap. Tarif itu nggak berubah sejak 2005.",
+   "say": "Sekarang masih tiga ribu lima ratus setiap tap. Tarif itu nggak berubah sejak dua ribu lima."
+  },
+  {
+   "id": "r3",
+   "tag": "[explaining, quick]",
+   "text": "Dalam tiga jam itu, mau ganti bus atau naik Mikrotrans, totalnya nggak lewat Rp5.000.",
+   "say": "Dalam tiga jam itu, mau ganti bus atau naik Mikrotrans, totalnya nggak lewat lima ribu."
+  },
+  {
+   "id": "r4",
+   "tag": "[emphatic]",
+   "text": "Nah, yang tadinya gratis: Mikrotrans. Kalau naik Mikrotrans saja, mulai bayar Rp2.000.",
+   "say": "Nah, yang tadinya gratis: Mikrotrans. Kalau naik Mikrotrans saja, mulai bayar dua ribu rupiah."
+  },
+  {
+   "id": "r5",
+   "tag": "[matter-of-fact, quick]",
+   "text": "Transjabodetabek, paling mahal Rp10.000 per tiga jam. Langganan TransJakarta Rp200 ribu sebulan juga ada.",
+   "say": "Transjabodetabek, paling mahal sepuluh ribu per tiga jam. Langganan TransJakarta dua ratus ribu sebulan juga ada."
+  },
+  {
+   "id": "cta",
+   "tag": "[playful, asking the viewer]",
+   "text": "Rute harianmu jadi lebih hemat atau lebih mahal? Komen rutenya!",
+   "say": "Rute harianmu jadi lebih hemat atau lebih mahal? Komen rutenya!"
+  },
+  {
+   "id": "end",
+   "tag": "[friendly, upbeat]",
+   "text": "Follow biar nggak ketinggalan!",
+   "say": "Follow biar nggak ketinggalan!"
+  }
+ ],
+ "tail": 1.2,
+ "end_card": {
+  "text": "Follow Rangkumin Dong",
+  "spoken": true
+ },
+ "hook_pick": "hooks-review.md PICK A = hooks.md candidate 1 (h1-h2). No hook_b (hook_b empty, standing rule 9 Nov)."
+}

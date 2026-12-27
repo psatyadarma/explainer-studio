@@ -1,0 +1,793 @@
+{
+ "verdict": "PASS",
+ "lead": 0.03,
+ "matched_words": 152,
+ "of_words": 166,
+ "median_offset_s": -0.066,
+ "share_in_window": 0.947,
+ "share_late_over_150ms": 0.013,
+ "worst_lines": [
+  {
+   "line": "u1",
+   "median_offset_s": -0.116
+  },
+  {
+   "line": "h1",
+   "median_offset_s": -0.093
+  },
+  {
+   "line": "h2",
+   "median_offset_s": -0.092
+  },
+  {
+   "line": "i1",
+   "median_offset_s": -0.083
+  },
+  {
+   "line": "n1",
+   "median_offset_s": -0.081
+  }
+ ],
+ "pairs": [
+  {
+   "line": "h1",
+   "word": "Mulai",
+   "offset": 0.063
+  },
+  {
+   "line": "h1",
+   "word": "2",
+   "offset": -0.113
+  },
+  {
+   "line": "h1",
+   "word": "Januari,",
+   "offset": -0.113
+  },
+  {
+   "line": "h1",
+   "word": "TransJakarta",
+   "offset": -0.066
+  },
+  {
+   "line": "h1",
+   "word": "paling",
+   "offset": -0.093
+  },
+  {
+   "line": "h1",
+   "word": "mahal",
+   "offset": -0.093
+  },
+  {
+   "line": "h1",
+   "word": "berapa?",
+   "offset": -0.093
+  },
+  {
+   "line": "h2",
+   "word": "Satu",
+   "offset": 0.012
+  },
+  {
+   "line": "h2",
+   "word": "lagi:",
+   "offset": -0.05
+  },
+  {
+   "line": "h2",
+   "word": "ada",
+   "offset": -0.203
+  },
+  {
+   "line": "h2",
+   "word": "yang",
+   "offset": -0.096
+  },
+  {
+   "line": "h2",
+   "word": "tadinya",
+   "offset": -0.088
+  },
+  {
+   "line": "h2",
+   "word": "gratis,",
+   "offset": -0.068
+  },
+  {
+   "line": "h2",
+   "word": "mulai",
+   "offset": -0.108
+  },
+  {
+   "line": "h2",
+   "word": "bayar.",
+   "offset": -0.128
+  },
+  {
+   "line": "rd",
+   "word": "dong!",
+   "offset": -0.054
+  },
+  {
+   "line": "i1",
+   "word": "Kita",
+   "offset": 0.051
+  },
+  {
+   "line": "i1",
+   "word": "cek",
+   "offset": -0.089
+  },
+  {
+   "line": "i1",
+   "word": "dulu",
+   "offset": -0.109
+  },
+  {
+   "line": "i1",
+   "word": "tanggal",
+   "offset": -0.089
+  },
+  {
+   "line": "i1",
+   "word": "penting",
+   "offset": -0.081
+  },
+  {
+   "line": "i1",
+   "word": "minggu",
+   "offset": -0.077
+  },
+  {
+   "line": "i1",
+   "word": "ini.",
+   "offset": -0.069
+  },
+  {
+   "line": "i1",
+   "word": "Tarifnya",
+   "offset": -0.139
+  },
+  {
+   "line": "i1",
+   "word": "di",
+   "offset": -0.086
+  },
+  {
+   "line": "i1",
+   "word": "akhir.",
+   "offset": -0.072
+  },
+  {
+   "line": "b1",
+   "word": "Rabu,",
+   "offset": 0.074
+  },
+  {
+   "line": "b1",
+   "word": "30",
+   "offset": -0.006
+  },
+  {
+   "line": "b1",
+   "word": "Desember:",
+   "offset": 0.004
+  },
+  {
+   "line": "b1",
+   "word": "hari",
+   "offset": -0.054
+  },
+  {
+   "line": "b1",
+   "word": "terakhir",
+   "offset": -0.106
+  },
+  {
+   "line": "b1",
+   "word": "bursa",
+   "offset": -0.066
+  },
+  {
+   "line": "b1",
+   "word": "saham",
+   "offset": 0.014
+  },
+  {
+   "line": "b1",
+   "word": "tahun",
+   "offset": -0.086
+  },
+  {
+   "line": "b1",
+   "word": "ini.",
+   "offset": -0.066
+  },
+  {
+   "line": "b1",
+   "word": "Buka",
+   "offset": -0.164
+  },
+  {
+   "line": "b1",
+   "word": "lagi",
+   "offset": -0.048
+  },
+  {
+   "line": "b1",
+   "word": "Senin,",
+   "offset": -0.056
+  },
+  {
+   "line": "b1",
+   "word": "4",
+   "offset": -0.183
+  },
+  {
+   "line": "b1",
+   "word": "Januari.",
+   "offset": -0.136
+  },
+  {
+   "line": "n1",
+   "word": "Kamis,",
+   "offset": 0.019
+  },
+  {
+   "line": "n1",
+   "word": "31",
+   "offset": -0.001
+  },
+  {
+   "line": "n1",
+   "word": "Desember,",
+   "offset": -0.081
+  },
+  {
+   "line": "n1",
+   "word": "dan",
+   "offset": -0.041
+  },
+  {
+   "line": "n1",
+   "word": "Jumat,",
+   "offset": -0.041
+  },
+  {
+   "line": "n1",
+   "word": "1",
+   "offset": 0.043
+  },
+  {
+   "line": "n1",
+   "word": "Januari:",
+   "offset": -0.081
+  },
+  {
+   "line": "n1",
+   "word": "TransJakarta,",
+   "offset": -0.134
+  },
+  {
+   "line": "n1",
+   "word": "MRT,",
+   "offset": -0.128
+  },
+  {
+   "line": "n1",
+   "word": "dan",
+   "offset": -0.061
+  },
+  {
+   "line": "n1",
+   "word": "LRT",
+   "offset": -0.154
+  },
+  {
+   "line": "n1",
+   "word": "Jakarta",
+   "offset": -0.081
+  },
+  {
+   "line": "n1",
+   "word": "kembali",
+   "offset": -0.121
+  },
+  {
+   "line": "u1",
+   "word": "Tanggal",
+   "offset": -0.001
+  },
+  {
+   "line": "u1",
+   "word": "1",
+   "offset": -0.123
+  },
+  {
+   "line": "u1",
+   "word": "Januari",
+   "offset": -0.111
+  },
+  {
+   "line": "u1",
+   "word": "juga,",
+   "offset": -0.071
+  },
+  {
+   "line": "u1",
+   "word": "UMP",
+   "offset": -0.041
+  },
+  {
+   "line": "u1",
+   "word": "baru",
+   "offset": -0.073
+  },
+  {
+   "line": "u1",
+   "word": "berlaku.",
+   "offset": -0.061
+  },
+  {
+   "line": "u1",
+   "word": "Jakarta",
+   "offset": -0.174
+  },
+  {
+   "line": "u1",
+   "word": "naik",
+   "offset": -0.121
+  },
+  {
+   "line": "u1",
+   "word": "7,1",
+   "offset": -0.281
+  },
+  {
+   "line": "u1",
+   "word": "jadi",
+   "offset": -0.141
+  },
+  {
+   "line": "u1",
+   "word": "juta.",
+   "offset": -0.161
+  },
+  {
+   "line": "a1",
+   "word": "Minggu,",
+   "offset": -0.033
+  },
+  {
+   "line": "a1",
+   "word": "3",
+   "offset": -0.021
+  },
+  {
+   "line": "a1",
+   "word": "Januari:",
+   "offset": -0.081
+  },
+  {
+   "line": "a1",
+   "word": "puncak",
+   "offset": -0.164
+  },
+  {
+   "line": "a1",
+   "word": "arus",
+   "offset": -0.078
+  },
+  {
+   "line": "a1",
+   "word": "balik,",
+   "offset": -0.071
+  },
+  {
+   "line": "a1",
+   "word": "menurut",
+   "offset": -0.031
+  },
+  {
+   "line": "a1",
+   "word": "prediksi",
+   "offset": -0.059
+  },
+  {
+   "line": "a1",
+   "word": "Kemenhub.",
+   "offset": -0.011
+  },
+  {
+   "line": "a1",
+   "word": "Puncak",
+   "offset": -0.164
+  },
+  {
+   "line": "a1",
+   "word": "keduanya,",
+   "offset": -0.061
+  },
+  {
+   "line": "a1",
+   "word": "5",
+   "offset": -0.061
+  },
+  {
+   "line": "a1",
+   "word": "Januari.",
+   "offset": -0.021
+  },
+  {
+   "line": "t1",
+   "word": "Tapi",
+   "offset": -0.018
+  },
+  {
+   "line": "t1",
+   "word": "yang",
+   "offset": -0.063
+  },
+  {
+   "line": "t1",
+   "word": "paling",
+   "offset": -0.071
+  },
+  {
+   "line": "t1",
+   "word": "kerasa",
+   "offset": -0.051
+  },
+  {
+   "line": "t1",
+   "word": "buat",
+   "offset": -0.064
+  },
+  {
+   "line": "t1",
+   "word": "ongkos",
+   "offset": -0.071
+  },
+  {
+   "line": "t1",
+   "word": "harian:",
+   "offset": -0.011
+  },
+  {
+   "line": "t1",
+   "word": "Sabtu,",
+   "offset": -0.181
+  },
+  {
+   "line": "t1",
+   "word": "2",
+   "offset": -0.061
+  },
+  {
+   "line": "t1",
+   "word": "Januari.",
+   "offset": -0.081
+  },
+  {
+   "line": "r1",
+   "word": "TransJakarta",
+   "offset": 0.216
+  },
+  {
+   "line": "r1",
+   "word": "dalam",
+   "offset": -0.091
+  },
+  {
+   "line": "r1",
+   "word": "kota:",
+   "offset": -0.071
+  },
+  {
+   "line": "r1",
+   "word": "paling",
+   "offset": -0.154
+  },
+  {
+   "line": "r1",
+   "word": "mahal",
+   "offset": -0.031
+  },
+  {
+   "line": "r1",
+   "word": "Untuk",
+   "offset": -0.241
+  },
+  {
+   "line": "r1",
+   "word": "tiga",
+   "offset": -0.081
+  },
+  {
+   "line": "r1",
+   "word": "jam.",
+   "offset": -0.081
+  },
+  {
+   "line": "r2",
+   "word": "Sekarang",
+   "offset": 0.115
+  },
+  {
+   "line": "r2",
+   "word": "masih",
+   "offset": -0.041
+  },
+  {
+   "line": "r2",
+   "word": "setiap",
+   "offset": -0.061
+  },
+  {
+   "line": "r2",
+   "word": "tap.",
+   "offset": -0.041
+  },
+  {
+   "line": "r2",
+   "word": "Tarif",
+   "offset": -0.144
+  },
+  {
+   "line": "r2",
+   "word": "itu",
+   "offset": -0.041
+  },
+  {
+   "line": "r2",
+   "word": "berubah",
+   "offset": -0.061
+  },
+  {
+   "line": "r2",
+   "word": "sejak",
+   "offset": -0.054
+  },
+  {
+   "line": "r2",
+   "word": "2005.",
+   "offset": -0.161
+  },
+  {
+   "line": "r3",
+   "word": "Dalam",
+   "offset": -0.028
+  },
+  {
+   "line": "r3",
+   "word": "tiga",
+   "offset": -0.061
+  },
+  {
+   "line": "r3",
+   "word": "jam",
+   "offset": -0.081
+  },
+  {
+   "line": "r3",
+   "word": "itu,",
+   "offset": -0.001
+  },
+  {
+   "line": "r3",
+   "word": "mau",
+   "offset": -0.061
+  },
+  {
+   "line": "r3",
+   "word": "ganti",
+   "offset": -0.081
+  },
+  {
+   "line": "r3",
+   "word": "bus",
+   "offset": -0.101
+  },
+  {
+   "line": "r3",
+   "word": "atau",
+   "offset": -0.073
+  },
+  {
+   "line": "r3",
+   "word": "naik",
+   "offset": -0.048
+  },
+  {
+   "line": "r3",
+   "word": "Mikrotrans,",
+   "offset": -0.041
+  },
+  {
+   "line": "r3",
+   "word": "totalnya",
+   "offset": -0.004
+  },
+  {
+   "line": "r3",
+   "word": "lewat",
+   "offset": -0.071
+  },
+  {
+   "line": "r4",
+   "word": "Nah,",
+   "offset": 0.089
+  },
+  {
+   "line": "r4",
+   "word": "yang",
+   "offset": -0.133
+  },
+  {
+   "line": "r4",
+   "word": "tadinya",
+   "offset": -0.081
+  },
+  {
+   "line": "r4",
+   "word": "gratis:",
+   "offset": -0.03
+  },
+  {
+   "line": "r4",
+   "word": "Mikrotrans.",
+   "offset": -0.201
+  },
+  {
+   "line": "r4",
+   "word": "Kalau",
+   "offset": -0.164
+  },
+  {
+   "line": "r4",
+   "word": "naik",
+   "offset": -0.058
+  },
+  {
+   "line": "r4",
+   "word": "Mikrotrans",
+   "offset": -0.051
+  },
+  {
+   "line": "r4",
+   "word": "saja,",
+   "offset": -0.039
+  },
+  {
+   "line": "r4",
+   "word": "mulai",
+   "offset": -0.051
+  },
+  {
+   "line": "r4",
+   "word": "bayar",
+   "offset": -0.071
+  },
+  {
+   "line": "r5",
+   "word": "Transjabodetabek,",
+   "offset": 0.144
+  },
+  {
+   "line": "r5",
+   "word": "paling",
+   "offset": -0.036
+  },
+  {
+   "line": "r5",
+   "word": "mahal",
+   "offset": -0.076
+  },
+  {
+   "line": "r5",
+   "word": "per",
+   "offset": 0.084
+  },
+  {
+   "line": "r5",
+   "word": "tiga",
+   "offset": -0.056
+  },
+  {
+   "line": "r5",
+   "word": "jam.",
+   "offset": -0.075
+  },
+  {
+   "line": "r5",
+   "word": "Langganan",
+   "offset": -0.194
+  },
+  {
+   "line": "r5",
+   "word": "TransJakarta",
+   "offset": -0.063
+  },
+  {
+   "line": "r5",
+   "word": "sebulan",
+   "offset": -0.043
+  },
+  {
+   "line": "r5",
+   "word": "juga",
+   "offset": -0.048
+  },
+  {
+   "line": "r5",
+   "word": "ada.",
+   "offset": -0.056
+  },
+  {
+   "line": "cta",
+   "word": "Rute",
+   "offset": -0.009
+  },
+  {
+   "line": "cta",
+   "word": "harianmu",
+   "offset": -0.049
+  },
+  {
+   "line": "cta",
+   "word": "jadi",
+   "offset": -0.049
+  },
+  {
+   "line": "cta",
+   "word": "lebih",
+   "offset": -0.009
+  },
+  {
+   "line": "cta",
+   "word": "hemat",
+   "offset": -0.002
+  },
+  {
+   "line": "cta",
+   "word": "atau",
+   "offset": -0.081
+  },
+  {
+   "line": "cta",
+   "word": "lebih",
+   "offset": -0.049
+  },
+  {
+   "line": "cta",
+   "word": "mahal?",
+   "offset": -0.009
+  },
+  {
+   "line": "cta",
+   "word": "Komen",
+   "offset": -0.164
+  },
+  {
+   "line": "cta",
+   "word": "rutenya!",
+   "offset": -0.009
+  },
+  {
+   "line": "end",
+   "word": "Follow",
+   "offset": 0.226
+  },
+  {
+   "line": "end",
+   "word": "biar",
+   "offset": -0.099
+  },
+  {
+   "line": "end",
+   "word": "ketinggalan!",
+   "offset": -0.012
+  }
+ ]
+}

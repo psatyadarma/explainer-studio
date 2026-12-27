@@ -1,0 +1,120 @@
+[
+ {
+  "claim": "h1/r1: from 2 January 2027, in-city TransJakarta (BRT, non-BRT, Mikrotrans) costs at most Rp5.000 per 3 hours, transfers included; announced by Kadishub DKI Budi Awaluddin at Halte CSW on Sat 26 Dec 2026",
+  "numbers": "2 Jan 2027 · Rp5.000 · 3 jam",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+   "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam",
+   "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027"
+  ],
+  "lines": [
+   "h1",
+   "r1"
+  ],
+  "note": "detik d-8814926: 'tarif maksimal ditetapkan sebesar Rp 5.000 selama tiga jam'. Officially from 1 Jan but 1 Jan keeps the Rp1 Nataru fare, so in practice 2 Jan (CNN, detik, CNBC). Script says 'paling mahal', never that every single ride is Rp5.000 (factcheck.md FIX 1)."
+ },
+ {
+  "claim": "h2/r4: Mikrotrans is free now and from 2 Jan a Mikrotrans-only trip costs Rp2.000; starting on Mikrotrans then switching to TransJakarta adds Rp3.000",
+  "numbers": "Rp0 → Rp2.000 · +Rp3.000",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+   "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam",
+   "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027",
+   "https://ekonomi.bisnis.com/read/20261221/98/2031239/naik-mrt-transjakarta-lrt-jakarta-hanya-rp1-selama-4-hari-catat-tanggalnya"
+  ],
+  "lines": [
+   "h2",
+   "r4"
+  ],
+  "note": "Currently free: Bisnis 21 Des says Mikrotrans 'tetap Rp0' during the Rp1 days; CNBC related headline 'Tak Lagi Gratis! Naik Mikrotrans Bayar Rp 2.000 per 2 Januari 2027'; background: DTKJ proposal July 2026 'Mikrotrans tak lagi gratis' https://ekonomi.bisnis.com/read/20260703/98/1985462/dtkj-usul-mikrotrans-tak-lagi-gratis-kena-tarif-rp2000 (not opened, search snippet). Rp2.000 per trip: CNN + detik + CNBC ('Rp2.000 untuk 3 jam')."
+ },
+ {
+  "claim": "r2: the current TransJakarta fare is Rp3.500 per tap, unchanged since 2005",
+  "numbers": "Rp3.500 · 2005",
+  "sources": [
+   "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+   "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam",
+   "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027",
+   "https://goodstats.id/article/tarif-transjakarta-naik-2027-jutaan-penumpang-terdampak-YS8dz"
+  ],
+  "lines": [
+   "r2"
+  ],
+  "note": "Budi Awaluddin (CNN, detik): 'Kalau saat ini Rp3.500 setiap tap.' CNBC: not adjusted since 2005 (22 years). GoodStats: Rp2.000 in Feb 2004, Rp3.500 from 2005. Morning Rp2.000 fare (05:00-07:00) not mentioned."
+ },
+ {
+  "claim": "r3: within the 3 hours, switching buses or to Mikrotrans costs nothing extra; total stays at most Rp5.000",
+  "numbers": "3 jam · Rp5.000",
+  "sources": [
+   "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam",
+   "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+   "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027"
+  ],
+  "lines": [
+   "r3"
+  ],
+  "note": "detik quote: 'kalau sudah bayar Rp 5.000, masuk Mikrotrans, naik Transjakarta, nggak perlu bayar lagi.' Mikrotrans first: Rp2.000 + Rp3.000 = Rp5.000, consistent with 'nggak lewat Rp5.000'."
+ },
+ {
+  "claim": "r5: Transjabodetabek (excluding Transbandara) at most Rp10.000 per 3 hours; separately, the TransJakarta (intramoda) monthly subscription is Rp200.000",
+  "numbers": "Rp10.000 · 3 jam · Rp200.000/bulan",
+  "sources": [
+   "https://news.detik.com/berita/d-8814926/mulai-2027-tarif-transjabodetabek-jadi-rp-10-ribu",
+   "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027",
+   "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+   "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam"
+  ],
+  "lines": [
+   "r5"
+  ],
+  "note": "Rp10.000: detik d-8814926 + CNBC. Rp200.000 unlimited intramoda monthly: CNN + detik d-8814386. The Rp400.000 intermodal pass is only in a headline (Okezone/detik related link) and is not used. Script names it 'Langganan TransJakarta' and the card is placed apart from the Transjabodetabek coach (factcheck FIX 2)."
+ },
+ {
+  "claim": "n1: on 31 Dec 2026 and 1 Jan 2027 TransJakarta, MRT and LRT Jakarta are back at Rp1 (special Nataru fare, only 24-25 Dec and 31 Dec-1 Jan); script says 'kembali Rp1'",
+  "numbers": "Rp1 · 31 Des · 1 Jan",
+  "sources": [
+   "https://ekonomi.bisnis.com/read/20261221/98/2031239/naik-mrt-transjakarta-lrt-jakarta-hanya-rp1-selama-4-hari-catat-tanggalnya",
+   "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+   "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam",
+   "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027"
+  ],
+  "lines": [
+   "n1"
+  ],
+  "note": "Bisnis 21 Des: 'berlaku pada 24, 25, 31 Desember 2026 serta 1 Januari 2027'; covers TransJakarta BRT, non-BRT, Transjabodetabek, LRT Jakarta, MRT Lebak Bulus-Bundaran HI. 1 Jan Rp1 also in CNN/detik/CNBC 26 Des."
+ },
+ {
+  "claim": "b1: Wed 30 Dec 2026 is the last IDX trading day of 2026 (31 Dec is a bourse holiday); trading reopens Mon 4 Jan 2027; Tue 5 Jan 2027 is also a bourse holiday (Isra Mikraj), caption only",
+  "numbers": "30 Des · 4 Jan",
+  "sources": [
+   "https://ajaib.co.id/belajar/berita/jadwal-libur-bursa-desember-2026"
+  ],
+  "lines": [
+   "b1"
+  ],
+  "note": "Full fact-check: also Bisnis, Katadata, Warta Ekonomi (per BEI calendar). Caption adds Sel 5 Jan bourse holiday (Isra Mikraj 1448 H), per Bisnis + Katadata in factcheck.md. Disclaimer 'Bukan ajakan jual/beli saham' on screen at b1 and in captions."
+ },
+ {
+  "claim": "u1: UMP 2027 takes effect 1 Jan 2027; Jakarta UMP Rp6.136.941 (≈Rp6,1 juta), up 7,1% (Rp407.065) from Rp5.729.876",
+  "numbers": "Rp6.136.941 · 7,1% · Rp407.065 · Rp5.729.876",
+  "sources": [
+   "https://katadata.co.id/lifestyle/varia/6affea383682a/ump-jakarta-2027-resmi-naik-jadi-rp6-1-juta-kapan-mulai-berlaku",
+   "https://journalarta.com/news/2026/11/20/ump-jakarta-2027-naik-jadi-rp6136941/"
+  ],
+  "lines": [
+   "u1"
+  ],
+  "note": "Katadata: 'mulai berlaku pada 1 Januari 2027'. Journalarta: Pergub 1270/2026 signed by Gov. Pramono Anung, 20 Nov. Kompas (ideas.md) blocked by robots, not used. Spoken/subtitle 'Rp6,1 juta'; the exact figure is on the card and in the caption."
+ },
+ {
+  "claim": "a1: Kemenhub predicts the Nataru return-flow peak on Sun 3 Jan 2027, with a second peak on 5 Jan",
+  "numbers": "3 Jan · 5 Jan",
+  "sources": [
+   "https://databoks.katadata.co.id/transportasi-logistik/statistik/6b17c75a07ec6/prediksi-arus-perjalanan-libur-nataru-20262027-puncaknya-h-1-natal"
+  ],
+  "lines": [
+   "a1"
+  ],
+  "note": "Databoks: 'puncak arus balik diperkirakan terjadi pada 3 Januari dan 5 Januari 2027' (18,97 juta / 17,71 juta; numbers NOT used, 18,97 juta already in the 19/20 Des videos). Kontan (E1905) gives '2-3 Jan', inconsistent; factcheck.md FIX 2 chose 3 Jan. Framed 'menurut prediksi'."
+ }
+]
