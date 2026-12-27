@@ -1,0 +1,302 @@
+{
+ "area": "business",
+ "run_date": "2026-12-28",
+ "checked": [
+  "inet.detik.com/gadget (stale, 18 Dec copy)",
+  "WebSearch: detikInet, CNBC tech, katadata digital, bisnis teknologi headlines",
+  "Komdigi",
+  "cyberattacks/data leaks/scams",
+  "X outage",
+  "Kitabisa",
+  "TikTok Shop/Shopee/Tokopedia/GoTo/Grab",
+  "e-commerce seller rules",
+  "Coretax/INAPas/SATUSEHAT",
+  "startups/shutdowns",
+  "phone/chip prices",
+  "car/motorbike sales",
+  "ojol rules",
+  "storyline nvidia-huang-probe",
+  "storyline anthropic-ipo",
+  "storyline chip-ram-prices",
+  "storyline telco-ai-tokens / Internet Rakyat",
+  "storyline google-youtube-channels"
+ ],
+ "events": [
+  {
+   "date": "2026-12-27",
+   "category": "TECH",
+   "event": "X (formerly Twitter) went down for users in Indonesia and other countries on Sunday evening, with no official cause announced.",
+   "key_numbers": "27 Dec from about 17:39 WIB (Liputan6) / 19:00 WIB (Journalarta) · more than 400 Downdetector reports at 19:39 WIB (Liputan6); Journalarta cites a 339-per-hour peak · about 3 hours, normal by 28 Dec",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/tekno/read/8360785/layanan-x-error-pengguna-ramai-mengeluh-di-threads"
+    },
+    {
+     "label": "Journalarta",
+     "url": "https://journalarta.com/news/2026/12/28/x-down-twitter-error-indonesia/"
+    }
+   ],
+   "why_it_matters": "Many Indonesians use X for live news and complaints; the outage sent them to Threads.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "users complained on Threads (Liputan6)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "TECH",
+   "event": "Komdigi and Bank Indonesia warned of higher cyber-threat risk over the Christmas and New Year holidays, after Komdigi sent advisory letters to operators and electronic system providers.",
+   "key_numbers": "Komdigi letters 17 and 23 Dec · BI statement 23 Dec · threats: DDoS, ransomware, web defacement, phishing, fake promos, malicious APK",
+   "storyline": "online-scams",
+   "update_of": "E2004",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261227150930-37-797497/warga-ri-waspada-ransomware-phishing-menghantui-saat-nataru"
+    },
+    {
+     "label": "Niaga Asia",
+     "url": "https://www.niaga.asia/serangan-siber-mengintai-saat-libur-nataru-kemkomdigi-minta-pse-siaga/"
+    }
+   ],
+   "why_it_matters": "Holiday promo links and APK files can empty bank accounts.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "TECH",
+   "event": "Polda Metro Jaya said it had received 14 reports of suspected ticket fraud around the BTS concerts in Jakarta, and police arrested a suspected seller.",
+   "key_numbers": "14 police reports · one case with Rp43 juta losses (headline figures; articles not opened) · concerts 26, 27, 29 Dec",
+   "storyline": "online-scams",
+   "update_of": "E2051",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5938607/polda-metro-jaya-terima-14-laporan-dugaan-penipuan-tiket-konser-bts"
+    },
+    {
+     "label": "ANTARA Sumsel",
+     "url": "https://sumsel.antaranews.com/berita/830717/polisi-tangkap-pelaku-penipuan-tiket-konser-bts-kerugian-rp43-juta"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8815327/wanita-diduga-penipu-tiket-konser-bts-digiring-korban-ke-polda-metro"
+    }
+   ],
+   "why_it_matters": "Buying resale tickets from strangers is a common way people lose money.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "widely covered during BTS concert week",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "TECH",
+   "event": "Komdigi projected that telecom traffic will rise 14.1% over the Christmas and New Year holidays and said capacity is being reinforced.",
+   "key_numbers": "Traffic +14.1% (projection) · 156 mobile BTS (headlines) · 11 monitoring posts",
+   "storyline": "telco-ai-tokens",
+   "update_of": "E1893",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kompas",
+     "url": "https://nasional.kompas.com/read/2026/12/27/13194891/traffic-telekomunikasi-naik-141-persen-saat-nataru-komdigi-perkuat-kapasitas"
+    },
+    {
+     "label": "RRI",
+     "url": "https://rri.co.id/nataru/3010392/trafik-telekomunikasi-diproyeksi-naik-141-persen-selama-nataru"
+    }
+   ],
+   "why_it_matters": "Tells holiday travellers whether mobile internet should hold up.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "TECH",
+   "event": "Kitabisa's website came back online after the cyberattack while its app had not yet recovered, according to Inilah.",
+   "key_numbers": "Services disabled since about 20 Dec (Journalarta headline) · return date of the site and payout schedule not verified",
+   "storyline": "cyber-threats-gov",
+   "update_of": "E2080",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Inilah",
+     "url": "https://www.inilah.com/situs-kitabisa-aktif-lagi-layanan-belum-pulih"
+    }
+   ],
+   "why_it_matters": "Donors and fundraisers are waiting to learn when money can be paid out.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "TECH",
+   "event": "Japan's Digital Agency said a cyberattack on the Mynaportal public-service portal may have exposed data of about 300,000 people.",
+   "key_numbers": "about 300,000 people · includes My Number (national ID) and bank account data · disclosed 25 Dec",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Japan Digital Agency",
+     "url": "https://www.digital.go.jp/en/press/20261225_01"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+    }
+   ],
+   "why_it_matters": "Even a government ID portal in Japan was hit; Indonesia is building similar single-login services.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "TECH",
+   "event": "TechCrunch reported that more than 50 Chinese third-party payment firms were hit by AI-assisted cyberattacks during Christmas week.",
+   "key_numbers": "more than 50 firms · at least one lost hundreds of thousands of US dollars · AI tools used not identified",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+    },
+    {
+     "label": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece"
+    }
+   ],
+   "why_it_matters": "AI-assisted attacks are now reaching the systems that move money.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "top story in aienews 27 Dec digest (3 outlets)",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "TECH",
+   "event": "SK Hynix started early mass production of HBM4E, its next-generation memory for AI chips.",
+   "key_numbers": "announced 27 Dec",
+   "storyline": "chip-ram-prices",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "AJU Press",
+     "url": "https://www.ajupress.com/view/20261227095623258"
+    },
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early"
+    }
+   ],
+   "why_it_matters": "Memory makers' focus on AI chips is tied to pricier phones and laptops.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-05",
+   "category": "TECH",
+   "event": "Anthropic's next IPO lock-up release, of up to 303 million shares, is due on 5 January 2027.",
+   "key_numbers": "up to 303M shares on 5 Jan (about US$47.6B at the 24 Dec close) · up to 354M more each on 19 Jan and 2 Feb · record close US$157.05 on 24 Dec vs US$83 IPO price (+89%)",
+   "storyline": "anthropic-ipo",
+   "update_of": "E2048",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "FinanceFeeds",
+     "url": "https://financefeeds.com/anthropic-ant-stock-157-saturday-week-ahead-lock-up-5-january-bull-165-bear-138/"
+    }
+   ],
+   "why_it_matters": "A large batch of newly sellable shares can move one of the biggest AI stocks.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "One Kompas fetch was refused (robots_disallowed) while running in a parallel batch; three more fetches (CNBC, TechCrunch, aienews) succeeded before fetching stopped. Rest rests on search headlines, which have no snippets.",
+  "No current section pages: CNBC tech, katadata, bisnis, CNN, dailysocial headline lists were not read; inet.detik copy was 18 Dec.",
+  "US chip export bill: Trump said he would sign; no signature seen yet.",
+  "SpaceX reported US$250 billion Nvidia chip order for 2027 (23-24 Dec, outside window, not verified).",
+  "Ojol Perpres implementing rules are due 31 Dec (already E1642); no new development found.",
+  "Car sales Jan-Nov 845,539 units vs 850,000 target (Beritasatu headline, early Dec, not opened).",
+  "No new development found for google-youtube-channels, Internet Rakyat refunds or e-commerce seller rules.",
+  "Phone price rise for 2027 (CNN 23 Dec, IDC +16.5%, up to 30%) repeats E1834/E1972; not re-reported."
+ ]
+}

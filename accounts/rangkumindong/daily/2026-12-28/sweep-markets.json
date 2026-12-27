@@ -1,0 +1,240 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-28",
+ "checked": [
+  "detikFinance indeks (stored copy 27 Dec)",
+  "CNBC Indonesia (search + article)",
+  "Bisnis market/finansial",
+  "Kontan investasi",
+  "Antaranews ekonomi (search only)",
+  "IHSG",
+  "rupiah",
+  "OJK",
+  "BPS",
+  "APBN/BBM subsidy",
+  "MSCI",
+  "PHK",
+  "BUMN/Danantara",
+  "gold/oil",
+  "US chip bill",
+  "Anthropic",
+  "2027 rules"
+ ],
+ "events": [
+  {
+   "date": "2026-12-27",
+   "category": "BIZ",
+   "event": "Several Indonesian banks temporarily lowered digital transfer limits over the Nataru holiday, with Bank Indonesia asking payment providers to tighten security and limit transactions when risk rises.",
+   "key_numbers": "BCA 25 Dec-5 Jan: BI-FAST per transaction Rp250 juta to Rp100 juta, myBCA daily total Rp500 juta to Rp250 juta · Mandiri 24-27 Dec and 1-3 Jan: daily online transfer Rp250 juta to Rp100 juta · BNI 24 Dec-5 Jan: BI-FAST Rp250 juta to Rp100 juta · BTN 25-27 Dec and 1-3 Jan: daily Rp250 juta to Rp100 juta · CIMB Niaga until 5 Jan: BI-FAST Rp100 juta · Allo Bank night-time: one transaction, max Rp10 juta",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://finansial.bisnis.com/read/20261227/90/2032332/cek-limit-transaksi-digital-bca-bank-mandiri-cs-selama-nataru-2026-2027"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261227070402-17-797456/bank-bank-batasi-transaksi-di-libur-nataru-ternyata-ini-alasannya"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/moneter/d-8814831/alasan-bank-batasi-transaksi-selama-libur-nataru"
+    }
+   ],
+   "why_it_matters": "People paying large bills or sending money over New Year may find their transfers capped until early January.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by detik, CNBC Indonesia, Bisnis, Tirto and Suara on 26-27 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "Kemenhub's Zero ODOL ban on over-dimension and overloaded trucks takes effect on 1 January 2027, with enforcement operations starting 6 January.",
+   "key_numbers": "Effective 1 Jan 2027 · joint operations from 6 Jan 2027 · over-dimension cases handled as criminal offences · overload fine reported as Rp500 ribu (Radar Banyuwangi)",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/infrastruktur/d-8804061/zero-odol-berlaku-1-januari-operasikan-truk-obesitas-bisa-dipidana"
+    },
+    {
+     "label": "Radar Banyuwangi",
+     "url": "https://radarbanyuwangi.jawapos.com/nasional/2612240041/aturan-baru-2027-mulai-berlaku-zero-odol-hingga-pajak-makin-ketat"
+    }
+   ],
+   "why_it_matters": "Stricter truck load rules can affect freight costs, goods prices and truck drivers' work.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-04",
+   "category": "ECO",
+   "event": "The OJK-supervised Bursa Mineral dan Komoditas Strategis is scheduled to start operating on 4 January 2027, after OJK issued four technical rules.",
+   "key_numbers": "Operations start 4 Jan 2027 · 4 rules (PADK 24-27/2026), effective 1 Jan 2027 · Bappebti-licensed brokers must apply for OJK recognition by 31 Mar 2027",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261224/94/2031954/ojk-terbitkan-4-aturan-bursa-mineral-operasional-dimulai-4-januari-2027"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/ojk-rilis-4-aturan-jelang-bursa-mineral-beroperasi-pada-4-januari-2027"
+    }
+   ],
+   "why_it_matters": "Indonesia is opening its own exchange for strategic minerals and commodities.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "MKT",
+   "event": "Analysts expect the IHSG to stay under pressure and consolidate in the last three trading days of 2026 (28-30 December).",
+   "key_numbers": "Close 23 Dec 5,189.21 · support 5,120 · resistance 5,380 · projected year-end 5,200-5,350 · down 39.99% year to date · foreign net sell about Rp106.66 triliun (all market, 2026) · last trading day 30 Dec",
+   "storyline": "msci-reclassification",
+   "update_of": "E2061",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/ihsg-masih-menghadapi-tekanan-dan-berpotensi-konsolidasi-pada-pekan-terakhir-2026"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://liputan6.com/bisnis/read/8360300/ihsg-rontok-hampir-40-begini-prospek-pasar-saham-indonesia-pada-2027"
+    }
+   ],
+   "why_it_matters": "Stock and mutual fund holders are about to close one of the market's worst years.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "MKT",
+   "event": "KSEI data showed Indonesia's capital market investors reached 35.78 million as of 21 December, up 76% in a year, while the value of assets recorded at KSEI fell.",
+   "key_numbers": "35,781,181 SID as of 21 Dec (+76%) · about 15.43 juta new in 2026 · mutual funds 34.48 juta (+80%) · stocks and bonds 10.56 juta (+23%) · C-BEST asset value -35% to Rp6.919 triliun · mutual fund AUM -5% to Rp958 triliun",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://market.bisnis.com/read/20261223/7/2031856/ksei-jumlah-investor-pasar-modal-ri-tumbuh-76-jadi-3578-juta"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/finansial/bursa/6b2baffe54d6e/investor-pasar-modal-tembus-35-78-juta-pada-2026-69-tersebar-di-pulau-jawa"
+    }
+   ],
+   "why_it_matters": "A record wave of new investors arrived in a year when the stock index fell about 40%.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "BIZ",
+   "event": "Bisnis reported that OJK revoked the licences of 20 rural banks (BPR/BPRS) during 2026.",
+   "key_numbers": "20 banks in 2026 (17 BPR, 3 BPRS) across 10 provinces · West Java 5, West Sumatra 4 · minimum core capital Rp6 miliar",
+   "storyline": "",
+   "update_of": "E2066",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://finansial.bisnis.com/read/20261227/90/2032289/ojk-tutup-20-bank-sepanjang-2026-ini-syarat-agar-bpr-tetap-beroperasi"
+    }
+   ],
+   "why_it_matters": "Savers at small rural banks should check that their deposits meet LPS guarantee terms.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Bisnis finansial terpopuler #1 (stored page, 27 Dec)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "BIZ",
+   "event": "Indonesia can now export whole frozen durian to China under a protocol signed by Barantin and China's customs administration on 14 December.",
+   "key_numbers": "Protocol signed 14 Dec in Beijing · frozen fruit exports to China Jan-Nov 2026 about 9,600 ton, US$58.91 juta · 2025: 180 kg, US$1,444",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814516/durian-ri-bisa-diekspor-utuh-ke-china"
+    }
+   ],
+   "why_it_matters": "Durian growers and exporters get wider access to a very large market.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "28 Dec IHSG/rupiah opening and close not yet available at run time",
+  "BPS December inflation release date (likely 4 Jan 2027) not confirmed from a source",
+  "No new Pertalite/BBM 2027 decision found; prices held only to 31 Dec",
+  "MBDK sugary-drink excise reportedly targets H2 2027 (not reported as an event)",
+  "US chip export bill: Trump must sign or veto by 1 Jan (already E2077)",
+  "ITMG coal stuck about 600,000 ton by low Mahakam water (Kontan mention only, date of data unclear)",
+  "Some section pages were stored copies from 27 Dec"
+ ]
+}
