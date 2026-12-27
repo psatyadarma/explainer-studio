@@ -39,15 +39,13 @@ _One dated line per piece of feedback about topics or angles. The coordinator ap
 - 2026-12-23: Picked #1 (recommended, Satgas PKH Rp23,97 T, viral Wednesday) with an early "ok to post and add to list"; approved suara, jawapos, rri, komdigi, inilah, beritasatu, goodstats for the allowlist. Wants agents to reach all allowlisted sources without per-fetch approvals.
 
 ## What the audience shows
-_Written by the analyst each Sunday from real IG/YT numbers (W51, 20 Dec). The writer weighs this next to the user's picks; it is a tiebreaker, not an override._
-- Over-performed (W51): named-person or dated-event stories with a held-back payoff: Aceh otsus 20 tahun (IG 1,439, 45.1% watched, story cold open), Kapolri/kartel Maboy (IG 1,404, YT 2,879 with 71.1% watched and +6 subs), and the date-anchored Nataru 24 Des (IG 1,349, 12 shares + 4 saves, 11.9 per 1k, the most shares of any daily). Calendar/utility items (Minggu Depan, Nataru) hold 62-72% on the first 3 s and get shared.
-- Under-performed on IG reach (not on watch): policy-money items awaiting a government decision, BUMN dipangkas (129 views, 38.6% watched) and Pertalite naik (151 views, 3-s hold 76.2%, best of the month). Both watched well; IG did not distribute them. Earlier weak: jargon explainers with stacked questions (Bitcoin kuantum), bare-number hooks without a person (Banjir "6 kali lipat"), product promos (Octa), stakes-only "kamu" hooks (21%), myth hooks (22%).
-- Reach: IG alternates between about 1,100-1,440 views and about 130-150 with no link to avg % watched or hold (BUMN 38.6% flat, Nataru 38.3% hit); 4 of the 6 posts since 13 Dec hit. Weak hypothesis only: named person or dated event is distributed, "pemerintah akan putuskan" money items are not.
-- Platform: YT 7,906 views on the five dailies vs IG 4,472 (1.8x, W50 6.4x). YT winners: Kapolri 2,879, Wapres 1,543, Minggu Depan 1,676. Weekly #9 (long format) 24 views at 22 h.
-- Format/hook/subs: standard over short is decided (37.9% n=18 vs 26.7% n=11, +42%). person_collage 41.9% (n=7, needs a licensed face), shock_number 30.6%, story 29.6% (Aceh 45.1 lifted it), question_reveal 27.5% (n=15, 3 pending). Block subs hold better (3-s hold 62.1% vs 52.3%).
-- Rubric: no signal moved the same way for two weeks except wallet (no positive relation, eighth week, at the 0.5 floor); surprise reversed in W51; total score does not predict performance (Pertalite 11/12 and BUMN 10.5/12 flat; Aceh 9/12 and Minggu Depan 9/12 hit).
-- Followers: IG 105 -> 121 (+16), YT 44 -> 53 (+9). Audience: 92 M / 8 F / 21 U of 121 IG followers, 98% Indonesia, 25-44 at 69%.
-- User picks vs audience: aligned on politics/named-person stories (Kapolri, Aceh); default-pick policy-money explainers (BUMN, Pertalite) watched fine but did not travel on IG.
+_Written by the analyst each Sunday from real IG/YT numbers (W52, 27 Dec). The writer weighs this next to the user's picks; it is a tiebreaker, not an override. Small samples; 25 and 26 Dec are 48 h / 24 h reads._
+- Over-performed (W52): legal stories about a named official with one held-back detail. Gubernur Kaltim (IG 1,283, 47.1% watched, 68.6% 3-s hold, 85 likes) and Yaqut (IG 1,231, 39.8%; YT 1,880).
+- Under-performed: Transfer Malaysia (foreign event; IG 759, YT 330, 29.9% watched); Uang Rp23,97 T (IG 140, YT 1,427); ARB 7% market-rule chapter cut (29.0% watched, but 10.2 shares+saves per 1k).
+- Platform split: BPJS/KRIS got IG 131 but YT 2,684 (the week's best YT at 48 h), so weak IG reach does not mean a weak topic.
+- Format/hook: standard over short still holds (37.0% n=24 vs 26.7% n=11). person_collage 41.6% (n=8, needs a licensed face); shock_number 30.7%, question_reveal 30.5%, story 28.0% are a tie.
+- Rubric: no weight change. wallet still shows no positive relation; total score does not predict reach.
+- Followers: IG 121 -> 141 (+20), YT 53 -> 69 (+16). IG audience 105 M / 9 F / 24 U of 138, 25-44 at 68%, nearly all Indonesia.
 
 ## What the picks show
 
