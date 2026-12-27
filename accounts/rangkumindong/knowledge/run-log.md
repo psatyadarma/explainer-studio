@@ -413,3 +413,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - #69 ARB tetap 7%, bukan 35% (chapter cut weekly #10 "Catat tanggalnya"; question_reveal, block subs, 81.6 s; FC full 2 FIX; QA PASS after 2 rounds: −685 ms timing leak + 4-line pages, stamp over "31"). Scheduled 14:38 (job bccf1a33), live 19:00 (IG DhaMho8QvgE · YT NvSzMg7e_2c).
 - Weekly #10 default-posted 08:00 by Friday's session (YT). Fetch: 14 refusals (mostly unanswered permission prompts); stories re-found via search, but most-read lists unchecked → not fully solved.
 - Weekly #10 actually went live ~16:50 WITA (YT quota delay). Analyst: BPJS 24 h IG 131 / hold 46.5% / 31.6%, YT 2,022; Satgas PKH 72 h IG 138 / 59.3% / 34.7%, YT 1,414. Weekly #10 YT shows 0 views at ~11 h (likely API lag).
+
+### 2026-12-27 (Sun)
+- Sweeps 8/9/7/10 events, merged 33 new. Ideas 5 + 3 runner-ups (Minggu Depan ⭐ 9/12); light FC 2 FIX applied. No pick by 14:00 → ⭐ default.
+- #70 Minggu Depan 28 Des–3 Jan "TransJakarta paling mahal berapa?" (Rp5.000/3 jam; question_reveal, block subs, 75.1 s; FC full 2 FIX; QA PASS after 3 rounds). **18:40 default post worked without a live yes** → live 19:00 (IG DhcxVRwh7PP · YT 2qO8h7GwOdM).
+- Analyst: ARB 24 h IG 684 / 29.0% / hold 54.3%, YT 579; Kaltim 72 h IG 1,283 / 47.1% / 68.6%, YT 1,299. W52 review written (reviews/2026-W52.md); 28 Dec–3 Jan schedule applied. Weekly #10 only 3 YT views at ~26 h — check.
+- Fetch: provenance refusals on detik/CNN/katadata again; stories re-found via search, no new domains. Not fully solved.
