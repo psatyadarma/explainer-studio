@@ -1,0 +1,878 @@
+{
+ "verdict": "PASS",
+ "lead": 0.08,
+ "matched_words": 169,
+ "of_words": 176,
+ "median_offset_s": -0.081,
+ "share_in_window": 0.947,
+ "share_late_over_150ms": 0.0,
+ "worst_lines": [
+  {
+   "line": "b6",
+   "median_offset_s": -0.109
+  },
+  {
+   "line": "b1",
+   "median_offset_s": -0.101
+  },
+  {
+   "line": "p2",
+   "median_offset_s": -0.099
+  },
+  {
+   "line": "b5",
+   "median_offset_s": -0.094
+  },
+  {
+   "line": "p1",
+   "median_offset_s": -0.092
+  }
+ ],
+ "pairs": [
+  {
+   "line": "h1",
+   "word": "Mau",
+   "offset": 0.064
+  },
+  {
+   "line": "h1",
+   "word": "transfer",
+   "offset": -0.027
+  },
+  {
+   "line": "h1",
+   "word": "besar",
+   "offset": -0.024
+  },
+  {
+   "line": "h1",
+   "word": "pas",
+   "offset": -0.051
+  },
+  {
+   "line": "h1",
+   "word": "tahun",
+   "offset": -0.031
+  },
+  {
+   "line": "h1",
+   "word": "baru?",
+   "offset": -0.007
+  },
+  {
+   "line": "h2",
+   "word": "Batasnya",
+   "offset": -0.04
+  },
+  {
+   "line": "h2",
+   "word": "lagi",
+   "offset": 0.011
+  },
+  {
+   "line": "h2",
+   "word": "diturunin.",
+   "offset": -0.001
+  },
+  {
+   "line": "h2",
+   "word": "Jadi",
+   "offset": -0.041
+  },
+  {
+   "line": "h2",
+   "word": "berapa?",
+   "offset": -0.041
+  },
+  {
+   "line": "rd",
+   "word": "dong!",
+   "offset": 0.017
+  },
+  {
+   "line": "b1",
+   "word": "Beberapa",
+   "offset": 0.006
+  },
+  {
+   "line": "b1",
+   "word": "bank",
+   "offset": -0.113
+  },
+  {
+   "line": "b1",
+   "word": "sementara",
+   "offset": -0.081
+  },
+  {
+   "line": "b1",
+   "word": "nurunin",
+   "offset": -0.081
+  },
+  {
+   "line": "b1",
+   "word": "limit",
+   "offset": -0.101
+  },
+  {
+   "line": "b1",
+   "word": "transfer,",
+   "offset": -0.108
+  },
+  {
+   "line": "b1",
+   "word": "selama",
+   "offset": -0.221
+  },
+  {
+   "line": "b1",
+   "word": "libur",
+   "offset": -0.101
+  },
+  {
+   "line": "b1",
+   "word": "Nataru.",
+   "offset": -0.061
+  },
+  {
+   "line": "b2",
+   "word": "Latarnya?",
+   "offset": -0.04
+  },
+  {
+   "line": "b2",
+   "word": "24",
+   "offset": -0.04
+  },
+  {
+   "line": "b2",
+   "word": "Desember,",
+   "offset": -0.031
+  },
+  {
+   "line": "b2",
+   "word": "Bank",
+   "offset": -0.129
+  },
+  {
+   "line": "b2",
+   "word": "Indonesia",
+   "offset": -0.093
+  },
+  {
+   "line": "b2",
+   "word": "minta",
+   "offset": -0.137
+  },
+  {
+   "line": "b2",
+   "word": "industri",
+   "offset": 0.061
+  },
+  {
+   "line": "b2",
+   "word": "pembayaran",
+   "offset": -0.089
+  },
+  {
+   "line": "b2",
+   "word": "perkuat",
+   "offset": -0.121
+  },
+  {
+   "line": "b2",
+   "word": "langkah",
+   "offset": -0.113
+  },
+  {
+   "line": "b2",
+   "word": "antisipasi.",
+   "offset": -0.088
+  },
+  {
+   "line": "b3",
+   "word": "Kalau",
+   "offset": -0.04
+  },
+  {
+   "line": "b3",
+   "word": "risikonya",
+   "offset": 0.046
+  },
+  {
+   "line": "b3",
+   "word": "naik,",
+   "offset": -0.068
+  },
+  {
+   "line": "b3",
+   "word": "BI",
+   "offset": -0.096
+  },
+  {
+   "line": "b3",
+   "word": "sarankan",
+   "offset": -0.074
+  },
+  {
+   "line": "b3",
+   "word": "limit",
+   "offset": -0.062
+  },
+  {
+   "line": "b3",
+   "word": "atau",
+   "offset": -0.141
+  },
+  {
+   "line": "b3",
+   "word": "jam",
+   "offset": -0.149
+  },
+  {
+   "line": "b3",
+   "word": "transaksi",
+   "offset": -0.089
+  },
+  {
+   "line": "b3",
+   "word": "dibatasi.",
+   "offset": -0.089
+  },
+  {
+   "line": "b4",
+   "word": "Sifatnya",
+   "offset": -0.04
+  },
+  {
+   "line": "b4",
+   "word": "sementara.",
+   "offset": -0.099
+  },
+  {
+   "line": "b4",
+   "word": "Habis",
+   "offset": -0.099
+  },
+  {
+   "line": "b4",
+   "word": "periodenya,",
+   "offset": -0.034
+  },
+  {
+   "line": "b4",
+   "word": "limit",
+   "offset": -0.052
+  },
+  {
+   "line": "b4",
+   "word": "balik",
+   "offset": -0.139
+  },
+  {
+   "line": "b4",
+   "word": "normal.",
+   "offset": -0.082
+  },
+  {
+   "line": "b5",
+   "word": "Siapa",
+   "offset": -0.04
+  },
+  {
+   "line": "b5",
+   "word": "aja?",
+   "offset": -0.074
+  },
+  {
+   "line": "b5",
+   "word": "BCA,",
+   "offset": -0.179
+  },
+  {
+   "line": "b5",
+   "word": "25",
+   "offset": -0.089
+  },
+  {
+   "line": "b5",
+   "word": "Desember",
+   "offset": -0.039
+  },
+  {
+   "line": "b5",
+   "word": "sampai",
+   "offset": -0.169
+  },
+  {
+   "line": "b5",
+   "word": "5",
+   "offset": -0.129
+  },
+  {
+   "line": "b5",
+   "word": "Januari.",
+   "offset": -0.039
+  },
+  {
+   "line": "b5",
+   "word": "BNI,",
+   "offset": -0.04
+  },
+  {
+   "line": "b5",
+   "word": "24",
+   "offset": -0.117
+  },
+  {
+   "line": "b5",
+   "word": "Desember",
+   "offset": -0.099
+  },
+  {
+   "line": "b5",
+   "word": "sampai",
+   "offset": -0.159
+  },
+  {
+   "line": "b5",
+   "word": "5",
+   "offset": -0.159
+  },
+  {
+   "line": "b5",
+   "word": "Januari.",
+   "offset": -0.019
+  },
+  {
+   "line": "b6",
+   "word": "Mandiri",
+   "offset": -0.04
+  },
+  {
+   "line": "b6",
+   "word": "dan",
+   "offset": -0.109
+  },
+  {
+   "line": "b6",
+   "word": "BTN",
+   "offset": -0.029
+  },
+  {
+   "line": "b6",
+   "word": "beda:",
+   "offset": -0.089
+  },
+  {
+   "line": "b6",
+   "word": "dua",
+   "offset": -0.189
+  },
+  {
+   "line": "b6",
+   "word": "gelombang.",
+   "offset": -0.094
+  },
+  {
+   "line": "b6",
+   "word": "Sampai",
+   "offset": -0.137
+  },
+  {
+   "line": "b6",
+   "word": "27",
+   "offset": -0.249
+  },
+  {
+   "line": "b6",
+   "word": "Desember,",
+   "offset": -0.019
+  },
+  {
+   "line": "b6",
+   "word": "lalu",
+   "offset": -0.109
+  },
+  {
+   "line": "b6",
+   "word": "1",
+   "offset": -0.069
+  },
+  {
+   "line": "b6",
+   "word": "sampai",
+   "offset": -0.145
+  },
+  {
+   "line": "b6",
+   "word": "3",
+   "offset": -0.129
+  },
+  {
+   "line": "b6",
+   "word": "Januari.",
+   "offset": -0.149
+  },
+  {
+   "line": "t1",
+   "word": "Tapi",
+   "offset": -0.04
+  },
+  {
+   "line": "t1",
+   "word": "ini",
+   "offset": -0.014
+  },
+  {
+   "line": "t1",
+   "word": "yang",
+   "offset": -0.103
+  },
+  {
+   "line": "t1",
+   "word": "sering",
+   "offset": -0.119
+  },
+  {
+   "line": "t1",
+   "word": "kelewat:",
+   "offset": -0.112
+  },
+  {
+   "line": "t1",
+   "word": "batas",
+   "offset": -0.04
+  },
+  {
+   "line": "t1",
+   "word": "yang",
+   "offset": -0.117
+  },
+  {
+   "line": "t1",
+   "word": "kita",
+   "offset": -0.077
+  },
+  {
+   "line": "t1",
+   "word": "bahas",
+   "offset": -0.109
+  },
+  {
+   "line": "t1",
+   "word": "ini",
+   "offset": -0.089
+  },
+  {
+   "line": "t1",
+   "word": "beda",
+   "offset": -0.149
+  },
+  {
+   "line": "t1",
+   "word": "jenisnya",
+   "offset": -0.102
+  },
+  {
+   "line": "t1",
+   "word": "di",
+   "offset": -0.076
+  },
+  {
+   "line": "t1",
+   "word": "tiap",
+   "offset": -0.062
+  },
+  {
+   "line": "t1",
+   "word": "bank.",
+   "offset": -0.081
+  },
+  {
+   "line": "t1",
+   "word": "Ada",
+   "offset": -0.109
+  },
+  {
+   "line": "t1",
+   "word": "yang",
+   "offset": 0.016
+  },
+  {
+   "line": "t1",
+   "word": "per",
+   "offset": -0.099
+  },
+  {
+   "line": "t1",
+   "word": "transaksi,",
+   "offset": -0.066
+  },
+  {
+   "line": "t1",
+   "word": "ada",
+   "offset": -0.099
+  },
+  {
+   "line": "t1",
+   "word": "yang",
+   "offset": -0.063
+  },
+  {
+   "line": "t1",
+   "word": "per",
+   "offset": -0.089
+  },
+  {
+   "line": "t1",
+   "word": "hari.",
+   "offset": -0.045
+  },
+  {
+   "line": "t2",
+   "word": "Di",
+   "offset": -0.04
+  },
+  {
+   "line": "t2",
+   "word": "BCA,",
+   "offset": -0.024
+  },
+  {
+   "line": "t2",
+   "word": "batas",
+   "offset": -0.219
+  },
+  {
+   "line": "t2",
+   "word": "BI-FAST",
+   "offset": -0.086
+  },
+  {
+   "line": "t2",
+   "word": "sekali",
+   "offset": -0.059
+  },
+  {
+   "line": "t2",
+   "word": "kirim.",
+   "offset": -0.119
+  },
+  {
+   "line": "t2",
+   "word": "Di",
+   "offset": -0.019
+  },
+  {
+   "line": "t2",
+   "word": "BNI,",
+   "offset": 0.026
+  },
+  {
+   "line": "t2",
+   "word": "BI-FAST",
+   "offset": -0.417
+  },
+  {
+   "line": "t2",
+   "word": "sekali",
+   "offset": -0.089
+  },
+  {
+   "line": "t2",
+   "word": "kirim",
+   "offset": -0.089
+  },
+  {
+   "line": "t2",
+   "word": "dan",
+   "offset": -0.109
+  },
+  {
+   "line": "t2",
+   "word": "total",
+   "offset": -0.102
+  },
+  {
+   "line": "t2",
+   "word": "sehari.",
+   "offset": -0.076
+  },
+  {
+   "line": "t3",
+   "word": "Di",
+   "offset": -0.04
+  },
+  {
+   "line": "t3",
+   "word": "Mandiri,",
+   "offset": 0.116
+  },
+  {
+   "line": "t3",
+   "word": "total",
+   "offset": -0.222
+  },
+  {
+   "line": "t3",
+   "word": "transfer",
+   "offset": -0.125
+  },
+  {
+   "line": "t3",
+   "word": "online",
+   "offset": -0.092
+  },
+  {
+   "line": "t3",
+   "word": "sehari.",
+   "offset": -0.056
+  },
+  {
+   "line": "t3",
+   "word": "Di",
+   "offset": -0.069
+  },
+  {
+   "line": "t3",
+   "word": "BTN,",
+   "offset": -0.004
+  },
+  {
+   "line": "t3",
+   "word": "total",
+   "offset": -0.236
+  },
+  {
+   "line": "t3",
+   "word": "BI-FAST",
+   "offset": -0.094
+  },
+  {
+   "line": "t3",
+   "word": "sehari.",
+   "offset": -0.046
+  },
+  {
+   "line": "p1",
+   "word": "Jawabannya:",
+   "offset": -0.04
+  },
+  {
+   "line": "p1",
+   "word": "di",
+   "offset": -0.096
+  },
+  {
+   "line": "p1",
+   "word": "empat",
+   "offset": -0.042
+  },
+  {
+   "line": "p1",
+   "word": "bank",
+   "offset": -0.181
+  },
+  {
+   "line": "p1",
+   "word": "ini,",
+   "offset": -0.089
+  },
+  {
+   "line": "p1",
+   "word": "dari",
+   "offset": -0.049
+  },
+  {
+   "line": "p1",
+   "word": "juta,",
+   "offset": -0.069
+  },
+  {
+   "line": "p1",
+   "word": "jadi",
+   "offset": -0.1
+  },
+  {
+   "line": "p1",
+   "word": "juta.",
+   "offset": -0.1
+  },
+  {
+   "line": "p1",
+   "word": "Juta.",
+   "offset": -0.11
+  },
+  {
+   "line": "p2",
+   "word": "Yang",
+   "offset": -0.04
+  },
+  {
+   "line": "p2",
+   "word": "lebih",
+   "offset": 0.056
+  },
+  {
+   "line": "p2",
+   "word": "ketat?",
+   "offset": -0.068
+  },
+  {
+   "line": "p2",
+   "word": "BSI.",
+   "offset": 0.038
+  },
+  {
+   "line": "p2",
+   "word": "Batas",
+   "offset": -0.119
+  },
+  {
+   "line": "p2",
+   "word": "BI-FAST-nya",
+   "offset": -0.116
+  },
+  {
+   "line": "p2",
+   "word": "dari",
+   "offset": -0.273
+  },
+  {
+   "line": "p2",
+   "word": "juta,",
+   "offset": -0.089
+  },
+  {
+   "line": "p2",
+   "word": "jadi",
+   "offset": -0.149
+  },
+  {
+   "line": "p2",
+   "word": "juta.",
+   "offset": -0.109
+  },
+  {
+   "line": "n1",
+   "word": "Perlu",
+   "offset": -0.04
+  },
+  {
+   "line": "n1",
+   "word": "kirim",
+   "offset": 0.016
+  },
+  {
+   "line": "n1",
+   "word": "lebih",
+   "offset": -0.104
+  },
+  {
+   "line": "n1",
+   "word": "besar?",
+   "offset": -0.017
+  },
+  {
+   "line": "n1",
+   "word": "di",
+   "offset": -0.107
+  },
+  {
+   "line": "n1",
+   "word": "luar",
+   "offset": -0.074
+  },
+  {
+   "line": "n1",
+   "word": "periode,",
+   "offset": -0.086
+  },
+  {
+   "line": "n1",
+   "word": "atau",
+   "offset": -0.066
+  },
+  {
+   "line": "n1",
+   "word": "pakai",
+   "offset": -0.114
+  },
+  {
+   "line": "n1",
+   "word": "kanal",
+   "offset": -0.014
+  },
+  {
+   "line": "n1",
+   "word": "lain",
+   "offset": -0.106
+  },
+  {
+   "line": "n1",
+   "word": "di",
+   "offset": -0.101
+  },
+  {
+   "line": "n1",
+   "word": "bankmu.",
+   "offset": -0.066
+  },
+  {
+   "line": "cta",
+   "word": "Ada",
+   "offset": -0.04
+  },
+  {
+   "line": "cta",
+   "word": "rencana",
+   "offset": 0.036
+  },
+  {
+   "line": "cta",
+   "word": "transfer",
+   "offset": -0.078
+  },
+  {
+   "line": "cta",
+   "word": "besar",
+   "offset": -0.029
+  },
+  {
+   "line": "cta",
+   "word": "pas",
+   "offset": -0.062
+  },
+  {
+   "line": "cta",
+   "word": "tahun",
+   "offset": -0.055
+  },
+  {
+   "line": "cta",
+   "word": "baru?",
+   "offset": -0.078
+  },
+  {
+   "line": "cta",
+   "word": "Kamu",
+   "offset": 0.118
+  },
+  {
+   "line": "cta",
+   "word": "atur",
+   "offset": 0.026
+  },
+  {
+   "line": "cta",
+   "word": "gimana?",
+   "offset": -0.062
+  },
+  {
+   "line": "cta",
+   "word": "Komen.",
+   "offset": 0.078
+  }
+ ]
+}

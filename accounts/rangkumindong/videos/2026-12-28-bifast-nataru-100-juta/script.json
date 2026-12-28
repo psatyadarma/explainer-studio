@@ -1,0 +1,111 @@
+{
+ "direction": "[clear, friendly, brisk, calm, no advice]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "storyline": "new (no PART badge)",
+ "part": null,
+ "events": [
+  "E2094"
+ ],
+ "title_card": "TRANSFER DIBATASI / JADI BERAPA?",
+ "title_card_chip": "BCA · BNI · Mandiri · BTN · libur Nataru",
+ "reveal": "Rp250 juta -> Rp100 juta at BCA, BNI, Mandiri, BTN (different limit types). Held back to p1 (~75 % of runtime); counter only from p1. Extra at p2: BSI BI-FAST Rp100 juta -> Rp50 juta.",
+ "disclaimer": null,
+ "sensitivity_note": "LOW-MEDIUM. Frame as a TEMPORARY SAFEGUARD: BI (24 Des, Ramdan Denny Prakoso) asked payment providers to strengthen anticipatory steps and recommended limit/time restrictions when risk rises; banks cite customer transaction security over the long holiday. Never say or imply banks are in trouble, accounts frozen, or a cyberattack happened. Always name each bank; never 'semua bank'. Limits return to normal after each period. No advice.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, hooking]",
+   "text": "Mau transfer besar pas tahun baru?"
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing]",
+   "text": "Batasnya lagi diturunin. Jadi berapa?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear, brisk]",
+   "text": "Beberapa bank sementara nurunin limit transfer, selama libur Nataru."
+  },
+  {
+   "id": "b2",
+   "tag": "[explaining]",
+   "text": "Latarnya? 24 Desember, Bank Indonesia minta industri pembayaran perkuat langkah antisipasi.",
+   "say": "Latarnya? Dua puluh empat Desember, Bank Indonesia minta industri pembayaran perkuat langkah antisipasi."
+  },
+  {
+   "id": "b3",
+   "tag": "[explaining]",
+   "text": "Kalau risikonya naik, BI sarankan limit atau jam transaksi dibatasi.",
+   "say": "Kalau risikonya naik, Be I sarankan limit atau jam transaksi dibatasi."
+  },
+  {
+   "id": "b4",
+   "tag": "[reassuring]",
+   "text": "Sifatnya sementara. Habis periodenya, limit balik normal."
+  },
+  {
+   "id": "b5",
+   "tag": "[brisk]",
+   "text": "Siapa aja? BCA, 25 Desember sampai 5 Januari. BNI, 24 Desember sampai 5 Januari.",
+   "say": "Siapa aja? Be Ce A, dua puluh lima Desember sampai lima Januari. Be En I, dua puluh empat Desember sampai lima Januari."
+  },
+  {
+   "id": "b6",
+   "tag": "[brisk]",
+   "text": "Mandiri dan BTN beda: dua gelombang. Sampai 27 Desember, lalu 1 sampai 3 Januari.",
+   "say": "Mandiri dan, Be Te En beda: dua gelombang. Sampai dua puluh tujuh Desember, lalu satu sampai tiga Januari."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning point, careful]",
+   "text": "Tapi ini yang sering kelewat: batas yang kita bahas ini beda jenisnya di tiap bank. Ada yang per transaksi, ada yang per hari."
+  },
+  {
+   "id": "t2",
+   "tag": "[explaining]",
+   "text": "Di BCA, batas BI-FAST sekali kirim. Di BNI, BI-FAST sekali kirim dan total sehari.",
+   "say": "Di, Be Ce A, batas Be I Fast sekali kirim. Di, Be En I, Be I Fast sekali kirim dan total sehari."
+  },
+  {
+   "id": "t3",
+   "tag": "[explaining]",
+   "text": "Di Mandiri, total transfer online sehari. Di BTN, total BI-FAST sehari.",
+   "say": "Di Mandiri, total transfer online sehari. Di, Be Te En, total Be I Fast sehari."
+  },
+  {
+   "id": "p1",
+   "tag": "[building, payoff]",
+   "text": "Jawabannya: di empat bank ini, dari Rp250 juta, jadi Rp100 juta. Seratus. Juta.",
+   "say": "Jawabannya: di empat bank ini, dari dua ratus lima puluh juta rupiah, jadi seratus juta rupiah. Seratus. Juta."
+  },
+  {
+   "id": "p2",
+   "tag": "[surprised, emphatic]",
+   "text": "Yang lebih ketat? BSI. Batas BI-FAST-nya dari Rp100 juta, jadi Rp50 juta.",
+   "say": "Yang lebih ketat? Be Es I. Batas Be I Fast-nya dari seratus juta rupiah, jadi lima puluh juta rupiah."
+  },
+  {
+   "id": "n1",
+   "tag": "[matter-of-fact]",
+   "text": "Perlu kirim lebih besar? Jadwalkan di luar periode, atau pakai kanal lain di bankmu."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Ada rencana transfer besar pas tahun baru? Kamu atur gimana? Komen."
+  }
+ ],
+ "hook_note": "Hook-critic PICK A = hooks.md #1 (12/14), used exactly as h1+h2. Title-card chip 'BCA · BNI · Mandiri · BTN · libur Nataru' on screen from frame 1. hook_b empty (no B since 9 Nov).",
+ "factcheck_note": "factcheck.md 28 Dec: FIX 1 (t1 wording) and FIX 2 (Bisnis/detik source labels) applied."
+}
