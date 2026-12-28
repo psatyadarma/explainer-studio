@@ -419,3 +419,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - #70 Minggu Depan 28 Des–3 Jan "TransJakarta paling mahal berapa?" (Rp5.000/3 jam; question_reveal, block subs, 75.1 s; FC full 2 FIX; QA PASS after 3 rounds). **18:40 default post worked without a live yes** → live 19:00 (IG DhcxVRwh7PP · YT 2qO8h7GwOdM).
 - Analyst: ARB 24 h IG 684 / 29.0% / hold 54.3%, YT 579; Kaltim 72 h IG 1,283 / 47.1% / 68.6%, YT 1,299. W52 review written (reviews/2026-W52.md); 28 Dec–3 Jan schedule applied. Weekly #10 only 3 YT views at ~26 h — check.
 - Fetch: provenance refusals on detik/CNN/katadata again; stories re-found via search, no new domains. Not fully solved.
+
+### 2026-12-28 (Mon)
+- Sweeps 7/5/9/10 events, merged 31 new. Ideas 5 + 3 runner-ups (BI-FAST limits ⭐ 10/12); light FC 1 FIX applied. No pick by 14:00 → ⭐ default.
+- #71 BI-FAST Nataru "limit transfer turun, jadi berapa?" (question_reveal, block subs, 80.2 s; FC full 2 FIX, t1 reworded to keep the reveal; QA PASS after 3 rounds; producer fixed a −0.45 s word-timing shift from stt.json). 18:00 re-check: BCA notice confirms 25 Des–5 Jan. **18:40 default post worked** → live 19:00 (IG DhfWMaYtIH0, YT yATctjFz4oI).
+- Analyst (14:27, early): TransJakarta 19 h IG 1,265 / 25.9% / hold 50.3%, YT 918; BPJS 67 h IG 131 / 31.6%, YT 2,795. Weekly #10 still 3 YT views at 46 h → asked user to check YouTube Studio.
+- Fetch: 1 provenance refusal (detik KMP Tribuana) re-found on Antara → 0 lost stories. New client_error-only domains (swa.co.id, acehtimes.co.id) not proposed.
