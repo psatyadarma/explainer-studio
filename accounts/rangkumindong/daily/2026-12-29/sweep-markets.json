@@ -1,0 +1,324 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-29",
+ "checked": [
+  "CNBC Indonesia market articles (IHSG, rupiah, BUMN list)",
+  "Bisnis market/ekonomi articles and terpopuler",
+  "CNN Indonesia IHSG",
+  "detikFinance terpopuler (stale 9 Dec)",
+  "ANTARA PIHPS",
+  "IHSG close",
+  "rupiah/BI",
+  "APBN, tax, subsidy, fuel, tariffs, cukai",
+  "oil",
+  "PHK/BIZ",
+  "storylines: msci-reclassification, rupiah, survival-mode, bumn-penutupan"
+ ],
+ "events": [
+  {
+   "date": "2026-12-28",
+   "category": "MKT",
+   "event": "The rupiah weakened on 28 December, with Kontan reporting a spot close of Rp18,457 per US dollar, which it called the weakest level ever.",
+   "key_numbers": "Kontan spot close Rp18.457 (-0,20%) vs Rp18.420 previous · CNBC Indonesia quote Rp18.435 (-0,08%) · dollar index 106,41 (Kontan) · previous record close 8 Jun 2026 Rp18.170 (Bisnis)",
+   "storyline": "rupiah",
+   "update_of": "E1949",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-spot-ditutup-di-rp-18457-per-dolar-as-senin-2812-terlemah-sepanjang-masa"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261228144939-17-797768/rupiah-ditutup-ke-posisi-rp18435-per-dolar-as"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/28/320/3262455/rupiah-ditutup-melemah-ke-level-rp18-457-per-dolar-as"
+    }
+   ],
+   "why_it_matters": "A weak rupiah raises the cost of imported goods, fuel subsidies and foreign-currency bills.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ECO",
+   "event": "President Prabowo said he is sure the rupiah will rebound soon.",
+   "key_numbers": "Rupiah close same day Rp18.457 (Kontan)",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261228161510-532-1443711/prabowo-rupiah-sebentar-lagi-akan-rebound-saya-yakin"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://nasional.kontan.co.id/news/rupiah-terus-melemah-prabowo-yakin-segera-rebound"
+    },
+    {
+     "label": "VIVA",
+     "url": "https://www.viva.co.id/bisnis/1953616-presiden-prabowo-yakin-rupiah-bakal-rebound-sebut-korupsi-jadi-penyakit-negara"
+    }
+   ],
+   "why_it_matters": "The president's confidence lands on a day the rupiah hit a new low, a clear contrast.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ECO",
+   "event": "The government issued PP 44/2026 letting natural-resource exporters convert up to 100% of funds in their DHE SDA accounts into rupiah, up from a 50% cap, and dropping related sanctions.",
+   "key_numbers": "Conversion cap 50% → 100% · PP 44/2026, fourth amendment of PP 36/2023 · effective 1 Dec 2026",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261228/9/2032457/pemerintah-hapus-batas-konversi-dhe-sda-sanksi-eksportir-ikut-dicabut"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261228114838-8-797684/aturan-baru-terbit-eksportir-kini-bisa-tukar-100-dhe-sda-ke-rupiah"
+    }
+   ],
+   "why_it_matters": "The government hopes more exporter dollars turned into rupiah will support the currency.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ECO",
+   "event": "Coordinating Minister Airlangga said no decision has been made to raise subsidised fuel prices in 2027.",
+   "key_numbers": "Pertalite Rp10.000/liter · Biosolar Rp6.800/liter · Bahlil (18 Dec): oil ~US$95/barrel vs 2026 budget assumption US$70",
+   "storyline": "survival-mode",
+   "update_of": "E2063",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/28/163927/kenaikan-harga-bbm-subsidi-di-2027-belum-putus-pemerintah-masih-galau"
+    },
+    {
+     "label": "Suara (Menkeu hitung ulang)",
+     "url": "https://www.suara.com/bisnis/2026/12/28/194900/sinyal-kenaikan-harga-bbm-subsidi-menguat-menkeu-lagi-hitung-ulang"
+    },
+    {
+     "label": "Inilah",
+     "url": "https://www.inilah.com/subsidi-bbm-jadi-bom-waktu-apbn-2027-suahasil-hitung-ulang"
+    }
+   ],
+   "why_it_matters": "Whether Pertalite and Solar stay at today's price affects almost every household.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ECO",
+   "event": "Finance Minister Suahasil Nazara said the government is working to keep the 2026 budget deficit at 2.85% of GDP as the average oil price (ICP) is projected at US$95 a barrel.",
+   "key_numbers": "ICP projection US$95 vs budget US$70 · deficit outlook Rp734,3 T (2,85% GDP) vs target Rp689,1 T · tax to 15 Dec Rp2.148,48 T (91,13% of Rp2.357,7 T) · projected shortfall Rp46,9 T · energy subsidy+compensation >Rp388 T to Nov",
+   "storyline": "survival-mode",
+   "update_of": "E1947",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261228/9/2032580/icp-2026-diproyeksikan-tembus-us95-defisit-apbn-diupayakan-tetap-285-pdb"
+    }
+   ],
+   "why_it_matters": "Expensive oil is swelling subsidies, which shapes 2027 fuel price choices.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "MKT",
+   "event": "The IHSG closed down 0.30% at 5,173.86 on 28 December, the first day of the last trading week of 2026.",
+   "key_numbers": "Close 5.173,86 (-15,34 poin, -0,30%) · range 5.160,35–5.208,91 · 194 up, 503 down, 141 flat (CNN Indonesia) · last trading day 30 Dec",
+   "storyline": "msci-reclassification",
+   "update_of": "E2061",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261228154949-17-797806/awal-pekan-ihsg-ditutup-melemah-030-ke-level-517386"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://cnnindonesia.com/ekonomi/20261228161217-92-1443708/ihsg-melemah-ke-5173-awali-pekan-terakhir-2026"
+    }
+   ],
+   "why_it_matters": "The index is ending 2026 far below where it started, hitting stock and mutual-fund investors.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ECO",
+   "event": "PIHPS data showed bird's-eye chilli at Rp89,700/kg and chicken eggs at Rp29,500/kg on 28 December.",
+   "key_numbers": "Cabai rawit merah Rp89.700/kg · cabai merah keriting Rp89.150/kg · telur Rp29.500/kg · daging ayam Rp40.400/kg · minyak goreng curah Rp21.150/liter",
+   "storyline": "survival-mode",
+   "update_of": "E2026",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA (PIHPS)",
+     "url": "https://www.antaranews.com/berita/5939270/pihps-catat-harga-cabai-rawit-rp89700-kg-telur-ayam-rp29500-kg"
+    },
+    {
+     "label": "Harian Jogja",
+     "url": "https://ekbis.harianjogja.com/r-1284073/ini-daftar-lengkap-harga-pangan-senin-28-desember-2026"
+    }
+   ],
+   "why_it_matters": "Kitchen prices stay high going into New Year.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ECO",
+   "event": "PMK 95/2026 took effect, requiring certain mining firms designated by the ESDM minister to top up payments so the state receives at least 60% of the resource benefit.",
+   "key_numbers": "State minimum 60% of total SDA benefit · top-up = 60% x benefit − receipts · mining cost counted up to 50% of revenue · signed 21 Dec, effective 28 Dec 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261228/9/2032552/aturan-baru-kemenkeu-tambang-tertentu-wajib-top-up-jatah-negara-minimal-60"
+    }
+   ],
+   "why_it_matters": "It raises the state's take from targeted miners, linked to forest-area enforcement.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "Bisnis Ekonomi terpopuler #1",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ECO",
+   "event": "The 2027 state budget sets the National Nutrition Agency (BGN) budget at Rp240.2 trillion, 10.37% below 2026.",
+   "key_numbers": "BGN Rp240,2 T vs Rp268 T (-Rp27,8 T, -10,37%) · school meals Rp198,96 T · pregnant/breastfeeding mothers and toddlers Rp33,5 T · management Rp7,32 T",
+   "storyline": "mbg-food-safety",
+   "update_of": "E1911",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261228/9/2032371/anggaran-bgn-dipangkas-jadi-rp2402-triliun-tahun-depan"
+    }
+   ],
+   "why_it_matters": "The free-meals programme, which reaches millions of children, gets a smaller budget next year.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Bisnis Ekonomi terpopuler #2",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "GLB",
+   "event": "The US Federal Reserve is due to release its meeting minutes on 30 December US time, with markets pricing a likely rate rise in January 2027.",
+   "key_numbers": "CME FedWatch 85% probability of a January 2027 hike",
+   "storyline": "rupiah",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261228144939-17-797768/rupiah-ditutup-ke-posisi-rp18435-per-dolar-as"
+    }
+   ],
+   "why_it_matters": "Higher US rates tend to push the rupiah down further.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Foreign net buy Rp593 miliar on 28 Dec (Kontan headline only, not opened): https://pusatdata.kontan.co.id/news/ihsg-turun-ke-5173-hari-ini-2812-ada-net-buy-asing-rp-593-miliar",
+  "IHSG value traded differs: CNBC Rp5,27 T vs CNN Rp8,75 T.",
+  "Brent around US$91 on 28 Dec: search headlines only.",
+  "Electricity tariff for Q1 2027: no announcement found.",
+  "Danantara closure count conflicts (Bisnis 18 Dec headline says 512 closed; CNBC 27 Dec says about 400 closed, target 512).",
+  "BPS December inflation release (expected early Jan 2027): date not confirmed.",
+  "One WebFetch refused (CNN Indonesia, provenance/permission); no WebFetch made after the two later calls already issued in the same batch. Antara and CNBC news section pages not scanned."
+ ]
+}

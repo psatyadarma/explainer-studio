@@ -1,0 +1,178 @@
+{
+ "area": "business",
+ "run_date": "2026-12-29",
+ "checked": [
+  "CNBC Indonesia tech (stored copy 27 Dec)",
+  "detikInet business (stored copy 27 Dec)",
+  "Bisnis telekomunikasi (stored copy 27 Dec)",
+  "CNN Indonesia telekomunikasi and AI",
+  "katadata (search only)",
+  "dailysocial (search only)",
+  "watch list found: bank/crypto cyberattacks, ojol Perpres (old), BDx data centre halt (old), Koinworks detention (old, May)",
+  "storylines searched: chip-ram-prices, anthropic-ipo, nvidia-huang-probe, telco-ai-tokens, google-youtube-channels, crypto-hacks, online-scams",
+  "Coretax/INAPas/SATUSEHAT",
+  "GoTo/Shopee/TikTok Shop/Grab"
+ ],
+ "events": [
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Maybank Singapore detected unauthorised transfers from customer accounts, restricted its web banking and lowered transfer limits, and said it would reimburse affected customers.",
+   "key_numbers": "S$227,000 lost (reported as about Rp2.8-3.2 billion) · about 1,160 customers saw suspicious activity · 138 had unauthorised transfers · detected 24 Dec · web banking restricted since 25 Dec · MAS said on 27 Dec it is monitoring",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8360867/maybank-diserang-hacker-1160-nasabah-terdampak"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261228132816-17-797734/ada-serangan-siber-di-singapura-begini-strategi-maybank-indonesia"
+    },
+    {
+     "label": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
+    }
+   ],
+   "why_it_matters": "A large bank familiar to Indonesians had money moved out of accounts during the holidays.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by CNBC Indonesia, Liputan6, Kompas, Suara and others on 28 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "TECH",
+   "event": "Maybank Indonesia said its systems were unaffected by the Singapore incident but, as a precaution, switched off M2U ID Web and limited M2E access and transaction limits.",
+   "key_numbers": "M2U ID Web off since 25 Dec 17:00 WIB · M2E (Cash and Trade) access limited daily 00:00-06:00 WIB, 25 Dec 2026 to 6 Jan 2027 · transaction limits on M2E and M2U adjusted",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261228132816-17-797734/ada-serangan-siber-di-singapura-begini-strategi-maybank-indonesia"
+    }
+   ],
+   "why_it_matters": "Indonesian Maybank customers face temporary limits on digital banking over New Year.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Cambodia's central bank capped certain interbank transfers and digital payments nationwide after hackers infiltrated several banks and moved money out of customer accounts.",
+   "key_numbers": "US$500 limit · two weeks from 25 Dec · in the same week: Maybank Singapore, Bank of India and CSB Bank (India) incidents",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
+    },
+    {
+     "label": "Khaosod English",
+     "url": "https://khaosodenglish.com/tech/2026/12/25/cyberattacks-hit-cambodian-banks-as-nbc-caps-transfers-at-500"
+    }
+   ],
+   "why_it_matters": "A whole country limiting bank transfers shows how serious the holiday cyberattack wave across Asia is.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "TECH",
+   "event": "Coinbase said attackers exploited a bug in its deposit processing on Christmas Day to take corporate funds, while customer funds were not affected.",
+   "key_numbers": "Researchers estimate over US$86 million (about US$80 million USDC + US$5.76 million cbBTC); Coinbase calls it a small amount and has not disclosed a figure · at least 40 wallets · US$8.6 billion cash at Coinbase (about 1%) · over US$600,000 frozen",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day"
+    },
+    {
+     "label": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
+    },
+    {
+     "label": "Security Affairs",
+     "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+    }
+   ],
+   "why_it_matters": "One of the best-known crypto exchanges lost money to a software bug.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Widely covered by international crypto and tech media",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "TECH",
+   "event": "Singapore prosecutors charged cloud company Megaspeed in a case linked to the alleged diversion of servers containing Nvidia chips to China.",
+   "key_numbers": "Over US$160 million worth of servers with Nvidia chips · 2 charges reported · first criminal charges against the company",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E1547",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Washington Examiner",
+     "url": "https://washingtonexaminer.com/policy/technology/4845541/singapore-charges-megaspeed-nvidia-chips"
+    },
+    {
+     "label": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
+    }
+   ],
+   "why_it_matters": "The chip-smuggling scandal around Nvidia has reached a court in neighbouring Singapore; Megaspeed also has an Indonesian entity on a US blacklist.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Reported by Japan Times, TimesLive and The Star",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "Komdigi reportedly said on 28 Dec average internet speed hit 132 Mbps over Nataru (headlines only, not opened; CNN Indonesia fetch refused)",
+  "CNBC Indonesia 28 Dec 'Bank Batasi Transaksi di Libur Nataru 2026': other Indonesian banks may have cut transfer limits; not opened, check this",
+  "WebFetch refused after one permission prompt; section pages were stored copies from 27 Dec, so 28 Dec Indonesian tech headlines are thin",
+  "No new development found for Anthropic (lock-up 5 Jan already logged), telco-ai-tokens, google-youtube-channels, chip prices"
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "area": "national",
+ "run_date": "2026-12-29",
+ "checked": [
+  "news.detik.com/berita/indeks (stored copy 28 Dec 02:07 UTC)",
+  "antaranews.com/humaniora + terpopuler (stored copy 27 Dec)",
+  "cnnindonesia.com/nasional/peristiwa",
+  "cnbcindonesia (no usable section URL)",
+  "cek fakta/hoaks (search only)",
+  "watch: disasters, transport, BTS, MBG, crime, haji, education",
+  "storylines: aceh-banjir, karhutla, kendari-papua, kartel-maboy, tentara-bayaran, mbg, online-scams"
+ ],
+ "events": [
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "A truck driver died while queuing to board a ship at BBJ Bojonegara port in Serang, Banten, reportedly after a long Nataru freight queue, drawing Ombudsman criticism.",
+   "key_numbers": "Queue reported at 2 days (detik headline) to 3 days, thousands of trucks (Beritasatu, radarbanten headlines) · cause of death not confirmed (fatigue is 'diduga') · freight restrictions 28 Dec 06:00-30 Dec 12:00 WIB on Merak-Bakauheni (E1978) · headline-only numbers, open an article before use",
+   "storyline": "",
+   "update_of": "E1978",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8817606/ombudsman-soroti-antrean-2-hari-di-pelabuhan-serang-usai-sopir-truk-meninggal"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/regional/read/8361382/sopir-truk-meninggal-saat-antre-masuk-pelabuhan-banten"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228214112-20-1443860/diduga-tertahan-antrean-sopir-truk-meninggal-di-pelabuhan-bbj-banten"
+    }
+   ],
+   "why_it_matters": "Holiday port rules push trucks into long queues, with a human cost and possible delays to goods.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "Covered by detik, Liputan6, CNN Indonesia and local outlets 28 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "Jakarta Governor Pramono Anung responded to reactions against the Transjakarta fare change that takes effect on 2 January 2027.",
+   "key_numbers": "Transjakarta Rp5,000 per 3 hours from 2 Jan 2027 · integrated cap Rp10,000 per trip (E2084) · Mikrotrans Rp2,000 (iNews headline, unconfirmed) · cashback scheme (Republika headline)",
+   "storyline": "",
+   "update_of": "E2084",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228182518-20-1443805/pramono-buka-suara-soal-kenaikan-tarif-transjakarta"
+    },
+    {
+     "label": "Republika",
+     "url": "https://news.republika.co.id/berita/tqqpkr409/pantau-respons-kenaikan-tarif-transjakarta-pramono-pasti-akan-ada-pihak-merasa-tidak-senang"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://otomotif.kompas.com/read/2026/12/28/082200715/tarif-bus-transjakarta-jadi-rp-5.000-per-3-jam-mulai-2-januari-2027"
+    }
+   ],
+   "why_it_matters": "Daily commuters in Jakarta pay a new fare within days.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNN Indonesia, Kompas, Republika, detik coverage 26-28 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "ENV",
+   "event": "BNPB, citing BMKG, warned that 14 provinces could get heavy rain on 29 December and asked them to stay alert ahead of New Year.",
+   "key_numbers": "14 provinces · 29 Dec 2026 · province list not read, open article before use",
+   "storyline": "",
+   "update_of": "E2124",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5940029/bnpb-ingatkan-14-provinsi-siaga-hujan-lebat-pada-selasa"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228174144-20-1443788/peringatan-bnpb-14-provinsi-potensi-hujan-lebat-selasa-esok"
+    }
+   ],
+   "why_it_matters": "Affects holiday travel and New Year's Eve plans.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara, CNN Indonesia, Suara, Kaltim Post 28 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "Polda Metro Jaya detained four suspects over BTS concert ticket fraud.",
+   "key_numbers": "4 suspects detained (detik headline) · losses described as billions of rupiah · previous police data: 118 victims, Rp1,528,685,000 (E2115)",
+   "storyline": "online-scams",
+   "update_of": "E2115",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8816191/polda-metro-tahan-4-penipu-tiket-konser-bts-yang-bikin-army-rugi-miliaran"
+    }
+   ],
+   "why_it_matters": "A warning for anyone buying tickets through resellers or 'jastip'.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Top of detik index 28 Dec; final BTS show 29 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "detik reported an estimated economic potential of about Rp2.8 trillion from the BTS concerts in Jakarta.",
+   "key_numbers": "Rp2.8 triliun (estimate, detik headline; source of estimate and method not read) · concerts 26, 27, 29 Dec",
+   "storyline": "",
+   "update_of": "E2050",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8816025/konser-bts-jadi-magnet-wisatawan-potensi-ekonomi-rp-2-8-t"
+    }
+   ],
+   "why_it_matters": "Shows how much money a big concert can move through hotels, transport and food.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik index 28 Dec; BTS widely covered",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "LDII's central board rejected the MUI decision declaring its teachings deviant, saying it affects the organisation's honour and members' constitutional rights.",
+   "key_numbers": "MUI SK Kep-127/DP-MUI/XI/2026 dated 17 Nov · LDII says founded 1972 · LDII says it is open to clarification on specific facts",
+   "storyline": "",
+   "update_of": "E2102",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228175508-20-1443793/ldii-tolak-fatwa-sesat-mui"
+    }
+   ],
+   "why_it_matters": "A large religious organisation is disputing a ruling from the ulema council.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNN Indonesia 28 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ENV",
+   "event": "Mount Semeru erupted again on 28 December with ash columns reported up to 1 km.",
+   "key_numbers": "3 eruptions on 28 Dec (MalangTIMES headline) · column up to 1,000 m · status Siaga",
+   "storyline": "",
+   "update_of": "E2121",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5939333/gunung-semeru-kembali-erupsi-dengan-tinggi-letusan-1-km"
+    },
+    {
+     "label": "MalangTIMES",
+     "url": "https://malangtimes.com/baca/3331355967/20261228/165700/semeru-erupsi-3-kali-pada-28-desember-kolom-abu-hingga-1000-meter"
+    }
+   ],
+   "why_it_matters": "Residents near the lahar paths need to stay alert in the rainy season.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Antara regional sites and others 28 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "A large fire hit a residential area in Karet Tengsin, Central Jakarta.",
+   "key_numbers": "40 households affected (CNN headline)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228195430-20-1443837/40-kepala-keluarga-terdampak-kebakaran-di-permukiman-karet-tengsin"
+    }
+   ],
+   "why_it_matters": "Dense-housing fires are a recurring risk in Jakarta.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "ENV",
+   "event": "Floods were still inundating two districts in Natuna, Riau Islands, on 28 December.",
+   "key_numbers": "2 kecamatan (CNN headline)",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228135711-20-1443636/banjir-masih-kepung-2-kecamatan-di-kepulauan-natuna-kepri"
+    }
+   ],
+   "why_it_matters": "Holiday-season flooding on an outer island.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "President Prabowo inaugurated RSUP Jayapura hospital and said its quality is like RSCM.",
+   "key_numbers": "Quality claim is the President's ('seperti RSCM')",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228161309-20-1443709/prabowo-resmikan-rsup-jayapura-kualitasnya-seperti-rscm"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://berita.liputan6.com/peristiwa/read/8361358/wamendagri-ribka-haluk-dampingi-prabowo-resmikan-rsup-jayapura"
+    }
+   ],
+   "why_it_matters": "A major referral hospital for Papua residents.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "President Prabowo said 50 percent of students do not eat breakfast before going to school.",
+   "key_numbers": "50% (President's claim as headlined by CNN; no data source read)",
+   "storyline": "mbg-food-safety",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261228163449-20-1443737/prabowo-50-persen-siswa-tak-sarapan-saat-pergi-ke-sekolah"
+    }
+   ],
+   "why_it_matters": "A figure used to justify the free-meals program.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "NEWS",
+   "event": "ANTARA fact-checked as a hoax a link offering year-end BLT aid of Rp900,000 from Kemensos.",
+   "key_numbers": "Rp900,000 claimed · publication date not confirmed (recent article ID)",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5929862/hoaks-tautan-pendaftaran-blt-akhir-tahun-rp900-ribu-dari-kemensos"
+    }
+   ],
+   "why_it_matters": "Fake aid links steal personal data.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch stopped after an unanswered permission request; later items are from headlines only, so open articles before using numbers",
+  "No current most-read list from detik/CNBC; spreading signals are estimated from coverage",
+  "KPK Tanak 'denda berlipat' backlash (ICW, Muhammadiyah, Benny Harman, DPR; follows E2101) left to politics researcher",
+  "Amran picks former Mendes to head VP secretariat (detik headline) left to politics researcher",
+  "Gunung Ibu and Karangetang eruptions 28 Dec (detik headlines) not written up",
+  "No new developments found for aceh-banjir, karhutla, kendari-papua, kartel-maboy, tentara-bayaran"
+ ]
+}
