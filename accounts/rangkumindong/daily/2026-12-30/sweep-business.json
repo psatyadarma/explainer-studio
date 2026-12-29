@@ -1,0 +1,263 @@
+{
+ "area": "business",
+ "run_date": "2026-12-30",
+ "checked": [
+  "CNBC Indonesia tech (articles and related headlines; section page not returned by search)",
+  "detikInet (search only)",
+  "Bisnis, Katadata, DailySocial (search only; DailySocial not surfaced)",
+  "CNN Indonesia teknologi (one article)",
+  "watch list found: cyberattacks/ransomware on government and banks, AI scams, Nvidia",
+  "storylines searched: chip-ram-prices, anthropic-ipo, nvidia-huang-probe, telco-ai-tokens, google-youtube-channels, crypto-hacks, online-scams",
+  "GoTo/Shopee/TikTok Shop/Grab",
+  "Coretax/SATUSEHAT",
+  "car/motorbike sales"
+ ],
+ "events": [
+  {
+   "date": "2026-12-24",
+   "category": "TECH",
+   "event": "Ransomware hit old Dukcapil servers at several regional offices and support servers at the Kemendagri data centre, disrupting civil-registry services nationwide, and the ministry said initial log analysis shows no sign of a population data leak.",
+   "key_numbers": "Attack from 24 Dec · as of 29 Dec 16:00 WIB: 489 of 514 kabupaten/kota restored (95.14%), 25 still recovering · all 38 provinces restored · 28 Dec 16:20 WIB: only 349 of 514 · affected: e-KTP recording/printing, Kartu Keluarga, birth/death/marriage certificates · forensics still ongoing · helpline Halo Dukcapil 168",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Metro TV News",
+     "url": "https://www.metrotvnews.com/read/kM6CgRZM-server-dukcapil-diserang-ransomware-25-daerah-masih-dipulihkan"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261229150247-37-798135/sistem-dukcapil-pulih-usai-diserang-ransomware-data-penduduk-aman"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://kabar24.bisnis.com/read/20261229/15/2032740/server-dukcapil-diserang-ransomware-kemendagri-klaim-data-warga-aman"
+    },
+    {
+     "label": "kumparan",
+     "url": "https://kumparan.com/kumparantekno/layanan-siak-dukcapil-kena-ransomware-sejak-h-1-natal-klaim-tak-ada-data-kependudukan-yang-bocor-28qwnDBoQ5i"
+    },
+    {
+     "label": "Industry.co.id",
+     "url": "https://www.industry.co.id/read/161390/server-dukcapil-kena-ransomware-446-dari-514-kantor-pulih-data-warga-belum-terindikasi-bocor"
+    }
+   ],
+   "why_it_matters": "The system behind every Indonesian's KTP and family card was hit, and people needing documents were delayed.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "Covered by Bisnis, CNBC Indonesia, Metro TV, kumparan and others on 28-29 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "Standard Chartered's online and mobile banking went down in Singapore, Hong Kong, Malaysia and Kenya, its second such outage in December, and the bank said its early findings point to a technical fault rather than a cyberattack.",
+   "key_numbers": "4 markets · second outage in December 2026 · services restored in stages",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia (Reuters)",
+     "url": "https://www.cnbcindonesia.com/tech/20261229084851-37-797948/petaka-online-banking-standard-chartered-eror-dari-asia-sampai-afrika"
+    }
+   ],
+   "why_it_matters": "Shows bank apps can fail even without hackers, amid holiday cyber worries.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "CNBC Indonesia, citing TechCrunch and the WSJ, reported that North Korea-linked hackers used AI tools and fake video calls with victims' faces to steal crypto, in a campaign the FBI reportedly calls FaceStealer.",
+   "key_numbers": "More than 1,400 victims · over US$400 million stolen (about Rp7.4 trillion) · over 18 months · AI tools named: Gemini, Claude, ChatGPT, Grok",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261229111042-37-798020/pura-pura-video-call-1400-orang-hilang-rp-74-triliun"
+    },
+    {
+     "label": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026"
+    }
+   ],
+   "why_it_matters": "A video call from a friend's face can be fake, a scam method that could reach anyone.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia related headlines, 29 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "South Korea's National Intelligence Service said North Korea stole a record amount of crypto from overseas firms in 2026, mostly from the Binance hack.",
+   "key_numbers": "9.3 trillion won (US$6.96 billion) · Binance US$6.3 billion = 91% of the NIS total · TRM Labs separately estimates US$7.41 billion (to 7 Dec)",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026"
+    },
+    {
+     "label": "PYMNTS",
+     "url": "https://www.pymnts.com/cybersecurity/2026/south-korea-says-north-korea-stole-record-6-9-billion-in-crypto/"
+    }
+   ],
+   "why_it_matters": "Year-end tally of how much one state reportedly took through hacking.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "Reuters reported that Nvidia's hold on the AI chip market is loosening as buyers consider Google and AMD chips and Jensen Huang faces continuing probes after his return as CEO.",
+   "key_numbers": "Meta agreed to lease most 2027 capacity of Google TPU chips held by Crux AI (one source) · Google's TSMC volumes expected to roughly match Nvidia's next year (two sources) · Nvidia still expects revenue +75% next fiscal year, likely above US$700 billion · some distributors report more order cancellations · congressional probes could last a year or longer",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "BNN Bloomberg (Reuters)",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+    }
+   ],
+   "why_it_matters": "The world's best-known AI chip maker may be losing customers to rivals after its scandal.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "Syndicated by US News, Investing.com, BNN Bloomberg on 29 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "Cloudflare reported a surge in cyberattack incident-response work in December, with attackers using autonomous AI tools against many targets including government agencies.",
+   "key_numbers": "+3,000% incident-response work in December · rise from 1 December",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261229113928-37-798036/ai-makin-ganas-serangan-siber-lompat-3000-di-seluruh-dunia"
+    }
+   ],
+   "why_it_matters": "Helps explain why banks and government services are being hit this holiday season.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNBC Indonesia tech headlines, 29 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "Japan's Digital Agency's My Number Portal-linked breach may have exposed data of about 300,000 people, with several government online services suspended.",
+   "key_numbers": "About 300,000 people · about 9,000 with national ID or bank account numbers possibly exposed · detected 19 Dec · disclosed 25 Dec · restoration targeted next month",
+   "storyline": "cyber-threats-gov",
+   "update_of": "E2111",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia (BleepingComputer)",
+     "url": "https://www.cnnindonesia.com/teknologi/20261229180340-185-1444167/sistem-pemerintah-jepang-diretas-data-300-ribu-orang-diduga-bocor"
+    }
+   ],
+   "why_it_matters": "Even a rich country's digital ID services can be breached and switched off.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "TECH",
+   "event": "Coordinating Minister Airlangga Hartarto, asked about the wave of bank cyberattacks, said every country is being attacked, while Indonesian banks' temporary transfer-limit cuts drew public worry that ITSEC Asia said does not by itself mean a bank was attacked.",
+   "key_numbers": "Holiday limit cuts at about 10 banks, e.g. BCA BI-FAST per transaction Rp250 juta to Rp100 juta (25 Dec-5 Jan) · Bank Kalsel limited digital transactions after a 7 Dec attack",
+   "storyline": "cyber-threats-gov",
+   "update_of": "E2094",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261228183605-37-797879/banyak-bank-kena-serangan-siber-ini-tanggapan-menko-airlangga"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261229141841-37-798116/viral-bank-ramai-ramai-ubah-limit-transaksi-ri-kena-serangan-siber"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/moneter/d-8814321/bank-turunkan-limit-transaksi-sepanjang-libur-nataru-ini-daftarnya"
+    }
+   ],
+   "why_it_matters": "Many customers find their transfer limits cut and wonder whether their money is safe.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNBC Indonesia headline calls the limit changes viral (29 Dec)",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "Dukcapil: full recovery of the last 25 regions and forensic result not yet confirmed; no ransom or attacker disclosed",
+  "Court filings by former OpenAI/Anthropic researchers on safety standards (BusinessWorld, 29 Dec): page could not be fetched, not logged",
+  "No new development found for chip prices, telco-ai-tokens, google-youtube-channels",
+  "Section pages were not reachable through search results, so consumer tech and marketplace headlines may be thin"
+ ]
+}

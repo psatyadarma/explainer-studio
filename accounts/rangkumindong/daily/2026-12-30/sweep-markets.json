@@ -1,0 +1,386 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-30",
+ "checked": [
+  "detikFinance index",
+  "Bisnis ekonomi + terpopuler (stored copy 28 Dec)",
+  "IHSG close 29 Dec",
+  "rupiah",
+  "PIHPS food prices",
+  "rice",
+  "fuel/oil",
+  "2027 rules (tax, excise, UMP, transport)",
+  "OJK",
+  "BEI/MSCI/IPO",
+  "PHK/BUMN/Danantara",
+  "BPS schedule",
+  "storylines: msci-reclassification, rupiah, survival-mode, bumn-penutupan"
+ ],
+ "events": [
+  {
+   "date": "2026-12-29",
+   "category": "ECO",
+   "event": "National PIHPS data showed bird's-eye chilli (cabai rawit merah) jumping to Rp108,250/kg on 29 December from Rp89,700 a day earlier, with chicken eggs at Rp30,450/kg.",
+   "key_numbers": "Cabai rawit merah Rp108.250/kg (28 Dec: Rp89.700) · telur Rp30.450/kg (28 Dec: Rp29.500) · cabai merah keriting Rp95.050/kg · daging sapi I Rp152.450/kg · gula premium Rp20.850/kg · beras medium I Rp16.900/kg",
+   "storyline": "survival-mode",
+   "update_of": "E2131",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5940671/pihps-catat-harga-cabai-rawit-rp108250-kg-telur-ayam-rp30450-kg"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/29/091102/harga-pangan-29-desember-cabai-rawit-merah-tembus-rp108-ribu-bawang-merah-ikut-naik"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/29/320/3262547/harga-cabai-rawit-rp108-250-daging-sapi-rp152-450-per-kg"
+    }
+   ],
+   "why_it_matters": "Kitchen staples spike just before New Year's Eve.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "ECO",
+   "event": "Aprindo said retailers' supply of premium rice has collapsed, while rice millers' association PERPADI urged a large release of state reserves as prices stay above the ceiling.",
+   "key_numbers": "Premium rice service level 47% (2024) → 34% (2025) → 11% (2026), Aprindo · HET premium zone I Rp14.900/kg · premium market price ~Rp16.000/kg (Zulhas) · reserves ~10 juta ton, ~4 juta at Bulog (PERPADI estimate) · GKP up to Rp8.900/kg vs HPP Rp6.500 · government rice aid 30 kg (10 kg x 3 months, Oct-Dec) for desil 1-4",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance (Aprindo)",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818948/beras-premium-langka-di-ritel-modern-pengusaha-kita-anggap-barang-gaib"
+    },
+    {
+     "label": "detikFinance (PERPADI)",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8819064/harga-beras-sulit-turun-meski-ada-panen-raya-kok-bisa"
+    },
+    {
+     "label": "detikFinance (bansos)",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818677/masyarakat-desil-1-4-diguyur-bansos-beras-30-kg"
+    }
+   ],
+   "why_it_matters": "Premium rice is hard to find in stores even as reserves are said to be large.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikFinance index, 29 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "MKT",
+   "event": "The IHSG fell 1.03% to 5,120.60 on 29 December, led by mining and energy stocks, with analysts citing the new PMK 95/2026 mining levy and the weak rupiah; 30 December is the year's last trading day.",
+   "key_numbers": "IHSG 5.120,60 (-1,03%, -53,26 poin) · intraday low ~5.076 · 532 turun, 168 naik · basic materials -3,83%, energy -2,95% · about -40,8% YTD from 8.646,94 · MDKA -6,94%, AMMN -6,72%, ADRO group AADI -6,89%",
+   "storyline": "msci-reclassification",
+   "update_of": "E2130",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8818673/ihsg-ditutup-melemah-1-03-ke-5-120"
+    },
+    {
+     "label": "Media Indonesia",
+     "url": "https://mediaindonesia.com/ekonomi/972432/ihsg-hari-ini-29-desember-2026-melemah-ke-5120"
+    },
+    {
+     "label": "Investing.com",
+     "url": "https://id.investing.com/news/stock-market-news/ihsg-ditutup-turun-103-saham-energi-dan-tambang-turun-hingga-hampir-7-3160619"
+    }
+   ],
+   "why_it_matters": "Indonesia's stock index is ending 2026 down about 40%, hitting savers and pension money.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "MKT",
+   "event": "The rupiah closed at a record weak Rp18,464 per US dollar on 29 December, even as most Asian currencies strengthened.",
+   "key_numbers": "Spot Rp18.464 (-0,04%) vs Rp18.457 previous · dollar index 106,49",
+   "storyline": "rupiah",
+   "update_of": "E2125",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rekor-terlemah-rupiah-spot-turun-004-ke-rp-18464-per-dolar-as-selasa-2912"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/29/320/3262637/rupiah-ditutup-melemah-ke-rp18-464-per-dolar-as"
+    }
+   ],
+   "why_it_matters": "Imports, foreign-currency bills and fuel subsidies get more expensive.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "ECO",
+   "event": "The Finance Ministry issued PMK 98/2026 giving Danantara, its holdings and SOEs 0% final income tax on certain restructuring transactions until the end of 2029.",
+   "key_numbers": "PPh final 0% · berlaku 29 Dec 2026 sampai 31 Dec 2029 · also covers transactions since 1 Jan 2026",
+   "storyline": "bumn-penutupan",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818817/danantara-dapat-kado-pajak-hingga-2029-restrukturisasi-bumn-ini-syaratnya"
+    },
+    {
+     "label": "Demokratis",
+     "url": "https://demokratis.co.id/danantara-fasilitas-pajak-restrukturisasi-bumn"
+    }
+   ],
+   "why_it_matters": "State companies get a tax break while being merged and cleaned up.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "ECO",
+   "event": "Bareskrim Polri said it uncovered gold from illegal mining being smuggled from Bengkayang, West Kalimantan, to Malaysia between 2020 and 2026.",
+   "key_numbers": "About Rp2,7 triliun (article also says Rp2,4 triliun) · ~5 kg per shipment, 2-4 times a month · 16,97 kg seized · 5 suspects, 4 arrested",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818687/penyelundupan-emas-rp-2-7-t-ke-malaysia-terbongkar-begini-modusnya"
+    }
+   ],
+   "why_it_matters": "Illegally mined gold leaving the country means lost state revenue.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "ECO",
+   "event": "Bareskrim Polri said abuse of subsidised diesel and Pertalite caused Bali's earlier fuel shortage and named 10 suspects.",
+   "key_numbers": "10 tersangka · 5 SPBU (4 Denpasar, 1 Karangasem) · nationally 774 reports of BBM/LPG abuse, estimated Rp18 miliar loss (detik headline)",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/energi/d-8818769/terkuak-penyebab-bbm-di-bali-sempat-langka-disedot-alat-berat-speedboat"
+    }
+   ],
+   "why_it_matters": "Explains why residents queued for subsidised fuel.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "ECO",
+   "event": "The National Nutrition Agency (BGN) returned Rp3.11 trillion of unused MBG funds to the state treasury.",
+   "key_numbers": "Rp3,11 triliun returned (21-29 Dec) · cumulative savings and returns Rp67,46 triliun",
+   "storyline": "mbg-food-safety",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8819120/bgn-kembalikan-dana-sisa-belanja-mbg-rp-3-11-triliun-ke-kas-negara"
+    }
+   ],
+   "why_it_matters": "Shows how much of the free-meals budget went unspent in 2026.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "GLB",
+   "event": "Brent crude rose back above US$90 a barrel on 29 December after reported attacks on tankers in the Strait of Hormuz.",
+   "key_numbers": "Brent Feb US$91,02 (+0,97%) · WTI US$81,08 (+1,49%) · March Brent ~US$88,91 (intraday, morning UK time)",
+   "storyline": "survival-mode",
+   "update_of": "E2067",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Invezz",
+     "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+    },
+    {
+     "label": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks"
+    }
+   ],
+   "why_it_matters": "Expensive oil adds pressure on Indonesia's fuel subsidies.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "MKT",
+   "event": "30 December is the last day to buy BBRI shares and still receive its interim dividend, as the exchange closes its trading year.",
+   "key_numbers": "BBRI Rp140/saham, total ~Rp21,09 triliun · cum date 30 Dec · payment 15 Jan 2027 · BMRI Rp129/saham (~Rp12,0 triliun; cum date reported inconsistently)",
+   "storyline": "",
+   "update_of": "E1880",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Kontan Insight",
+     "url": "https://insight.kontan.co.id/news/bbri-bmri-bagikan-dividen-interim-total-rp-331-triliun-cum-date-30-desember-2026"
+    }
+   ],
+   "why_it_matters": "Millions of retail investors hold these two bank stocks.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "Pertamina's January 2027 non-subsidised fuel prices are due on 1 January; the government has not decided on any subsidised fuel price change.",
+   "key_numbers": "Pertalite still Rp10.000/liter · non-subsidised January prices not yet announced",
+   "storyline": "survival-mode",
+   "update_of": "E2128",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8354796/pertamina-masih-hitung-harga-bbm-nonsubsidi-awal-2027"
+    },
+    {
+     "label": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261229/9/2032588/menko-airlangga-belum-ada-keputusan-harga-bbm-subsidi-2027-naik"
+    }
+   ],
+   "why_it_matters": "Fuel prices on New Year's Day affect every driver.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "ECO",
+   "event": "Jakarta's new integrated public transport fare under Pergub 31/2026 takes effect, capping Transjakarta trips including transfers at Rp5,000 (effective 1 January, applied from 2 January because of the Rp1 holiday fare).",
+   "key_numbers": "Transjakarta maks Rp5.000 (3 jam) · integrasi dengan MRT/LRT Jakarta maks Rp10.000 · berlaku 1 Jan 2027, praktis 2 Jan",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "JPNN",
+     "url": "https://www.jpnn.com/news/per-januari-2027-tarif-transjakarta-naik-jadi-rp5000"
+    },
+    {
+     "label": "Radar Tulungagung",
+     "url": "https://radartulungagung.jawapos.com/nasional/2612270031/tarif-transjakarta-2027-berubah-simak-biaya-perjalanan-dan-aturan-gratis-untuk-penumpang"
+    }
+   ],
+   "why_it_matters": "Daily commuters in Jakarta pay a new fare.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "IHSG/rupiah close of 30 Dec (last trading day, BEI closed 31 Dec) not yet available",
+  "Foreign net flow for 29 Dec not reported in opened articles",
+  "CNBC Indonesia section page not surfaced by search",
+  "BPS inflation release date in early January 2027 not confirmed",
+  "BMRI interim cum date: Kontan says 30 Dec, a Bisnis headline says 6 Jan 2027",
+  "Transjakarta previous fare not stated in sources opened",
+  "Liputan6 reports cabai rawit merah Rp117,500 on 29 Dec (different data source, not opened)"
+ ]
+}
