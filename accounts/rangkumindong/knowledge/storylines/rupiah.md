@@ -32,13 +32,20 @@ Status: **ACTIVE** · Category: markets/economy · Started: 20 Oct 2026 · Links
 | 27 Nov 2026 | Reuters: pemerintah "menimbang" kenaikan BBM subsidi 2027 | detikFinance 1 Des |
 | 1 Des 2026 | Bahlil (Menteri ESDM) on BBM subsidi 2027 hike: "Belum kita bahas" | detikFinance 1 Des |
 | 25 Nov 2026 | BI 2027 assumption: rupiah Rp17.800-18.200, BI-Rate 6% | ANTARA; detikFinance (E1155) |
+| 16 Dec 2026 | BI-Rate +25 bp to 6,25% (current level) | Bisnis (E1730) |
+| 28 Dec 2026 (Mon) | Spot close Rp18.457, weakest ever per Kontan (CNBC Indonesia: Rp18.435/18.440) | Kontan (E2125) |
+| 28 Dec 2026 | Prabowo: rupiah "sebentar lagi akan rebound" (no time frame given) | Kontan; CNN Indonesia (E2126) |
+| 28 Dec 2026 | PP 44/2026: SDA exporters may convert up to 100% of DHE SDA to rupiah (was 50%) | Bisnis; CNBC Indonesia (E2127) |
+| 29 Dec 2026 (Tue) | Opens Rp18.480 (Kontan 09:08 WIB); intraday ~18.486-18.488 called weakest ever; close not yet published at 16:15 | Kontan |
 
 ## Videos
 - **20 Oct 2026** "Rupiah Rp18.046: besok BI tahan 5,75% atau naik ke 6%?" (Cahaya, shock number, 12:30) · IG https://www.instagram.com/reel/Des-m-yj_hs/ · YT https://www.youtube.com/watch?v=InOYuXQUm64 · folder `videos/2026-10-20-rupiah-18rb-bi-rate`
 - **28 Nov 2026** "Rupiah rekor terlemah" (PART 2; chapter cut of weekly #6 BAB 3; Pratama, story hook, word subs, format chapter_cut, 51.7 s, 19:00) · Mon 18.203, Thu >18.400 intraday record then 18.364 close, Fri 18.330 · BI-Rate 6,00% since 18 Nov (+25 bp) · 2027 assumption 17.800-18.200 · IG https://www.instagram.com/reel/DgSGQm5AfCS/ · YT https://www.youtube.com/watch?v=VFmoUpxctJY · folder `videos/2026-11-28-rupiah-rekor-sejuta-54-dolar`
-- **3 Des 2026** "Rupiah tembus 18.400: BBM kamu aman sampai kapan?" (PART 3, latest; focus on impact; Pratama, question_reveal, block subs, short 44.6 s, 19:00) · JISDOR Rp18.403 (2 Des) record · Airlangga: no BBM subsidi hike to 31 Des (28 hari) · Reuters: gov't "menimbang" hike 2027 · Bahlil "belum kita bahas" · IG https://www.instagram.com/reel/Dge-Rqchg3y/ · YT https://www.youtube.com/watch?v=WOBfm04h9lc · folder `videos/2026-12-03-rupiah-18400-bbm-sampai-kapan`
+- **3 Des 2026** "Rupiah tembus 18.400: BBM kamu aman sampai kapan?" (PART 3; focus on impact; Pratama, question_reveal, block subs, short 44.6 s, 19:00) · JISDOR Rp18.403 (2 Des) record · Airlangga: no BBM subsidi hike to 31 Des (28 hari) · Reuters: gov't "menimbang" hike 2027 · Bahlil "belum kita bahas" · IG https://www.instagram.com/reel/Dge-Rqchg3y/ · YT https://www.youtube.com/watch?v=WOBfm04h9lc · folder `videos/2026-12-03-rupiah-18400-bbm-sampai-kapan`
+- **29 Dec 2026** "Rupiah rekor terlemah, Presiden: sebentar lagi rebound" (PART 4, latest; Pratama, person_collage, block subs, standard, 85.6 s, 19:00) · close Rp18.457 (28 Dec) · US$100 vs 30 Dec 2025 (Rp16.771) = +Rp168.600 · IG https://www.instagram.com/reel/Dhh66kOSVdW/ · YT https://www.youtube.com/watch?v=69M4Aeh_vHs · folder `videos/2026-12-29-rupiah-18457-presiden-rebound`
 
 ## Upcoming milestones
+- **Next watch:** 29 Dec close (not yet published at 16:15 check); year-end close Thu 31 Dec 2026.
 - **Wed 21 Oct 2026, ~14:00 WIB:** BI RDG decision (hold 5,75% or hike to 6,00%; PAST, BI-Rate is now 6,00% since the 18 Nov +25 bp hike) → follow-up "hasil RDG" video candidate (PART 2), reusing the staircase chart and the Tim A/Tim B framing ("kemarin kalian pilih…").
 - **27–28 Oct 2026:** FOMC (date differs by source; verify).
 - MSCI interim update (date not set) — see msci-reclassification.

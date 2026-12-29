@@ -425,3 +425,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - #71 BI-FAST Nataru "limit transfer turun, jadi berapa?" (question_reveal, block subs, 80.2 s; FC full 2 FIX, t1 reworded to keep the reveal; QA PASS after 3 rounds; producer fixed a −0.45 s word-timing shift from stt.json). 18:00 re-check: BCA notice confirms 25 Des–5 Jan. **18:40 default post worked** → live 19:00 (IG DhfWMaYtIH0, YT yATctjFz4oI).
 - Analyst (14:27, early): TransJakarta 19 h IG 1,265 / 25.9% / hold 50.3%, YT 918; BPJS 67 h IG 131 / 31.6%, YT 2,795. Weekly #10 still 3 YT views at 46 h → asked user to check YouTube Studio.
 - Fetch: 1 provenance refusal (detik KMP Tribuana) re-found on Antara → 0 lost stories. New client_error-only domains (swa.co.id, acehtimes.co.id) not proposed.
+
+### 2026-12-29 (Tue)
+- Sweeps 10/9/5/12 events, merged 32 new. #72 rupiah PART 4 "Presiden: sebentar lagi rebound" (default pick; person_collage, block subs, 85.6 s; FC light 3 FIX + full 3 FIX; QA PASS after 1 round; render split into 3 foreground parts; voice onset fix wrong again, retimed from STT, SUB_LEAD 0.05). 16:15: 29 Dec close not yet published, no change. **18:40 default post worked** → live 19:00 (IG Dhh66kOSVdW · YT 69M4Aeh_vHs).
+- Analyst: BI-FAST 20 h IG 413 / hold 46.2% / 17.7%, YT 58; ARB 68 h IG 703 / 53.6% / 28.8%, YT 751; weekly #10 6 YT views at 70 h (user to check Studio).
+- Fetch: refusals mostly CNN Indonesia provenance; stories re-found elsewhere, no new domains.
