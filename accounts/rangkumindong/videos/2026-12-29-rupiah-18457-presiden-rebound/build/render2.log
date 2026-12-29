@@ -1,0 +1,17 @@
+frame 0/900 (4s)
+frame 60/900 (26s)
+frame 120/900 (51s)
+frame 180/900 (64s)
+frame 240/900 (74s)
+frame 300/900 (86s)
+frame 360/900 (102s)
+frame 420/900 (119s)
+frame 480/900 (137s)
+frame 540/900 (155s)
+frame 600/900 (172s)
+frame 660/900 (190s)
+frame 720/900 (200s)
+frame 780/900 (211s)
+frame 840/900 (224s)
+ffmpeg: this sandbox ran x264 at -preset veryfast -crf 15 instead of -preset medium -crf 18. That's much faster and keeps most of the picture quality, but the file is usually larger.
+done: /home/claude/explainer-studio/accounts/rangkumindong/videos/2026-12-29-rupiah-18457-presiden-rebound/out/part2.mp4 235s

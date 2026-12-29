@@ -1,0 +1,119 @@
+{
+ "direction": "[clear, brisk, calm, neutral, no advice]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "person_collage",
+ "subs": "block",
+ "storyline": "rupiah",
+ "part": 4,
+ "events": [
+  "E2125",
+  "E2126",
+  "E2127",
+  "E1730"
+ ],
+ "title_card": "RUPIAH REKOR TERLEMAH / KATA PRESIDEN: REBOUND",
+ "title_card_chip": "PART 4 · Senin 28 Des · Rp18.457 per dolar",
+ "person": {
+  "name": "Prabowo Subianto",
+  "tag": "Prabowo Subianto · Presiden RI",
+  "asset": "assets/people/prabowo-subianto.png",
+  "credit": "Foto: Ministry of State Secretariat, Public domain, via Wikimedia Commons"
+ },
+ "reveal": "Loop 'Dompet kamu kena apa?' (h2) paid at p1: US$100 on 30 Dec 2025 (Rp16.771, Bisnis/Antara 30 Des 2025) vs now (Rp18.457, Kontan 28 Des 2026) = about Rp169 ribu more (exact 168.600), dollar about +10% (10,05%). Counter only from p1.",
+ "disclaimer": "Bukan ajakan jual/beli valas atau saham",
+ "sensitivity_note": "MEDIUM. Quote the President only with his own words ('sebentar lagi akan rebound. Saya yakin itu.'; Jayapura, 28 Des), attributed. No mocking contrast, no prediction (neither 'rupiah will rebound' nor 'won't'), no claimed cause of the fall. Always name the source of each level (Kontan spot; vendors differ: CNBC/Refinitiv had 28 Des close Rp18.440). 'Rekor' only for the 28 Des close, per Kontan. Today's level is the OPEN (not the close): 'Selasa pagi dibuka Rp18.480' stays true whatever the close is.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[serious, hooking]",
+   "text": "Rupiah rekor terlemah. Kata Presiden: sebentar lagi rebound."
+  },
+  {
+   "id": "h2",
+   "tag": "[curious, to the viewer]",
+   "text": "Dompet kamu kena apa?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear, brisk]",
+   "text": "Senin, 28 Desember, rupiah ditutup Rp18.457 per dolar. Kata Kontan, terlemah sepanjang masa.",
+   "say": "Senin, dua puluh delapan Desember, rupiah ditutup delapan belas ribu empat ratus lima puluh tujuh rupiah per dolar. Kata Kontan, terlemah sepanjang masa."
+  },
+  {
+   "id": "b2",
+   "tag": "[matter-of-fact]",
+   "text": "Selasa pagi? Dibuka lebih lemah lagi: Rp18.480.",
+   "say": "Selasa pagi? Dibuka lebih lemah lagi: delapan belas ribu empat ratus delapan puluh."
+  },
+  {
+   "id": "b3",
+   "tag": "[explaining]",
+   "text": "Senin itu juga, di Jayapura, Presiden Prabowo bilang begini."
+  },
+  {
+   "id": "b4",
+   "tag": "[calm, quoting]",
+   "text": "\"Kelemahan kita masih ada satu, mata uang, tapi itu sebentar lagi akan rebound. Saya yakin itu.\""
+  },
+  {
+   "id": "b5",
+   "tag": "[explaining]",
+   "text": "Alasannya, kata Presiden: kebocoran yang begitu banyak, sekarang sudah ditutup."
+  },
+  {
+   "id": "b6",
+   "tag": "[brisk]",
+   "text": "Lalu, apa yang sudah dilakukan? 16 Desember, BI naikkan bunga acuan jadi 6,25%.",
+   "say": "Lalu, apa yang sudah dilakukan? Enam belas Desember, Be I naikkan bunga acuan jadi enam koma dua lima persen."
+  },
+  {
+   "id": "b7",
+   "tag": "[explaining]",
+   "text": "Pemerintah juga ubah aturan: eksportir sumber daya alam boleh tukar dolar hasil ekspor di rekening khususnya ke rupiah sampai 100%. Sebelumnya, paling banyak 50%.",
+   "say": "Pemerintah juga ubah aturan: eksportir sumber daya alam boleh tukar dolar hasil ekspor di rekening khususnya ke rupiah sampai seratus persen. Sebelumnya, paling banyak lima puluh persen."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning point, careful]",
+   "text": "Tapi ini yang sering kelewat: rekornya dihitung per hari. Dompet kamu ngerasain per tahun."
+  },
+  {
+   "id": "t2",
+   "tag": "[explaining]",
+   "text": "30 Desember tahun lalu, satu dolar Rp16.771.",
+   "say": "Tiga puluh Desember tahun lalu, satu dolar enam belas ribu tujuh ratus tujuh puluh satu rupiah."
+  },
+  {
+   "id": "p1",
+   "tag": "[building, payoff]",
+   "text": "Artinya, beli 100 dolar sekarang sekitar Rp169 ribu lebih mahal. Dolarnya naik sekitar 10%.",
+   "say": "Artinya, beli seratus dolar sekarang sekitar seratus enam puluh sembilan ribu rupiah lebih mahal. Dolarnya naik sekitar sepuluh persen."
+  },
+  {
+   "id": "p2",
+   "tag": "[matter-of-fact]",
+   "text": "Paling kerasa buat yang bayar pakai dolar: kuliah, belanja dari luar negeri, atau liburan."
+  },
+  {
+   "id": "n1",
+   "tag": "[neutral]",
+   "text": "Jadi kapan rebound-nya? Di pidato itu, Presiden tidak menyebut kapan."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Menurutmu, apa yang bisa bikin rupiah kuat lagi? Komen."
+  }
+ ],
+ "hook_note": "Hook-critic PICK A = hooks.md #1 (11/14), used exactly as h1; h2 'Dompet kamu kena apa?' kept (critic: adds the wallet stake). hook_b empty (no B since 9 Nov). person_collage with licensed Prabowo cut-out.",
+ "number_note": "29 Des level is the OPEN: Kontan spot desk 09:08 WIB dibuka Rp18.480 (-0,12%); Antara/Media Indonesia Rp18.478 (09:18), CNN Rp18.481, Suara Rp18.483. Latest before render: Kontan Rp18.486 at 12:02 WIB. b2 stays true whatever the 15:00 WIB close. Only if the close is out before render and Kontan/Bisnis call it a record: b2 -> 'Selasa? Ditutup lebih lemah lagi: RpX. Rekor baru, kata Kontan.'",
+ "factcheck_note": "factcheck.md 29 Dec: FIX 1 (b2 open Rp18.480, Kontan 09:08 WIB), FIX 2 option A (t2 '30 Desember', p1 unchanged), FIX 3 (chart all Kontan, 8 Jun Rp18.188) applied; b4 quote comma restored verbatim (CNN)."
+}
