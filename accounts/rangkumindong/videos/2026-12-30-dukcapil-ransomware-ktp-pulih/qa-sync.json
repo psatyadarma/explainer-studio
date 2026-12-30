@@ -1,0 +1,823 @@
+{
+ "verdict": "PASS",
+ "lead": 0.03,
+ "matched_words": 158,
+ "of_words": 160,
+ "median_offset_s": -0.091,
+ "share_in_window": 0.937,
+ "share_late_over_150ms": 0.0,
+ "worst_lines": [
+  {
+   "line": "b6",
+   "median_offset_s": -0.184
+  },
+  {
+   "line": "h1",
+   "median_offset_s": -0.118
+  },
+  {
+   "line": "b4",
+   "median_offset_s": -0.117
+  },
+  {
+   "line": "b5",
+   "median_offset_s": -0.117
+  },
+  {
+   "line": "b3",
+   "median_offset_s": -0.107
+  }
+ ],
+ "pairs": [
+  {
+   "line": "h1",
+   "word": "Misalnya",
+   "offset": 0.059
+  },
+  {
+   "line": "h1",
+   "word": "Pak",
+   "offset": -0.128
+  },
+  {
+   "line": "h1",
+   "word": "Budi.",
+   "offset": -0.108
+  },
+  {
+   "line": "h1",
+   "word": "Mau",
+   "offset": -0.16
+  },
+  {
+   "line": "h1",
+   "word": "cetak",
+   "offset": -0.088
+  },
+  {
+   "line": "h1",
+   "word": "KTP,",
+   "offset": -0.101
+  },
+  {
+   "line": "h1",
+   "word": "sistemnya",
+   "offset": -0.268
+  },
+  {
+   "line": "h1",
+   "word": "mati.",
+   "offset": -0.128
+  },
+  {
+   "line": "h2",
+   "word": "Daerahmu",
+   "offset": -0.025
+  },
+  {
+   "line": "h2",
+   "word": "sudah",
+   "offset": -0.098
+  },
+  {
+   "line": "h2",
+   "word": "normal",
+   "offset": -0.104
+  },
+  {
+   "line": "h2",
+   "word": "lagi?",
+   "offset": -0.094
+  },
+  {
+   "line": "rd",
+   "word": "dong!",
+   "offset": -0.068
+  },
+  {
+   "line": "b1",
+   "word": "Jadi",
+   "offset": -0.097
+  },
+  {
+   "line": "b1",
+   "word": "gini.",
+   "offset": -0.077
+  },
+  {
+   "line": "b1",
+   "word": "Sejak",
+   "offset": -0.189
+  },
+  {
+   "line": "b1",
+   "word": "Kamis,",
+   "offset": -0.047
+  },
+  {
+   "line": "b1",
+   "word": "24",
+   "offset": -0.027
+  },
+  {
+   "line": "b1",
+   "word": "Desember,",
+   "offset": -0.007
+  },
+  {
+   "line": "b1",
+   "word": "server",
+   "offset": -0.247
+  },
+  {
+   "line": "b1",
+   "word": "Dukcapil",
+   "offset": -0.107
+  },
+  {
+   "line": "b1",
+   "word": "kena",
+   "offset": -0.087
+  },
+  {
+   "line": "b1",
+   "word": "ransomware.",
+   "offset": -0.07
+  },
+  {
+   "line": "b2",
+   "word": "Ransomware",
+   "offset": 0.137
+  },
+  {
+   "line": "b2",
+   "word": "itu",
+   "offset": -0.107
+  },
+  {
+   "line": "b2",
+   "word": "program",
+   "offset": -0.167
+  },
+  {
+   "line": "b2",
+   "word": "jahat",
+   "offset": -0.087
+  },
+  {
+   "line": "b2",
+   "word": "yang",
+   "offset": -0.091
+  },
+  {
+   "line": "b2",
+   "word": "mengunci",
+   "offset": -0.115
+  },
+  {
+   "line": "b2",
+   "word": "data,",
+   "offset": -0.047
+  },
+  {
+   "line": "b2",
+   "word": "biasanya",
+   "offset": -0.103
+  },
+  {
+   "line": "b2",
+   "word": "buat",
+   "offset": -0.114
+  },
+  {
+   "line": "b2",
+   "word": "minta",
+   "offset": -0.095
+  },
+  {
+   "line": "b2",
+   "word": "tebusan.",
+   "offset": -0.054
+  },
+  {
+   "line": "b3",
+   "word": "Yang",
+   "offset": 0.043
+  },
+  {
+   "line": "b3",
+   "word": "kena,",
+   "offset": -0.097
+  },
+  {
+   "line": "b3",
+   "word": "kata",
+   "offset": -0.109
+  },
+  {
+   "line": "b3",
+   "word": "Kemendagri:",
+   "offset": -0.077
+  },
+  {
+   "line": "b3",
+   "word": "server",
+   "offset": -0.036
+  },
+  {
+   "line": "b3",
+   "word": "lama",
+   "offset": -0.107
+  },
+  {
+   "line": "b3",
+   "word": "di",
+   "offset": -0.12
+  },
+  {
+   "line": "b3",
+   "word": "sejumlah",
+   "offset": -0.114
+  },
+  {
+   "line": "b3",
+   "word": "Dinas",
+   "offset": -0.067
+  },
+  {
+   "line": "b3",
+   "word": "Dukcapil",
+   "offset": -0.127
+  },
+  {
+   "line": "b3",
+   "word": "daerah,",
+   "offset": -0.094
+  },
+  {
+   "line": "b3",
+   "word": "plus",
+   "offset": -0.065
+  },
+  {
+   "line": "b3",
+   "word": "server",
+   "offset": -0.111
+  },
+  {
+   "line": "b3",
+   "word": "pendukung",
+   "offset": -0.109
+  },
+  {
+   "line": "b3",
+   "word": "di",
+   "offset": -0.124
+  },
+  {
+   "line": "b3",
+   "word": "pusat",
+   "offset": -0.077
+  },
+  {
+   "line": "b3",
+   "word": "data.",
+   "offset": -0.117
+  },
+  {
+   "line": "b4",
+   "word": "Akibatnya,",
+   "offset": 0.02
+  },
+  {
+   "line": "b4",
+   "word": "layanan",
+   "offset": -0.247
+  },
+  {
+   "line": "b4",
+   "word": "KTP",
+   "offset": -0.117
+  },
+  {
+   "line": "b4",
+   "word": "elektronik,",
+   "offset": -0.066
+  },
+  {
+   "line": "b4",
+   "word": "Kartu",
+   "offset": -0.137
+  },
+  {
+   "line": "b4",
+   "word": "Keluarga,",
+   "offset": -0.127
+  },
+  {
+   "line": "b4",
+   "word": "KIA,",
+   "offset": -0.087
+  },
+  {
+   "line": "b4",
+   "word": "sampai",
+   "offset": -0.063
+  },
+  {
+   "line": "b4",
+   "word": "akta",
+   "offset": -0.14
+  },
+  {
+   "line": "b4",
+   "word": "sempat",
+   "offset": -0.119
+  },
+  {
+   "line": "b4",
+   "word": "terganggu.",
+   "offset": -0.017
+  },
+  {
+   "line": "b5",
+   "word": "Pemulihannya",
+   "offset": 0.029
+  },
+  {
+   "line": "b5",
+   "word": "bertahap.",
+   "offset": -0.069
+  },
+  {
+   "line": "b5",
+   "word": "Senin",
+   "offset": -0.169
+  },
+  {
+   "line": "b5",
+   "word": "malam,",
+   "offset": -0.077
+  },
+  {
+   "line": "b5",
+   "word": "baru",
+   "offset": -0.093
+  },
+  {
+   "line": "b5",
+   "word": "390",
+   "offset": -0.457
+  },
+  {
+   "line": "b5",
+   "word": "dari",
+   "offset": -0.241
+  },
+  {
+   "line": "b5",
+   "word": "514",
+   "offset": -0.297
+  },
+  {
+   "line": "b5",
+   "word": "kabupaten",
+   "offset": -0.137
+  },
+  {
+   "line": "b5",
+   "word": "dan",
+   "offset": -0.117
+  },
+  {
+   "line": "b5",
+   "word": "kota.",
+   "offset": -0.097
+  },
+  {
+   "line": "b6",
+   "word": "Selasa",
+   "offset": -0.011
+  },
+  {
+   "line": "b6",
+   "word": "siang,",
+   "offset": -0.081
+  },
+  {
+   "line": "b6",
+   "word": "476.",
+   "offset": -0.574
+  },
+  {
+   "line": "b6",
+   "word": "Selasa",
+   "offset": -0.179
+  },
+  {
+   "line": "b6",
+   "word": "sore,",
+   "offset": -0.091
+  },
+  {
+   "line": "b6",
+   "word": "489.",
+   "offset": -0.364
+  },
+  {
+   "line": "b6",
+   "word": "Sekitar",
+   "offset": -0.189
+  },
+  {
+   "line": "b6",
+   "word": "95%.",
+   "offset": -0.451
+  },
+  {
+   "line": "t1",
+   "word": "Tapi",
+   "offset": -0.093
+  },
+  {
+   "line": "t1",
+   "word": "ini",
+   "offset": -0.153
+  },
+  {
+   "line": "t1",
+   "word": "yang",
+   "offset": -0.121
+  },
+  {
+   "line": "t1",
+   "word": "sering",
+   "offset": -0.113
+  },
+  {
+   "line": "t1",
+   "word": "kelewat:",
+   "offset": -0.08
+  },
+  {
+   "line": "t1",
+   "word": "95%",
+   "offset": -0.083
+  },
+  {
+   "line": "t1",
+   "word": "itu",
+   "offset": 0.027
+  },
+  {
+   "line": "t1",
+   "word": "hitungan",
+   "offset": -0.103
+  },
+  {
+   "line": "t1",
+   "word": "daerah.",
+   "offset": -0.063
+  },
+  {
+   "line": "t1",
+   "word": "Masih",
+   "offset": -0.179
+  },
+  {
+   "line": "t1",
+   "word": "ada",
+   "offset": -0.093
+  },
+  {
+   "line": "t1",
+   "word": "25",
+   "offset": -0.093
+  },
+  {
+   "line": "t1",
+   "word": "kabupaten",
+   "offset": -0.093
+  },
+  {
+   "line": "t1",
+   "word": "dan",
+   "offset": -0.053
+  },
+  {
+   "line": "t1",
+   "word": "kota",
+   "offset": -0.053
+  },
+  {
+   "line": "t1",
+   "word": "yang",
+   "offset": -0.101
+  },
+  {
+   "line": "t1",
+   "word": "dipulihkan.",
+   "offset": -0.053
+  },
+  {
+   "line": "t2",
+   "word": "Kalau",
+   "offset": 0.027
+  },
+  {
+   "line": "t2",
+   "word": "mau",
+   "offset": -0.083
+  },
+  {
+   "line": "t2",
+   "word": "urus",
+   "offset": -0.076
+  },
+  {
+   "line": "t2",
+   "word": "dokumen,",
+   "offset": -0.083
+  },
+  {
+   "line": "t2",
+   "word": "cek",
+   "offset": -0.103
+  },
+  {
+   "line": "t2",
+   "word": "dulu",
+   "offset": -0.083
+  },
+  {
+   "line": "t2",
+   "word": "ke",
+   "offset": -0.11
+  },
+  {
+   "line": "t2",
+   "word": "Dinas",
+   "offset": -0.063
+  },
+  {
+   "line": "t2",
+   "word": "Dukcapil",
+   "offset": -0.083
+  },
+  {
+   "line": "t2",
+   "word": "setempat,",
+   "offset": -0.103
+  },
+  {
+   "line": "t2",
+   "word": "atau",
+   "offset": -0.107
+  },
+  {
+   "line": "t2",
+   "word": "telepon",
+   "offset": -0.095
+  },
+  {
+   "line": "t2",
+   "word": "Halo",
+   "offset": -0.075
+  },
+  {
+   "line": "t2",
+   "word": "Dukcapil",
+   "offset": -0.083
+  },
+  {
+   "line": "t2",
+   "word": "di",
+   "offset": -0.09
+  },
+  {
+   "line": "t2",
+   "word": "168.",
+   "offset": -0.095
+  },
+  {
+   "line": "d1",
+   "word": "Data",
+   "offset": -0.045
+  },
+  {
+   "line": "d1",
+   "word": "kita",
+   "offset": -0.061
+  },
+  {
+   "line": "d1",
+   "word": "bocor",
+   "offset": -0.113
+  },
+  {
+   "line": "d1",
+   "word": "Kata",
+   "offset": -0.159
+  },
+  {
+   "line": "d1",
+   "word": "Dirjen",
+   "offset": -0.083
+  },
+  {
+   "line": "d1",
+   "word": "Dukcapil,",
+   "offset": -0.043
+  },
+  {
+   "line": "d1",
+   "word": "dari",
+   "offset": -0.071
+  },
+  {
+   "line": "d1",
+   "word": "analisis",
+   "offset": -0.095
+  },
+  {
+   "line": "d1",
+   "word": "awal",
+   "offset": -0.07
+  },
+  {
+   "line": "d1",
+   "word": "log,",
+   "offset": -0.063
+  },
+  {
+   "line": "d1",
+   "word": "belum",
+   "offset": -0.073
+  },
+  {
+   "line": "d1",
+   "word": "ada",
+   "offset": -0.113
+  },
+  {
+   "line": "d1",
+   "word": "indikasi",
+   "offset": -0.073
+  },
+  {
+   "line": "d1",
+   "word": "kebocoran.",
+   "offset": -0.06
+  },
+  {
+   "line": "d2",
+   "word": "Tapi",
+   "offset": 0.026
+  },
+  {
+   "line": "d2",
+   "word": "pemeriksaan",
+   "offset": -0.094
+  },
+  {
+   "line": "d2",
+   "word": "forensik",
+   "offset": -0.086
+  },
+  {
+   "line": "d2",
+   "word": "bareng",
+   "offset": -0.07
+  },
+  {
+   "line": "d2",
+   "word": "BSSN",
+   "offset": -0.114
+  },
+  {
+   "line": "d2",
+   "word": "masih",
+   "offset": -0.141
+  },
+  {
+   "line": "d2",
+   "word": "jalan.",
+   "offset": -0.073
+  },
+  {
+   "line": "d2",
+   "word": "Siapa",
+   "offset": -0.159
+  },
+  {
+   "line": "d2",
+   "word": "pelakunya,",
+   "offset": -0.094
+  },
+  {
+   "line": "d2",
+   "word": "belum",
+   "offset": -0.027
+  },
+  {
+   "line": "d2",
+   "word": "diumumkan.",
+   "offset": -0.067
+  },
+  {
+   "line": "n1",
+   "word": "Untuk",
+   "offset": 0.048
+  },
+  {
+   "line": "n1",
+   "word": "25",
+   "offset": -0.082
+  },
+  {
+   "line": "n1",
+   "word": "daerah",
+   "offset": -0.069
+  },
+  {
+   "line": "n1",
+   "word": "sisanya,",
+   "offset": -0.022
+  },
+  {
+   "line": "n1",
+   "word": "kata",
+   "offset": -0.054
+  },
+  {
+   "line": "n1",
+   "word": "Dirjen:",
+   "offset": -0.042
+  },
+  {
+   "line": "n1",
+   "word": "\"segera",
+   "offset": -0.155
+  },
+  {
+   "line": "n1",
+   "word": "pulih",
+   "offset": -0.082
+  },
+  {
+   "line": "n1",
+   "word": "semua.\"",
+   "offset": -0.029
+  },
+  {
+   "line": "cta",
+   "word": "Kamu",
+   "offset": 0.08
+  },
+  {
+   "line": "cta",
+   "word": "pernah",
+   "offset": -0.06
+  },
+  {
+   "line": "cta",
+   "word": "urus",
+   "offset": -0.067
+  },
+  {
+   "line": "cta",
+   "word": "dokumen",
+   "offset": -0.06
+  },
+  {
+   "line": "cta",
+   "word": "pas",
+   "offset": -0.1
+  },
+  {
+   "line": "cta",
+   "word": "sistemnya",
+   "offset": -0.054
+  },
+  {
+   "line": "cta",
+   "word": "down?",
+   "offset": -0.096
+  },
+  {
+   "line": "cta",
+   "word": "Ceritain",
+   "offset": -0.139
+  },
+  {
+   "line": "cta",
+   "word": "di",
+   "offset": -0.033
+  },
+  {
+   "line": "cta",
+   "word": "komen.",
+   "offset": -0.013
+  }
+ ]
+}

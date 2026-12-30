@@ -87,15 +87,21 @@ def main():
                     if lo <= hrs <= hi:
                         have.add((r["folder"], r["platform"], str(h)))
         now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
-        gaps = []
+        # Only warn about gaps from the last few days: the user can still fix those (computer/Chrome on).
+        # Older gaps can't be backfilled, so the user asked (30 Dec) not to be warned about them again.
+        gaps, old = [], 0
         for r in csv.DictReader(open(kn / "covered.csv")):
             if r["kind"] != "video" or r["status"] != "posted":
                 continue
             age = (now.date() - dt.date.fromisoformat(r["date"])).days
             for h in (24, 72):
                 if age >= h // 24 + 1 and (r["folder"], "instagram", str(h)) not in have:
-                    gaps.append(f"{r['date']} {h}h")
-        warn(f"Instagram metrics missing for {', '.join(gaps)} — the computer/Chrome may have been off or signed out") if gaps else ok("Instagram metrics up to date")
+                    if age <= h // 24 + 2:
+                        gaps.append(f"{r['date']} {h}h")
+                    else:
+                        old += 1
+        note = f" ({old} older gaps can't be backfilled; not reported)" if old else ""
+        warn(f"Instagram metrics missing for {', '.join(gaps)} — the computer/Chrome may have been off or signed out last night") if gaps else ok("Instagram metrics up to date" + note)
     except Exception as e:
         warn(f"metrics check failed: {e}")
 

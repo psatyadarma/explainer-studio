@@ -1,0 +1,107 @@
+{
+ "direction": "[clear, warm, calm, neutral, no alarm]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "story",
+ "subs": "block",
+ "storyline": "cyber-threats-gov",
+ "part": null,
+ "events": [
+  "E2181"
+ ],
+ "title_card": "SISTEM KTP MATI / DAERAHMU UDAH NORMAL?",
+ "title_card_chip": "ILUSTRASI · sejak Kamis 24 Des",
+ "reveal": "Loop 'Daerahmu sudah normal lagi?' (h2) paid at t1-t2: 95% is a count of kab/kota, 25 are still being restored; how to check (Dinas Dukcapil setempat / Halo Dukcapil 168).",
+ "sensitivity_note": "HIGH. Perpetrator and forensic result NOT announced: say so (d2). No 'hacker', no 'dibobol', no 'data bocor/aman' as our claim; the leak statement is attributed to Dirjen Dukcapil and qualified ('analisis awal log', 'belum ada indikasi'). Ransomware definition (b2) is generic, not a claim about a ransom in this case. Pak Budi is fictional, labelled 'misalnya' + ILUSTRASI chip.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[story, calm, mid-scene]",
+   "text": "Misalnya Pak Budi. Mau cetak KTP, sistemnya mati.",
+   "say": "Misalnya Pak Budi. Mau cetak Ka Te Pe, sistemnya mati."
+  },
+  {
+   "id": "h2",
+   "tag": "[curious, to the viewer]",
+   "text": "Daerahmu sudah normal lagi?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear, brisk]",
+   "text": "Jadi gini. Sejak Kamis, 24 Desember, server Dukcapil kena ransomware.",
+   "say": "Jadi gini. Sejak Kamis, dua puluh empat Desember, server Dukcapil kena ransomwer."
+  },
+  {
+   "id": "b2",
+   "tag": "[explaining]",
+   "text": "Ransomware itu program jahat yang mengunci data, biasanya buat minta tebusan.",
+   "say": "Ransomwer itu program jahat yang mengunci data, biasanya buat minta tebusan."
+  },
+  {
+   "id": "b3",
+   "tag": "[matter-of-fact]",
+   "text": "Yang kena, kata Kemendagri: server lama di sejumlah Dinas Dukcapil daerah, plus server pendukung di pusat data."
+  },
+  {
+   "id": "b4",
+   "tag": "[explaining]",
+   "text": "Akibatnya, layanan KTP elektronik, Kartu Keluarga, KIA, sampai akta sempat terganggu.",
+   "say": "Akibatnya, layanan Ka Te Pe elektronik, Kartu Keluarga, Ka I A, sampai akta sempat terganggu."
+  },
+  {
+   "id": "b5",
+   "tag": "[brisk, building]",
+   "text": "Pemulihannya bertahap. Senin malam, baru 390 dari 514 kabupaten dan kota.",
+   "say": "Pemulihannya bertahap. Senin malam, baru tiga ratus sembilan puluh dari lima ratus empat belas kabupaten dan kota."
+  },
+  {
+   "id": "b6",
+   "tag": "[building]",
+   "text": "Selasa siang, 476. Selasa sore, 489. Sekitar 95%.",
+   "say": "Selasa siang, empat ratus tujuh puluh enam. Selasa sore, empat ratus delapan puluh sembilan. Sekitar sembilan puluh lima persen."
+  },
+  {
+   "id": "t1",
+   "tag": "[turning point, careful]",
+   "text": "Tapi ini yang sering kelewat: 95% itu hitungan daerah. Masih ada 25 kabupaten dan kota yang dipulihkan.",
+   "say": "Tapi ini yang sering kelewat: sembilan puluh lima persen itu hitungan daerah. Masih ada dua puluh lima kabupaten dan kota yang dipulihkan."
+  },
+  {
+   "id": "t2",
+   "tag": "[helpful, clear]",
+   "text": "Kalau mau urus dokumen, cek dulu ke Dinas Dukcapil setempat, atau telepon Halo Dukcapil di 168.",
+   "say": "Kalau mau urus dokumen, cek dulu ke Dinas Dukcapil setempat, atau telepon Halo Dukcapil di satu enam delapan."
+  },
+  {
+   "id": "d1",
+   "tag": "[neutral, attributing]",
+   "text": "Data kita bocor nggak? Kata Dirjen Dukcapil, dari analisis awal log, belum ada indikasi kebocoran."
+  },
+  {
+   "id": "d2",
+   "tag": "[neutral]",
+   "text": "Tapi pemeriksaan forensik bareng BSSN masih jalan. Siapa pelakunya, belum diumumkan.",
+   "say": "Tapi pemeriksaan forensik bareng, Be Es Es En, masih jalan. Siapa pelakunya, belum diumumkan."
+  },
+  {
+   "id": "n1",
+   "tag": "[calm, quoting]",
+   "text": "Untuk 25 daerah sisanya, kata Dirjen: \"segera pulih semua.\"",
+   "say": "Untuk dua puluh lima daerah sisanya, kata Dirjen: segera pulih semua."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Kamu pernah urus dokumen pas sistemnya down? Ceritain di komen."
+  }
+ ],
+ "hook_note": "Hook-critic PICK A (hooks-review.md) = hooks.md #1, used exactly as h1+h2. hook_b empty (no B since 9 Nov). ILUSTRASI chip kept.",
+ "number_note": "Fresh search 30 Des pagi: latest official figure still 489/514 (95,14%) per 29 Des 16.00 WIB (Metro TV, Dirjen Teguh Setyabudi; gawoh 30 Des 07.05 repeats it). Progression used: 390/514 (75,9%) Senin 28 Des malam (Bisnis 19.30 WIB; JawaPos 19.20 WIB, so no minute on screen) -> 476 (92,61%) Selasa 29 Des 12.30 WIB (CNBC) -> 489 Selasa 16.00 WIB (Metro TV). Re-check before render: if a newer count is out, update b6/t1/n1 (and the 25), or if all 514 are restored, t1 -> 'Per <time>, semua 514 sudah pulih, kata Dukcapil.' and drop n1."
+}
