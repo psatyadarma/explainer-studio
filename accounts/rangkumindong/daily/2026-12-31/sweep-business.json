@@ -1,0 +1,251 @@
+{
+ "area": "business",
+ "run_date": "2026-12-31",
+ "checked": [
+  "cnbcindonesia.com homepage (stored copy 30 Dec 00:43 UTC)",
+  "teknologi.bisnis.com AI & Cyber Security and Apps pages",
+  "detikInet, Katadata, CNN Indonesia teknologi, DailySocial (search only; DailySocial not surfaced)",
+  "watch list found: cyberattacks, data privacy, child protection rule, AI/chips, car prices",
+  "storylines searched: cyber-threats-gov, chip-ram-prices, anthropic-ipo, nvidia-huang-probe, telco-ai-tokens, google-youtube-channels, crypto-hacks, online-scams",
+  "ojol delivery tariff rule",
+  "GoTo/Grab/Shopee/TikTok Shop",
+  "e-commerce seller rules from 1 Jan 2027",
+  "Telco Nataru, Coretax"
+ ],
+ "events": [
+  {
+   "date": "2026-12-30",
+   "category": "TECH",
+   "event": "Kemendagri said civil-registry (Adminduk) services disrupted by the 24 December ransomware attack were restored in all regions, with no indication of a data leak so far, while digital forensics with BSSN continues.",
+   "key_numbers": "Restored as of 30 Dec 18:18 WIB: 38 provinces, 514/514 kabupaten/kota (100%) · attack 24 Dec · gradual recovery from 27 Dec · more than 6,700 KTP-el printed on 30 Dec",
+   "storyline": "cyber-threats-gov",
+   "update_of": "E2181",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8820756/layanan-adminduk-pulih-100-kemendagri-pastikan-tak-ada-kebocoran-data"
+    }
+   ],
+   "why_it_matters": "KTP and family-card services are back after the hack, though the forensic result is still pending.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "Anthropic apologised for a hidden test in Claude Desktop that collected device identifiers from some personal accounts, and said it ended the test, deleted the data and removed the code.",
+   "key_numbers": "Test 15-27 Dec 2026 · under 10% of Free, Pro, Max and Ultra accounts · collected machine ID, hardware serial numbers, TPM public key, specs, VPN/proxy use, time zone and country · Anthropic says chats and documents were not read",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/teknologi/20261230153522-192-1444497/langkahi-privasi-pengguna-claude-diam-diam-kumpulkan-data-perangkat"
+    },
+    {
+     "label": "Privacy Guides",
+     "url": "https://www.privacyguides.org/news/2026/12/30/anthropic-admits-it-collected-device-data-through-claude-desktop/"
+    }
+   ],
+   "why_it_matters": "AI apps on your laptop can read more about your device than you expect; users are asked to update.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "Covered by several tech outlets on 29-30 Dec",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "TECH",
+   "event": "Sony notified PlayStation users of a privacy policy change that lets it use personal data to develop AI tools, effective since 29 September, with no opt-out found by reporters.",
+   "key_numbers": "Notices sent about 26 Dec · effective 29 Sep 2026 (about 3 months earlier) · data listed includes IP address, devices, gameplay, voice and text messages, support calls and recordings",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "PC Gamer",
+     "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261230130321-37-798411/pengumuman-penting-buat-pengguna-playstation-ini-kebijakan-baru-sony"
+    }
+   ],
+   "why_it_matters": "Indonesian PlayStation owners may be covered by the global policy (not confirmed for Indonesia).",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by PC Gamer, Kotaku, TechSpot, CNBC Indonesia 29-30 Dec",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "Government Communication Agency head Syahganda Nainggolan said President Prabowo asked him to gather Komdigi, BSSN and others to plan early prevention of cyberattacks.",
+   "key_numbers": "No figures or deadline announced · OJK cited 24-hour duty teams and Indonesia Anti-Scam Centre hotline 157",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5941250/prabowo-minta-bakom-bssn-komdigi-pikirkan-cara-cegah-serangan-siber"
+    },
+    {
+     "label": "kumparan",
+     "url": "https://kumparan.com/habib-allbi-ferdian/presiden-prabowo-perintahkan-bssn-hingga-komdigi-siapkan-strategi-tangkal-serangan-siber-di-ri-28qtNzHhfWP"
+    }
+   ],
+   "why_it_matters": "Shows the bank and government hacks have reached the President's agenda.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "TECH",
+   "event": "Komdigi data show 308 products, services and features from private platforms complied with the PP TUNAS child online protection rule as of December 2026.",
+   "key_numbers": "308 products/services/features · 118 private PSE · about 28 million children reported protected · PP 17/2025",
+   "storyline": "social-media-age-limit",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bisnis",
+     "url": "https://teknologi.bisnis.com/read/20261230/101/2032910/komdigi-catat-28-juta-anak-terlindungi-308-plf-patuhi-pp-tunas"
+    }
+   ],
+   "why_it_matters": "Parents can see how far the under-age platform rules have been applied.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "BIZ",
+   "event": "An ITB automotive observer told JawaPos that car prices in Indonesia could rise by up to 10% in 2027 because of the weak rupiah and costlier components including chips.",
+   "key_numbers": "Up to +10% in 2027 (projection) · 70-80% of car purchases on credit · BI Rate 6.25% · car sales +19.2% through November 2026 · 2027 market projected 930,000-970,000 units · EV TKDN 40% to 60% in 2027",
+   "storyline": "chip-ram-prices",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/otomotif/2612300402/rupiah-melemah-dan-bunga-kredit-tinggi-harga-mobil-berpotensi-naik-10-persen-pada-2027?page=all"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://industri.kontan.co.id/news/rupiah-melemah-harga-mobil-2027-berpotensi-naik-3-10"
+    }
+   ],
+   "why_it_matters": "Anyone planning to buy a car in 2027 may pay more, in price and in instalments.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "TECH",
+   "event": "CNBC Indonesia, citing anonymous sources, reported that major Chinese banks are raising cybersecurity budgets amid AI-driven attacks.",
+   "key_numbers": "ICBC, Agricultural Bank of China, China Construction Bank: +10-15% · one joint-stock bank reportedly +50% or more · one state bank spent 10 million yuan (about Rp27.5 billion) fixing an attack",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261230064108-37-798248/bank-diserang-ai-habis-habisan-china-genjot-belanja-keamanan"
+    }
+   ],
+   "why_it_matters": "Banks abroad are also spending more against AI-assisted hacks.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "TECH",
+   "event": "The Guardian, as cited by CNBC Indonesia, reported that US export limits and cancelled orders have created a secondary market for surplus Nvidia GPUs.",
+   "key_numbers": "About US$1 billion a year in secondary transactions (investor estimate) · some entities hold US$25-50 billion of chips they may need to sell",
+   "storyline": "chip-ram-prices",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261230084249-37-798291/makelar-panen-duit-gara-gara-amerika-blokir-china"
+    }
+   ],
+   "why_it_matters": "Surplus AI chips used as loan collateral could become a financial risk.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "No new development found for ojol implementing rules (due 31 Dec), telco-ai-tokens, google-youtube-channels, HP price rise",
+  "Anthropic shares: no dated 30 Dec price move confirmed",
+  "Some fetched pages were stored copies from 29-30 Dec; 31 Dec headlines may be missing",
+  "No marketplace or startup news confirmed for 30-31 Dec"
+ ]
+}

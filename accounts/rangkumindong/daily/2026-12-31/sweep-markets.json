@@ -1,0 +1,311 @@
+{
+ "area": "markets",
+ "run_date": "2026-12-31",
+ "checked": [
+  "detikFinance indeks",
+  "IHSG/foreign flow",
+  "rupiah",
+  "OJK",
+  "fuel/electricity prices",
+  "food prices",
+  "APBN",
+  "US tariffs",
+  "oil",
+  "Cuba strikes",
+  "PHK",
+  "storylines: msci-reclassification, rupiah, survival-mode, bumn-penutupan, anthropic-ipo"
+ ],
+ "events": [
+  {
+   "date": "2026-12-30",
+   "category": "MKT",
+   "event": "The IHSG rose 0.60% to 5,151.49 on 30 December, the last trading day of 2026, ending the year about 40% lower; trading resumes on 4 January 2027.",
+   "key_numbers": "IHSG 5,151.49 (+30.89, +0.60%) · -40.42% YTD from 8,646.94 · market cap Rp8,586 T · 2026 foreign net sell Rp103.94 T (Bareksa) vs Rp132.4 T (Kontan), conflicting",
+   "storyline": "msci-reclassification",
+   "update_of": "E2159",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261230173433-18-798538/penampakan-ihsg-akhir-tahun-2026-ditutup-hijau"
+    },
+    {
+     "label": "Bareksa",
+     "url": "https://www.bareksa.com/berita/saham/2026-12-30/ihsg-tutup-2026-di-5151-ini-rapor-lengkap-pasar-modal"
+    },
+    {
+     "label": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/ihsg-ditutup-di-5151-di-akhir-2026-ini-penggeraknya"
+    }
+   ],
+   "why_it_matters": "Stock and mutual fund holders end the year with index value down about four tenths.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "MKT",
+   "event": "Indonesia's capital market ended 2026 with about 35.9 million investors and record average daily stock trading value despite the IHSG's fall.",
+   "key_numbers": "35,921,344 investors (28 Dec), +76.40% (about 15.56 juta added) · average daily value Rp18.89 T, a record · IHSG -40.42% YTD",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Bareksa",
+     "url": "https://www.bareksa.com/berita/saham/2026-12-30/ihsg-tutup-2026-di-5151-ini-rapor-lengkap-pasar-modal"
+    }
+   ],
+   "why_it_matters": "Millions of new investors joined in a year when the index fell heavily.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "MKT",
+   "event": "The rupiah closed at Rp18,489 per US dollar on 30 December, a new record weak close, ending 2026 roughly 10% weaker.",
+   "key_numbers": "Rp18,489/US$ (30 Dec), from Rp18,464 (-0.14%) · about Rp16,700 in early January 2026 · about -10% in 2026 · BI rate 6.25%",
+   "storyline": "rupiah",
+   "update_of": "E2160",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/30/183522/rupiah-terus-melemah-di-akhir-2026"
+    },
+    {
+     "label": "Republika",
+     "url": "https://news.republika.co.id/berita/tqvbxw3330000/rupiah-terperosok-10-persen-di-2026-ini-jurus-bi-dan-jalan-pemulihan"
+    }
+   ],
+   "why_it_matters": "A weaker rupiah raises the price of imports, fuel subsidy costs and overseas spending.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "ECO",
+   "event": "National PIHPS data showed bird's-eye chilli (cabai rawit merah) at Rp109,550/kg on 30 December, ahead of New Year.",
+   "key_numbers": "Cabai rawit merah Rp109,550/kg · telur ayam ras Rp30,800/kg · cabai merah keriting Rp92,250/kg · bawang merah Rp44,650/kg · daging ayam Rp41,500/kg",
+   "storyline": "survival-mode",
+   "update_of": "E2157",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Koran Jakarta",
+     "url": "https://koran-jakarta.com/2026-12-30/harga-cabai-rawit-rp109550kg-telur-ayam-rp30800kg"
+    }
+   ],
+   "why_it_matters": "Kitchen costs are high just as households prepare New Year meals.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "ECO",
+   "event": "Pertamina said any change to Pertalite and Pertamax prices for 2027 is still being coordinated with the government, a day after Airlangga said a rise had not been discussed.",
+   "key_numbers": "Pertalite Rp10,000/litre now · rumoured Rp12,000/litre (unconfirmed) · ICP about US$95/barrel vs APBN 2026 assumption US$70",
+   "storyline": "survival-mode",
+   "update_of": "E2167",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Fin.co.id",
+     "url": "https://news.fin.co.id/2026/12/30/pertamina-buka-suara-soal-harga-bbm-pertalite-naik-di-2027-tunggu-keputusan-pemerintah"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8820002/di-bawah-bayang-bayang-kenaikan-bbm-di-awal-2027"
+    }
+   ],
+   "why_it_matters": "Fuel prices feed directly into transport and food costs.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "The government's freeze on electricity tariffs ends on 31 December 2026, and no announcement of January-March 2027 tariffs was found as of 30 December.",
+   "key_numbers": "Q4 2026 freeze covers 37 customer groups: 13 non-subsidised, 24 subsidised · valid to 31 Dec 2026",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Radar Bojonegoro",
+     "url": "https://radarbojonegoro.jawapos.com/nasional/2612300006/tarif-listrik-tetap-sampai-31-desember-cek-golonganmu-sebelum-januari"
+    }
+   ],
+   "why_it_matters": "Electricity bills for households and businesses depend on the quarterly decision.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 2,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "MKT",
+   "event": "OJK said it completed 32 market manipulation cases in 2026 and imposed Rp2.63 trillion in fines.",
+   "key_numbers": "32 cases · Rp2.63 T fines on 1,110 parties · Rp2.26 T from case examinations on 215 parties · 95 special examinations still ongoing",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8362322/ojk-tuntaskan-32-kasus-manipulasi-pasar-denda-tembus-rp-263-triliun"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/finansial/bursa/6b3489f4c78d1/ojk-jatuhkan-denda-rp-2-63-triliun-pada-2026-bongkar-32-kasus-manipulasi-saham"
+    }
+   ],
+   "why_it_matters": "Stock manipulation hurts retail investors, and this shows the scale of enforcement.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "GLB",
+   "event": "Brent crude fell to US$89.37 a barrel on 29 December despite tanker attacks, though it remained up nearly 50% in 2026.",
+   "key_numbers": "Brent US$89.37 (-0.87%) · WTI US$78.93 (-1.20%) · Brent up nearly 50% and WTI about 40% this year",
+   "storyline": "survival-mode",
+   "update_of": "E2165",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/30/084609/harga-minyak-dunia-turun-ke-89-dolar-as-meski-ada-serangan-di-selat-hormuz"
+    }
+   ],
+   "why_it_matters": "Oil prices drive Indonesia's fuel subsidy bill.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "GLB",
+   "event": "The United States carried out air strikes on military facilities in Havana, Cuba; oil spiked briefly and then closed lower while the dollar gained.",
+   "key_numbers": "Brent US$90.15 (-0.7%) on 28 Dec · WTI US$79.89 (-1.3%) · dollar index about 106.3-106.5 · IHSG -0.30% the same day",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/research/20261228193441-128-797895/dunia-diguncang-serangan-as-ke-kuba-dolar-ngamuk-ri-heboh-konser-bts"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8361435/harga-minyak-merosot-investor-cermati-gejolak-kuba-hingga-timur-tengah"
+    }
+   ],
+   "why_it_matters": "A stronger dollar adds pressure on the rupiah.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2027-01-05",
+   "category": "GLB",
+   "event": "Written comments are due on 5 January 2027 in a US Section 301 investigation that proposes tariffs on Indonesian goods, with hearings from 25 January.",
+   "key_numbers": "Proposed tariff up to 18% (25% mentioned if talks fail), not final · comments due 5 Jan 2027 · hearings from 25 Jan 2027 · exports to US US$30.96 bn in 2025",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8820530/tarif-dagang-ri-as-turun-jadi-18-selamatkan-5-juta-lapangan-kerja"
+    }
+   ],
+   "why_it_matters": "Jobs in textiles, footwear and other export industries are exposed.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "2026 foreign net sell conflicts: Rp103.94 T (Bareksa) vs Rp132.4 T (Kontan); do not use without a primary source.",
+  "UMP 2027 Bali +42.15% looks anomalous; verify against the decree before use (UMP already known as E2062).",
+  "January 2027 electricity tariff and non-subsidised fuel prices may be announced on 31 Dec or 1 Jan; recheck.",
+  "Fetch failures (not logged to blocked-domains.txt per task limits): nasional.kompas.com robots_disallowed, rri.co.id client_error.",
+  "Section pages of CNBC, Bisnis and Antara were not fetched (search returned no current index URL)."
+ ]
+}
