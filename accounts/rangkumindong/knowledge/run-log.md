@@ -430,3 +430,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps 10/9/5/12 events, merged 32 new. #72 rupiah PART 4 "Presiden: sebentar lagi rebound" (default pick; person_collage, block subs, 85.6 s; FC light 3 FIX + full 3 FIX; QA PASS after 1 round; render split into 3 foreground parts; voice onset fix wrong again, retimed from STT, SUB_LEAD 0.05). 16:15: 29 Dec close not yet published, no change. **18:40 default post worked** → live 19:00 (IG Dhh66kOSVdW · YT 69M4Aeh_vHs).
 - Analyst: BI-FAST 20 h IG 413 / hold 46.2% / 17.7%, YT 58; ARB 68 h IG 703 / 53.6% / 28.8%, YT 751; weekly #10 6 YT views at 70 h (user to check Studio).
 - Fetch: refusals mostly CNN Indonesia provenance; stories re-found elsewhere, no new domains.
+
+### 2026-12-30 (Wed)
+- Sweeps: 42 events (41 new). #73 Dukcapil ransomware: default ⭐ pick after an early numberless "ok to post and add to list"; scheduled ~09:15, 17:30 re-check no change, live 19:00 (IG Dhkfw4sOMHj · YT D2lGh1OSTeI).
+- Analyst (19:21): rupiah 24 h IG 171 / hold 73.7% / 35.2%, YT 2,250; TransJakarta 72 h IG 1,303 / 50.2% / 26.0%, YT 1,037.
+- health.py now warns only for IG gaps from the last 1–2 nights (user asked). Politics researcher hit an unanswered permission prompt (later items from search headlines).
