@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* BAB 3 · Libur panjang, siber. No logos (banks, Kemendagri, BSSN, ASTRO): names as text only. Numbers on screen (all spoken):
+     Rp250 juta, Rp100 juta, 5 Januari, 1–3 Januari, 24 Desember, 30 Desember, 514/514, 28 Desember. */
+  .lim { width: 760px; background: #fff; border-radius: 30px; overflow: hidden; }
+  .lim .hd { background: var(--ink); color: #fff; font-weight: 900; font-size: 46px; padding: 16px 30px; letter-spacing: -.5px; }
+  .lim .bd { padding: 24px 30px 28px; display: flex; flex-direction: column; gap: 12px; }
+  .lim .r { font-weight: 900; font-size: 60px; letter-spacing: -2px; white-space: nowrap; }
+  .lim .r small { font-size: 32px; color: var(--slate); letter-spacing: 0; font-weight: 700; }
+  .desk { width: 330px; height: 210px; background: #fff; border-radius: 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+          font-weight: 900; font-size: 50px; letter-spacing: -1px; }
+  .desk .ic { width: 120px; }
+  .pw { width: 560px; background: #fff; border: 6px solid var(--ink); border-radius: 20px; padding: 16px 24px; font-weight: 800; font-size: 44px; display: flex; align-items: center; gap: 16px; }
+  .pw .ic { width: 50px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): last week vs this week -->
+    <div id="aOld" class="abs chip sticker" style="left:560px; top:300px; font-size:52px;">Minggu lalu<small>OJK minta bank siaga selama libur</small></div>
+    <div id="aBank" class="abs sticker-svg" data-s="bank" style="left:560px; top:580px; width:260px;"></div>
+    <div id="aNew" class="abs tag accent sticker" style="left:1330px; top:300px; font-size:54px;">Minggu ini</div>
+    <div id="aLim" class="abs hl" style="left:1330px; top:470px; font-size:96px;">limit transfer <span class="a">turun</span></div>
+    <div id="aArr" class="abs" style="left:1330px; top:640px; width:120px;"><svg viewBox="0 0 120 140"><path d="M60 10 V110 M20 75 L60 120 L100 75" stroke="#FF5A36" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+    <!-- ZONE B (2960): limits -->
+    <div id="bL1" class="abs lim sticker" style="left:2540px; top:440px;">
+      <div class="hd">BCA &amp; BNI · BI-FAST</div>
+      <div class="bd"><div class="r" style="color:var(--slate)"><span style="position:relative; display:inline-block;">Rp250 juta<span class="xline" id="bX"></span></span></div>
+        <div class="r a" id="bNew">Rp100 juta</div><div class="r"><small>sampai</small> 5 Januari</div></div>
+    </div>
+    <div id="bL2" class="abs lim sticker" style="left:3400px; top:440px;">
+      <div class="hd">Mandiri &amp; BTN</div>
+      <div class="bd"><div class="r">batas harian</div><div class="r"><small>gelombang kedua</small></div><div class="r a">1–3 Januari</div></div>
+    </div>
+
+    <!-- ZONE C (4960): BI's request -->
+    <div id="cCal" class="abs cal sticker" style="left:4440px; top:440px;"><div class="top">LATARNYA</div><div class="dd">24</div><div class="mm">Desember</div></div>
+    <div id="cBI" class="abs chip sticker" style="left:5180px; top:290px; font-size:60px;">Bank Indonesia<small>minta industri pembayaran</small></div>
+    <div id="cShield" class="abs sticker-svg" data-s="shield" style="left:5000px; top:560px; width:190px;"></div>
+    <div id="cTxt" class="abs hl" style="left:5420px; top:560px; font-size:64px;">memperkuat<br><span class="a">pengamanan</span></div>
+
+    <!-- ZONE D (6960): limit ≠ attack -->
+    <div id="dHl" class="abs hl" style="left:6960px; top:220px; font-size:90px;">Limit turun <span class="a">≠</span> bank diserang</div>
+    <div id="dNote" class="abs att" style="left:6960px; top:330px; font-size:38px;">belum tentu</div>
+    <div id="dGlobe" class="abs sticker-svg" data-s="globe" style="left:6400px; top:560px; width:230px;"></div>
+    <div id="dName" class="abs chip sticker" style="left:7150px; top:470px; font-size:52px;">Menko Airlangga Hartarto</div>
+    <div id="dQ" class="abs quote" style="left:7150px; top:610px; font-size:50px;">“semua negara sedang <b>mengalami serangan</b>”</div>
+
+    <!-- ZONE E (8960): Dukcapil hit -->
+    <div id="eTag" class="abs tag accent sticker" style="left:8960px; top:150px;">Yang memang kena: Dukcapil</div>
+    <div id="eSrv" class="abs sticker-svg" data-s="server:1" style="left:8420px; top:470px; width:230px;"></div>
+    <div id="eLock" class="abs sticker-svg" data-s="lock" style="left:8560px; top:570px; width:130px;"></div>
+    <div id="eRw" class="abs stampx" style="left:9180px; top:330px; font-size:72px;">RANSOMWARE<small>sejak 24 Desember</small></div>
+    <div id="eKtp" class="abs sticker-svg" data-s="ktp" style="left:9050px; top:590px; width:250px;"></div>
+    <div id="eSvc" class="abs chip sticker" style="left:9480px; top:590px; font-size:42px;">KTP elektronik … akta<small>sempat terganggu</small></div>
+
+    <!-- ZONE F (10960): recovered -->
+    <div id="fDay" class="abs day sticker" style="left:10960px; top:150px;">Rabu, 30 Des · <b>kata Kemendagri</b></div>
+    <div id="fSrv" class="abs sticker-svg" data-s="server" style="left:10420px; top:440px; width:220px;"></div>
+    <div id="fBig" class="abs big" style="left:11160px; top:400px; font-size:220px;">514<span style="color:var(--slate)">/514</span><small>kabupaten &amp; kota, layanan pulih</small></div>
+    <div id="fLeak" class="abs chip sticker" style="left:10960px; top:670px; font-size:46px;">Kebocoran data? <span class="a">Sejauh ini belum ada indikasi</span></div>
+
+    <!-- ZONE G (12960): "Sorry" -->
+    <div id="gBSSN" class="abs tag sticker" style="left:12960px; top:180px;">Kata BSSN, nama ransomware-nya</div>
+    <div id="gName" class="abs hl" style="left:12960px; top:400px; font-size:200px;">“<span class="a">Sorry</span>”</div>
+    <div id="gFor" class="abs att" style="left:12960px; top:600px; font-size:42px;">pemeriksaan forensik masih berjalan</div>
+
+    <!-- ZONE H (14960): ASTRO -->
+    <div id="hPhone" class="abs sticker-svg" style="left:14400px; top:450px; width:220px;"></div>
+    <div id="hDay" class="abs day sticker" style="left:15150px; top:170px;">Kamis · <b>aplikasi belanja ASTRO</b></div>
+    <div id="hAcc" class="abs chip sticker" style="left:15150px; top:330px; font-size:54px;">akses ilegal <span class="a">sejak 28 Desember</span></div>
+    <div id="hData" class="abs chip sticker" style="left:15150px; top:480px; font-size:50px;">sebagian data pelanggan <span class="a">terungkap</span></div>
+    <div id="hPw" class="abs pw" style="left:15150px; top:640px;"><div class="ic" data-s="lock"></div><span id="hPwT">••••••••</span></div>
+
+    <!-- ZONE I (16960): Bakom -->
+    <div id="iWho" class="abs chip sticker" style="left:16960px; top:150px; font-size:52px;">kata Kepala Bakom</div>
+    <div id="iP" class="abs hl" style="left:16960px; top:260px; font-size:60px;">Presiden Prabowo memintanya <span class="a">mengumpulkan</span></div>
+    <div id="iD" class="abs" style="left:16960px; top:450px; display:flex; gap:40px;">
+      <div class="desk sticker" id="iD1"><div class="ic" data-s="phone"></div>Komdigi</div>
+      <div class="desk sticker" id="iD2"><div class="ic" data-s="shield"></div>BSSN</div>
+      <div class="desk sticker" id="iD3"><div class="ic" data-s="bank"></div>lembaga lain</div>
+    </div>
+    <div id="iT" class="abs stampx" style="left:16960px; top:640px; font-size:50px;">Target waktu: belum diumumkan</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>window.CHAPTER = 3;</script>
+<script src="../kit.js"></script>
+<script>
+put('hPhone', S.phone(`<rect x="22" y="40" width="136" height="60" fill="#2E8B57"/><text x="90" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="30" fill="#fff">ASTRO</text>
+  <g fill="#E7E2D6"><rect x="36" y="118" width="50" height="50" rx="8"/><rect x="94" y="118" width="50" height="50" rx="8"/><rect x="36" y="178" width="50" height="50" rx="8"/><rect x="94" y="178" width="50" height="50" rx="8"/></g>
+  <circle cx="90" cy="160" r="50" fill="#FF5A36" stroke="#1B2430" stroke-width="6"/><text x="90" y="182" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="64" fill="#fff">!</text>`));
+const tB = K.at('c2', -0.2), tC = K.at('c3', -0.2), tD = K.at('c4', -0.2), tE = K.at('c5', -0.2), tF = K.at('c6', -0.2), tG = K.at('c7', -0.2), tH = K.at('c8', -0.2), tI = K.at('c9', -0.2);
+const flexKids = ['iD1', 'iD2', 'iD3'];
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 450, z: 1 }, { t: W('c2', 'mandiri') - 0.3, x: 3060, y: 450, z: 1.02, dur: 0.7 },
+    { t: tC, x: 4960, y: 450, z: 1 }, { t: tD, x: 6960, y: 440, z: 1 }, { t: tE, x: 8960, y: 440, z: 1 }, { t: tF, x: 10960, y: 440, z: 1 },
+    { t: tG, x: 12960, y: 420, z: 1 }, { t: tH, x: 14960, y: 440, z: 1 }, { t: tI, x: 16960, y: 450, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  P(t, [['aOld', 2.05, Infinity, -2], ['aBank', 2.2], ['aNew', W('c1', 'minggu', 1), Infinity, 3], ['aLim', W('c1', 'menurunkan')], ['aArr', W('c1', 'limit')]]);
+  $('aArr').style.transform += ` translateY(${10 * Math.sin(t * 5)}px)`;
+  // B
+  P(t, [['bL1', K.at('c2'), Infinity, -2], ['bL2', W('c2', 'mandiri'), Infinity, 2]]);
+  strike('bX', t, W('c2', 'rp100')); $('bNew').style.opacity = K.clamp((t - W('c2', 'rp100')) / 0.2);
+  // C
+  P(t, [['cCal', K.at('c3'), Infinity, -4], ['cBI', W('c3', 'bank')], ['cShield', W('c3', 'memperkuat'), Infinity, -4], ['cTxt', W('c3', 'memperkuat') + 0.1]]);
+  // D
+  P(t, [['dHl', K.at('c4')], ['dNote', W('c4', 'belum'), Infinity, -3], ['dGlobe', W('c4', 'menko')], ['dName', W('c4', 'menko')], ['dQ', W('c4', 'semua')]]);
+  $('dGlobe').style.transform += ` rotate(${t * 12}deg)`;
+  // E
+  P(t, [['eTag', K.at('c5'), Infinity, -2], ['eSrv', W('c5', 'dukcapil')], ['eLock', W('c5', 'ransomware'), Infinity, 8], ['eRw', W('c5', 'ransomware'), Infinity, -4],
+        ['eKtp', W('c5', 'layanan'), Infinity, -5], ['eSvc', W('c5', 'akta')]]);
+  wob('eLock', t, W('c5', 'ransomware') + 0.2, 10, 0.5);
+  // F
+  P(t, [['fDay', K.at('c6'), Infinity, -2], ['fSrv', W('c6', 'pulih'), Infinity], ['fBig', W('c6', '514')], ['fLeak', W('c6', 'kebocoran')]]);
+  // G
+  P(t, [['gBSSN', K.at('c7'), Infinity, -2], ['gName', W('c7', 'sorry')], ['gFor', W('c7', 'pemeriksaan')]]);
+  wob('gName', t, W('c7', 'sorry') + 0.2, 3, 0.6);
+  // H
+  P(t, [['hPhone', K.at('c8'), Infinity, -5], ['hDay', K.at('c8') + 0.1, Infinity, -2], ['hAcc', W('c8', 'akses')], ['hData', W('c8', 'sebagian')], ['hPw', W('c8', 'pengguna')]]);
+  const tp = W('c8', 'ganti'); $('hPwT').textContent = t < tp ? '••••••••' : 'ganti password ' + '•'.repeat(Math.round(6 * K.prog(t, tp, 0.8)));
+  // I
+  P(t, [['iWho', K.at('c9'), Infinity, -2], ['iP', W('c9', 'presiden')], ['iD', W('c9', 'komdigi') - 0.05], ['iT', W('c9', 'target'), Infinity, -3]]);
+  $('iD').style.transform = 'translate(-50%,-50%)';
+  [['iD1', 'komdigi'], ['iD2', 'bssn'], ['iD3', 'lembaga']].forEach(([id, w], i) => { K.pop($(id), t, W('c9', w), Infinity, [-3, 2, -2][i]); $(id).style.transform = $(id).style.transform.replace(/translate\(-50%,\s*-50%\)/, ''); });
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

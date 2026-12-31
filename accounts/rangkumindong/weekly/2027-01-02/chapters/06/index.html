@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* MINGGU DEPAN. Numbers on screen (all spoken): Bab 5, 2–6 Januari, Rp5.000, 3 jam, 40%, 76%, 21 Desember, 35,78 juta, 15,43 juta, 10,56 juta.
+     Disclaimer "Bukan ajakan jual beli saham" on screen with g10. */
+  .chk { display: flex; flex-direction: column; gap: 26px; }
+  .chk .row2 { display: flex; align-items: center; gap: 22px; background: #fff; border-radius: 22px; padding: 18px 30px; font-weight: 800; font-size: 46px; white-space: nowrap;
+               box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.16); transform-origin: 0 50%; }
+  .chk .row2 .ok { width: 54px; height: 54px; border-radius: 50%; background: #2E8B57; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 36px; flex: none; }
+  .chk .row2 .ic { width: 90px; flex: none; }
+  .strip { display: flex; gap: 22px; }
+  .strip .cal { width: 200px; }
+  .strip .cal .dd { font-size: 80px; }
+  .strip .cal.on { box-shadow: 0 0 0 8px var(--accent), 0 18px 26px rgba(27,36,48,.22); }
+  .ev { display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+  .ev .chip { font-size: 50px; text-align: left; }
+  .ev .row { gap: 26px; }
+  .ev .ic { width: 170px; flex: none; }
+  .vsb { display: flex; gap: 60px; align-items: center; }
+  .vsb .col { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .vb { width: 240px; border-radius: 20px 20px 0 0; background: var(--slate); transform-origin: 50% 100%; }
+  .vb.hi { background: var(--accent); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): promises from last week -->
+    <div id="aTag" class="abs tag sticker" style="left:960px; top:150px;">Cek janji minggu lalu</div>
+    <div id="aChk" class="abs chk" style="left:960px; top:430px;">
+      <div class="row2" id="c1"><div class="ok">✓</div><div class="ic" data-s="firework"></div><span>Bundaran HI: <span class="a">kembang api &amp; drone</span></span><div class="ic" data-s="cloud"></div></div>
+      <div class="row2" id="c2"><div class="ok">✓</div><div class="ic" data-s="gavel"></div><span>Vonis Yaqut: <span class="a">KPK tidak banding</span> · Bab 5</span></div>
+    </div>
+    <div id="aRain" class="abs att" style="left:1420px; top:270px; font-size:36px;">di tengah hujan</div>
+
+    <!-- ZONE B (2960): week strip -->
+    <div id="bHl" class="abs hl" style="left:2960px; top:210px; font-size:110px;">Minggu depan. <span class="a">Catat tanggalnya.</span></div>
+    <div id="bStrip" class="abs strip" style="left:2960px; top:520px;">
+      <div class="cal sticker" id="d2"><div class="top">SABTU</div><div class="dd">2</div><div class="mm">Januari</div></div>
+      <div class="cal sticker" id="d3"><div class="top">MINGGU</div><div class="dd">3</div><div class="mm">Januari</div></div>
+      <div class="cal sticker" id="d4"><div class="top">SENIN</div><div class="dd">4</div><div class="mm">Januari</div></div>
+      <div class="cal sticker" id="d5"><div class="top">SELASA</div><div class="dd">5</div><div class="mm">Januari</div></div>
+      <div class="cal sticker" id="d6"><div class="top">RABU</div><div class="dd">6</div><div class="mm">Januari</div></div>
+    </div>
+
+    <!-- ZONE C (4960): Sat 2 -->
+    <div id="eCal2" class="abs cal sticker" style="left:4300px; top:420px;"><div class="top">HARI INI</div><div class="dd">2</div><div class="mm">Sabtu, Januari</div></div>
+    <div id="eBus" class="abs sticker-svg" data-s="bus" style="left:5120px; top:310px; width:460px;"></div>
+    <div id="eTJ" class="abs chip sticker" style="left:5120px; top:520px; font-size:54px;">tarif baru TransJakarta</div>
+    <div id="eP" class="abs ptag" style="left:5120px; top:660px; font-size:64px;">paling mahal Rp5.000<small>untuk tiga jam</small></div>
+
+    <!-- ZONE D (6960): Sun 3 -->
+    <div id="fCal" class="abs cal sticker" style="left:6400px; top:420px;"><div class="top">MINGGU</div><div class="dd">3</div><div class="mm">Januari</div></div>
+    <div id="fCars" class="abs" style="left:7180px; top:360px; display:flex; gap:20px;"><div style="width:220px" data-s="car"></div><div style="width:220px" data-s="car"></div><div style="width:220px" data-s="car"></div></div>
+    <div id="fTxt" class="abs chip sticker" style="left:7180px; top:580px; font-size:58px;">puncak <span class="a">arus balik</span><small>perkiraan Kemenhub</small></div>
+
+    <!-- ZONE E (8960): Mon 4 -->
+    <div id="gCal" class="abs cal sticker" style="left:8260px; top:420px;"><div class="top">SENIN</div><div class="dd">4</div><div class="mm">Januari</div></div>
+    <div id="gEv" class="abs ev" style="left:9160px; top:440px;">
+      <div class="row" id="g41"><div class="ic" data-s="chartDown"></div><div class="chip">bursa saham <span class="a">buka lagi</span></div></div>
+      <div class="row" id="g42"><div class="ic" data-s="laptop"></div><div class="chip">ASN diminta <span class="a">kerja dari mana saja</span></div></div>
+      <div class="row" id="g43"><div class="ic" data-s="rock"></div><div class="chip">bursa mineral &amp; komoditas (OJK)<small>dijadwalkan mulai beroperasi</small></div></div>
+    </div>
+
+    <!-- ZONE F (10960): Tue 5 -->
+    <div id="hCal" class="abs cal sticker" style="left:10360px; top:420px;"><div class="top">SELASA</div><div class="dd">5</div><div class="mm">Januari</div></div>
+    <div id="hEv" class="abs ev" style="left:11200px; top:420px;">
+      <div class="row" id="g51"><div class="ic" data-s="bars"></div><div class="chip">bursa libur<small>Isra Mikraj</small></div></div>
+      <div class="row" id="g52"><div class="ic" data-s="bank"></div><div class="chip">batas transfer sementara<small>BCA &amp; BNI · berakhir</small></div></div>
+    </div>
+
+    <!-- ZONE G (12960): Wed 6 -->
+    <div id="iCal" class="abs cal sticker" style="left:12360px; top:420px;"><div class="top">RABU</div><div class="dd">6</div><div class="mm">Januari</div></div>
+    <div id="iEv" class="abs ev" style="left:13220px; top:420px;">
+      <div class="row" id="g61"><div class="ic" data-s="truck"></div><div class="chip">operasi gabungan <span class="a">Zero ODOL</span></div></div>
+      <div class="row" id="g62"><div class="ic" data-s="chair"></div><div class="chip">tanggal yang diminta Gubernur Kaltim<small>Kejagung belum memastikan</small></div></div>
+    </div>
+
+    <!-- ZONE H (14960): the answer -->
+    <div id="jTag" class="abs tag accent sticker" style="left:14960px; top:150px;">Jawaban pertanyaan di awal</div>
+    <div id="jL" class="abs chip sticker" style="left:14460px; top:420px; font-size:70px;">Saham<small style="font-size:96px; color:var(--slate); font-weight:900;">−40%</small></div>
+    <div id="jR" class="abs chip sticker" style="left:15360px; top:420px; font-size:70px;">Investor?<small id="jAns" style="font-size:96px; color:var(--accent); font-weight:900;">?</small></div>
+    <div id="jBig" class="abs stampx ok" style="left:15360px; top:660px; font-size:110px;">NAIK 76%</div>
+
+    <!-- ZONE I (16960): KSEI numbers -->
+    <div id="kTag" class="abs tag sticker" style="left:17100px; top:150px;">Data KSEI · per 21 Desember</div>
+    <div id="kBig" class="abs big" style="left:16960px; top:330px; font-size:190px;">35,78 juta<small>investor pasar modal</small></div>
+    <div id="kPpl" class="abs" style="left:16960px; top:560px; display:flex; gap:14px;"></div>
+    <div id="kAdd" class="abs chip sticker" style="left:16960px; top:680px; font-size:50px;">bertambah <span class="a">15,43 juta</span> dalam setahun</div>
+
+    <!-- ZONE J (18960): stocks & bonds subset -->
+    <div id="lV" class="abs vsb" style="left:18760px; top:420px;">
+      <div class="col"><div class="vb" id="lB1" style="height:440px;"></div><div class="slab">35,78 juta</div><div class="note">semua investor</div></div>
+      <div class="col"><div class="vb hi" id="lB2" style="height:130px;"></div><div class="slab a">10,56 juta</div><div class="note">punya saham &amp; surat utang</div></div>
+    </div>
+    <div id="lRd" class="abs chip sticker" style="left:19560px; top:300px; font-size:48px;">banyak yang masuk<small>lewat reksa dana</small></div>
+    <div id="lDisc" class="abs att" style="left:19560px; top:480px; font-size:40px;">Bukan ajakan jual beli saham</div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="low">Investor pasar modal<small>KSEI via Bisnis, Kontan, Katadata, Liputan6</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>window.CHAPTER = 6;</script>
+<script src="../kit.js"></script>
+<script>
+for (let i = 0; i < 14; i++) { const d = document.createElement('div'); d.style.width = '60px'; d.innerHTML = S.person(i < 6 ? AC : SL); $('kPpl').appendChild(d); }
+const kp = [...$('kPpl').children];
+const inner = (id) => { $(id).style.transform = $(id).style.transform.replace(/translate\(-50%,\s*-50%\)/, ''); };
+const tB = K.at('g1', -0.15), tC = K.at('g2', -0.2), tD = K.at('g3', -0.2), tE = K.at('g4', -0.2), tF = K.at('g5', -0.2), tG = K.at('g6', -0.2), tH = K.at('g7', -0.2), tI = K.at('g8', -0.2), tJ = K.at('g9', -0.2);
+const tNaik = W('g7', 'naik');
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 440, z: 1 }, { t: tB, x: 2960, y: 430, z: 1, dur: 0.6 }, { t: tC, x: 4960, y: 440, z: 1 }, { t: tD, x: 6960, y: 440, z: 1 },
+    { t: tE, x: 8960, y: 440, z: 1 }, { t: tF, x: 10960, y: 430, z: 1 }, { t: tG, x: 12960, y: 430, z: 1 }, { t: tH, x: 14960, y: 440, z: 1 },
+    { t: tI, x: 16960, y: 440, z: 1 }, { t: tJ, x: 18960, y: 430, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  P(t, [['aTag', 2.05, Infinity, -2], ['aChk', 2.1], ['aRain', W('g0', 'hujan'), Infinity, 4]]);
+  $('aChk').style.transform = 'translate(-50%,-50%)';
+  slide('c1', t, Math.max(2.2, W('g0', 'malam'))); inner('c1'); slide('c2', t, W('g0', 'vonis')); inner('c2');
+  // B
+  P(t, [['bHl', K.at('g1')], ['bStrip', K.at('g1') + 0.1]]);
+  $('bStrip').style.transform = 'translate(-50%,-50%)';
+  ['d2', 'd3', 'd4', 'd5', 'd6'].forEach((id, i) => { K.pop($(id), t, K.at('g1') + 0.25 + i * 0.12, Infinity, [-4, 3, -2, 4, -3][i]); inner(id); });
+  // C
+  P(t, [['eCal2', K.at('g2'), Infinity, -4], ['eBus', W('g2', 'tarif')], ['eTJ', W('g2', 'transjakarta')], ['eP', W('g2', 'paling'), Infinity, -2]]);
+  $('eBus').style.transform += ` translateX(${12 * Math.sin(t * 3)}px)`;
+  // D
+  P(t, [['fCal', K.at('g3'), Infinity, -4], ['fCars', W('g3', 'puncak') - 0.1], ['fTxt', W('g3', 'arus')]]);
+  $('fCars').style.transform += ` translateX(${-((t * 60) % 60)}px)`;
+  // E
+  P(t, [['gCal', K.at('g4'), Infinity, -4], ['gEv', W('g4', 'bursa') - 0.05]]);
+  $('gEv').style.transform = 'translate(-50%,-50%)';
+  slide('g41', t, W('g4', 'bursa')); inner('g41'); slide('g42', t, W('g4', 'asn')); inner('g42'); slide('g43', t, W('g4', 'dan')); inner('g43');
+  // F
+  P(t, [['hCal', K.at('g5'), Infinity, -4], ['hEv', W('g5', 'bursa') - 0.05]]);
+  $('hEv').style.transform = 'translate(-50%,-50%)';
+  slide('g51', t, W('g5', 'bursa')); inner('g51'); slide('g52', t, W('g5', 'hari')); inner('g52');
+  // G
+  P(t, [['iCal', K.at('g6'), Infinity, -4], ['iEv', W('g6', 'operasi') - 0.05]]);
+  $('iEv').style.transform = 'translate(-50%,-50%)';
+  slide('g61', t, W('g6', 'operasi')); inner('g61'); slide('g62', t, W('g6', 'tanggal')); inner('g62');
+  // H
+  P(t, [['jTag', K.at('g7'), Infinity, -2], ['jL', W('g7', 'pertanyaan'), Infinity, -3], ['jR', W('g7', 'jumlah'), Infinity, 3], ['jBig', W('g7', '76'), Infinity, -5]]);
+  $('jAns').textContent = t < tNaik ? '?' : 'naik';
+  if (t >= tNaik) bump('jR', t, tNaik, 0.1, 0.4);
+  // I
+  P(t, [['kTag', K.at('g8'), Infinity, -2], ['kBig', W('g8', '3578')], ['kPpl', W('g8', 'investor') - 0.05], ['kAdd', W('g8', 'bertambah')]]);
+  $('kPpl').style.transform = 'translate(-50%,-50%)';
+  kp.forEach((d, i) => { d.style.transform = `scale(${K.spring(t - W('g8', 'investor') - i * 0.04, 260, 16)})`; });
+  // J
+  K.pop($('lV'), t, K.at('g9')); $('lV').style.transform = 'translate(-50%,-50%)';
+  $('lB1').style.transform = `scaleY(${K.spring(t - K.at('g9') - 0.1, 200, 18)})`;
+  $('lB2').style.transform = `scaleY(${K.spring(t - W('g9', '1056'), 200, 18)})`;
+  [...$('lV').children][1].style.opacity = K.clamp((t - W('g9', '1056') + 0.1) / 0.2);
+  P(t, [['lRd', W('g9', 'banyak'), Infinity, -2], ['lDisc', K.at('g10'), Infinity, 2]]);
+  K.lower($('low'), t, K.at('g8') + 0.6, K.at('g9') - 0.4);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

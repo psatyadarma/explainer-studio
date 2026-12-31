@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* BAB 1 · Rapor saham 2026. Numbers on screen (all spoken): 30 Desember, 2026, 5.151,49, 8.646,94, 40,42%, 23 Desember,
+     −60,91, −54,43, −48,67, −20,71, Rp100 triliun, 32, 2026, Rp2,63 triliun, 1.110, 95, 4 Januari. Not investment advice (disclaimer in Bab 6). */
+  .ihsg { width: 1500px; height: 520px; position: absolute; }
+  .ihsg .pt { position: absolute; transform: translate(-50%, -50%); text-align: center; }
+  .sec { display: flex; flex-direction: column; gap: 30px; }
+  .sec .hb .lab { width: 380px; }
+  .sec .bar { height: 76px; }
+  .tick { width: 860px; background: #fff; border-radius: 26px; overflow: hidden; }
+  .tick .hd { background: var(--ink); color: #fff; font-weight: 900; font-size: 38px; padding: 14px 30px; display: flex; justify-content: space-between; letter-spacing: .5px; }
+  .tick .bd { padding: 26px 34px 30px; display: flex; flex-direction: column; gap: 10px; }
+  .tick .bd .v { font-weight: 900; font-size: 120px; letter-spacing: -5px; color: var(--accent); line-height: 1; }
+  .tick .bd .p { font-weight: 900; font-size: 54px; letter-spacing: -1.5px; }
+  .tick .bd .p small { font-size: 34px; color: var(--slate); font-weight: 700; letter-spacing: 0; }
+  .mag { width: 260px; height: 260px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): last trading day -->
+    <div id="aDay" class="abs day sticker" style="left:520px; top:200px;">Rabu</div>
+    <div id="aCal" class="abs cal sticker" style="left:520px; top:450px;"><div class="top">HARI TERAKHIR</div><div class="dd">30</div><div class="mm">Desember 2026</div></div>
+    <div id="aTag" class="abs tag sticker" style="left:1240px; top:200px;">IHSG ditutup di</div>
+    <div id="aBig" class="abs big ink" style="left:1240px; top:420px; font-size:200px;"><span id="aNum">5.151,49</span></div>
+    <div id="aBurs" class="abs att" style="left:1240px; top:600px; font-size:38px;">hari bursa terakhir 2026</div>
+
+    <!-- ZONE B (2960): start vs end of year -->
+    <div class="abs ihsg" id="bChart" style="left:2960px; top:470px; transform:translate(-50%,-50%);">
+      <svg viewBox="0 0 1500 520" style="position:absolute; inset:0;">
+        <path d="M40 470 H1460" stroke="#1B2430" stroke-width="6" stroke-linecap="round"/>
+        <path id="bLine" d="M200 120 C 520 150, 700 240, 900 300 S 1200 360, 1300 380" fill="none" stroke="#FF5A36" stroke-width="18" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1"/>
+        <circle id="bD1" cx="200" cy="120" r="22" fill="#1B2430" stroke="#fff" stroke-width="8"/>
+        <circle id="bD2" cx="1300" cy="380" r="22" fill="#FF5A36" stroke="#fff" stroke-width="8"/>
+      </svg>
+    </div>
+    <div id="bL1" class="abs chip sticker" style="left:2300px; top:150px; font-size:64px;">8.646,94<small>awal tahun</small></div>
+    <div id="bL2" class="abs chip sticker" style="left:3330px; top:720px; font-size:64px;">5.151,49<small>30 Desember</small></div>
+    <div id="bBig" class="abs big" style="left:3330px; top:330px; font-size:180px;">−40,42%<small>setahun</small></div>
+
+    <!-- ZONE C (4960): sectors -->
+    <div id="cTag" class="abs tag accent sticker" style="left:4960px; top:150px;">Semua sektor turun</div>
+    <div id="cAs" class="abs att" style="left:5560px; top:150px;">per 23 Desember</div>
+    <div class="abs sec" id="cSec" style="left:4960px; top:470px;">
+      <div class="hb" id="s1"><div class="lab">Teknologi</div><div class="bar" id="sb1" style="width:913px;"></div><div class="val">−60,91%</div></div>
+      <div class="hb" id="s2"><div class="lab">Infrastruktur</div><div class="bar" id="sb2" style="width:816px;"></div><div class="val">−54,43%</div></div>
+      <div class="hb" id="s3"><div class="lab">Energi</div><div class="bar" id="sb3" style="width:730px;"></div><div class="val">−48,67%</div></div>
+      <div class="hb" id="s4"><div class="lab">Keuangan</div><div class="bar hi" id="sb4" style="width:311px;"></div><div class="val a">−20,71%</div></div>
+    </div>
+    <div id="cTahan" class="abs stampx ok" style="left:5150px; top:740px; font-size:56px;">paling tahan</div>
+
+    <!-- ZONE D (6960): foreign funds -->
+    <div id="dTag" class="abs tag sticker" style="left:6960px; top:150px;">Dana asing?</div>
+    <div id="dBank" class="abs sticker-svg" data-s="bank" style="left:6420px; top:450px; width:280px;"></div>
+    <div id="dC1" class="abs sticker-svg" data-s="coin:$" style="left:6640px; top:420px; width:110px;"></div>
+    <div id="dC2" class="abs sticker-svg" data-s="coin:$" style="left:6640px; top:420px; width:90px;"></div>
+    <div id="dC3" class="abs sticker-svg" data-s="coin:$" style="left:6640px; top:420px; width:100px;"></div>
+    <div id="dBig" class="abs big" style="left:7380px; top:400px; font-size:150px;">&gt;Rp100 triliun<small>jual bersih asing, sepanjang tahun</small></div>
+    <div id="dNote" class="abs chip sticker" style="left:7380px; top:650px; font-size:42px;">angka pastinya <span class="a">beda-beda per sumber</span></div>
+
+    <!-- ZONE E (8960): OJK cases -->
+    <div id="eTag" class="abs tag accent sticker" style="left:8960px; top:150px;">Yang jarang dibahas</div>
+    <div id="eOJK" class="abs chip sticker" style="left:8460px; top:430px; font-size:60px;">Kata OJK<small>tahun ini</small></div>
+    <div id="eBig" class="abs big" style="left:9280px; top:410px; font-size:300px;">32<small>kasus manipulasi pasar tuntas</small></div>
+    <div id="eGavel" class="abs sticker-svg" data-s="gavel" style="left:8460px; top:680px; width:200px;"></div>
+
+    <!-- ZONE F (10960): fines + ongoing checks -->
+    <div id="fTick" class="abs tick sticker" style="left:10660px; top:390px;">
+      <div class="hd"><span>TOTAL DENDA PASAR MODAL</span><span>2026</span></div>
+      <div class="bd"><div class="v">Rp2,63 T</div><div class="p">1.110 <small>pihak</small></div></div>
+    </div>
+    <div id="fLate" class="abs att" style="left:10660px; top:630px; font-size:40px;">termasuk denda telat lapor</div>
+    <div id="fMag" class="abs mag sticker-svg" style="left:11500px; top:300px;"><svg viewBox="0 0 260 260"><circle cx="105" cy="105" r="80" fill="#BFE3F2" stroke="#1B2430" stroke-width="16"/><path d="M165 165 L235 235" stroke="#1B2430" stroke-width="30" stroke-linecap="round"/></svg></div>
+    <div id="fBig" class="abs big" style="left:11560px; top:560px; font-size:190px;">95<small>pemeriksaan khusus<br>masih berjalan</small></div>
+
+    <!-- ZONE G (12960): market reopens; the investor question -->
+    <div id="gCal" class="abs cal sticker" style="left:12560px; top:430px;"><div class="top">SENIN</div><div class="dd">4</div><div class="mm">Januari</div></div>
+    <div id="gOpen" class="abs chip sticker" style="left:12560px; top:700px;">bursa <span class="a">buka lagi</span></div>
+    <div id="gNext" class="abs card sticker" style="left:13360px; top:440px; display:flex; flex-direction:column; align-items:center; gap:16px;">
+      <div class="hl" style="font-size:66px;">Jumlah investornya?</div>
+      <div style="display:flex; gap:24px; align-items:center;"><svg class="arrowR" viewBox="0 0 120 80"><path d="M10 40 H90 M65 12 L95 40 L65 68" stroke="#FF5A36" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="hl a" style="font-size:66px;">Minggu Depan</div></div>
+    </div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="low">Data IHSG &amp; sektor<small>CNBC Indonesia, Bareksa, Kontan, Liputan6</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>window.CHAPTER = 1;</script>
+<script src="../kit.js"></script>
+<script>
+const tB = K.at('m2', -0.2), tC = K.at('m3', -0.2), tD = K.at('m5', -0.2), tE = K.at('m6', -0.2), tF = K.at('m7', -0.2), tG = K.at('m8', -0.2);
+const sec = [W('m3', 'teknologi'), W('m3', 'infrastruktur'), W('m3', 'energi'), W('m4', 'sektor')];
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 450, z: 1 }, { t: tC, x: 4960, y: 450, z: 1 },
+    { t: sec[3] - 0.4, x: 4960, y: 470, z: 1.04, dur: 0.7 },
+    { t: tD, x: 6960, y: 440, z: 1 }, { t: tE, x: 8960, y: 440, z: 1 }, { t: tF, x: 10960, y: 440, z: 1 },
+    { t: W('m7', 'dan') - 0.3, x: 11160, y: 440, z: 1.03, dur: 0.7 }, { t: tG, x: 12960, y: 450, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  P(t, [['aDay', 2.05, Infinity, -4], ['aCal', 2.15, Infinity, -4], ['aTag', W('m1', 'ihsg')], ['aBig', W('m1', 'ihsg') + 0.2], ['aBurs', 2.4, Infinity, 2]]);
+  count('aNum', t, W('m1', 'ihsg') + 0.2, 5151.49, 2, 1.4);
+  // B
+  K.pop($('bChart'), t, K.at('m2')); $('bChart').style.transform = 'translate(-50%,-50%)';
+  P(t, [['bL1', W('m2', 'awal'), Infinity, -3], ['bL2', W('m2', 'artinya'), Infinity, 2], ['bBig', W('m2', '4042')]]);
+  draw($('bLine'), t, W('m2', 'posisinya') + 0.3, 1.6);
+  $('bD2').style.opacity = K.clamp((t - W('m2', 'posisinya') - 1.8) / 0.2);
+  // C
+  P(t, [['cTag', K.at('m3'), Infinity, -2], ['cAs', W('m3', 'per'), Infinity, 3], ['cSec', K.at('m3')]]);
+  $('cSec').style.transform = 'translate(-50%,-50%)'; $('cSec').style.opacity = t >= K.at('m3') ? 1 : 0;
+  sec.forEach((tr, i) => { const el = $('s' + (i + 1)); el.style.opacity = K.clamp((t - tr + 0.1) / 0.2); grow('sb' + (i + 1), t, tr); });
+  K.pop($('cTahan'), t, W('m4', 'minus'), Infinity, -5);
+  // D
+  P(t, [['dTag', K.at('m5'), Infinity, -2], ['dBank', K.at('m5') + 0.2], ['dBig', W('m5', 'rp100')], ['dNote', W('m5', 'angka')]]);
+  [['dC1', 0], ['dC2', 0.35], ['dC3', 0.7]].forEach(([id, o]) => {
+    const k = ((t - W('m5', 'investor') - o) % 1.4 + 1.4) % 1.4 / 1.4, on = t > W('m5', 'investor') + o;
+    $(id).style.opacity = on ? (k < 0.8 ? 1 : (1 - k) * 5) : 0;
+    $(id).style.transform = `translate(-50%,-50%) translate(${-260 * k - 60}px, ${-260 * k + 120 * k * k}px) rotate(${-200 * k}deg)`;
+  });
+  // E
+  P(t, [['eTag', K.at('m6'), Infinity, -2], ['eOJK', W('m6', 'ojk'), Infinity, -3], ['eBig', W('m6', '32')], ['eGavel', W('m6', 'manipulasi'), Infinity, -4]]);
+  // F
+  P(t, [['fTick', K.at('m7'), Infinity, -2], ['fLate', W('m7', 'termasuk'), Infinity, 2], ['fMag', W('m7', 'dan') - 0.1, Infinity, 6], ['fBig', W('m7', '95')]]);
+  // G
+  P(t, [['gCal', W('m8', 'senin'), Infinity, -4], ['gOpen', W('m8', 'bursa')], ['gNext', W('m8', 'jumlah')]]);
+  K.lower($('low'), t, 2.6, 7.5);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

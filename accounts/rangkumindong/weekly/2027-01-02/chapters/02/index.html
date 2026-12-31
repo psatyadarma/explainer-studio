@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* BAB 2 · Rupiah & cabai. Numbers on screen (all spoken): 30 Desember, Rp18.489, 2026, Rp18.476, 10%, Rp16.700, 6,25%, 16 Desember,
+     Rp100 ribu, 31 Desember, Rp107 ribu, Rp127 ribu, Rp30 ribu – Rp33 ribu. Chilli shown as one year-end level + a range (factcheck FIX 1), no one-day jump. */
+  .step { position: absolute; text-align: center; transform: translate(-50%, -50%); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): record low -->
+    <div id="aTag" class="abs tag sticker" style="left:960px; top:150px;">Dari saham ke rupiah</div>
+    <div id="aCoin" class="abs sticker-svg" data-s="coin:$" style="left:420px; top:430px; width:250px;"></div>
+    <div id="aDay" class="abs day sticker" style="left:420px; top:660px;">Rabu, <b>30 Des</b></div>
+    <div id="aBig" class="abs big ink" style="left:1150px; top:400px; font-size:210px;">Rp18.489<small>per dolar AS</small></div>
+    <div id="aStamp" class="abs stampx" style="left:1150px; top:670px; font-size:70px;">REKOR TERLEMAH BARU</div>
+
+    <!-- ZONE B (2960): last day of 2026 -->
+    <div id="bDay" class="abs day sticker" style="left:2960px; top:170px;">Kamis, <b>hari terakhir 2026</b></div>
+    <div id="bOld" class="abs hl" style="left:2600px; top:430px; font-size:110px; color:var(--slate);"><span style="position:relative; display:inline-block;">Rp18.489<span class="xline" id="bX"></span></span></div>
+    <div id="bArr" class="abs" style="left:2990px; top:430px;"><svg class="arrowR" viewBox="0 0 120 80"><path d="M10 40 H90 M65 12 L95 40 L65 68" stroke="#FF5A36" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div id="bNew" class="abs big" style="left:3400px; top:440px; font-size:150px;">Rp18.476<small>sedikit menguat</small></div>
+
+    <!-- ZONE C (4960): the year -->
+    <div id="cTag" class="abs tag accent sticker" style="left:4960px; top:150px;">Dalam setahun</div>
+    <div id="cStairs" class="abs sticker-svg" data-s="stairs" style="left:4960px; top:470px; width:760px;"></div>
+    <div id="cS1" class="abs chip sticker" style="left:4420px; top:300px; font-size:56px;">±Rp16.700<small>awal 2026</small></div>
+    <div id="cS2" class="abs chip sticker" style="left:5500px; top:640px; font-size:56px;">Rp18.476<small>akhir 2026</small></div>
+    <div id="cBig" class="abs big" style="left:5450px; top:300px; font-size:150px;">±10%<small>rupiah melemah</small></div>
+
+    <!-- ZONE D (6960): the President's words -->
+    <div id="dWhere" class="abs day sticker" style="left:6960px; top:160px;">Senin lalu · <b>Jayapura</b></div>
+    <div id="dName" class="abs chip sticker" style="left:6960px; top:320px; font-size:64px;">Presiden Prabowo Subianto</div>
+    <div id="dQ" class="abs quote" style="left:6960px; top:480px; font-size:70px;">“sebentar lagi akan <b>rebound</b>”</div>
+    <div id="dWhen" class="abs stampx" style="left:6960px; top:660px; font-size:60px;">Kapan? tidak disebut</div>
+
+    <!-- ZONE E (8960): BI rate -->
+    <div id="eBank" class="abs sticker-svg" data-s="bank" style="left:8460px; top:430px; width:300px;"></div>
+    <div id="eBI" class="abs tag sticker" style="left:8460px; top:660px;">Bank Indonesia</div>
+    <div id="eBig" class="abs big" style="left:9260px; top:400px; font-size:220px;">6,25%<small>bunga acuan, naik</small></div>
+    <div id="eCal" class="abs att" style="left:9260px; top:640px; font-size:40px;">16 Desember</div>
+
+    <!-- ZONE F (10960): the kitchen -->
+    <div id="fHl" class="abs hl" style="left:10960px; top:300px; font-size:120px;">Paling kerasa <span class="a">di dapur</span></div>
+    <div id="fChilli" class="abs sticker-svg" data-s="chilli" style="left:10660px; top:560px; width:300px;"></div>
+    <div id="fEgg" class="abs sticker-svg" data-s="eggs" style="left:11260px; top:580px; width:280px;"></div>
+
+    <!-- ZONE G (12960): chilli above Rp100 ribu -->
+    <div id="gTag" class="abs tag sticker" style="left:13160px; top:150px;">PIHPS · data harga pangan nasional</div>
+    <div id="gChilli" class="abs sticker-svg" data-s="chilli" style="left:12380px; top:470px; width:420px;"></div>
+    <div id="gName" class="abs att" style="left:12380px; top:650px; font-size:40px;">cabai rawit merah</div>
+    <div id="gLine" class="dash" style="left:12740px; top:560px; width:820px;"></div>
+    <div id="gLab" class="abs note" style="left:13420px; top:610px; color:var(--accent);">Rp100 ribu / kg</div>
+    <div id="gTag2" class="abs ptag" style="left:13150px; top:380px; font-size:80px;">di atas Rp100 ribu<small>per kg · hari-hari terakhir 2026</small></div>
+
+    <!-- ZONE H (14960): 31 Dec range -->
+    <div id="hCal" class="abs cal sticker" style="left:14400px; top:430px;"><div class="top">KAMIS</div><div class="dd">31</div><div class="mm">Desember</div></div>
+    <div id="hT1" class="abs ptag" style="left:15000px; top:330px;">Rp107 ribu</div>
+    <div id="hT2" class="abs ptag" style="left:15450px; top:470px;">Rp127 ribu</div>
+    <div id="hNote" class="abs chip sticker" style="left:15180px; top:650px; font-size:44px;">tergantung <span class="a">jam datanya diambil</span></div>
+
+    <!-- ZONE I (16960): eggs -->
+    <div id="iEgg" class="abs sticker-svg" data-s="eggs" style="left:16460px; top:470px; width:440px;"></div>
+    <div id="iTag" class="abs tag accent sticker" style="left:16960px; top:160px;">Telur ayam juga naik</div>
+    <div id="iP" class="abs ptag" style="left:17320px; top:450px; font-size:76px;">Rp30 rb – Rp33 rb<small>per kg · akhir 2026</small></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div class="lower" id="low1">Kurs rupiah<small>Suara, Republika, CNN Indonesia, Warta Ekonomi</small></div>
+  <div class="lower" id="low2">Harga pangan<small>PIHPS via ANTARA, Tirto, IDX Channel, Bisnis</small></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>window.CHAPTER = 2;</script>
+<script src="../kit.js"></script>
+<script>
+const tB = K.at('p2', -0.2), tC = K.at('p3', -0.2), tD = K.at('p4', -0.2), tE = K.at('p5', -0.2), tF = K.at('p6', -0.2), tG = K.at('p7', -0.2), tH = K.at('p8', -0.2), tI = K.at('p10', -0.2);
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 440, z: 1 }, { t: tB, x: 2960, y: 440, z: 1 }, { t: tC, x: 4960, y: 450, z: 1 }, { t: tD, x: 6960, y: 440, z: 1 },
+    { t: tE, x: 8960, y: 440, z: 1 }, { t: tF, x: 10960, y: 450, z: 1 }, { t: tG, x: 12960, y: 440, z: 1 },
+    { t: W('p7', 'di', 1) - 0.3, x: 12990, y: 450, z: 1.03, dur: 0.8 }, { t: tH, x: 14960, y: 450, z: 1 }, { t: tI, x: 16960, y: 450, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  P(t, [['aTag', 2.05, Infinity, -2], ['aCoin', 2.2, Infinity, -6], ['aDay', W('p1', 'rabu'), Infinity, -3], ['aBig', W('p1', 'rp18489')], ['aStamp', W('p1', 'rekor'), Infinity, -4]]);
+  $('aCoin').style.transform += ` translateY(${Math.sin(t * 2) * 10}px)`;
+  // B
+  P(t, [['bDay', K.at('p2'), Infinity, -2], ['bOld', K.at('p2') + 0.2], ['bArr', W('p2', 'sedikit')], ['bNew', W('p2', 'rp18476')]]);
+  strike('bX', t, W('p2', 'rp18476'));
+  // C
+  P(t, [['cTag', K.at('p3'), Infinity, -2], ['cStairs', K.at('p3') + 0.2], ['cBig', W('p3', '10')], ['cS1', W('p3', 'awal'), Infinity, -3], ['cS2', W('p3', 'rp16700') + 0.4, Infinity, 3]]);
+  $('cStairs').querySelectorAll('path')[1].setAttribute('stroke-dashoffset', 600 * (1 - K.easeOut(K.prog(t, K.at('p3') + 0.3, 2))));
+  // D
+  P(t, [['dWhere', K.at('p4'), Infinity, -2], ['dName', W('p4', 'presiden')], ['dQ', W('p4', 'sebentar')], ['dWhen', W('p4', 'kapan'), Infinity, -4]]);
+  // E
+  P(t, [['eBank', K.at('p5')], ['eBI', K.at('p5') + 0.2, Infinity, -2], ['eBig', W('p5', '625')], ['eCal', W('p5', '16'), Infinity, 2]]);
+  // F
+  P(t, [['fHl', K.at('p6')], ['fChilli', W('p6', 'dapur'), Infinity, -8], ['fEgg', W('p6', 'dapur') + 0.2, Infinity, 5]]);
+  // G
+  P(t, [['gTag', K.at('p7'), Infinity, -2], ['gChilli', W('p7', 'cabai'), Infinity, -6], ['gName', W('p7', 'merah')], ['gLab', W('p7', 'rp100')], ['gTag2', W('p7', 'rp100') + 0.15, Infinity, -3]]);
+  grow('gLine', t, W('p7', 'di', 1) - 0.2, 1, 0.6);
+  // H
+  P(t, [['hCal', K.at('p8'), Infinity, -4], ['hT1', W('p8', 'rp107'), Infinity, -4], ['hT2', W('p8', 'rp127'), Infinity, 4], ['hNote', W('p8', 'tergantung')]]);
+  // I
+  P(t, [['iTag', K.at('p10'), Infinity, -2], ['iEgg', K.at('p10') + 0.2, Infinity, -4], ['iP', W('p10', 'rp30'), Infinity, -2]]);
+  K.lower($('low1'), t, 2.6, 7.6);
+  K.lower($('low2'), t, K.at('p7') + 0.8, K.at('p7') + 6);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — thumbnail</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<style>
+  html, body { width: 1280px; height: 720px; }
+  #stage { background: radial-gradient(circle at 1px 1px, rgba(62,85,104,.16) 1.6px, transparent 0) 0 0 / 30px 30px, var(--paper); }
+  .num { position: absolute; left: 40px; top: 225px; font-weight: 900; font-size: 205px; letter-spacing: -11px; color: var(--ink); line-height: 1; white-space: nowrap; }
+  .bar { position: absolute; left: 60px; top: 460px; background: var(--hi); color: var(--ink); font-weight: 900; font-size: 46px; letter-spacing: -1.5px; padding: 6px 20px; transform: rotate(-2deg); white-space: nowrap; }
+  .label { position: absolute; left: 66px; top: 556px; font-weight: 800; font-size: 28px; color: var(--slate); white-space: nowrap; }
+  .dates { position: absolute; left: 60px; top: 644px; background: var(--ink); color: #fff; font-weight: 900; font-size: 26px; padding: 8px 16px; border-radius: 10px; }
+  .title { position: absolute; right: 60px; top: 112px; white-space: nowrap; text-align: right; font-weight: 900; font-size: 92px; letter-spacing: -5px; line-height: .95; color: var(--accent); }
+  .stk { position: absolute; right: 60px; top: 370px; width: 590px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px 30px; }
+  .stk div { background: #fff; border-radius: 20px; padding: 8px 14px; text-align: center; white-space: nowrap; font-weight: 900; font-size: 34px; letter-spacing: -1px; color: var(--ink); box-shadow: 0 0 0 9px #fff, 0 16px 26px rgba(27,36,48,.2); }
+  .stk div small { display: block; font-size: 20px; font-weight: 800; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stk div:nth-child(1) { transform: rotate(-4deg); } .stk div:nth-child(2) { transform: rotate(3deg); }
+  .stk div:nth-child(3) { transform: rotate(2deg); } .stk div:nth-child(4) { transform: rotate(-3deg); }
+  .arrow { position: absolute; left: 70px; top: 40px; width: 380px; }
+  .kick { position: absolute; right: 60px; top: 60px; font-weight: 900; font-size: 36px; color: var(--ink); letter-spacing: 1px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- drawn falling arrow, no logos -->
+  <svg class="arrow" viewBox="0 0 380 170">
+    <path d="M14 30 L110 60 L170 44 L250 110 L330 130" fill="none" stroke="#FF5A36" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M300 96 L340 132 L292 154" fill="none" stroke="#FF5A36" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="num">−40%</div>
+  <div class="bar">saham Indonesia 2026</div>
+  <div class="label">IHSG 8.646 → 5.151 · tutup 30 Des</div>
+  <div class="dates">26 DES – 1 JAN</div>
+  <div class="kick">INVESTORNYA NAIK ATAU TURUN?</div>
+  <div class="title">RAPOR 2026:<br>MERAH</div>
+  <div class="stk">
+    <div>Rp18.489<small>rupiah rekor terlemah</small></div>
+    <div>Rp100 rb+ / kg<small>cabai rawit</small></div>
+    <div>514/514 pulih<small>Dukcapil ransomware</small></div>
+    <div>1 JAN 2027<small>aturan baru</small></div>
+  </div>
+</div>
+<script>
+// One big verified number (claims i1/m1–m2: −40,42%), 3–4 word title, 4 topic stickers — per thumbnail-idea.md.
+window.FRAME = { w: 1280, h: 720 }; window.DURATION = 0.1; window.seek = () => {};
+</script>
+</body>
+</html>

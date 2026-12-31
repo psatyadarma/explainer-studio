@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* INTRO. Numbers on screen (all spoken in i1–i4): 2026, 40%, Rp100 ribu, 1 Januari, 26 Desember – 1 Januari, 2027. No faces. */
+  .qq { font-weight: 900; font-size: 230px; letter-spacing: -8px; line-height: .9; white-space: nowrap; text-align: center; }
+  .ud { display: flex; gap: 40px; }
+  .ud .chip { font-size: 72px; padding: 18px 40px 22px; }
+  .rap { display: flex; gap: 46px; align-items: flex-end; }
+  .rap .it { width: 400px; height: 370px; background: #fff; border-radius: 38px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+  .rap .it .ic { width: 240px; }
+  .rap .it .t { font-weight: 900; font-size: 56px; letter-spacing: -1.5px; text-align: center; line-height: 1.04; }
+  .rap .it .t em { font-style: normal; color: var(--accent); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): the hook question -->
+    <div id="aSaham" class="abs tag sticker" style="left:640px; top:170px;">Saham Indonesia · 2026</div>
+    <div id="aChart" class="abs sticker-svg" data-s="chartDown" style="left:640px; top:450px; width:720px;"></div>
+    <div id="aBig" class="abs big" style="left:1440px; top:420px; font-size:240px;">−40%<small>setahun</small></div>
+    <div id="aPpl" class="abs" style="left:960px; top:1000px; display:flex; gap:20px;"></div>
+    <div id="aInv" class="abs tag accent sticker" style="left:960px; top:780px; font-size:56px;">Jumlah investornya?</div>
+    <div id="aUD" class="abs ud" style="left:960px; top:1210px;"><div class="chip" id="aUp">naik <span class="a">▲</span></div><div class="chip" id="aDn">turun <span style="color:var(--slate)">▼</span></div></div>
+    <div id="aQ" class="abs qq a" style="left:760px; top:1000px; font-size:300px;">?</div>
+    <div id="aQl" class="abs hl" style="left:1180px; top:1000px; font-size:130px;">Berapa?</div>
+
+    <!-- ZONE B (2960): answer at the end; the year-end report card -->
+    <div id="bAns" class="abs tag accent sticker" style="left:2960px; top:150px; font-size:54px;">Jawabannya di akhir</div>
+    <div id="bRap" class="abs rap" style="left:2960px; top:470px;">
+      <div class="it sticker" id="r1"><div class="ic" data-s="chartDown"></div><div class="t">Saham</div></div>
+      <div class="it sticker" id="r2"><div class="ic" style="width:170px" data-s="coin:Rp"></div><div class="t">Rupiah</div></div>
+      <div class="it sticker" id="r3"><div class="ic" data-s="chilli"></div><div class="t">Cabai rawit</div></div>
+    </div>
+    <div id="bTag" class="abs ptag" style="left:3500px; top:680px;">Rp100 ribu+ <small>per kg, tutup tahun</small></div>
+    <div id="bRapor" class="abs day sticker" style="left:2960px; top:150px; font-size:54px;">Rapor <b>tutup tahun</b></div>
+
+    <!-- ZONE C (4960): plus -->
+    <div id="cHead" class="abs tag accent sticker" style="left:4960px; top:170px;">Plus</div>
+    <div class="abs toc" id="toc" style="left:4960px; top:500px;">
+      <div class="row" id="t0"><div class="ic" data-s="lock"></div><span>Libur panjang, <span class="n">serangan siber</span></span></div>
+      <div class="row" id="t1"><div class="ic" data-s="wage"></div><span>Aturan baru <span class="n">1 Januari</span></span></div>
+      <div class="row" id="t2"><div class="ic" data-s="chair"></div><span>Gubernur yang <span class="n">belum diperiksa</span></span></div>
+    </div>
+
+    <!-- ZONE D (6960): tagline -->
+    <div id="dStamp" class="abs stamp sticker" style="left:6960px; top:460px; font-size:150px;">Rangkumin dong!</div>
+
+    <!-- ZONE E (8960): show ident -->
+    <div id="eTitle" class="abs hl" style="left:8960px; top:290px; font-size:150px; letter-spacing:-6px;">Rangkumin <span class="a">Seminggu</span></div>
+    <div id="eDate" class="abs tag sticker" style="left:8960px; top:470px; font-size:64px; padding:18px 36px;">26 Desember – 1 Januari</div>
+    <div id="eEd" class="abs chip sticker" style="left:8960px; top:670px; font-size:64px;">Edisi pertama di <span class="a">2027</span></div>
+    <div id="eFw1" class="abs sticker-svg" data-s="firework" style="left:8240px; top:660px; width:200px;"></div>
+    <div id="eFw2" class="abs sticker-svg" data-s="firework:#FF5A36" style="left:9690px; top:650px; width:170px;"></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>window.CHAPTER = 0;</script>
+<script src="../kit.js"></script>
+<script>
+for (let i = 0; i < 12; i++) { const d = document.createElement('div'); d.style.width = '90px'; d.innerHTML = S.person(i % 2 ? SL : INK); $('aPpl').appendChild(d); }
+const ppl = [...$('aPpl').children];
+const t40 = W('i1', '40'), tInv = W('i1', 'jumlah'), tNaik = W('i1', 'naik'), tTur = W('i1', 'turun', 1), tQ = W('i1', 'berapa');
+const tB = K.at('i2', -0.2), tC = K.at('i3', -0.2), tD = K.at('rd', -0.15), tE = K.at('i4', -0.15);
+const rows = [W('i3', 'libur'), W('i3', 'aturan'), W('i3', 'gubernur')];
+
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tNaik - 0.45, x: 960, y: 1000, z: 1, dur: 0.6 },
+    { t: tB, x: 2960, y: 470, z: 1, dur: 0.8 }, 
+    { t: tC, x: 4960, y: 460, z: 1, dur: 0.8 }, { t: tD, x: 6960, y: 480, z: 1, dur: 0.6 }, { t: tE, x: 8960, y: 480, z: 1, dur: 0.7 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+
+  // A: chart → −40% → people → naik / turun? → ?
+  const out1 = tB + 0.6;
+  P(t, [['aSaham', 2.05, out1, -2], ['aChart', 2.1, out1], ['aBig', Math.max(2.3, t40), out1, -3]]);
+  draw($('aChart').querySelector('.ln'), t, 2.2, 1.1);
+  P(t, [['aInv', tNaik - 0.45, tB + 0.6, -2], ['aPpl', tNaik - 0.35, tQ - 0.05]]);
+  ppl.forEach((d, i) => { d.style.transform = `scale(${K.spring(t - tNaik + 0.35 - i * 0.04, 260, 16)})`; });
+  P(t, [['aUD', tNaik - 0.1, tB + 0.6]]);
+  K.pop($('aUp'), t, tNaik, Infinity, -3); $('aUp').style.transform = $('aUp').style.transform.replace(/translate\(-50%,\s*-50%\)/, '');
+  K.pop($('aDn'), t, tTur, Infinity, 3); $('aDn').style.transform = $('aDn').style.transform.replace(/translate\(-50%,\s*-50%\)/, '');
+  P(t, [['aQ', tQ, tB + 0.6], ['aQl', tQ + 0.15, tB + 0.6]]);
+  bump('aQ', t, tQ + 0.3, 0.12, 0.5);
+
+  // B
+  P(t, [['bAns', K.at('i2'), W('i2', 'rapor') - 0.1, -2], ['bRapor', W('i2', 'rapor'), Infinity, -2],
+        ['r1', W('i2', 'saham'), Infinity, -3], ['r2', W('i2', 'rupiah'), Infinity, 2], ['r3', W('i2', 'cabai'), Infinity, -2], ['bTag', W('i2', 'rp100'), Infinity, -4]]);
+  ['r1', 'r2', 'r3'].forEach((id) => { $(id).style.transform = $(id).style.transform.replace(/translate\(-50%,\s*-50%\)/, ''); });
+  draw($('r1').querySelector('.ln'), t, W('i2', 'saham') + 0.1, 0.9);
+
+  // C
+  K.pop($('cHead'), t, K.at('i3'), Infinity, -3);
+  rows.forEach((tr, i) => { const el = $('t' + i), s = K.spring(t - tr + 0.05, 240, 20);
+    el.style.opacity = t < tr - 0.05 ? 0 : 1; el.style.transform = `translateX(${(1 - s) * -120}px) scaleX(${0.85 + 0.15 * s})`; });
+
+  // D, E
+  K.pop($('dStamp'), t, K.at('rd'), Infinity, -3);
+  P(t, [['eTitle', W('i4', 'rangkumin')], ['eDate', W('i4', '26'), Infinity, -2], ['eEd', W('i4', 'edisi')], ['eFw1', W('i4', '2027') - 0.1], ['eFw2', W('i4', '2027') + 0.2]]);
+  $('eFw1').style.transform += ` rotate(${t * 25}deg)`; $('eFw2').style.transform += ` rotate(${-t * 25}deg)`;
+
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

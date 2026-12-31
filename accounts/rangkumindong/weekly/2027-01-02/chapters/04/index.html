@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* BAB 4 · Mulai 1 Januari 2027. No logos (Lion Group, Pertamina, Danantara, BPJS). Numbers on screen (all spoken):
+     2027, 7,1%, Rp6.136.941, 29,44%, Rp3 juta, 6 Januari, 4,58%, Rp10.000, 30 Desember, 1–5 (list numbers). */
+  .ump { display: flex; flex-direction: column; gap: 34px; }
+  .ump .rw { display: flex; align-items: center; gap: 28px; }
+  .ump .prov { width: 330px; text-align: right; font-weight: 900; font-size: 54px; letter-spacing: -1.5px; white-space: nowrap; }
+  .ump .pct { background: var(--accent); color: #fff; font-weight: 900; font-size: 52px; border-radius: 16px; padding: 6px 20px 10px; white-space: nowrap; }
+  .ump .rp { font-weight: 900; font-size: 84px; letter-spacing: -3px; white-space: nowrap; }
+  .head { display: flex; align-items: center; gap: 26px; }
+  .head .hl { font-size: 90px; }
+  .pins { display: flex; gap: 26px; }
+  .pins .chip { font-size: 46px; }
+  .pins .chip::before { content: ''; display: inline-block; width: 24px; height: 24px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--accent); margin-right: 14px; vertical-align: 4px; }
+  .qcard { width: 640px; height: 360px; background: #fff; border-radius: 34px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; }
+  .qcard .ic { width: 140px; }
+  .qcard .t { font-weight: 900; font-size: 50px; letter-spacing: -1.5px; line-height: 1.05; }
+  .qcard .s { font-weight: 800; font-size: 40px; color: var(--accent); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): welcome to 2027 -->
+    <div id="aFw1" class="abs sticker-svg" data-s="firework" style="left:420px; top:300px; width:240px;"></div>
+    <div id="aFw2" class="abs sticker-svg" data-s="firework:#FF5A36:#3E5568" style="left:1520px; top:620px; width:200px;"></div>
+    <div id="aBig" class="abs big ink" style="left:960px; top:370px; font-size:300px;">20<span class="a">27</span></div>
+    <div id="aSub" class="abs tag accent sticker" style="left:960px; top:620px; font-size:56px;">Yang mulai berlaku di hari pertama</div>
+
+    <!-- ZONE B (2960): 1 · UMP -->
+    <div id="bHead" class="abs head" style="left:2960px; top:160px;"><span class="num">1</span><span class="hl">UMP baru</span></div>
+    <div id="bSlip" class="abs sticker-svg" data-s="wage" style="left:2240px; top:470px; width:230px;"></div>
+    <div id="bUmp" class="abs ump" style="left:3140px; top:470px;">
+      <div class="rw" id="u1"><div class="prov">Jakarta</div><div class="pct">+7,1%</div><div class="rp">Rp6.136.941</div></div>
+      <div class="rw" id="u2"><div class="prov">Jawa Barat</div><div class="pct">+29,44%</div><div class="rp">Rp3 juta</div></div>
+    </div>
+
+    <!-- ZONE C (4960): 2 · Zero ODOL -->
+    <div id="cHead" class="abs head" style="left:4960px; top:160px;"><span class="num">2</span><span class="hl">Zero ODOL</span></div>
+    <div id="cTruck" class="abs sticker-svg" data-s="truck" style="left:4500px; top:450px; width:440px;"></div>
+    <div id="cOld" class="abs hl" style="left:5380px; top:350px; font-size:80px; color:var(--slate);"><span style="position:relative; display:inline-block;">cuma ditegur<span class="xline" id="cX"></span></span></div>
+    <div id="cNew" class="abs stampx" style="left:5380px; top:490px; font-size:84px;">langsung disanksi</div>
+    <div id="cLab" class="abs att" style="left:4500px; top:640px; font-size:36px;">kelebihan muatan &amp; dimensi</div>
+    <div id="cCal" class="abs chip sticker" style="left:5380px; top:650px; font-size:46px;">operasi gabungan <span class="a">mulai 6 Januari</span></div>
+
+    <!-- ZONE D (6960): logistics cost -->
+    <div id="dWho" class="abs chip sticker" style="left:6960px; top:170px; font-size:52px;">kata Kemenhub</div>
+    <div id="dBig" class="abs big" style="left:6960px; top:410px; font-size:220px;">±4,58%<small>biaya logistik bisa naik sementara</small></div>
+
+    <!-- ZONE E (8960): 3 · BPJS -->
+    <div id="eHead" class="abs head" style="left:8960px; top:160px;"><span class="num">3</span><span class="hl">BPJS</span></div>
+    <div id="eCard" class="abs sticker-svg" data-s="card" style="left:8400px; top:390px; width:280px;"></div>
+    <div id="eHosp" class="abs sticker-svg" data-s="hospital" style="left:9500px; top:380px; width:230px;"></div>
+    <div id="eTxt" class="abs hl" style="left:8960px; top:390px; font-size:56px;">uji coba<br><span class="a">rujukan tidak berjenjang</span></div>
+    <div id="ePins" class="abs pins" style="left:8960px; top:580px;">
+      <div class="chip" id="p1">Bandung</div><div class="chip" id="p2">Makassar</div><div class="chip" id="p3">Tulungagung</div><div class="chip" id="p4">Muara Enim</div>
+    </div>
+    <div id="eVid" class="abs att" style="left:8960px; top:690px; font-size:36px;">detail: video Kamis lalu</div>
+
+    <!-- ZONE F (10960): 4 · exports via DSI -->
+    <div id="fHead" class="abs head" style="left:10960px; top:160px;"><span class="num">4</span><span class="hl">Ekspor wajib lewat DSI</span></div>
+    <div id="fShip" class="abs sticker-svg" data-s="ship" style="left:10500px; top:440px; width:440px;"></div>
+    <div id="fK" class="abs" style="left:11380px; top:400px; display:flex; flex-direction:column; gap:22px;">
+      <div class="chip" id="k1">batu bara</div><div class="chip" id="k2">sawit</div><div class="chip" id="k3">ferroalloy</div>
+    </div>
+    <div id="fDSI" class="abs chip sticker" style="left:10960px; top:660px; font-size:46px;">Danantara <span class="a">Sumberdaya Indonesia</span></div>
+
+    <!-- ZONE G (12960): 5 · power bank -->
+    <div id="gHead" class="abs head" style="left:12960px; top:160px;"><span class="num">5</span><span class="hl">Buat yang sering terbang</span></div>
+    <div id="gPlane" class="abs sticker-svg" data-s="plane" style="left:12520px; top:430px; width:420px;"></div>
+    <div id="gPb" class="abs sticker-svg" data-s="pbank" style="left:13380px; top:420px; width:250px;"></div>
+    <div id="gTxt" class="abs chip sticker" style="left:12960px; top:650px; font-size:46px;">Lion Group: power bank <span class="a">tidak boleh dipakai</span> selama terbang</div>
+
+    <!-- ZONE H (14960): unchanged fuel price -->
+    <div id="hTag" class="abs tag accent sticker" style="left:14960px; top:150px;">Yang tidak berubah</div>
+    <div id="hPump" class="abs sticker-svg" data-s="pump" style="left:14420px; top:450px; width:230px;"></div>
+    <div id="hP" class="abs ptag" style="left:15160px; top:370px; font-size:90px;">Pertalite Rp10.000<small>per liter · BBM Pertamina</small></div>
+    <div id="hStamp" class="abs stampx ok" style="left:15160px; top:560px; font-size:76px;">TETAP</div>
+    <div id="hNote" class="abs att" style="left:15160px; top:670px; font-size:36px;">setidaknya di jam-jam pertama 2027</div>
+
+    <!-- ZONE I (16960): not yet announced -->
+    <div id="iC1" class="abs qcard sticker" style="left:16600px; top:430px;"><div class="ic" data-s="pump"></div><div class="t">Harga BBM subsidi 2027</div><div class="s">belum diumumkan</div></div>
+    <div id="iC2" class="abs qcard sticker" style="left:17320px; top:430px;"><div class="ic" data-s="bulb"></div><div class="t">Tarif listrik Januari</div><div class="s">belum diumumkan · per 30 Des</div></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>window.CHAPTER = 4;</script>
+<script src="../kit.js"></script>
+<script>
+const tB = K.at('a2', -0.2), tC = K.at('a3', -0.2), tD = K.at('a4', -0.2), tE = K.at('a5', -0.2), tF = K.at('a6', -0.2), tG = K.at('a7', -0.2), tH = K.at('a8', -0.2), tI = K.at('a9', -0.2);
+const inner = (id) => { $(id).style.transform = $(id).style.transform.replace(/translate\(-50%,\s*-50%\)/, ''); };
+function seek(t) {
+  K.cam16($('world'), [
+    { t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 440, z: 1 }, { t: tC, x: 4960, y: 440, z: 1 }, { t: tD, x: 6960, y: 430, z: 1 },
+    { t: tE, x: 8960, y: 440, z: 1 }, { t: tF, x: 10960, y: 440, z: 1 }, { t: tG, x: 12960, y: 440, z: 1 }, { t: tH, x: 14960, y: 440, z: 1 },
+    { t: tI, x: 16960, y: 450, z: 1 },
+  ], t);
+  K.titleCard($('card'), t, 2.0);
+  // A
+  P(t, [['aBig', 2.05], ['aFw1', 2.15], ['aFw2', 2.4], ['aSub', W('a1', 'ini')]]);
+  $('aFw1').style.transform += ` rotate(${t * 25}deg)`; $('aFw2').style.transform += ` rotate(${-t * 25}deg)`;
+  // B
+  P(t, [['bHead', K.at('a2')], ['bSlip', W('a2', 'ump'), Infinity, -5], ['bUmp', W('a2', 'jakarta') - 0.05]]);
+  $('bUmp').style.transform = 'translate(-50%,-50%)';
+  slide('u1', t, W('a2', 'jakarta')); slide('u2', t, W('a2', 'jawa')); ['u1', 'u2'].forEach((id) => { $(id).style.transform = $(id).style.transform.replace(/translate\(-50%,\s*-50%\)/, ''); });
+  // C
+  P(t, [['cHead', K.at('a3')], ['cTruck', W('a3', 'truk')], ['cLab', W('a3', 'kelebihan'), Infinity, -2], ['cOld', W('a3', 'bisa')], ['cNew', W('a3', 'disanksi'), Infinity, -4], ['cCal', W('a3', 'operasi')]]);
+  strike('cX', t, W('a3', 'ditegur') + 0.2);
+  $('cTruck').style.transform += ` translateX(${8 * Math.sin(t * 9)}px)`;
+  // D
+  P(t, [['dWho', K.at('a4'), Infinity, -2], ['dBig', W('a4', 'biaya')]]);
+  // E
+  P(t, [['eHead', K.at('a5')], ['eCard', K.at('a5') + 0.4, W('a5', 'di') - 0.1, -5], ['ePins', W('a5', 'bandung') - 0.05], ['eTxt', W('a5', 'uji')], ['eHosp', W('a5', 'rujukan'), Infinity, 4], ['eVid', W('a5', 'detailnya')]]);
+  $('ePins').style.transform = 'translate(-50%,-50%)';
+  [['p1', 'bandung'], ['p2', 'makassar'], ['p3', 'tulungagung'], ['p4', 'muara']].forEach(([id, w], i) => { K.pop($(id), t, W('a5', w), Infinity, i % 2 ? 2 : -2); inner(id); });
+  // F
+  P(t, [['fHead', K.at('a6')], ['fShip', K.at('a6') + 0.3], ['fK', W('a6', 'batu') - 0.05], ['fDSI', W('a6', 'danantara')]]);
+  $('fK').style.transform = 'translate(-50%,-50%)';
+  [['k1', 'batu'], ['k2', 'sawit'], ['k3', 'ferroalloy']].forEach(([id, w], i) => { K.pop($(id), t, W('a6', w), Infinity, [-3, 2, -2][i]); inner(id); });
+  $('fShip').style.transform += ` translateY(${6 * Math.sin(t * 2.5)}px)`;
+  // G
+  P(t, [['gHead', K.at('a7')], ['gPlane', W('a7', 'terbang')], ['gPb', W('a7', 'power'), Infinity, -6], ['gTxt', W('a7', 'tidak')]]);
+  $('gPlane').style.transform += ` translate(${20 * Math.sin(t * 1.4)}px, ${8 * Math.sin(t * 2.1)}px)`;
+  // H
+  P(t, [['hTag', K.at('a8'), Infinity, -2], ['hNote', W('a8', 'setidaknya'), Infinity, 2], ['hPump', W('a8', 'berubah')], ['hP', W('a8', 'pertalite'), Infinity, -2], ['hStamp', W('a8', 'tetap'), Infinity, -6]]);
+  // I
+  P(t, [['iC1', K.at('a9'), Infinity, -2], ['iC2', W('a9', 'tarif'), Infinity, 2]]);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>

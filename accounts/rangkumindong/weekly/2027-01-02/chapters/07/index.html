@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rangkumin Seminggu — chapter</title>
+<link rel="stylesheet" href="../../../../../../styles/sticker/sticker.css">
+<link rel="stylesheet" href="../../../../../../styles/sticker/weekly/weekly.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="../../../../../../styles/sticker/sticker.js"></script>
+<script src="build/timing.js"></script>
+<script src="../../build/week.js"></script>
+<script src="../../../../../../styles/sticker/weekly/weekly.js"></script>
+<style>
+  /* OUTRO (same layout as weekly #10). Numbers on screen: 2026, 2027 — both spoken in o1. */
+  .card3 { width: 470px; height: 430px; background: #fff; border-radius: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }
+  .card3 .ic { width: 220px; }
+  .card3 .t { font-weight: 900; font-size: 54px; letter-spacing: -1.5px; text-align: center; line-height: 1.05; }
+  .card3 .t em { font-style: normal; color: var(--accent); }
+  .cbox { width: 1080px; height: 150px; background: #fff; border-radius: 34px; display: flex; align-items: center; gap: 26px; padding: 0 34px; }
+  .cbox .av { width: 86px; height: 86px; border-radius: 50%; background: var(--slate); flex: none; }
+  .cbox .ph { font-weight: 700; font-size: 46px; color: var(--ink); white-space: nowrap; overflow: hidden; flex: 1; }
+  .cbox .cur { display: inline-block; width: 4px; height: 52px; background: var(--accent); vertical-align: middle; margin-left: 4px; }
+  .cbox .send { flex: none; background: var(--accent); color: #fff; font-weight: 900; font-size: 38px; border-radius: 20px; padding: 14px 26px; }
+  .subbtn { display: flex; align-items: center; gap: 26px; background: #E8322B; color: #fff; font-weight: 900; font-size: 84px; letter-spacing: 1px;
+    border-radius: 999px; padding: 30px 70px 34px 50px; white-space: nowrap; }
+  .subbtn.done { background: var(--ink); }
+  .subbtn .play { width: 0; height: 0; border-left: 54px solid #fff; border-top: 34px solid transparent; border-bottom: 34px solid transparent; }
+  .wk { font-weight: 900; font-size: 120px; letter-spacing: -4px; white-space: nowrap; }
+  .wk .acc { color: var(--accent); }
+  .calx { width: 300px; height: 300px; background: #fff; border-radius: 34px; overflow: hidden; display: flex; flex-direction: column; }
+  .calx .top { background: var(--accent); color: #fff; font-weight: 900; font-size: 64px; text-align: center; padding: 18px 0 22px; }
+  .calx .sun { flex: 1; display: flex; align-items: center; justify-content: center; }
+  .calx .lbl { font-weight: 900; font-size: 50px; text-align: center; padding-bottom: 22px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- ZONE A (960): 2026 in three words -->
+    <div id="a0" class="abs tag sticker" style="left:960px; top:130px;">2026 ditutup dengan</div>
+    <div id="a1" class="abs card3 sticker" style="left:400px; top:470px;"><div class="ic" data-s="chartDown"></div><div class="t">Saham <em>turun</em></div></div>
+    <div id="a2" class="abs card3 sticker" style="left:960px; top:470px;"><div class="ic" style="width:170px" data-s="coin:Rp"></div><div class="t">Rupiah <em>rekor</em></div></div>
+    <div id="a3" class="abs card3 sticker" style="left:1520px; top:470px;"><div class="ic" style="width:170px" data-s="wage"></div><div class="t">Aturan <em>baru</em></div></div>
+    <!-- ZONE B (2960): question -->
+    <div id="q" class="abs q" style="left:2960px; top:330px;">Apa yang <span class="acc">paling kerasa</span> buat kamu di awal 2027?</div>
+    <div id="cb" class="abs cbox sticker" style="left:2960px; top:620px;"><div class="av"></div><div class="ph" id="cbTxt"></div><div class="send">Kirim</div></div>
+    <!-- ZONE C (4960): subscribe -->
+    <div id="sb" class="abs subbtn sticker" style="left:4720px; top:330px;"><div class="play"></div><span id="sbTxt">SUBSCRIBE</span></div>
+    <div id="wk" class="abs wk" style="left:4720px; top:590px;">Rangkumin <span class="acc">Seminggu</span></div>
+    <div id="cal" class="abs calx sticker" style="left:5570px; top:460px;"><div class="top">SABTU</div>
+      <div class="sun"><svg width="130" height="110" viewBox="0 0 130 110"><path d="M10 95 H120" stroke="#1B2430" stroke-width="8" stroke-linecap="round"/>
+        <path d="M25 95 A40 40 0 0 1 105 95" fill="#FFD23F" stroke="#1B2430" stroke-width="7"/>
+        <path d="M65 12 V30 M18 45 L32 55 M112 45 L98 55" stroke="#FF5A36" stroke-width="8" stroke-linecap="round"/></svg></div>
+      <div class="lbl">pagi</div></div>
+  </div>
+  <div id="card"><div class="kicker" id="cKick"></div><div class="title" id="cTitle"></div><div class="sub" id="cSub"></div></div>
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="progress"></div>
+</div>
+<script>window.CHAPTER = 7;</script>
+<script src="../kit.js"></script>
+<script>
+const comment = 'Tulis di komentar…';
+const tA1 = Math.max(2.2, W('o1', 'saham')), tA2 = Math.max(2.45, W('o1', 'rupiah')), tA3 = Math.max(2.7, W('o1', 'aturan'));
+const tB = W('o1', 'menurut') - 0.3, tQ = W('o1', 'menurut'), tK = W('o1', 'kerasa'), tCB = W('o1', 'tulis');
+const tC = K.at('o2') - 0.35, tSB = K.at('o2'), tWK = W('o2', 'rangkumin', 1), tCal = W('o2', 'sabtu'), tClick = W('o2', 'dong');
+function seek(t) {
+  K.cam16($('world'), [{ t: 0, x: 960, y: 450, z: 1 }, { t: tB, x: 2960, y: 470, z: 1 }, { t: tC, x: 4960, y: 470, z: 1 }], t);
+  K.titleCard($('card'), t, 2.0);
+  K.pop($('a0'), t, 2.05, Infinity, -2);
+  K.pop($('a1'), t, tA1, Infinity, -3); K.pop($('a2'), t, tA2, Infinity, 2); K.pop($('a3'), t, tA3, Infinity, -2);
+  draw($('a1').querySelector('.ln'), t, tA1 + 0.1, 0.8);
+  K.pop($('q'), t, tQ);
+  $('q').querySelector('.acc').style.transform = `scale(${1 + 0.12 * Math.sin(Math.PI * K.clamp((t - tK) / 0.5))})`;
+  K.pop($('cb'), t, tCB - 0.15);
+  const n = Math.round(comment.length * K.prog(t, tCB, 0.8));
+  $('cbTxt').innerHTML = comment.slice(0, n) + '<span class="cur" style="opacity:' + (Math.floor(t * 2.5) % 2 ? 0 : 1) + '"></span>';
+  K.pop($('sb'), t, tSB, Infinity, -2);
+  const press = K.prog(t, tClick, 0.15), rel = K.spring(t - tClick - 0.15, 300, 16), done = t >= tClick + 0.15;
+  $('sb').classList.toggle('done', done); $('sbTxt').textContent = done ? 'SUBSCRIBED' : 'SUBSCRIBE';
+  if (t >= tClick) $('sb').style.transform += ` scale(${done ? 0.9 + 0.1 * rel : 1 - 0.1 * press})`;
+  K.pop($('wk'), t, tWK);
+  K.pop($('cal'), t, tCal, Infinity, 4);
+  K.subtitles($('subs'), t);
+  K.weekly(t);
+}
+window.seek = seek;
+</script>
+</body>
+</html>
