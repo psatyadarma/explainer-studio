@@ -1,0 +1,422 @@
+{
+ "area": "national",
+ "run_date": "2027-01-01",
+ "checked": [
+  "detik homepage + terpopuler",
+  "CNN Indonesia homepage (stored 31 Dec 16:17 UTC)",
+  "ANTARA humaniora (stale, stored 29 Dec)",
+  "CNBC 1 Jan policies article",
+  "New Year's Eve incidents/petasan",
+  "floods/landslides/BNPB",
+  "quakes",
+  "karhutla/haze",
+  "Zero ODOL",
+  "BPJS/KRIS",
+  "Transjakarta fare",
+  "MBG",
+  "cek fakta/hoaxes",
+  "Kendari-Papua",
+  "KM Virgo Transport 8",
+  "Karawang LPG fire"
+ ],
+ "events": [
+  {
+   "date": "2026-12-31",
+   "category": "ENV",
+   "event": "A flash flood hit Palasa in Parigi Moutong, Sulawesi Tengah, leaving at least one person dead and others missing, with bridges cut and villages isolated.",
+   "key_numbers": "1 dead · 9 missing (first reports, 31 Dec; Antara later headlined that the missing count rose, new figure not opened) · 8 bridges cut",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8822384/banjir-bandang-terjang-parimo-sulteng-1-orang-tewas-dan-9-hilang"
+    },
+    {
+     "label": "Beritasatu",
+     "url": "https://www.beritasatu.com/nusantara/3052971/banjir-di-parigi-moutong-tewaskan-1-warga-9-lainnya-hilang"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261231180730-20-1445003/desa-di-parigi-moutong-sulteng-terisolasi-akibat-8-jembatan-putus"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://antaranews.com/berita/5945591/bpbd-korban-hilang-akibat-banjir-bandang-di-parimo-bertambah"
+    }
+   ],
+   "why_it_matters": "A deadly disaster on New Year's Eve with people still missing and villages cut off.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "covered by detik, CNN Indonesia, Antara, Beritasatu",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ENV",
+   "event": "BNPB warned of extreme rain on 1 January 2027 and asked the public to stay alert.",
+   "key_numbers": "1 Jan 2027 · tropical disturbance 97S mentioned (Radar Sumbar) · 3 provinces on highest 'Awas' level per one outlet (Journalarta)",
+   "storyline": "",
+   "update_of": "E2224",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5944751/utamakan-keselamatan-bnpb-waspada-potensi-hujan-ekstrem-1-januari"
+    },
+    {
+     "label": "Media Indonesia",
+     "url": "https://mediaindonesia.com/humaniora/973217/bnpb-keluarkan-peringatan-dini-hujan-ekstrem-1-januari-2027-warga-diminta-waspada"
+    }
+   ],
+   "why_it_matters": "Holiday travel and low-lying areas face flood and landslide risk today.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by several outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "NEWS",
+   "event": "Jakarta welcomed 2027 at Bundaran HI with fireworks and a drone show that detik reported earned a MURI record, amid heavy rain and dense crowds in which several people fainted.",
+   "key_numbers": "2,027 drones (detik headline) · crowd forecast 215,000 (pre-event, one outlet)",
+   "storyline": "",
+   "update_of": "E2231",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8822589/2027-drone-show-di-bundaran-hi-saat-tahun-baru-pemprov-dki-raih-rekor-muri"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261231225613-20-1445079/bundaran-hi-makin-padat-di-malam-tahun-baru-banyak-warga-pingsan"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8822612/penumpang-menumpuk-di-stasiun-sudirman-kai-batasi-akses-masuk"
+    }
+   ],
+   "why_it_matters": "The biggest shared moment of the night, with crowd-safety questions (fainting, KAI limiting access at Sudirman station).",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "detik terpopuler #1 (drone show)",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "NEWS",
+   "event": "A fire broke out at an LPG plant in Cilamaya, Karawang; police said a pipe leak started it, no one was killed, and Pertamina said LPG supply was not disrupted.",
+   "key_numbers": "31 Dec 2026 · 0 fatalities · plant about 2 km from homes (iNews headline)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261231201100-20-1445051/kebakaran-kilang-lpg-di-karawang-diduga-dipicu-kebocoran-pipa"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://news.okezone.com/read/2026/12/31/340/3263080/kilang-lpg-cilamaya-karawang-terbakar-polisi-pastikan-tak-ada-korban-jiwa"
+    },
+    {
+     "label": "Investor.id",
+     "url": "https://investor.id/business/467811/pertamina-pastikan-pasokan-lpg-tak-terganggu-kebakaran-kilang-cilamaya"
+    },
+    {
+     "label": "SindoNews",
+     "url": "https://ekbis.sindonews.com/read/1788997/34/kebakaran-kilang-cilamaya-bukan-di-area-proses-lpg-enp-ungkap-pemicunya-1798719144"
+    }
+   ],
+   "why_it_matters": "Households depend on LPG; a plant fire raises supply and safety questions.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "CNN Indonesia 'recommended' list; many outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "NEWS",
+   "event": "The government's Zero ODOL enforcement against over-dimension and overloaded trucks takes effect nationwide on 1 January 2027.",
+   "key_numbers": "effective 1 Jan 2027 · fine amounts differ across outlets (not used)",
+   "storyline": "",
+   "update_of": "E2228",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261230094119-20-1444307/pemerintah-umumkan-zero-odol-berlaku-serentak-1-januari-2027"
+    },
+    {
+     "label": "Tempo",
+     "url": "https://www.tempo.co/ekonomi/zero-odol-berlaku-1-januari-2027-2312834"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://m.antaranews.com/amp/berita/5942342/pemerintah-mulai-terapkan-zero-odol-secara-serentak-1-januari-2027"
+    }
+   ],
+   "why_it_matters": "May affect truck drivers, logistics costs and road safety.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by CNN, Tempo, Antara, Kompas",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "NEWS",
+   "event": "A BPJS Kesehatan pilot without tiered referrals starts on 1 January 2027 in Bandung, Makassar, Tulungagung and Muara Enim.",
+   "key_numbers": "4 kabupaten/kota · 653 health facilities (single outlet, Industry.co.id) · from 1 Jan 2027",
+   "storyline": "bpjs-kris",
+   "update_of": "E2229",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Media Indonesia",
+     "url": "https://mediaindonesia.com/humaniora/972159/mulai-1-januari-2027-berobat-bpjs-di-bandung-makassar-tulungagung-dan-muara-enim-tak-lagi-berjenjang"
+    },
+    {
+     "label": "ANTARA Megapolitan",
+     "url": "https://megapolitan.antaranews.com/berita/571976/berobat-bpjs-di-4-kabupaten-kota-dicoba-tak-berjenjang-mulai-januari-2027"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/health/2026/12/28/212110/bpjs-kesehatan-tanpa-rujukan-berjenjang-mulai-uji-coba-1-januari-2027"
+    }
+   ],
+   "why_it_matters": "Changes how JKN patients in the pilot areas reach hospitals.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "covered by several outlets",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "NEWS",
+   "event": "Jakarta's new integrated public transport tariff takes effect on 2 January 2027, replacing the Rp3,500 Transjakarta fare.",
+   "key_numbers": "Transjakarta max Rp5,000 · intermodal max Rp10,000 · old fare Rp3,500 · from 2 Jan 2027",
+   "storyline": "",
+   "update_of": "E2084",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "IDN Times",
+     "url": "https://www.idntimes.com/news/indonesia/pramono-tarif-integrasi-jakarta-rp5-ribu-mulai-2-januari-lebih-hemat-00-481xk-dfgw5s"
+    },
+    {
+     "label": "iNews",
+     "url": "https://www.inews.id/inews-tv/buletin/tarif-transportasi-jakarta-berubah-2-januari-2027-transjakarta-maksimal-rp5000-antarmoda-rp10000"
+    },
+    {
+     "label": "Uzone",
+     "url": "https://uzone.id/tarif-transjakarta-gak-lagi-rp3500-ada-skema-baru-berlaku-awal-tahun"
+    }
+   ],
+   "why_it_matters": "Daily commuters in Jakarta pay a different fare from tomorrow.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "reaction already covered by CNN Indonesia",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "NEWS",
+   "event": "Lion Group airlines apply stricter power bank rules from 1 January 2027, barring their use during flights.",
+   "key_numbers": "from 1 Jan 2027 · max 2 units per passenger (Mediakompeten headline)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikTravel",
+     "url": "https://travel.detik.com/travel-news/d-8822057/catat-aturan-baru-bawa-power-bank-di-pesawat-lion-group-mulai-2027"
+    },
+    {
+     "label": "Jawa Pos",
+     "url": "https://www.jawapos.com/ekonomi/2612310365/mulai-1-januari-2027-lion-group-larang-penumpang-gunakan-power-bank-selama-penerbangan"
+    }
+   ],
+   "why_it_matters": "Anyone flying Lion, Batik or Wings has to change how they charge phones.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik top headline #1",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "NEWS",
+   "event": "The National Nutrition Agency (BGN) returned unspent free-meals (MBG) funds to the state treasury.",
+   "key_numbers": "Rp3.11 trillion returned · total savings Rp67.46 trillion (single outlet, Keuangan News)",
+   "storyline": "mbg-food-safety",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5941772/bgn-kembalikan-rp311-triliun-sisa-belanja-mbg-ke-kas-negara"
+    },
+    {
+     "label": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/30/320/3262753/bgn-kembalikan-rp3-11-triliun-sisa-anggaran-mbg-ke-kas-negara"
+    }
+   ],
+   "why_it_matters": "Shows how much of the flagship programme budget went unused.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "NEWS",
+   "event": "Prosecutors sought 20-year sentences for juvenile defendants in the Silva murder case, and the defendants reportedly fainted afterwards.",
+   "key_numbers": "4 defendants per CNN (detik headline says 3 ABH) · 20 years sought · verdict scheduled 7 Jan 2027",
+   "storyline": "",
+   "update_of": "E2105",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261231213634-12-1445069/4-terdakwa-pembunuhan-berencana-silva-dituntut-20-tahun-penjara"
+    },
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8822444/3-abh-kasus-pembunuhan-silva-dibopong-usai-dituntut-20-tahun-bui"
+    }
+   ],
+   "why_it_matters": "A widely followed murder case involving minors.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detik terpopuler #2",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "NEWS",
+   "event": "The Social Affairs Ministry denied that links offering registration for 2027 PKH and BPNT social aid are genuine.",
+   "key_numbers": "PKH/BPNT 2027 links · publication date not confirmed",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Media Kompeten",
+     "url": "https://www.mediakompeten.co.id/kemensos-bantah-link-pendaftaran-bansos-2027"
+    },
+    {
+     "label": "Sultra Media",
+     "url": "https://www.sultramedia.id/hoaks-pendaftaran-bansos-pkh-bpnt-2027"
+    }
+   ],
+   "why_it_matters": "Fake aid links steal personal data, especially at the start of a budget year.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "NEWS",
+   "event": "Thareq Kemal Habibie, the youngest son of former president B.J. Habibie, died.",
+   "key_numbers": "reported 31 Dec 2026",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261231120140-20-1444791/putra-bungsu-bj-habibie-thareq-kemal-habibie-meninggal-dunia"
+    }
+   ],
+   "why_it_matters": "A well-known national family.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "CNN Indonesia latest",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch of detik Sudirman-station and CNN Karawang articles refused (PROVENANCE_REQUIRED: earlier permission request unanswered); search-only afterwards, so many figures come from headlines. Not logged to blocked-domains.txt (run restricted to this file).",
+  "Parigi Moutong: updated missing/death toll (Antara 5945591) not opened; re-check before any video.",
+  "CNBC headline: 2 Indonesians killed by exploding firecrackers before New Year; location and date not verified.",
+  "detik video: Canggu New Year traffic with an ambulance stuck; details not verified.",
+  "Fireworks seen in Makassar despite a ban (detik Sulsel); not an event without more detail.",
+  "Hoax 'teacher salaries up 60% in 2027' (InfoPublik); date not confirmed.",
+  "Full New Year's Eve casualty/incident tally (police, fire) not yet published in results.",
+  "KM Virgo ROV inspection result, karhutla and Kendari-Papua: no new development found. ANTARA section page was stale."
+ ]
+}

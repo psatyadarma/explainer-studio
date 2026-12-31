@@ -1,0 +1,391 @@
+{
+ "area": "markets",
+ "run_date": "2027-01-01",
+ "checked": [
+  "IHSG year-end close",
+  "rupiah year-end",
+  "BBM 1 Jan",
+  "tarif listrik Q1",
+  "aturan baru 1 Jan",
+  "UMP 2027",
+  "BPS rilis",
+  "PTKP",
+  "DSI/Bursa Mineral",
+  "emas",
+  "Brent",
+  "cabai/PIHPS",
+  "APBN",
+  "Zero ODOL",
+  "BI rate",
+  "BUMN Danantara",
+  "BEI IPO/pembukaan 2027",
+  "detik finance",
+  "cnbcindonesia market/news"
+ ],
+ "events": [
+  {
+   "date": "2026-12-31",
+   "category": "MKT",
+   "event": "The rupiah closed 2026 at Rp18,476 per US dollar on 31 December, slightly stronger on the day but sharply weaker over the year.",
+   "key_numbers": "Rp18.476/US$ (31 Dec), +13 poin (+0,07%) dari rekor terlemah Rp18.489 (30 Dec) · setahun -9,41% (Warta Ekonomi) vs -10,77% (Kontan, dikutip Suara): konflik, pakai 'sekitar 10%'",
+   "storyline": "rupiah",
+   "update_of": "E2199",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261231161349-78-1444932/rupiah-gagah-ke-rp18476-per-dolar-as-menutup-2026"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/31/155611/rupiah-tutup-2026-di-rp18476-per-dolar-as-menguat-tipis-saat-uang-asia-melemah"
+    },
+    {
+     "label": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read658330/rupiah-tutup-2026-di-rp18476-per-dolar-as-setahun-ambruk-941"
+    }
+   ],
+   "why_it_matters": "A weaker rupiah raises the cost of imported goods, travel and debt.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "Pertamina fuel prices were unchanged in the first hours of 1 January 2027, with no adjustment since September 2026.",
+   "key_numbers": "Pertalite Rp10.000 · Solar Rp6.800 · Pertamax Rp15.950 · Pertamax Green 95 Rp19.150 · Turbo Rp19.600 · Dexlite Rp23.700 · Pertamina Dex Rp25.200 per liter (PBBKB 5%) · ICP ~US$95/barel vs asumsi APBN 2026 US$70 (Liputan6, 19 Des)",
+   "storyline": "survival-mode",
+   "update_of": "E2167",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Viva",
+     "url": "https://www.viva.co.id/bisnis/1954535-tahun-baru-2027-harga-bbm-pertamina-belum-naik-cek-daftar-lengkapnya"
+    },
+    {
+     "label": "Metro TV",
+     "url": "https://www.metrotvnews.com/read/kj2CmEol-harga-bbm-1-januari-2027-di-pertamina-shell-dan-bp-cek-daftarnya"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8356912/beban-subsidi-bertambah-nasib-harga-bbm-2027-mulai-dihitung"
+    }
+   ],
+   "why_it_matters": "Fuel prices start the year unchanged, though a later revision is not ruled out.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "ECO",
+   "event": "The January 2027 electricity tariff had still not been announced as of 30 December, with rates still following the Q4 2026 decision that kept them unchanged.",
+   "key_numbers": "Tarif Q4 2026 tetap · contoh R-1 900 VA-RTM Rp1.352/kWh · R-2 3.500-5.500 VA Rp1.699,53/kWh (angka referensi Jul-Sep 2026) · cek pengumuman 1 Jan sebelum tayang",
+   "storyline": "survival-mode",
+   "update_of": "E2202",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Medcom",
+     "url": "https://www.medcom.id/properti/news-properti/Gbm02QPN-tarif-listrik-januari-2027-belum-diumumkan-ini-daftar-harga-per-kwh"
+    }
+   ],
+   "why_it_matters": "Household and business power bills depend on this decision.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "ECO",
+   "event": "National PIHPS data showed bird's-eye chilli (cabai rawit merah) at Rp127,200 per kg on 31 December.",
+   "key_numbers": "Cabai rawit merah Rp127.200/kg (+41,02%, basis pembanding tidak disebut) · cabai merah keriting Rp105.650 · bawang merah Rp52.400 · daging ayam Rp47.550 · telur Rp33.400 · beras medium I Rp17.850 · (Antara mencatat angka lain Rp107.050, telur Rp30.450: waktu/cut berbeda)",
+   "storyline": "survival-mode",
+   "update_of": "E2200",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Tirto",
+     "url": "https://tirto.id/harga-pangan-akhir-2026-naik-cabai-rawit-rp127-ribu-per-kg-iffL"
+    },
+    {
+     "label": "IDX Channel",
+     "url": "https://www.idxchannel.com/economics/mayoritas-harga-pangan-naik-di-akhir-2026-cabai-rawit-merah-tembus-rp127200-per-kg"
+    },
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5943842/pihps-mencatat-harga-cabai-rawit-rp107050-kg-telur-ayam-rp30450-kg"
+    }
+   ],
+   "why_it_matters": "Kitchen staples are expensive entering the new year.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "Exports of coal, crude palm oil and ferroalloys must go through Danantara Sumberdaya Indonesia (DSI) from 1 January 2027, with a fee per export.",
+   "key_numbers": "Berlaku 1 Jan 2027 setelah transisi sejak 1 Jun 2026 · fee Rp2,5 juta per kontrak + 0,5% nilai ekspor di PEB · DSI sementara hanya validasi dokumen, bukan eksportir tunggal",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Kumparan",
+     "url": "https://kumparan.com/kumparanbisnis/ekspor-batu-bara-hingga-cpo-wajib-via-dsi-per-1-januari-2027-kena-fee-rp-2-5-juta-dan-0-5-28oT0t28xtP"
+    },
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261231175622-4-798935/perhatian-3-kebijakan-penting-prabowo-siap-jalan-di-1-januari-2027"
+    }
+   ],
+   "why_it_matters": "Indonesia's biggest export commodities now pass through a single state gate.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "The Indonesia-EU trade agreement (IEU-CEPA) is scheduled for provisional application from 1 January 2027, per year-end reports.",
+   "key_numbers": "Target berlaku 1 Jan 2027 · pemerintah masih menyiapkan revisi PP 55 dan sejumlah Permendag/Permenkeu · status pelaksanaan hari-H belum terkonfirmasi",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261231175622-4-798935/perhatian-3-kebijakan-penting-prabowo-siap-jalan-di-1-januari-2027"
+    },
+    {
+     "label": "Pontianak Post",
+     "url": "https://pontianakpost.jawapos.com/nasional/2612220161/daftar-aturan-baru-berlaku-mulai-1-januari-2027-dari-pajak-bbm-bpjs-hingga-zero-odol"
+    }
+   ],
+   "why_it_matters": "Tariffs on trade with Europe could change what exporters earn and imports cost.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "The Zero ODOL ban on overloaded trucks takes effect on 1 January 2027, with the Transport Ministry projecting a temporary rise in logistics costs.",
+   "key_numbers": "Biaya logistik sementara +4,58% · rasio biaya logistik/PDB 14,29% -> 14,94% · tambahan inflasi bulanan 0,01-0,16% · operasi gabungan mulai 6 Jan",
+   "storyline": "",
+   "update_of": "E2095",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8816485/zero-odol-berlaku-1-januari-2027-biaya-logistik-inflasi-naik-sementara"
+    },
+    {
+     "label": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8361020/larangan-truk-kelebihan-muatan-2027-biaya-logistik-naik-458"
+    }
+   ],
+   "why_it_matters": "Truck rules can push up delivery costs and prices of goods.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "Provincial minimum wages for 2027 take effect on 1 January, with Bali's rising 42.15% and Jakarta's 7.10%.",
+   "key_numbers": "Jakarta Rp6.136.941 (+7,10%) · Bali Rp4.559.287 (+42,15%) · Jabar Rp3.000.000 (+29,44%) · Jateng Rp2.655.454 (+14,10%) · Jatim Rp2.730.000 (+11,57%) · UMK berlaku bila lebih tinggi",
+   "storyline": "",
+   "update_of": "E2062",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Industry.co.id",
+     "url": "https://www.industry.co.id/read/161289/ump-2027-berlaku-1-januari-jakarta-rp6-136-941-bali-naik-42-15-persen-ini-7-hal-yang-perlu-dicek"
+    }
+   ],
+   "why_it_matters": "New wage floors apply to workers' January pay.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "MKT",
+   "event": "BEI recorded only 9 IPOs raising Rp2.57 trillion in 2026, with four companies still in the pipeline.",
+   "key_numbers": "9 IPO, Rp2,57 T · 4 perusahaan antre (2 aset menengah, 2 besar) · 178 emisi obligasi/sukuk Rp174,25 T · rights issue 24 perusahaan Rp50,38 T",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261231132731-17-798802/masih-ada-4-calon-emiten-antre-ipo-per-akhir-2026-2-beraset-jumbo"
+    }
+   ],
+   "why_it_matters": "Few companies listed during the year the market fell about 40%.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "MKT",
+   "event": "Antam gold closed 2026 at Rp2,412,000 per gram, with a buyback price Rp299,000 lower.",
+   "key_numbers": "Antam Rp2.412.000/gr (-Rp2.000) · buyback Rp2.113.000 (-Rp7.000) · selisih Rp299.000 (~12%)",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Antara",
+     "url": "https://www.antaranews.com/berita/5943752/penghujung-tahun-harga-emas-antam-turun-tipis-menjadi-rp2412-juta-gr"
+    },
+    {
+     "label": "Medcom",
+     "url": "https://www.medcom.id/ekonomi/keuangan/Gbm0OWxN-tutup-tahun-2026-harga-emas-antam-melemah-di-level-rp2-412-000-gram"
+    }
+   ],
+   "why_it_matters": "Many households save in gold and lose on the buy-sell gap.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "GLB",
+   "event": "Brent crude ended 2026 at about US$90 a barrel, up almost 48% for the year.",
+   "key_numbers": "Brent US$89,97/barel (penutupan London) · +47,58% setahun · WTI US$80,94 (intraday) naik >40%",
+   "storyline": "survival-mode",
+   "update_of": "E2204",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Forbes",
+     "url": "https://www.forbes.com/sites/gauravsharma/2026/12/31/oil-futures-end-2026-up-47-in-london-whats-in-store-for-2027/"
+    }
+   ],
+   "why_it_matters": "Expensive oil strains Indonesia's fuel subsidy budget.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-04",
+   "category": "MKT",
+   "event": "BEI opens 2027 trading on 4 January without President Prabowo, with the Coordinating Minister for Economic Affairs representing the government.",
+   "key_numbers": "Senin 4 Jan 2027 · IHSG terakhir 5.151,49 (-40,42% di 2026)",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/30/202523/presiden-prabowo-dipastikan-tak-akan-buka-perdagangan-saham-di-bei-2027"
+    },
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8820559/prabowo-hadiri-pembukaan-perdagangan-bursa-efek-2027-ojk-bilang-gini"
+    }
+   ],
+   "why_it_matters": "First trading day shows investor mood after a crash year.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Tarif listrik Jan-Mar 2027 belum ditemukan pengumumannya; cek lagi hari ini.",
+  "Harga BBM nonsubsidi bisa diumumkan setelah 00.50 WIB 1 Jan.",
+  "Depresiasi rupiah 2026 berbeda antar sumber (9,41% vs 10,77%); foreign net sell 2026 juga konflik (Rp103,94 T vs Rp132,4 T).",
+  "PTKP: Dirjen Pajak bilang rapat 31 Des tidak membahasnya; belum ada keputusan.",
+  "Emas dunia disebut -17% di 2026 (investor.id dll, tidak bisa dibuka).",
+  "BPS inflasi Des 2026 diperkirakan rilis awal Jan; jadwal tidak terkonfirmasi."
+ ]
+}

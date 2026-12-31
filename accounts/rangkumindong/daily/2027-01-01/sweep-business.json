@@ -1,0 +1,245 @@
+{
+ "area": "business",
+ "run_date": "2027-01-01",
+ "checked": [
+  "detikInet (stored copy 31 Dec)",
+  "CNBC Indonesia Tech (stored copy 31 Dec)",
+  "Katadata Digital",
+  "Bisnis/CNN Indonesia Teknologi/DailySocial via search only",
+  "Komdigi rules",
+  "data leaks/scams",
+  "AI/data centres/chips",
+  "telco",
+  "e-commerce/marketplace tax",
+  "consumer tech prices",
+  "storylines: telco-ai-tokens, cyber-threats-gov, chip-ram-prices, nvidia-huang-probe, online-scams, anthropic-ipo, crypto-hacks, google-youtube-channels"
+ ],
+ "events": [
+  {
+   "date": "2026-12-31",
+   "category": "TECH",
+   "event": "Grocery delivery app ASTRO said illegal access exposed some customers' personal data and asked users to change their passwords.",
+   "key_numbers": "Exposed data per headlines: personal details including names and phone numbers; Warta Ekonomi also reports transaction data · number of affected users not confirmed",
+   "storyline": "cyber-threats-gov",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261231090317-37-798653/astro-diretas-hacker-pengguna-diminta-segera-lakukan-ini"
+    },
+    {
+     "label": "RMOL",
+     "url": "https://rmol.id/read/2026/12/31/733639/astro-akui-ada-data-pelanggan-yang-terungkap-akibat-akses-ilegal"
+    },
+    {
+     "label": "Kumparan",
+     "url": "https://kumparan.com/agaton-kenshanahan1536243987012/astro-umumkan-kebocoran-data-pribadi-nama-hingga-nomor-telepon-pengguna-diimbau-ganti-password-28rz7zbF3cx"
+    }
+   ],
+   "why_it_matters": "ASTRO users should change passwords and watch for phishing.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "TECH",
+   "event": "Coordinating Minister Airlangga Hartarto's statement of 30 December denied that Indonesia re-exports Nvidia AI chips to China, saying they are used in data centres.",
+   "key_numbers": "182 data centres · ~800 MW operational capacity · further 1.3 GW planned · Nvidia-based Kabil (Batam) data centre US$4.5 billion, under construction",
+   "storyline": "nvidia-huang-probe",
+   "update_of": "E2146",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya"
+    },
+    {
+     "label": "The Diplomat",
+     "url": "https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/"
+    },
+    {
+     "label": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/"
+    }
+   ],
+   "why_it_matters": "Indonesia's access to AI chips and data-centre investment depends on US trust.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet most popular #2",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "TECH",
+   "event": "Komdigi is preparing rules, via a revision of PP 71/2019, requiring social media and other user-content platforms to verify users' identities, with gradual suspension for accounts that fail.",
+   "key_numbers": "Revision of PP 71/2019 to align with UU 1/2024 · 3 verification routes: mobile operators, PSrE, other trusted methods · 4 verification situations: new account, existing account, recovery, credential change · no timeline given",
+   "storyline": "social-media-age-limit",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b348fb6b6057/komdigi-siapkan-aturan-verifikasi-akun-medsos-pengguna-bisa-kena-suspend"
+    }
+   ],
+   "why_it_matters": "Anyone with a social media or seller account may have to prove their identity.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "TECH",
+   "event": "Year-end tallies reported that crypto theft in 2026 hit a record, led by the Binance heist and largely attributed to North Korea.",
+   "key_numbers": "Theft over US$10 billion in 2026 · hack losses US$9.06 billion, more than triple 2025 · Binance US$6.3 billion and North Korea US$7 billion per one outlet (headline only)",
+   "storyline": "crypto-hacks",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Quartz",
+     "url": "https://qz.com/crypto-hack-losses-record-binance-heist-2026-123126"
+    },
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-thefts-topped-record-10-213602422.html"
+    },
+    {
+     "label": "The Bay Area Brief",
+     "url": "https://thebayareabrief.com/articles/crypto-hack-losses-record-10-billion-2026-north-korea-binance-dec-31-2026"
+    }
+   ],
+   "why_it_matters": "Crypto held on exchanges can be lost even at the biggest platforms.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "TECH",
+   "event": "Anthropic shares fell on 31 December US time as a dispute with SpaceX over model access widened after Elon Musk said he had cut Anthropic off.",
+   "key_numbers": "Intraday fall of about 7% per 24/7 Wall St headline · stock still up about 34-43% over one month per headlines · closing price not confirmed",
+   "storyline": "anthropic-ipo",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9276989/ant-shares-fall-as-spacex-dispute-over-model-access-widens"
+    },
+    {
+     "label": "Invezz",
+     "url": "https://invezz.com/news/2026/12/31/why-anthropic-shares-are-tumbling-on-thursday/"
+    },
+    {
+     "label": "24/7 Wall St",
+     "url": "https://247wallst.com/investing/2026/12/31/cathie-woods-ark-owns-about-1-6-million-anthropic-shares-today-the-stock-is-falling-7-cutting-into-its-34-one-month-rally/"
+    }
+   ],
+   "why_it_matters": "A fight between two AI giants over computing power moves one of the world's most watched new stocks.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "TECH",
+   "event": "Komdigi began moving tangled fibre-optic internet cables underground with 17 operators, with Yogyakarta as the pilot.",
+   "key_numbers": "17 operators · pilot: Yogyakarta (Sumbu Filosofi area) · no cost or completion date confirmed",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b34a166bf3b4/kabel-internet-semrawut-akan-dipindah-ke-bawah-tanah-komdigi-gaet-17-operator"
+    },
+    {
+     "label": "JawaPos",
+     "url": "https://www.jawapos.com/teknologi/2612300370/kabel-fiber-optik-semrawut-bisa-ancam-keselamatan-komdigi-mulai-penataan-di-yogyakarta?page=all"
+    }
+   ],
+   "why_it_matters": "Dangling cables are a visible street hazard in many cities.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "TECH",
+   "event": "BSSN said the ransomware that hit Dukcapil servers is called \"Sorry\" and that it was working to speed recovery.",
+   "key_numbers": "Ransomware name: Sorry · Dukcapil services later reported 100% restored in 514 regions (Katadata headline)",
+   "storyline": "cyber-threats-gov",
+   "update_of": "E2181",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/digital/teknologi/6b34fd4567f85/bssn-sebut-server-dukcapil-diserang-ransomware-sorry-kebut-pemulihan-layanan"
+    }
+   ],
+   "why_it_matters": "Civil-registry data and services affect every resident.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Katadata Dukcapil stories in Terpopuler",
+   "sensitivity": "high"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused after two Katadata article fetches (ASTRO, HP prices); later items rest on WebSearch headlines only, so verify numbers before use",
+  "New Year's Day: no 1 Jan tech development confirmed; section pages were stored copies from 31 Dec",
+  "HP price 2027: IDC average +16.5% and up-to-30% headlines repeat the known 8 Dec IDC forecast (E1834), not reported",
+  "CNBC headline '30 banks and financial firms' hit by hackers (31 Dec) not opened",
+  "CNBC IGRS rating-postponed item dated 30 Dec looks like a re-run of April 2026 news, skipped",
+  "No new development confirmed for telco-ai-tokens, google-youtube-channels, online-scams, ojol implementing rules"
+ ]
+}
