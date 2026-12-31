@@ -1,0 +1,125 @@
+{
+ "direction": "[warm, clear, brisk, friendly explainer, neutral]",
+ "voice": "male:Pratama",
+ "format": "standard",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "storyline": "bpjs-kris",
+ "part": 2,
+ "events": [
+  "E2229"
+ ],
+ "title_card": "ANTRE OPERASI BPJS / DIPANGKAS JADI…?",
+ "title_card_chip": "Uji coba · 4 daerah",
+ "part_badge": "PART 2",
+ "reveal": "Loop opened in h2 ('dipangkas jadi berapa?'), paid off at p1 (~80 %): sekitar 2 minggu (target). Turn 'Tapi…' at t1 (~65 %).",
+ "disclaimer": "Uji coba hanya di Kota Bandung, Kota Makassar, Kab. Tulungagung, Kab. Muara Enim. Waktu tunggu 2 minggu = target uji coba, bukan jaminan.",
+ "sensitivity_note": "MEDIUM. Never imply nationwide: say 'di 4 daerah' / 'uji coba'. 'Dua bulan → dua minggu' is the trial's target in the reporters' own words (Suara, MI, Periskop), not attributed to Kemenkes/Kunta; say 'target'. 'Tidak harus berjenjang' = Kunta's words, attributed. Don't claim patients skip puskesmas/FKTP: sources only say patients needing certain procedures (e.g. surgery) are referred directly to a capable hospital. Left out: iDRG/KRIS room details (covered 25 Des), IGD rule (single source).",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, hooking]",
+   "text": "Nunggu operasi BPJS bisa dua bulan.",
+   "say": "Nunggu operasi, Be Pe Je Es, bisa dua bulan."
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing, slightly dramatic]",
+   "text": "Mulai besok, dipangkas jadi berapa?"
+  },
+  {
+   "id": "rd",
+   "tagline": true,
+   "text": "Rangkumin dong!"
+  },
+  {
+   "id": "b1",
+   "tag": "[clear, brisk]",
+   "text": "Jadi gini. Minggu lalu kita bahas kelas BPJS bakal jadi KRIS. Sekarang: rujukan.",
+   "say": "Jadi gini. Minggu lalu kita bahas kelas, Be Pe Je Es, bakal jadi Kris. Sekarang: rujukan."
+  },
+  {
+   "id": "b2",
+   "tag": "[explaining]",
+   "text": "Selama ini rujukannya berjenjang: puskesmas, rumah sakit tipe D, C, B, baru A.",
+   "say": "Selama ini rujukannya berjenjang: puskesmas, rumah sakit tipe De, Ce, Be, baru A."
+  },
+  {
+   "id": "b3",
+   "tag": "[a bit weary]",
+   "text": "Butuh operasi? Naik tangga satu-satu dulu."
+  },
+  {
+   "id": "b4",
+   "tag": "[upbeat, clear]",
+   "text": "Mulai 1 Januari 2027, ada uji coba: rujukan sesuai kemampuan rumah sakit.",
+   "say": "Mulai satu Januari dua ribu dua puluh tujuh, ada uji coba: rujukan sesuai kemampuan rumah sakit."
+  },
+  {
+   "id": "b5",
+   "tag": "[punchy]",
+   "text": "Butuh operasi? Dirujuk langsung ke rumah sakit yang punya layanannya."
+  },
+  {
+   "id": "b6",
+   "tag": "[matter-of-fact]",
+   "text": "Kata Sekjen Kemenkes, Kunta Wibawa: \"Tidak harus berjenjang.\"",
+   "say": "Kata Sekjen Kemenkes, Kunta Wibawa: tidak harus berjenjang."
+  },
+  {
+   "id": "b7",
+   "tag": "[clear]",
+   "text": "Daerahnya empat: Kota Bandung, Kota Makassar, Tulungagung, dan Muara Enim."
+  },
+  {
+   "id": "b8",
+   "tag": "[brisk]",
+   "text": "Ada 653 fasilitas kesehatan: 533 puskesmas dan klinik, 23 klinik utama, 97 rumah sakit.",
+   "say": "Ada enam ratus lima puluh tiga fasilitas kesehatan: lima ratus tiga puluh tiga puskesmas dan klinik, dua puluh tiga klinik utama, sembilan puluh tujuh rumah sakit."
+  },
+  {
+   "id": "b9",
+   "tag": "[matter-of-fact]",
+   "text": "Uji cobanya paling lama 12 bulan, dievaluasi minimal tiap 3 bulan.",
+   "say": "Uji cobanya paling lama dua belas bulan, dievaluasi minimal tiap tiga bulan."
+  },
+  {
+   "id": "t1",
+   "tag": "[serious, slower]",
+   "text": "Tapi, ini yang sering kelewat."
+  },
+  {
+   "id": "t2",
+   "tag": "[explaining]",
+   "text": "Rumah sakitnya bisa lebih jauh. Yang dicari yang mampu, bukan yang paling dekat."
+  },
+  {
+   "id": "t3",
+   "tag": "[reassuring]",
+   "text": "Dan di luar empat daerah ini, rujukannya masih berjenjang seperti biasa."
+  },
+  {
+   "id": "p1",
+   "tag": "[building up, then reveal]",
+   "text": "Jadi, nunggu operasi dari sampai 2 bulan, targetnya jadi sekitar… 2 minggu.",
+   "say": "Jadi, nunggu operasi dari sampai dua bulan, targetnya jadi sekitar... dua minggu."
+  },
+  {
+   "id": "p2",
+   "tag": "[careful]",
+   "text": "Ingat, itu target, bukan jaminan. Kalau berhasil, bisa jadi aturan nasional."
+  },
+  {
+   "id": "cta",
+   "tag": "[curious, asking the viewer]",
+   "text": "Kamu pilih mana: rumah sakit dekat tapi lama, atau jauh tapi cepat? Kenapa? Komen!"
+  },
+  {
+   "id": "end",
+   "tag": "[friendly, upbeat]",
+   "text": "Follow Rangkumin Dong, biar nggak ketinggalan!"
+  }
+ ]
+}
