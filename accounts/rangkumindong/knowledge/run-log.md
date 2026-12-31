@@ -435,3 +435,8 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps: 42 events (41 new). #73 Dukcapil ransomware: default ⭐ pick after an early numberless "ok to post and add to list"; scheduled ~09:15, 17:30 re-check no change, live 19:00 (IG Dhkfw4sOMHj · YT D2lGh1OSTeI).
 - Analyst (19:21): rupiah 24 h IG 171 / hold 73.7% / 35.2%, YT 2,250; TransJakarta 72 h IG 1,303 / 50.2% / 26.0%, YT 1,037.
 - health.py now warns only for IG gaps from the last 1–2 nights (user asked). Politics researcher hit an unanswered permission prompt (later items from search headlines).
+
+### 2026-12-31 (Thu)
+- Sweeps: 37 events (36 new). #74 BPJS tanpa rujukan berjenjang (bpjs-kris PART 2): default ⭐ pick 14:00; question_reveal, block subs, 86.6 s; FC 2 FIX (2-week figure = "target uji coba", outside 4 areas = "rujukan masih berjenjang"), QA PASS after 1 visual FIX; 18:40 default post worked → live 19:00 (IG DhnEePkQDiK · YT BAwAJ89FzQg).
+- Analyst: Dukcapil 24 h IG 53 / hold 43.7% / 11.6%, YT 61 (very low reach); BI-FAST 72 h IG 430 / 18.4%, YT 151.
+- Fetch: 8 refusals on already-allowlisted sites (CNN, Antara, detik, inilah; permission timeouts), stories re-found elsewhere; no new domains. Kunta Wibawa Commons search rate-limited (name tag used).
