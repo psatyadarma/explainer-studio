@@ -1,0 +1,316 @@
+{
+ "area": "markets",
+ "run_date": "2027-01-02",
+ "checked": [
+  "detikFinance indeks + bursa-dan-valas (stored copy 1 Jan)",
+  "Bisnis ekonomi (fetch gagal)",
+  "ANTARA ekonomi",
+  "CNBC market (search)",
+  "BPS inflasi",
+  "BBM",
+  "tarif listrik",
+  "IHSG/MSCI",
+  "APBN/subsidi",
+  "pangan PIHPS",
+  "BUMN/Danantara",
+  "PHK",
+  "BPJS/KRIS",
+  "emas",
+  "komoditas CPO/HBA",
+  "IEU-CEPA",
+  "pajak 2027"
+ ],
+ "events": [
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "Energy Minister Bahlil Lahadalia's estimate that 2026 energy subsidy spending will reach about Rp850-900 trillion was reported again on 1 January, with no 2027 Pertalite price decision and his denial that he ever cited Rp12,000.",
+   "key_numbers": "Estimasi realisasi subsidi energi 2026 ~Rp850-900 T vs alokasi APBN ~Rp460-470 T (angka Bahlil, 30 Des) · Pertalite Rp10.000/liter · rumor Rp12.000 belum diputuskan · Pertamina: pembahasan 'secepatnya setelah tahun baru'",
+   "storyline": "survival-mode",
+   "update_of": "E2201",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "RMOL",
+     "url": "https://rmol.id/read/2027/01/01/733766/bahlil-belum-pastikan-harga-pertalite-januari-2027"
+    }
+   ],
+   "why_it_matters": "Besarnya subsidi menentukan apakah harga Pertalite bisa bertahan.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "The EU and Indonesia began provisionally applying their Comprehensive Economic Partnership Agreement (IEU-CEPA) and investment protection agreement on 1 January 2027.",
+   "key_numbers": "EU hapus bea 90,4% pos tarif barang Indonesia · Indonesia 78,7% pos tarif barang EU · sawit bebas bea ke EU; bea keluar Rp0 untuk kuota 1,9 juta ton CPO + 140.000 ton PKO (2027) · tarif mobil Eropa 50% turun bertahap, sebagian nol 2032/2042 · beras, gula, etanol dikecualikan",
+   "storyline": "",
+   "update_of": "E2239",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "News24",
+     "url": "https://www.news24.my/global/105548/"
+    },
+    {
+     "label": "Kumparan",
+     "url": "https://kumparan.com/abdul-latif1510127292540/deretan-kebijakan-ekonomi-yang-mulai-berlaku-januari-2027-tarif-baru-transjakarta-pajak-kripto-28sLtmGFFLl"
+    }
+   ],
+   "why_it_matters": "Sepatu, baju, dan sawit Indonesia jadi lebih murah masuk Eropa; sebagian barang Eropa juga makin murah di sini.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "National PIHPS data for 1 January showed chilli, shallot, rice and egg prices still high, with bird's-eye chilli quoted between Rp95,300 and Rp104,000 per kg depending on the time of day.",
+   "key_numbers": "Cabai rawit merah Rp104.000/kg (08.50 WIB, Merdeka) vs Rp95.300 (10.25 WIB, Suara) · telur Rp30.150-31.800/kg · cabai merah besar Rp79.500 vs Rp93.350 · 31 Des: rawit Rp127.200 (jangan dibandingkan tanpa cek basis)",
+   "storyline": "survival-mode",
+   "update_of": "E2237",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Merdeka",
+     "url": "https://www.merdeka.com/uang/read/8363050/harga-cabai-rawit-merah-tembus-rp104-ribu-per-kg-telur-ayam-rp30150"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/bisnis/2027/01/01/111204/harga-pangan-naik-di-awal-2027-cabai-merah-nyaris-rp100000kg"
+    }
+   ],
+   "why_it_matters": "Harga dapur langsung terasa di awal tahun.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "The government had not announced a January-March 2027 electricity tariff decision as of 1 January, with Q4 2026 rates still used as the reference.",
+   "key_numbers": "R-1 900 VA-RTM Rp1.352/kWh · 1.300-2.200 VA Rp1.444,70/kWh · subsidi 450 VA Rp415 · 900 VA subsidi Rp605",
+   "storyline": "survival-mode",
+   "update_of": "E2236",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Medcom",
+     "url": "https://www.medcom.id/ekonomi/bisnis/0kpqlOnK-daftar-tarif-listrik-pln-januari-2027-untuk-rumah-tangga-bisnis-dan-industri"
+    },
+    {
+     "label": "Radar Bojonegoro",
+     "url": "https://radarbojonegoro.jawapos.com/ekonomi/2701010045/tarif-listrik-januari-2027-belum-diumumkan-1300-va-masih-rp144470-per-kwh"
+    }
+   ],
+   "why_it_matters": "Tagihan listrik jutaan rumah tangga bergantung pada keputusan ini.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "ECO",
+   "event": "The government set the January 2027 crude palm oil reference price at US$885.06 per ton, with an export duty of US$74 per ton and a 12.5% export levy.",
+   "key_numbers": "HR CPO US$885,06/ton · bea keluar US$74/ton · pungutan ekspor 12,5% · Januari 2027",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Kontan",
+     "url": "https://industri.kontan.co.id/news/harga-referensi-cpo-januari-2027-ditetapkan-us-88506-per-ton"
+    }
+   ],
+   "why_it_matters": "Acuan ini memengaruhi pendapatan eksportir dan petani sawit.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "MKT",
+   "event": "OJK fined five securities firms, including Sinarmas Sekuritas, BCA Sekuritas and Trimegah, and 17 individuals over anti-money-laundering and internal-control breaches.",
+   "key_numbers": "Total Rp20,88 M · Sinarmas Rp7 M · Trimegah Rp5 M · Buana Capital Rp2,65 M · BCA Sekuritas Rp2,2 M · RHB Rp1,75 M · sejumlah izin direksi dibekukan 1 tahun",
+   "storyline": "msci-reclassification",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8822216/ojk-denda-5-sekuritas-rp-20-88-m"
+    },
+    {
+     "label": "detikFinance indeks",
+     "url": "https://finance.detik.com/bursa-dan-valas/indeks"
+    }
+   ],
+   "why_it_matters": "Nama sekuritas besar yang dipakai investor ritel kena sanksi.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "MKT",
+   "event": "Bareskrim Polri and OJK said an alleged DSSA wash-trading scheme produced about Rp10.6 trillion in gains for 11 British Virgin Islands companies, with 18 suspects named.",
+   "key_numbers": "Rp10,6 T (Rp10.601.250.860.192) ke 11 perusahaan BVI · 18 tersangka, 3 masih dicari · periode Jan 2024-Feb 2026 · ancaman maks. 15 tahun · dugaan, belum diputus pengadilan",
+   "storyline": "msci-reclassification",
+   "update_of": "E1180",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8820293/11-perusahaan-raup-rp-10-6-t-dari-goreng-saham-dssa-begini-modusnya"
+    }
+   ],
+   "why_it_matters": "Contoh 'goreng saham' yang juga jadi sorotan MSCI.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "BIZ",
+   "event": "Garuda Indonesia set terms for a rights issue of up to 98.69 billion new shares at Rp63, with Danantara Asset Management paying mainly by contributing its GMFI shares.",
+   "key_numbers": "Maks. 98,69 miliar saham · Rp63/saham · ~Rp6,22 T · periode 30 Des 2026-8 Jan 2027 · Danantara 91,11% · inbreng 65,77% GMFI · dana tunai bersih hanya ~Rp552,7 M",
+   "storyline": "bumn-penutupan",
+   "update_of": "E0736",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikFinance",
+     "url": "https://finance.detik.com/bursa-dan-valas/d-8821549/garuda-terbitkan-98-69-miliar-saham-baru-bidik-dana-rp-6-2-t"
+    }
+   ],
+   "why_it_matters": "Dari Rp6,2 T, yang berupa uang tunai hanya sebagian kecil.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "MKT",
+   "event": "Antam gold opened 2027 at Rp2,427,000 per gram, up Rp2,000.",
+   "key_numbers": "Rp2.427.000/gr (+Rp2.000) · buyback Rp2.143.000",
+   "storyline": "",
+   "update_of": "E2243",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://antaranews.com/berita/5945815/hari-pertama-2027-harga-emas-antam-kini-dibanderol-rp2427-juta-gram"
+    },
+    {
+     "label": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read658454/harga-emas-antam-buka-2027-di-level-rp242-juta-per-gram-buyback-ikut-naik"
+    }
+   ],
+   "why_it_matters": "Banyak orang menabung emas.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ECO",
+   "event": "Year-end reporting showed energy subsidy and compensation spending reached Rp475.3 trillion in January-November 2026, up 37.7% year on year, with the weaker rupiah cited as a driver.",
+   "key_numbers": "Rp475,3 T (subsidi Rp295,9 T + kompensasi Rp179,4 T) Jan-Nov 2026 vs Rp345,1 T · +37,7% · asumsi kurs APBN 2026 Rp16.500 · tiap pelemahan Rp100 ~ belanja +Rp6,1 T",
+   "storyline": "survival-mode",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "JournalArta",
+     "url": "https://journalarta.com/news/2027/01/01/suahasil-nazara-pastikan-rupiah-melemah-dorong-subsidi-dan-kompensasi-naik-377/"
+    },
+    {
+     "label": "TopBusiness",
+     "url": "https://www.topbusiness.id/142213/subsidi-dan-kompensasi-apbn-2026-lampaui-target-realisasi-tembus-rp4753-triliun.html"
+    }
+   ],
+   "why_it_matters": "Rupiah lemah membuat tagihan subsidi negara membengkak.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "Inflasi BPS Desember 2026: jadwal/angka belum terkonfirmasi (kemungkinan 4 Jan).",
+  "Tarif listrik Q1 2027 dan harga Pertalite: belum ada pengumuman resmi di hasil 1 Jan.",
+  "Klaim minyak naik 7% 'hari pertama 2027' (media Iran) tidak bisa dibuka; pasar libur 1 Jan, jangan dipakai.",
+  "Hasil pencarian untuk 2 Jan hampir belum ada; halaman detik adalah salinan tersimpan 31 Des-1 Jan.",
+  "Angka subsidi Rp850-900 T (proyeksi setahun, Bahlil) dan Rp475,3 T (realisasi Jan-Nov) beda basis; cek definisi sebelum dibandingkan."
+ ]
+}

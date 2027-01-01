@@ -1,0 +1,292 @@
+{
+ "area": "national",
+ "run_date": "2027-01-02",
+ "checked": [
+  "news.detik.com/indeks (stored 31 Dec)",
+  "ANTARA humaniora + terkini + terpopuler",
+  "detik terpopuler (blocked)",
+  "CNBC/CNN Indonesia via WebSearch",
+  "cek fakta/hoaxes",
+  "quakes",
+  "floods/BMKG/BNPB",
+  "karhutla/haze",
+  "MBG",
+  "BPJS/KRIS",
+  "online scams",
+  "Kendari-Papua",
+  "Aceh Bener Meriah",
+  "Kartel Maboy",
+  "haji/umrah",
+  "schools",
+  "Zero ODOL",
+  "Transjakarta fare",
+  "arus balik",
+  "NYE crime/accidents",
+  "KM Virgo"
+ ],
+ "events": [
+  {
+   "date": "2026-12-31",
+   "category": "ENV",
+   "event": "A strong earthquake (reported as magnitude 6.8, later 6.4 in some reports) off Trenggalek, East Java, damaged buildings in several provinces, with one person reported seriously injured and no tsunami.",
+   "key_numbers": "M 6,8 (some later reports: M 6,4) · damage in 3 provinces per BNPB (Kompas headline) · 1 serious injury · damaged-building counts still moving: 160 houses in 12 East Java areas (MediaEtam), 207 houses and public facilities (Majalah Nurani); all from headlines",
+   "storyline": "",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "detikNews",
+     "url": "https://news.detik.com/berita/d-8821663/dampak-gempa-m-6-8-trenggalek-1-orang-luka-berat-dan-puluhan-bangunan-rusak"
+    },
+    {
+     "label": "Kompas",
+     "url": "https://nasional.kompas.com/read/2026/12/31/11443511/bnpb-gempa-trenggalek-akibatkan-kerusakan-bangunan-di-3-provinsi"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5944715/bnpb-satu-warga-luka-berat-tertimpa-bangunan-akibat-gempa-trenggalek"
+    }
+   ],
+   "why_it_matters": "A quake felt from East Java to Yogyakarta tests how ready homes in the south of Java are.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "ANTARA 'Kemarin' digest led with it; detik, Liputan6 follow-ups",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "ENV",
+   "event": "The death toll from the Palasa flash flood in Parigi Moutong, Sulawesi Tengah, rose to five while 14 people were still being searched for, and the regency declared a two-week emergency response status.",
+   "key_numbers": "5 dead (Basarnas) · 14 still searched (ANTARA; earlier headlines said 12 and 16) · emergency status 2 weeks · 8-9 bridges cut (headlines)",
+   "storyline": "",
+   "update_of": "E2260",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5945999/basarnas-korban-banjir-bandang-di-parimo-bertambah-jadi-lima-orang"
+    },
+    {
+     "label": "ANTARA video",
+     "url": "https://www.antaranews.com/video/5946535/banjir-bandang-parigi-moutong-14-orang-masih-dicari"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20270101175247-20-1445267/pemkab-parigi-moutong-tetapkan-status-tanggap-darurat-banjir-2-minggu"
+    }
+   ],
+   "why_it_matters": "Deadly flash flood at the start of the rainy-season peak, with villages cut off.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 1,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "ANTARA terpopuler #5; ANTARA terkini",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "ENV",
+   "event": "BMKG warned of heavy to extreme rain on Saturday 2 January, with Jawa Timur and Maluku among areas on alert.",
+   "key_numbers": "2 Jan 2027 · 12 provinces on 'Siaga' (Arina headline) · Jawa Timur and Maluku highlighted",
+   "storyline": "",
+   "update_of": "E2261",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "Koran Gala",
+     "url": "https://www.koran-gala.id/news/58718114590/bmkg-peringatkan-hujan-ekstrem-sabtu-2-januari-2027-jawa-timur-dan-maluku-siaga"
+    },
+    {
+     "label": "Arina",
+     "url": "https://www.arina.id/berita/ar-ohvnv/bmkg-peringatkan-hujan-ekstrem-guyur-jawa-timur-dan-maluku-12-provinsi-berstatus-siaga-pada-sabtu-2-januari-2027"
+    }
+   ],
+   "why_it_matters": "Relevant for people travelling home from the holiday and flood-prone areas.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "NEWS",
+   "event": "Jakarta's new integrated public transport fare takes effect today, raising Transjakarta to Rp5,000 valid for 3 hours, after three Transjabodetabek route fares were revised to Rp5,000 following complaints.",
+   "key_numbers": "Rp3.500 -> Rp5.000 per 3 jam · effective 2 Jan 2027 · 3 Transjabodetabek routes revised to Rp5.000",
+   "storyline": "",
+   "update_of": "E2266",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20270101063554-4-799013/terbaru-tarif-transjakarta-rp5000-per-3-jam-berlaku-2-januari-2027"
+    },
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5945755/mulai-2-januari-2027-ini-tarif-baru-transjakarta-dan-mrt"
+    },
+    {
+     "label": "Suara",
+     "url": "https://www.suara.com/news/2026/12/31/121158/usai-diprotes-warga-tarif-tiga-rute-transjabodetabek-direvisi-jadi-rp5000"
+    }
+   ],
+   "why_it_matters": "Daily commuters pay more per trip, but transfers within 3 hours are included.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 2,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "CNN, CNBC, ANTARA, detik all ran explainers",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-09",
+   "category": "NEWS",
+   "event": "West Java plans to hand over Kertajati airport (BIJB) to the Defence Ministry on 9 January, with Governor Dedi Mulyadi saying it is not a land swap.",
+   "key_numbers": "Handover 9 Jan 2027 · planned defence-industry hub (headlines) · assets/debt figure of Rp1,7 triliun mentioned by one local outlet, unverified",
+   "storyline": "kertajati-kemhan",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://antaranews.com/berita/5945367/jabar-pastikan-lepas-kertajati-ke-kemhan-9-januari-tanpa-tukar-guling"
+    },
+    {
+     "label": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261231151211-20-1444897/kdm-jabar-serahkan-bijb-kertajati-ke-kemhan-9-januari-2027"
+    }
+   ],
+   "why_it_matters": "A costly, underused commercial airport changes function.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "Covered by CNN, ANTARA, Liputan6, Kumparan, tvOne",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-03",
+   "category": "NEWS",
+   "event": "The return traffic peak after the New Year holiday is predicted for Sunday 3 January, with one-way and contraflow schemes prepared on toll roads.",
+   "key_numbers": "Peak predicted Sunday 3 Jan 2027 · one way / contraflow · ASN work from anywhere 4 Jan (E2215)",
+   "storyline": "",
+   "update_of": "",
+   "status": "upcoming",
+   "sources": [
+    {
+     "label": "ANTARA Banten",
+     "url": "https://banten.antaranews.com/berita/402179/puncak-arus-balik-tahun-baru-diprediksi-berlangsung-minggu"
+    },
+    {
+     "label": "Katadata",
+     "url": "https://katadata.co.id/lifestyle/varia/6b333b4d20c70/jadwal-one-way-dan-contraflow-tol-saat-arus-balik-tahun-baru-2027"
+    }
+   ],
+   "why_it_matters": "Holiday travellers can time their trip home.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 0
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "NEWS",
+   "event": "Residents affected by the December unrest in Papua continued returning to their home provinces, with Sungai Penuh city facilitating 58 people and Riau the first four arrivals.",
+   "key_numbers": "58 warga (Sungai Penuh, Jambi) · 4 warga Riau arrived, 3 more due",
+   "storyline": "kendari-papua-unrest",
+   "update_of": "E2212",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5946519/pemkot-sungai-penuh-fasilitasi-pemulangan-58-warga-dari-papua"
+    },
+    {
+     "label": "Riau News",
+     "url": "https://www.riaunews.com/2027/01/01/4-orang-telah-pulang-pemprov-riau-fasilitasi-pemulangan-warga-terdampak-kerusuhan-di-papua/"
+    }
+   ],
+   "why_it_matters": "Shows displacement from the unrest is still being resolved a month later.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 0,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "ENV",
+   "event": "Bener Meriah, Aceh, had extended its disaster emergency response status up to 2 January 2027.",
+   "key_numbers": "Status valid through 2 Jan 2027 · next decision (end or extend) not yet reported",
+   "storyline": "aceh-banjir-bener-meriah",
+   "update_of": "E1647",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "ANTARA",
+     "url": "https://www.antaranews.com/berita/5929091/pemkab-bener-meriah-perpanjang-status-tanggap-darurat-bencana"
+    },
+    {
+     "label": "Metro TV",
+     "url": "https://www.metrotvnews.com/read/kELCy107-tanggap-darurat-bencana-di-bener-meriah-diperpanjang-hingga-2-januari-2027"
+    }
+   ],
+   "why_it_matters": "Recovery in the area is still at emergency stage weeks after the floods.",
+   "signals": {
+    "spreading": 0,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 1,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "detik terpopuler fetch refused (permission unanswered), so no WebFetch after that: no article opened, numbers and statuses rest on headlines from WebSearch and the ANTARA section page.",
+  "No fresh most-read list or X/TikTok trend report was available; spreading scores are conservative.",
+  "NYE: Suara headline says 37 died in traffic accidents on New Year's Eve; CNBC headline says 2 Indonesians killed by exploding firecrackers; scope, place and date unverified.",
+  "Trenggalek quake: magnitude (6,8 vs 6,4) and damage totals differ; re-check BNPB before any video.",
+  "Parigi Moutong: missing count varies (12/14/16).",
+  "Hoaxes: Liputan6 roundups (PHK, Dedi Mulyadi, Prabowo, AI photos) and RRI 'Silva murder death sentence' hoax seen, dates not verified.",
+  "BPJS no-tier-referral pilot and Zero ODOL day 1: no report of first-day problems found.",
+  "Guru PPPK pusat/PPPKD change from Jan 2027: only a single outlet headline.",
+  "No new development found for karhutla, MBG, online scams, Kartel Maboy."
+ ]
+}

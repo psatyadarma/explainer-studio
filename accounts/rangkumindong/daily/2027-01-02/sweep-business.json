@@ -1,0 +1,153 @@
+{
+ "area": "business",
+ "run_date": "2027-01-02",
+ "checked": [
+  "detikInet section page",
+  "CNBC Indonesia Tech (stored copy 1 Jan 00:44 UTC)",
+  "Katadata/Bisnis/CNN Indonesia/DailySocial via search only",
+  "Big Tech/startups (GoTo, TikTok Shop, Grab)",
+  "Komdigi rules",
+  "data leaks/scams",
+  "AI/data centres/chips",
+  "telco",
+  "e-commerce/seller rules",
+  "government digital services",
+  "consumer tech prices",
+  "car/motorbike sales",
+  "storylines: telco-ai-tokens, cyber-threats-gov, chip-ram-prices, nvidia-huang-probe, online-scams, anthropic-ipo, crypto-hacks, google-youtube-channels"
+ ],
+ "events": [
+  {
+   "date": "2027-01-01",
+   "category": "TECH",
+   "event": "Komdigi said it is strengthening early detection of children exposed to digital extremism, working with BNPT and Densus 88.",
+   "key_numbers": "1,524 children exposed during 2026 (IDN Times headline only; article and press release not opened, verify before use) · detik headline says 'thousands'",
+   "storyline": "",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "InfoPublik (Komdigi press release)",
+     "url": "https://infopublik.id/kategori/siaran-pers/1003502/siaran-pers-kemkomdigi-perkuat-deteksi-dini-anak-terpapar-ekstremisme-digital-bersinergi-dengan-bnpt-dan-densus-88"
+    },
+    {
+     "label": "IDN Times",
+     "url": "https://idntimes.com/news/indonesia/melonjak-1-524-anak-terpapar-ekstremisme-sepanjang-2026-00-sbfjr-26gfhb"
+    },
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/law-and-policy/d-8823211/ribuan-anak-terpapar-konten-ekstremisme-komdigi-sisir-ruang-digital"
+    }
+   ],
+   "why_it_matters": "Parents need to know that children are being reached by extremist content online.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 1,
+    "surprise": 2,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "",
+   "sensitivity": "high"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "TECH",
+   "event": "Greece's ban on social media for children under 15 took effect on 1 January 2027, described as the first in the EU.",
+   "key_numbers": "Under 15 · from 1 January 2027",
+   "storyline": "social-media-age-limit",
+   "update_of": "",
+   "status": "verified",
+   "sources": [
+    {
+     "label": "Greek City Times",
+     "url": "https://greekcitytimes.com/2027/01/01/greece-social-media-ban-children-under-15-takes-effect/"
+    },
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+    },
+    {
+     "label": "The National Herald",
+     "url": "https://www.thenationalherald.com/greeces-ban-on-social-media-for-children-under-15-kicks-in/"
+    }
+   ],
+   "why_it_matters": "A comparison point for Indonesia's own age limits on children's social media use.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 2,
+    "rivals": 1
+   },
+   "spreading_evidence": "detikInet front-page video strip",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "TECH",
+   "event": "BSSN reported 3.8 billion anomalous cyber traffic events or attack attempts in Indonesia during 2026.",
+   "key_numbers": "3.8 billion in 2026 (headline figure, article not opened) · earlier: 3.3 billion up to November 2026",
+   "storyline": "cyber-threats-gov",
+   "update_of": "E2081",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/tech/20261231104747-37-798702/bssn-38-miliar-percobaan-serangan-siber-terjadi-di-ri-sepanjang-2026"
+    },
+    {
+     "label": "Berita11",
+     "url": "https://berita11.com/nasional/2027/01/01/19694/bssn-catat-38-miliar-anomali-siber-2026/"
+    }
+   ],
+   "why_it_matters": "Shows the scale of attacks behind this month's string of hacks.",
+   "signals": {
+    "spreading": 1,
+    "wallet": 0,
+    "surprise": 1,
+    "visual": 2,
+    "fresh": 1,
+    "rivals": 1
+   },
+   "spreading_evidence": "",
+   "sensitivity": "normal"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "TECH",
+   "event": "detikInet reported that erafone warned customers its admins never ask for transfers to personal accounts via WhatsApp and to treat such requests as scams.",
+   "key_numbers": "3 official payment channels: store cashier/EDC, erafone.com, erafone app · no victim count or loss reported",
+   "storyline": "online-scams",
+   "update_of": "",
+   "status": "partial",
+   "sources": [
+    {
+     "label": "detikInet",
+     "url": "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
+    }
+   ],
+   "why_it_matters": "Phone buyers can be tricked by fake store admins.",
+   "signals": {
+    "spreading": 2,
+    "wallet": 1,
+    "surprise": 0,
+    "visual": 1,
+    "fresh": 2,
+    "rivals": 2
+   },
+   "spreading_evidence": "detikInet most popular #2",
+   "sensitivity": "normal"
+  }
+ ],
+ "gaps": [
+  "WebFetch refused (PROVENANCE_REQUIRED) on the third detikInet article; later items rest on search headlines only",
+  "Quiet holiday window: no new development confirmed for telco-ai-tokens, chip-ram-prices, nvidia-huang-probe, anthropic-ipo, crypto-hacks, google-youtube-channels",
+  "detikInet most popular #1 (quantum computing threat to encryption, 1 Jan) is an explainer built on older remarks, not reported as an event",
+  "IShowSpeed visit to Indonesia from 3 January (detikInet Editor's Pick) is creator news, not reported",
+  "Komdigi/Meta 78,443 scam-content takedown headline (Fortune IDN) has no confirmed date",
+  "2027 phone/iPhone price-rise headlines are forecasts or rumours, not official price changes"
+ ]
+}
