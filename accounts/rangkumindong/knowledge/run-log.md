@@ -440,3 +440,9 @@ History moved out of HANDOFF.md (22 Oct) so fresh sessions read less. Append one
 - Sweeps: 37 events (36 new). #74 BPJS tanpa rujukan berjenjang (bpjs-kris PART 2): default ⭐ pick 14:00; question_reveal, block subs, 86.6 s; FC 2 FIX (2-week figure = "target uji coba", outside 4 areas = "rujukan masih berjenjang"), QA PASS after 1 visual FIX; 18:40 default post worked → live 19:00 (IG DhnEePkQDiK · YT BAwAJ89FzQg).
 - Analyst: Dukcapil 24 h IG 53 / hold 43.7% / 11.6%, YT 61 (very low reach); BI-FAST 72 h IG 430 / 18.4%, YT 151.
 - Fetch: 8 refusals on already-allowlisted sites (CNN, Antara, detik, inilah; permission timeouts), stories re-found elsewhere; no new domains. Kunta Wibawa Commons search rate-limited (name tag used).
+
+### 2027-01-01 (Fri, New Year)
+- Sweeps 12/7/7/12 events, merged 38 new. Ideas 5 + 3 runner-ups (wildcard); light FC 2 FIX applied (cabai demoted to #5, PIHPS early-morning readings misleading). No pick by 14:00 → ⭐ default #1.
+- #75 Guru SD Surabaya & pinjol "Rp2 miliar melayang" (videos/2027-01-01-guru-pinjol-data-wali-murid; shock_number, block subs, 84.7 s, initials only; FC full 7 FIX — Rp2 M is not all pinjol; QA PASS first try). **18:40 default post denied** by the safety check → held, user pushed for a live "OK post".
+- Weekly #11 (26 Des–1 Jan, 7:46, YT only, weekly/2027-01-02): writer → FC full 5 FIX → producer built + self-edit → independent editor 3 FIX (source cards over captions, ">" in YT description, tags >500 chars) → READY. Sent ~07:00; Sat 07:00 check + 07:40 default-post wake-ups set.
+- Analyst: BPJS 24 h IG 116 / hold 52.4% / 19.7%, YT 225; rupiah P4 72 h IG 172 / 73.9% / 35.1%, YT 3,122; weekly #10 YT 7 views at 146 h. Fetch: 10 refusals, 0 stories lost; new domains kompas.id, pikiran-rakyat.com offered.
