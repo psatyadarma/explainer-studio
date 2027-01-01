@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rp2 miliar melayang, data wali murid dipakai pinjol — Rangkumin Dong</title>
+<link rel="stylesheet" href="../../../../styles/sticker/sticker.css">
+<script src="../../../../styles/sticker/sticker.js"></script>
+<script src="../../../../styles/sticker/characters/budi.js"></script>
+<script>window.SUB_MODE = "block"; window.SUB_LEAD = 0.0; /* 1 Jan schedule: block. No B (hook_b empty, rule since 9 Nov). SUB_LEAD 0.0: qa_sync PASS (0.05 / 0.08 ran too early). 4+-line blocks paged as 2-line pages. Suspect: initials only, no likeness. */</script>
+<script src="build/timing.js"></script>
+<script src="build/map.js"></script>
+<style>
+  .zone { position: absolute; width: 1080px; height: 1920px; }
+  .chip { background: #fff; border-radius: 24px; padding: 14px 26px 18px; font-weight: 900; font-size: 46px; letter-spacing: -1px; white-space: nowrap; text-align: center;
+          box-shadow: 0 0 0 8px #fff, 0 14px 24px rgba(27,36,48,.18); line-height: 1.08; font-variant-numeric: tabular-nums; }
+  .chip small { display: block; font-weight: 700; font-size: 26px; color: var(--slate); letter-spacing: 0; margin-top: 4px; }
+  .stampx { font-weight: 900; letter-spacing: -2px; color: var(--accent); border: 10px solid var(--accent); border-radius: 22px; padding: 6px 28px 12px;
+            white-space: nowrap; background: rgba(255,255,255,.94); text-align: center; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stampx small { display: block; font-size: .36em; letter-spacing: 0; font-weight: 800; margin-top: 6px; }
+  .lbar { background: var(--ink); color: var(--hi); font-weight: 900; font-size: 46px; letter-spacing: 3px; padding: 8px 22px 12px; border-radius: 8px; white-space: nowrap; }
+  .ill { background: var(--slate); color: #fff; font-weight: 800; font-size: 26px; padding: 4px 14px 7px; border-radius: 10px; letter-spacing: .5px; white-space: nowrap; }
+  .card { background: #fff; border-radius: 22px; padding: 16px 24px 20px; font-weight: 900; font-size: 44px; text-align: center; white-space: nowrap; line-height: 1.05;
+          box-shadow: 0 0 0 7px #fff, 0 14px 22px rgba(27,36,48,.18); border: 6px solid #1B2430; font-variant-numeric: tabular-nums; }
+  .card small { display: block; font-size: 26px; font-weight: 700; color: var(--slate); margin-top: 6px; letter-spacing: 0; }
+  .cal { width: 230px; background: #fff; border-radius: 28px; border: 8px solid #1B2430; overflow: hidden; text-align: center; box-shadow: 0 0 0 8px #fff, 0 18px 26px rgba(27,36,48,.22); }
+  .cal .hd { background: var(--accent); color: #fff; font-weight: 900; font-size: 30px; padding: 10px 0 14px; letter-spacing: 1px; border-bottom: 8px solid #1B2430; }
+  .cal .d { font-weight: 900; font-size: 64px; letter-spacing: -2px; line-height: 1; padding: 18px 0 18px; }
+  .tagp { background: #FFD23F; border: 7px solid #1B2430; border-radius: 18px; padding: 10px 24px 14px; font-weight: 900; font-size: 54px; letter-spacing: -2px;
+          white-space: nowrap; box-shadow: 0 0 0 7px #fff, 0 12px 20px rgba(27,36,48,.2); font-variant-numeric: tabular-nums; text-align: center; line-height: 1.05; }
+  .tagp small { display: block; font-size: 26px; font-weight: 800; letter-spacing: 0; color: var(--slate); }
+  .lab { font-weight: 900; font-size: 32px; color: var(--ink); text-align: center; line-height: 1.08; white-space: nowrap; }
+  .lab small { display: block; font-weight: 700; font-size: 24px; color: var(--slate); }
+  .quote { width: 860px; box-sizing: border-box; background: #fff; border-radius: 28px; padding: 22px 34px 26px 40px; text-align: left; border-left: 18px solid var(--slate);
+           box-shadow: 0 0 0 8px #fff, 0 16px 26px rgba(27,36,48,.2); font-weight: 900; font-size: 56px; letter-spacing: -1px; line-height: 1.12; }
+  .quote small { display: block; font-size: 26px; font-weight: 700; color: var(--slate); letter-spacing: 0; margin-top: 12px; line-height: 1.25; }
+  .qb { background: #fff; border-radius: 30px; padding: 18px 40px 22px; text-align: center; border: 8px solid #1B2430; box-shadow: 0 18px 26px rgba(27,36,48,.2); }
+  .qb .q { font-weight: 900; font-size: 60px; letter-spacing: -2px; line-height: 1.08; white-space: nowrap; }
+  .qb .q span { color: var(--accent); }
+  .row { width: 860px; height: 250px; box-sizing: border-box; background: #fff; border: 7px solid #1B2430; border-radius: 26px; box-shadow: 0 0 0 7px #fff, 0 14px 22px rgba(27,36,48,.18); }
+  .row .n { position: absolute; left: -26px; top: -30px; background: var(--accent); color: #fff; font-weight: 900; font-size: 34px; padding: 6px 18px 10px; border-radius: 14px;
+            border: 5px solid #1B2430; white-space: nowrap; letter-spacing: 1px; }
+  .row .tx { position: absolute; left: 330px; top: 50%; transform: translateY(-50%); font-weight: 900; font-size: 50px; letter-spacing: -1px; line-height: 1.05; }
+  .row .tx small { display: block; font-size: 28px; font-weight: 700; color: var(--slate); letter-spacing: 0; margin-top: 6px; }
+  .row .ic { position: absolute; left: 160px; top: 50%; }
+  .li { width: 800px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; padding: 18px 28px 22px; font-weight: 900; font-size: 42px;
+        border-bottom: 5px dashed #C9D3DC; white-space: nowrap; }
+  .li small { font-weight: 700; font-size: 28px; color: var(--slate); }
+  .pill { font-weight: 900; font-size: 28px; padding: 4px 14px 8px; border-radius: 12px; color: #fff; }
+  #endcard { position: absolute; inset: 0; z-index: 8; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 22px; background: var(--paper); opacity: 0; }
+  #endcard .logo { background: var(--accent); color: #fff; font-weight: 900; font-size: 96px; letter-spacing: -4px;
+                   padding: 30px 58px 40px; border-radius: 44px; line-height: .95; text-align: center; transform: rotate(-3deg); }
+  #endcard .tl2 { font-weight: 800; font-size: 46px; color: var(--slate); }
+  #endcard .h { font-weight: 900; font-size: 50px; background: var(--ink); color: #fff; padding: 12px 26px; border-radius: 16px; }
+  #endcard .src { font-weight: 700; font-size: 30px; color: var(--slate); margin-top: 6px; text-align: center; line-height: 1.4; max-width: 860px; }
+  #hookA { position: absolute; inset: 0; z-index: 4; overflow: hidden; background:
+    radial-gradient(circle at 1px 1px, rgba(62,85,104,.16) 1.6px, transparent 0) 0 0 / 36px 36px, var(--paper); }
+  #hookA .strip { position: absolute; padding: 14px 34px 20px; font-weight: 900; white-space: nowrap; box-shadow: 0 10px 16px rgba(27,36,48,.22); border-radius: 10px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <!-- zT: tagline -->
+    <div id="zT" class="zone" style="left:0; top:0;">
+      <div id="stamp" class="abs stamp sticker" style="left:540px; top:860px; font-size:110px;">Rangkumin dong!</div>
+    </div>
+
+    <!-- zA: l1 open loop -->
+    <div id="zA" class="zone" style="left:1240px; top:0;">
+      <div id="aHd" class="abs lbar" style="left:540px; top:330px;">DI AKHIR VIDEO</div>
+      <div id="aPh" class="abs sticker-svg" style="left:420px; top:760px;"></div>
+      <div id="aMg" class="abs sticker-svg" style="left:640px; top:880px;"></div>
+      <div id="aTx" class="abs tagp" style="left:540px; top:1120px; font-size:52px;">cara cek KTP-mu<small>dipakai pinjol atau nggak</small></div>
+    </div>
+
+    <!-- zB: l2 Surabaya -->
+    <div id="zB" class="zone" style="left:2480px; top:0;">
+      <div id="bHd" class="abs card" style="left:540px; top:330px; font-size:54px;">Surabaya<small>terungkap Des 2026</small></div>
+      <svg id="bMap" class="abs" width="900" height="440" style="left:540px; top:700px; overflow:visible"></svg>
+      <div id="bTag" class="abs tagp" style="left:540px; top:1060px; font-size:66px;">WKL<small>inisial · guru SD · tersangka</small></div>
+      <div id="bCr" class="abs ill" style="left:540px; top:1190px; font-size:22px;">Peta: Natural Earth</div>
+    </div>
+
+    <!-- zC: l4-l6 three steps -->
+    <div id="zC" class="zone" style="left:3720px; top:0;">
+      <div id="cFt" class="abs ill" style="left:540px; top:300px; font-size:30px;">menurut keterangan korban ke media</div>
+      <div id="cR0" class="abs row" style="left:540px; top:520px;"><div class="n">LANGKAH 1</div><div id="cI0" class="ic sticker-svg"></div>
+        <div class="tx">nawarin<br>les privat<small>buat anak</small></div></div>
+      <div id="cR1" class="abs row" style="left:540px; top:830px;"><div class="n">LANGKAH 2</div><div id="cI1" class="ic sticker-svg"></div>
+        <div class="tx">"HP rusak"<br>pinjam identitas<small>buat ngajuin HP &amp; laptop</small></div></div>
+      <div id="cK1" class="abs sticker-svg" style="left:340px; top:905px;"></div>
+      <div id="cR2" class="abs row" style="left:540px; top:1140px;"><div class="n">LANGKAH 3</div><div id="cI2" class="ic sticker-svg"></div>
+        <div class="tx">di toko:<br>verifikasi data<small>korban bawa KTP &amp; HP</small></div></div>
+      <div id="cOk" class="abs sticker-svg" style="left:880px; top:1140px;"></div>
+    </div>
+
+    <!-- zD: l8 vanished -->
+    <div id="zD" class="zone" style="left:0; top:2400px;">
+      <div id="dBx" class="abs sticker-svg" style="left:280px; top:470px;"></div>
+      <div id="dBxL" class="abs chip" style="left:280px; top:690px; font-size:38px;">barang<small>nggak pernah sampai</small></div>
+      <div id="dCal" class="abs cal" style="left:780px; top:480px;"><div class="hd">CICILAN</div><div class="d" id="dCalD">awal</div></div>
+      <div id="dCk" class="abs sticker-svg" style="left:880px; top:600px;"></div>
+      <div id="dCh" class="abs sticker-svg" style="left:540px; top:980px;"></div>
+      <div id="dHl" class="abs stampx" style="left:540px; top:1000px; font-size:90px; transform:rotate(-5deg)">MENGHILANG</div>
+    </div>
+
+    <!-- zE: l9 37 reports -->
+    <div id="zE" class="zone" style="left:1240px; top:2400px;">
+      <div id="eHd" class="abs lbar" style="left:540px; top:290px;">MENURUT POLISI</div>
+      <div id="eGrid" class="abs" style="left:540px; top:630px; width:860px; height:420px;"></div>
+      <div id="eCt" class="abs tagp" style="left:540px; top:630px; font-size:96px;"><span id="eN">0</span> laporan<small>per 30 Des · termasuk wali murid</small></div>
+      <div id="eRp" class="abs stampx" style="left:540px; top:1020px; font-size:96px; transform:rotate(-3deg)"><span id="eRpN">Rp0</span><small>total kerugian (sekitar)</small></div>
+      <div id="eSrc" class="abs ill" style="left:540px; top:1180px; font-size:24px;">Sumber: Polrestabes Surabaya via Merdeka</div>
+    </div>
+
+    <!-- zF: l10 tersangka + other modus -->
+    <div id="zF" class="zone" style="left:2480px; top:2400px;">
+      <div id="fPol" class="abs sticker-svg" style="left:220px; top:390px;"></div>
+      <div id="fTs" class="abs stampx" style="left:660px; top:390px; font-size:82px; transform:rotate(-4deg)">TERSANGKA<small>WKL · kata polisi</small></div>
+      <div id="fQt" class="abs quote" style="left:540px; top:660px;">"Iya benar dan sudah ditetapkan tersangka."<small>AKP Hadi Ismanto, Kasi Humas Polrestabes Surabaya<br>(Merdeka, CNN Indonesia/detikJatim)</small></div>
+      <div id="fPs" class="abs ill" style="left:540px; top:880px; font-size:28px;">Pasal 492 / 486 KUHP · penipuan &amp; penggelapan</div>
+      <div id="fMd" class="abs lbar" style="left:540px; top:990px; font-size:40px;">MODUSNYA MACAM-MACAM</div>
+      <div id="fM0" class="abs chip" style="left:230px; top:1140px; font-size:40px;">pinjol<small>a.n. korban</small></div>
+      <div id="fM1" class="abs chip" style="left:540px; top:1140px; font-size:40px; color:var(--accent);">janji kerja<small>P3K</small></div>
+      <div id="fM2" class="abs chip" style="left:850px; top:1140px; font-size:40px;">gadai SK<small>ke bank</small></div>
+    </div>
+
+    <!-- zG: t1-t2 the turn -->
+    <div id="zG" class="zone" style="left:3720px; top:2400px;">
+      <div id="gHd" class="abs lbar" style="left:540px; top:300px; background:var(--accent); color:#fff; font-size:64px;">TAPI…</div>
+      <div id="gQ" class="abs chip" style="left:540px; top:440px; font-size:40px;">kapan terakhir kamu kasih foto KTP?</div>
+      <div id="gBd" class="abs sticker-svg" style="left:250px; top:830px;"></div>
+      <div id="gBdL" class="abs ill" style="left:250px; top:1060px; font-size:22px;">ilustrasi</div>
+      <div id="gKtp" class="abs sticker-svg" style="left:700px; top:760px;"></div>
+      <div id="gPh" class="abs sticker-svg" style="left:700px; top:760px;"></div>
+      <div id="gFl" class="abs" style="left:700px; top:760px; width:520px; height:520px; border-radius:50%; background:radial-gradient(#fff 0, rgba(255,255,255,0) 70%);"></div>
+      <div id="gTx" class="abs tagp" style="left:540px; top:1140px; font-size:48px;">"pinjam KTP sebentar"<small>buat korban ini, awalnya cuma itu</small></div>
+    </div>
+
+    <!-- zH: p1-p2 iDebKu -->
+    <div id="zH" class="zone" style="left:0; top:4800px;">
+      <div id="hHd" class="abs lbar" style="left:540px; top:290px;">CARA CEKNYA</div>
+      <div id="hPh" class="abs" style="left:300px; top:760px; width:360px; height:640px; background:#fff; border:12px solid #1B2430; border-radius:48px; box-sizing:border-box;
+           box-shadow: 0 0 0 8px #fff, 0 18px 28px rgba(27,36,48,.22); overflow:hidden;">
+        <div style="position:absolute; left:20px; right:20px; top:40px; height:62px; background:#EEF1F4; border-radius:31px; border:4px solid #1B2430; font-weight:900; font-size:25px;
+             display:flex; align-items:center; justify-content:center; letter-spacing:-.5px; white-space:nowrap;"><span id="hUrl"></span></div>
+        <div id="hS0" style="position:absolute; left:24px; right:24px; top:140px; height:110px; border-radius:18px; background:#F3EFE6; border:4px solid #C9D3DC;"></div>
+        <div id="hS1" style="position:absolute; left:24px; right:24px; top:270px; height:110px; border-radius:18px; background:#F3EFE6; border:4px solid #C9D3DC;"></div>
+        <div id="hS2" style="position:absolute; left:24px; right:24px; top:400px; height:110px; border-radius:18px; background:#F3EFE6; border:4px solid #C9D3DC;"></div>
+      </div>
+      <div id="hIl" class="abs ill" style="left:300px; top:1115px; font-size:22px;">ilustrasi, bukan tampilan asli</div>
+      <div id="hGr" class="abs stampx" style="left:330px; top:470px; font-size:70px; transform:rotate(-6deg); color:#2F7A45; border-color:#2F7A45;">GRATIS</div>
+      <div id="hUrlC" class="abs chip" style="left:720px; top:470px; font-size:38px;">idebku.ojk.go.id</div>
+      <div id="hK" class="abs sticker-svg" style="left:760px; top:640px;"></div>
+      <div id="hKL" class="abs lab" style="left:760px; top:760px;">foto KTP</div>
+      <div id="hSf" class="abs sticker-svg" style="left:760px; top:880px;"></div>
+      <div id="hSfL" class="abs lab" style="left:760px; top:1010px;">selfie pegang KTP</div>
+      <div id="hEm" class="abs sticker-svg" style="left:700px; top:1110px;"></div>
+      <div id="hEmT" class="abs tagp" style="left:700px; top:1110px; font-size:40px;">hasil ke email<small>paling lambat 1 hari kerja</small></div>
+    </div>
+
+    <!-- zI: p3-p4 what shows up -->
+    <div id="zI" class="zone" style="left:1240px; top:4800px;">
+      <div id="iLs" class="abs card" style="left:540px; top:560px; padding:0; width:820px; text-align:left;">
+        <div style="background:#1B2430; color:#FFD23F; padding:16px 28px 20px; font-size:40px; letter-spacing:1px; border-radius:14px 14px 0 0;">PINJAMAN ATAS NAMAMU</div>
+        <div id="iL0" class="li">Bank <span class="pill" style="background:#2F7A45">tercatat</span></div>
+        <div id="iL1" class="li">Pinjol resmi <span class="pill" style="background:#2F7A45">tercatat</span></div>
+        <div id="iL2" class="li" style="border-bottom:0; color:#9FB0BF;">Pinjol ilegal <span id="iL2p" class="pill" style="background:#FF5A36">nggak tercatat</span></div>
+      </div>
+      <div id="iCh" class="abs tagp" style="left:540px; top:300px; font-size:40px;">pinjol resmi wajib lapor<small>sejak Juli 2025</small></div>
+      <div id="iX" class="abs stampx" style="left:700px; top:860px; font-size:66px; transform:rotate(-6deg)">TIDAK TERCATAT</div>
+      <div id="iPh" class="abs sticker-svg" style="left:300px; top:1110px;"></div>
+      <div id="iOjk" class="abs tagp" style="left:680px; top:1100px; font-size:64px;">Lapor OJK 157<small>WA 081-157-157-157</small></div>
+    </div>
+
+    <!-- zJ: p5 keep evidence -->
+    <div id="zJ" class="zone" style="left:2480px; top:4800px;">
+      <div id="jFd" class="abs sticker-svg" style="left:300px; top:720px;"></div>
+      <div id="jFdL" class="abs tagp" style="left:300px; top:960px; font-size:52px;">simpan bukti</div>
+      <div id="jPo" class="abs sticker-svg" style="left:780px; top:720px;"></div>
+      <div id="jPoL" class="abs chip" style="left:780px; top:960px; font-size:42px;">lapor polisi<small>kalau rugi</small></div>
+    </div>
+
+    <!-- zQ: CTA -->
+    <div id="zQ" class="zone" style="left:3720px; top:4800px;">
+      <div id="qT" class="abs chip" style="left:540px; top:330px; font-size:42px;">orang yang kamu percaya<small>minta pinjam KTP</small></div>
+      <div id="qK" class="abs sticker-svg" style="left:540px; top:700px;"></div>
+      <div id="qQb" class="abs qb" style="left:540px; top:980px;"><div class="q">Kamu jawab <span>apa</span>?</div></div>
+      <div id="qCm" class="abs sticker-svg" style="left:330px; top:1150px;"></div>
+      <div id="qKm" class="abs stampx" style="left:690px; top:1150px; font-size:84px; transform:rotate(-4deg)">Komen!</div>
+    </div>
+  </div>
+
+  <!-- hook overlay (shock_number): cover from frame 0 -->
+  <div id="hookA">
+    <div id="kT1" class="strip abs" style="left:490px; top:330px; background:var(--ink); color:#fff; font-size:76px; letter-spacing:-3px;">RP2 MILIAR MELAYANG</div>
+    <div id="kT2" class="strip abs" style="left:490px; top:450px; background:#FFD23F; color:var(--ink); font-size:52px; letter-spacing:-2px;">DATA WALI MURID DIPAKAI PINJOL</div>
+    <div id="kCh" class="abs ill" style="left:490px; top:575px; font-size:32px; padding:6px 18px 9px;">Surabaya · kata polisi &amp; korban</div>
+    <div id="kB0" class="abs sticker-svg" style="left:220px; top:900px;"></div>
+    <div id="kB1" class="abs sticker-svg" style="left:320px; top:870px;"></div>
+    <div id="kB2" class="abs sticker-svg" style="left:420px; top:840px;"></div>
+    <div id="kNm" class="abs ill" style="left:320px; top:1100px; font-size:28px;">a.n. wali murid</div>
+    <div id="kPj" class="abs stampx" style="left:320px; top:860px; font-size:72px; transform:rotate(-8deg)">PINJOL</div>
+    <div id="kRp" class="abs tagp" style="left:730px; top:800px; font-size:104px;"><span id="kRpN">Rp2 M</span><small>total kerugian</small></div>
+    <div id="kMo0" class="abs sticker-svg" style="left:760px; top:780px;"></div>
+    <div id="kMo1" class="abs sticker-svg" style="left:760px; top:780px;"></div>
+    <div id="kMo2" class="abs sticker-svg" style="left:760px; top:780px;"></div>
+    <div id="kGr" class="abs sticker-svg" style="left:700px; top:1060px;"></div>
+    <div id="kGrL" class="abs chip" style="left:620px; top:1200px; font-size:34px;">guru anak mereka?</div>
+    <div id="kDg" class="abs stampx" style="left:740px; top:950px; font-size:56px; transform:rotate(8deg)">DIDUGA</div>
+  </div>
+
+  <div id="brand"><div class="dot"></div><b>Rangkumin Dong</b></div>
+  <div id="subs"></div>
+  <div id="endcard">
+    <div class="logo">RANGKUMIN<br>DONG</div>
+    <div class="tl2">Berita ribet? Rangkumin dong.</div>
+    <div class="h">Follow @rangkumindong</div>
+    <div class="src">Sumber: Merdeka, Liputan6, CNN Indonesia/detikJatim,<br>OJK, CNBC Indonesia, Kontan, Bisnis</div>
+    <div class="h" style="background:var(--accent);">Sumber di komentar</div>
+    <div class="src" style="font-size:26px; margin-top:0;">Kasus masih diproses polisi. Tersangka disebut inisial.<br>Modus menurut keterangan korban ke media.</div>
+    <div class="src" style="font-size:22px; margin-top:0;">Peta: Natural Earth</div>
+  </div>
+  <div id="progress"></div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const T = window.TIMING;
+const at = K.at, W = K.word;
+const END = K.line('cta').end + 0.1;
+window.DURATION = Math.max(T.duration, END + 0.3 + 1.3);   // end card fully on for >= 1.2 s
+const INK = '#1B2430', GRN = '#2F7A45', ACC = '#FF5A36', HI = '#FFD23F', SL = '#3E5568';
+
+// ---------- SVG stickers (generic objects, no faces of real people) ----------
+const billSVG = (w = 190) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 200 250"><rect x="10" y="10" width="180" height="230" rx="12" fill="#fff" stroke="${INK}" stroke-width="8"/>
+  <rect x="24" y="26" width="152" height="40" rx="6" fill="${ACC}"/><text x="100" y="56" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#fff">TAGIHAN</text>
+  <g stroke="#9FB0BF" stroke-width="10" stroke-linecap="round"><path d="M36 94 H164 M36 122 H164 M36 150 H130"/></g>
+  <text x="100" y="212" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="${INK}">Rp…</text></svg>`;
+const moneySVG = (w = 120) => `<svg width="${w}" height="${w * 0.55}" viewBox="0 0 200 110"><rect x="6" y="6" width="188" height="98" rx="10" fill="#8FD19E" stroke="${INK}" stroke-width="7"/>
+  <circle cx="100" cy="55" r="26" fill="#fff" stroke="${INK}" stroke-width="5"/><text x="100" y="66" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="${INK}">Rp</text></svg>`;
+const boardSVG = (w = 260) => `<svg width="${w}" height="${w * 0.8}" viewBox="0 0 260 208"><rect x="10" y="10" width="240" height="150" rx="10" fill="#2F5D4A" stroke="#8B5A2B" stroke-width="14"/>
+  <path d="M40 60 q20 -20 40 0 t40 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><text x="150" y="120" font-family="Inter" font-weight="900" font-size="44" fill="#fff">A B C</text>
+  <path d="M60 160 L40 204 M200 160 L220 204" stroke="#8B5A2B" stroke-width="12" stroke-linecap="round"/>
+  <g transform="translate(210 150)"><circle r="30" fill="${ACC}" stroke="${INK}" stroke-width="6"/><path d="M0 -30 q6 -16 18 -18" stroke="${INK}" stroke-width="6" fill="none"/><path d="M4 -34 q14 -12 24 -2 q-12 8 -24 2" fill="#2F7A45" stroke="${INK}" stroke-width="4"/></g></svg>`;
+const phoneSVG = (w = 200, crack = 0, screen = '#7EC8E3') => `<svg width="${w}" height="${w * 1.7}" viewBox="0 0 200 340"><rect x="10" y="10" width="180" height="320" rx="30" fill="${INK}"/>
+  <rect x="24" y="40" width="152" height="260" rx="12" fill="${screen}"/><rect x="80" y="20" width="40" height="8" rx="4" fill="#3E5568"/>
+  ${crack ? `<path d="M60 60 L100 140 L80 170 L130 230 L110 290 M100 140 L150 120 M130 230 L170 240" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round" opacity="${crack}"/>` : ''}</svg>`;
+const magSVG = (w = 180) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><circle cx="84" cy="84" r="58" fill="rgba(255,255,255,.85)" stroke="${INK}" stroke-width="16"/>
+  <path d="M126 126 L184 184" stroke="${INK}" stroke-width="26" stroke-linecap="round"/><path d="M126 126 L184 184" stroke="${ACC}" stroke-width="12" stroke-linecap="round"/>
+  <text x="84" y="100" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="${INK}">KTP</text></svg>`;
+const ktpSVG = (w = 240) => `<svg width="${w}" height="${w * 0.63}" viewBox="0 0 300 190"><rect x="6" y="6" width="288" height="178" rx="16" fill="#9CD3EE" stroke="${INK}" stroke-width="8"/>
+  <rect x="6" y="6" width="288" height="40" rx="14" fill="#5BA7D6"/><text x="150" y="36" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="#fff">KARTU TANDA PENDUDUK</text>
+  <g stroke="#fff" stroke-width="12" stroke-linecap="round"><path d="M28 78 H170 M28 108 H150 M28 138 H170"/></g>
+  <rect x="200" y="62" width="74" height="96" rx="8" fill="#fff" stroke="${INK}" stroke-width="5"/><circle cx="237" cy="96" r="18" fill="#C9D3DC"/><path d="M212 154 q25 -40 50 0" fill="#C9D3DC"/></svg>`;
+const bookSVG = (w = 190) => `<svg width="${w}" height="${w * 0.8}" viewBox="0 0 240 192"><path d="M120 40 Q70 10 14 24 V170 Q70 156 120 184 Q170 156 226 170 V24 Q170 10 120 40 Z" fill="#fff" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M120 40 V184" stroke="${INK}" stroke-width="6"/><g stroke="#9FB0BF" stroke-width="7" stroke-linecap="round"><path d="M36 60 Q70 52 100 64 M36 90 Q70 82 100 94 M140 64 Q170 52 204 60 M140 94 Q170 82 204 90"/></g>
+  <path d="M170 0 L180 30 L210 30 L186 48 L196 78 L170 60 L144 78 L154 48 L130 30 L160 30 Z" fill="${HI}" stroke="${INK}" stroke-width="5" transform="translate(20 -8) scale(.6)"/></svg>`;
+const laptopSVG = (w = 150) => `<svg width="${w}" height="${w * 0.7}" viewBox="0 0 200 140"><rect x="30" y="10" width="140" height="95" rx="8" fill="${INK}"/><rect x="40" y="20" width="120" height="75" rx="4" fill="#7EC8E3"/>
+  <path d="M6 112 H194 L180 130 H20 Z" fill="#C9D3DC" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/></svg>`;
+const shopSVG = (w = 220) => `<svg width="${w}" height="${w * 0.85}" viewBox="0 0 240 204"><path d="M10 60 L30 14 H210 L230 60 Z" fill="${ACC}" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M10 60 q18 22 36 0 q18 22 37 0 q18 22 37 0 q18 22 37 0 q18 22 37 0 q18 22 36 0" fill="#fff" stroke="${INK}" stroke-width="6"/>
+  <rect x="26" y="78" width="188" height="118" fill="#fff" stroke="${INK}" stroke-width="7"/><rect x="40" y="130" width="160" height="30" fill="#C9D3DC" stroke="${INK}" stroke-width="5"/>
+  <rect x="60" y="94" width="40" height="32" rx="4" fill="${INK}"/><rect x="140" y="92" width="26" height="36" rx="5" fill="${INK}"/></svg>`;
+const okSVG = (w = 110) => `<svg width="${w}" height="${w}" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="${GRN}" stroke="${INK}" stroke-width="7"/>
+  <path d="M28 52 L44 68 L74 34" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const boxSVG = (w = 260) => `<svg width="${w}" height="${w * 0.85}" viewBox="0 0 260 220"><path d="M30 90 L130 60 L230 90 L230 200 L130 214 L30 200 Z" fill="#D9A566" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M30 90 L130 116 L230 90 M130 116 V214" fill="none" stroke="${INK}" stroke-width="7"/><path d="M30 90 L0 50 L100 24 L130 60 Z M230 90 L260 50 L160 24 L130 60 Z" fill="#E8BE86" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>
+  <text x="80" y="176" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="${INK}">?</text><text x="184" y="176" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="${INK}">?</text></svg>`;
+const chairSVG = (w = 220) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 200 220"><rect x="40" y="10" width="120" height="100" rx="14" fill="#C9D3DC" stroke="${INK}" stroke-width="8"/>
+  <rect x="26" y="110" width="148" height="30" rx="8" fill="#9FB0BF" stroke="${INK}" stroke-width="8"/><path d="M44 140 V210 M156 140 V210" stroke="${INK}" stroke-width="10" stroke-linecap="round"/>
+  <g fill="none" stroke="#9FB0BF" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 12"><path d="M170 40 q30 -10 24 -36"/><path d="M20 40 q-24 -14 -16 -36"/></g></svg>`;
+const formSVG = (c = ACC) => `<svg width="62" height="78" viewBox="0 0 62 78"><rect x="4" y="4" width="54" height="70" rx="6" fill="#fff" stroke="${INK}" stroke-width="4"/>
+  <rect x="10" y="10" width="42" height="12" rx="3" fill="${c}"/><path d="M12 34 H50 M12 46 H50 M12 58 H38" stroke="#9FB0BF" stroke-width="5" stroke-linecap="round"/></svg>`;
+const policeSVG = (w = 220) => `<svg width="${w}" height="${w * 0.9}" viewBox="0 0 240 216"><path d="M10 74 L120 14 L230 74 Z" fill="${SL}" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="24" y="74" width="192" height="132" fill="#fff" stroke="${INK}" stroke-width="8"/><rect x="50" y="94" width="140" height="30" rx="4" fill="#1F3A68"/>
+  <text x="120" y="117" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#fff">POLISI</text>
+  <rect x="44" y="140" width="36" height="30" fill="#7EC8E3" stroke="${INK}" stroke-width="5"/><rect x="160" y="140" width="36" height="30" fill="#7EC8E3" stroke="${INK}" stroke-width="5"/>
+  <rect x="100" y="140" width="40" height="66" fill="${SL}" stroke="${INK}" stroke-width="5"/>
+  <path d="M120 30 l7 14 l15 2 l-11 10 l3 15 l-14 -7 l-14 7 l3 -15 l-11 -10 l15 -2 Z" fill="${HI}" stroke="${INK}" stroke-width="3"/></svg>`;
+const selfieSVG = (w = 150) => `<svg width="${w}" height="${w * 0.85}" viewBox="0 0 200 170"><rect x="10" y="10" width="180" height="150" rx="20" fill="#fff" stroke="${INK}" stroke-width="8"/>
+  <circle cx="70" cy="62" r="26" fill="#C9D3DC" stroke="${INK}" stroke-width="5"/><path d="M28 150 q42 -70 84 0" fill="#C9D3DC" stroke="${INK}" stroke-width="5"/>
+  <g transform="translate(112 86) rotate(-8)"><rect width="66" height="44" rx="6" fill="#9CD3EE" stroke="${INK}" stroke-width="5"/><path d="M10 16 H40 M10 30 H34" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g></svg>`;
+const mailSVG = (w = 130) => `<svg width="${w}" height="${w * 0.72}" viewBox="0 0 200 144"><rect x="8" y="8" width="184" height="128" rx="14" fill="#fff" stroke="${INK}" stroke-width="8"/>
+  <path d="M12 14 L100 84 L188 14" fill="none" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/></svg>`;
+const callSVG = (w = 160) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="${GRN}" stroke="${INK}" stroke-width="8"/>
+  <path d="M66 52 q-16 8 -12 30 q12 50 60 66 q20 6 28 -10 l-4 -16 l-26 -8 l-10 10 q-24 -10 -34 -34 l10 -10 l-8 -26 Z" fill="#fff" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/></svg>`;
+const folderSVG = (w = 260) => `<svg width="${w}" height="${w * 0.78}" viewBox="0 0 260 202"><path d="M10 40 Q10 20 30 20 H100 L120 44 H230 Q250 44 250 64 V176 Q250 194 230 194 H30 Q10 194 10 176 Z" fill="${HI}" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="40" y="6" width="120" height="120" rx="6" fill="#fff" stroke="${INK}" stroke-width="6" transform="rotate(-6 100 66)"/>
+  <path d="M10 76 H250 V176 Q250 194 230 194 H30 Q10 194 10 176 Z" fill="#F2B705" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>
+  <text x="130" y="150" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="${INK}">BUKTI</text></svg>`;
+const handKtpSVG = (w = 360) => `<svg width="${w}" height="${w * 0.75}" viewBox="0 0 360 270"><g transform="translate(40 10) rotate(-6)">${ktpSVG(270)}</g>
+  <path d="M0 250 Q60 180 120 170 L210 150 q24 -4 26 16 q2 18 -24 22 L160 196 q70 0 110 -6 q20 0 20 18 q0 16 -20 20 L120 250 Z" fill="#C98E62" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/></svg>`;
+const commentSVG = () => `<svg width="190" height="168" viewBox="0 0 260 230"><path d="M20 30 Q20 10 40 10 H220 Q240 10 240 30 V150 Q240 170 220 170 H110 L60 214 L70 170 H40 Q20 170 20 150 Z" fill="#fff" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="80" cy="90" r="14" fill="${INK}"/><circle cx="130" cy="90" r="14" fill="${INK}"/><circle cx="180" cy="90" r="14" fill="${INK}"/></svg>`;
+const pinSVG = (s = 1) => `<g transform="scale(${s})"><ellipse cx="0" cy="0" rx="16" ry="6" fill="rgba(27,36,48,.25)"/>
+  <path d="M0 0 C-22 -30 -36 -44 -36 -64 A36 36 0 0 1 36 -64 C36 -44 22 -30 0 0 Z" fill="${ACC}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="0" cy="-64" r="14" fill="#fff" stroke="${INK}" stroke-width="4"/></g>`;
+
+// static stickers
+[0, 1, 2].forEach((i) => { $('kB' + i).innerHTML = billSVG(220); $('kMo' + i).innerHTML = moneySVG(120); });
+$('kGr').innerHTML = boardSVG(280);
+$('aPh').innerHTML = phoneSVG(210); $('aMg').innerHTML = magSVG(190);
+$('cI0').innerHTML = bookSVG(170); $('cI2').innerHTML = shopSVG(190); $('cK1').innerHTML = ktpSVG(130);
+$('cOk').innerHTML = okSVG(100);
+$('dBx').innerHTML = boxSVG(260); $('dCk').innerHTML = okSVG(80); $('dCh').innerHTML = chairSVG(220);
+$('fPol').innerHTML = policeSVG(230);
+$('gKtp').innerHTML = ktpSVG(330); $('gPh').innerHTML = phoneSVG(170, 0, '#1B2430');
+$('hK').innerHTML = ktpSVG(170); $('hSf').innerHTML = selfieSVG(150); $('hEm').innerHTML = mailSVG(120);
+$('iPh').innerHTML = callSVG(160);
+$('jFd').innerHTML = folderSVG(280); $('jPo').innerHTML = policeSVG(250);
+$('qK').innerHTML = handKtpSVG(400); $('qCm').innerHTML = commentSVG();
+$('eGrid').innerHTML = Array.from({ length: 37 }, (_, i) => `<div id="eF${i}" class="abs" style="left:${40 + (i % 10) * 86}px; top:${40 + Math.floor(i / 10) * 100}px;">${formSVG(i % 3 ? ACC : SL)}</div>`).join('');
+$('bMap').setAttribute('viewBox', `0 0 ${MAP.W} ${MAP.H}`);
+const budi = (el, e) => { if (el._e !== e) { el._e = e; el.innerHTML = `<div style="width:230px">${K.budi(e)}</div>`; } };
+
+// ---------- helpers ----------
+const slam = (el, t, tIn, rot = 0, from = 2, tOut = Infinity) => { const s = K.spring(t - tIn, 320, 18), o = K.clamp((t - tOut) / 0.25);
+  el.style.opacity = t >= tIn ? 1 - o : 0; el.style.transform = `translate(-50%,-50%) scale(${(from - (from - 1) * s) * (1 - 0.2 * o)}) rotate(${rot}deg)`; };
+const pulse = (el, t, tIn, amt = 0.1) => { if (t >= tIn) { const k = K.clamp((t - tIn) / 0.45); el.style.transform += ` scale(${1 + amt * Math.sin(Math.PI * k)})`; } };
+const setTxt = (el, v) => { if (el.textContent !== v) el.textContent = v; };
+const setHTML = (el, key, f) => { if (el.dataset.k !== key) { el.dataset.k = key; el.innerHTML = f(); } };
+const fmtM = (v) => 'Rp' + (v >= 1.995 ? '2' : v.toFixed(1).replace('.', ',')) + ' M';
+
+const POS = { zT: [0, 0], zA: [1240, 0], zB: [2480, 0], zC: [3720, 0], zD: [0, 2400], zE: [1240, 2400], zF: [2480, 2400], zG: [3720, 2400],
+  zH: [0, 4800], zI: [1240, 4800], zJ: [2480, 4800], zQ: [3720, 4800] };
+const ZT = [['zA', at('l1', -0.2)], ['zB', at('l2', -0.2)], ['zC', at('l4', -0.2)], ['zD', at('l8', -0.2)], ['zE', at('l9', -0.2)], ['zF', at('l10', -0.15)],
+  ['zG', at('t1', -0.2)], ['zH', at('p1', -0.15)], ['zI', at('p3', -0.15)], ['zJ', at('p5', -0.15)], ['zQ', at('cta', -0.15)]];
+
+// Block subs: a line that wraps to 4+ visual lines is shown as 2-line pages; the page follows the spoken word.
+function subPages(box, t) {
+  const spans = [...box.querySelectorAll('span')]; if (!spans.length) return;
+  const id = box.dataset.id;
+  if (box._pid !== id) {
+    box._pid = id; spans.forEach((s) => { s.style.display = ''; });
+    const tops = [...new Set(spans.map((s) => s.offsetTop))].sort((a, b) => a - b);
+    const nl = tops.length, per = nl >= 4 ? 2 : nl;
+    box._page = spans.map((s) => Math.floor(tops.indexOf(s.offsetTop) / per));
+    box._np = Math.ceil(nl / per);
+  }
+  if (box._np <= 1) return;
+  const L = K.line(id), tt = t + (window.SUB_LEAD ?? 0.08);
+  let i = 0; L.words.forEach((w, k) => { if (tt >= w.start) i = k; });
+  const pg = box._page[Math.min(i, box._page.length - 1)];
+  spans.forEach((s, k) => { const d = box._page[k] === pg ? '' : 'none'; if (s.style.display !== d) s.style.display = d; });
+}
+
+function seek(t) {
+  const Z = (x, y, z = 1.0) => ({ x, y: y + 60 / z, z });
+  const zc = (id, z = 1, dx = 0, dy = 0) => Z(POS[id][0] + 540 + dx, POS[id][1] + 960 + dy, z);
+  const rd = at('rd', -0.05);
+  const keys = [{ t: 0, ...zc('zT', 1.08) }];
+  ZT.forEach(([id, t0]) => keys.push({ t: t0, ...zc(id, 1.0, 0, -60), dur: 0.5 }));
+  keys.push({ t: W('l1', 'cara') - 0.2, ...zc('zA', 1.03, 0, 40), dur: 0.5 },
+    { t: W('l2', 'guru') - 0.2, ...zc('zB', 1.03, 0, 60), dur: 0.5 },
+    { t: at('l5', -0.15), ...zc('zC', 1.02, 0, 0), dur: 0.5 },
+    { t: at('l6', -0.15), ...zc('zC', 1.02, 0, 60), dur: 0.5 },
+    { t: W('l8', 'lalu') - 0.2, ...zc('zD', 1.03, 0, 60), dur: 0.5 },
+    { t: W('l9', 'total') - 0.2, ...zc('zE', 1.03, 0, 60), dur: 0.5 },
+    { t: W('l10', 'modusnya') - 0.2, ...zc('zF', 1.02, 0, 80), dur: 0.5 },
+    { t: at('t2', -0.15), ...zc('zG', 1.03, 0, 60), dur: 0.5 },
+    { t: at('p2', -0.15), ...zc('zH', 1.02, 0, 60), dur: 0.5 },
+    { t: at('p4', -0.15), ...zc('zI', 1.02, 0, 80), dur: 0.5 },
+    { t: W('cta', 'kamu', 1) - 0.2, ...zc('zQ', 1.03, 0, 60), dur: 0.45 });
+  keys.sort((a, b) => a.t - b.t);
+  K.camera($('world'), keys, t, 1080, 1920, 0.6);
+
+  // ---------- hook (h1-h2), cover from frame 0 ----------
+  { const gone = K.easeInOut(K.prog(t, rd, 0.3));
+    $('hookA').style.display = gone >= 1 ? 'none' : '';
+    $('hookA').style.transform = `translateX(${-1150 * gone}px) rotate(${-3 * gone}deg)`;
+    const tRp = W('h1', 'rp2') - 0.06, tMl = W('h1', 'melayang') - 0.06, tDt = W('h1', 'data') - 0.08, tWl = W('h1', 'wali') - 0.06, tPj = W('h1', 'pinjol') - 0.06;
+    const tDg = W('h2', 'diduga') - 0.06, tGr = W('h2', 'guru') - 0.08, tSd = W('h2', 'sendiri') - 0.06;
+    K.pop($('kT1'), t, -1, Infinity, -1.5); K.pop($('kT2'), t, -1, Infinity, 1);
+    K.pop($('kCh'), t, -1, Infinity, -1);
+    pulse($('kT1'), t, tMl, 0.05); pulse($('kT2'), t, tPj, 0.05);
+    // counter: cover (frame 0) reads "Rp2 M"; from "Rp2" it counts 0 -> 2 M, lands on "melayang"
+    { K.pop($('kRp'), t, -1, Infinity, -3);
+      const v = t < tRp ? 2 : 2 * K.easeOut(K.prog(t, tRp, Math.max(0.5, tMl - tRp)));
+      setTxt($('kRpN'), fmtM(v)); pulse($('kRp'), t, tMl, 0.12); }
+    // bills fly away on "melayang"
+    [0, 1, 2].forEach((i) => { const k = K.prog(t, tMl + i * 0.12, 0.9), el = $('kMo' + i);
+      el.style.opacity = t >= tMl + i * 0.12 && k < 1 ? 1 - k * k : 0;
+      el.style.transform = `translate(-50%,-50%) translate(${(i - 1) * 90 + 60 * k}px, ${-40 - 260 * K.easeOut(k)}px) rotate(${(i - 1) * 20 + 40 * k}deg)`; });
+    // tagihan stack: on from frame 0 (cover), shuffles in on "data", names on "wali", PINJOL stamp on "pinjol"
+    [0, 1, 2].forEach((i) => { const el = $('kB' + i); K.pop(el, t, -1, Infinity, -8 + i * 8);
+      if (t >= tDt) { const k = K.clamp((t - tDt - i * 0.08) / 0.35); el.style.transform += ` translateY(${-24 * Math.sin(Math.PI * k)}px)`; } });
+    K.pop($('kNm'), t, tWl, Infinity, -2);
+    slam($('kPj'), t, tPj, -8, 1.8);
+    // h2: chalkboard "guru" object, DIDUGA stamp
+    K.pop($('kGr'), t, tGr, Infinity, 3);
+    K.pop($('kGrL'), t, tGr + 0.1, Infinity, -2); pulse($('kGrL'), t, tSd, 0.06);
+    slam($('kDg'), t, tDg, 8, 1.8);
+    // before h2, the counter shifts up so the board has room
+    { const k = K.easeInOut(K.prog(t, at('h2', -0.2), 0.4)); $('kRp').style.transform += ` translateY(${-70 * k}px) scale(${1 - 0.15 * k})`; }
+  }
+
+  // ---------- tagline ----------
+  K.pop($('stamp'), t, at('rd', -0.1), at('l1', -0.2), -6);
+
+  // ---------- zA: l1 ----------
+  { K.pop($('aHd'), t, W('l1', 'akhir') - 0.15, Infinity, -1);
+    K.pop($('aPh'), t, W('l1', 'cara') - 0.15, Infinity, -4);
+    const tk = W('l1', 'ktpmu') - 0.1; K.pop($('aMg'), t, tk, Infinity, 0);
+    if (t >= tk) $('aMg').style.transform += ` translate(${30 * Math.sin((t - tk) * 4)}px, ${20 * Math.cos((t - tk) * 4)}px)`;
+    K.pop($('aTx'), t, W('l1', 'dipakai') - 0.12, Infinity, 2); pulse($('aTx'), t, W('l1', 'pinjol') - 0.05, 0.06); }
+
+  // ---------- zB: l2 ----------
+  { const ts = W('l2', 'surabaya') - 0.12;
+    K.pop($('bHd'), t, ts, Infinity, -1);
+    $('bMap').style.opacity = K.clamp((t - at('l2', -0.1)) / 0.3);
+    const p = t < ts ? 0 : K.spring(t - ts, 260, 14);
+    setHTML($('bMap'), p.toFixed(2), () => `<path d="${MAP.d}" fill="#C9D3DC" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>` +
+      (p > 0 ? `<g transform="translate(${MAP.pins.sby[0]} ${MAP.pins.sby[1]})"><circle r="${30 * p}" fill="rgba(255,90,54,.25)"/>${pinSVG(1.1 * p)}</g>` : ''));
+    K.pop($('bCr'), t, ts, Infinity, 0);
+    slam($('bTag'), t, W('l2', 'wkl') - 0.1, -2, 1.6); }
+
+  // ---------- zC: l4-l6 steps ----------
+  { K.pop($('cFt'), t, W('l4', 'menurut') - 0.12, Infinity, 0); pulse($('cFt'), t, W('l4', 'korban') - 0.05, 0.05);
+    K.pop($('cR0'), t, W('l4', 'langkah') - 0.12, Infinity, -1);
+    K.pop($('cI0'), t, W('l4', 'les') - 0.12, Infinity, -4);
+    K.pop($('cR1'), t, at('l5', -0.1), Infinity, 1);
+    const tcr = W('l5', 'rusak') - 0.08;
+    setHTML($('cI1'), t >= tcr ? 'c' : 'n', () => phoneSVG(92, t >= tcr ? 1 : 0));
+    K.pop($('cI1'), t, W('l5', 'bilang') - 0.12, Infinity, -6);
+    if (t >= tcr) $('cI1').style.transform += ` rotate(${6 * Math.sin((t - tcr) * 30) * Math.exp(-(t - tcr) * 4)}deg)`;
+    { const tk = W('l5', 'identitas') - 0.15, k = K.easeOut(K.prog(t, tk, 0.5));
+      $('cK1').style.opacity = t >= tk ? 1 : 0; $('cK1').style.transform = `translate(-50%,-50%) translateX(${-520 * (1 - k)}px) rotate(${8 - 12 * k}deg)`;
+      pulse($('cK1'), t, W('l5', 'laptop') - 0.05, 0.08); }
+    K.pop($('cR2'), t, at('l6', -0.1), Infinity, -1);
+    K.pop($('cI2'), t, W('l6', 'toko') - 0.12, Infinity, 3);
+    slam($('cOk'), t, W('l6', 'verifikasi') - 0.08, 0, 1.8); pulse($('cOk'), t, W('l6', 'data') - 0.05, 0.1); }
+
+  // ---------- zD: l8 ----------
+  { K.pop($('dBx'), t, W('l8', 'barangnya') - 0.12, Infinity, -4);
+    if (t >= W('l8', 'nggak')) $('dBx').style.transform += ` rotate(${5 * Math.sin((t - W('l8', 'nggak')) * 10) * Math.exp(-(t - W('l8', 'nggak')) * 2)}deg)`;
+    K.pop($('dBxL'), t, W('l8', 'pernah') - 0.1, Infinity, -2);
+    K.pop($('dCal'), t, W('l8', 'cicilan') - 0.12, Infinity, 3);
+    slam($('dCk'), t, W('l8', 'dibayar') - 0.08, 0, 1.6);
+    K.pop($('dCh'), t, W('l8', 'lalu') - 0.12, Infinity, 0);
+    slam($('dHl'), t, W('l8', 'menghilang') - 0.08, -5, 1.8);
+    if (t >= W('l8', 'menghilang')) $('dHl').style.opacity = String(0.55 + 0.45 * Math.cos((t - W('l8', 'menghilang')) * 5)); }
+
+  // ---------- zE: l9 ----------
+  { K.pop($('eHd'), t, W('l9', 'menurut') - 0.12, Infinity, -1);
+    const t37 = W('l9', '37') - 0.1, tl = W('l9', 'lapor');
+    for (let i = 0; i < 37; i++) { const ti = t37 + (tl - t37 + 0.2) * i / 37, el = $('eF' + i);
+      el.style.opacity = t >= ti ? 0.9 : 0; el.style.transform = `scale(${t < ti ? 0 : 0.5 + 0.5 * K.spring(t - ti, 340, 16)}) rotate(${(i % 5 - 2) * 4}deg)`; }
+    K.pop($('eCt'), t, t37, Infinity, -2);
+    setTxt($('eN'), String(Math.round(37 * K.easeOut(K.prog(t, t37, tl - t37 + 0.2)))));
+    pulse($('eCt'), t, W('l9', 'wali') - 0.05, 0.06);
+    const tR = W('l9', 'total') - 0.1, tM = W('l9', 'rp2') - 0.08;
+    slam($('eRp'), t, tR, -3, 1.5);
+    setTxt($('eRpN'), t < tM ? 'Rp…' : 'Rp' + (K.prog(t, tM, 0.6) >= 1 ? '2' : (2 * K.easeOut(K.prog(t, tM, 0.6))).toFixed(1).replace('.', ',')) + ' miliar');
+    pulse($('eRp'), t, W('l9', 'miliar') - 0.05, 0.08);
+    K.pop($('eSrc'), t, t37 + 0.3, Infinity, 0); }
+
+  // ---------- zF: l10 ----------
+  { K.pop($('fPol'), t, W('l10', 'kata') - 0.12, Infinity, -3);
+    slam($('fTs'), t, W('l10', 'tersangka') - 0.08, -4, 1.8);
+    K.pop($('fQt'), t, W('l10', 'sudah') - 0.15, Infinity, -1);
+    K.pop($('fPs'), t, W('l10', 'tersangka') + 0.3, Infinity, 0);
+    K.pop($('fMd'), t, W('l10', 'modusnya') - 0.12, Infinity, -1); pulse($('fMd'), t, W('l10', 'macam') - 0.05, 0.05);
+    K.pop($('fM0'), t, W('l10', 'macam') - 0.1, Infinity, -3);
+    K.pop($('fM2'), t, W('l10', 'macam') + 0.2, Infinity, 3);
+    slam($('fM1'), t, W('l10', 'janji') - 0.1, -2, 1.5); pulse($('fM1'), t, W('l10', 'p3k') - 0.05, 0.1); }
+
+  // ---------- zG: t1-t2 the turn ----------
+  { K.pop($('gHd'), t, at('t1', -0.1), Infinity, -2); pulse($('gHd'), t, W('t1', 'coba') - 0.05, 0.06);
+    K.pop($('gQ'), t, W('t1', 'kapan') - 0.12, Infinity, 1); pulse($('gQ'), t, W('t1', 'ktp') - 0.05, 0.05);
+    K.pop($('gBd'), t, W('t1', 'kamu') - 0.15, Infinity, -2); budi($('gBd'), t >= W('t1', 'ktp') ? 'worried' : 'neutral');
+    K.pop($('gBdL'), t, W('t1', 'kamu'), Infinity, 0);
+    K.pop($('gKtp'), t, W('t1', 'foto') - 0.15, Infinity, -5);
+    const tph = W('t1', 'foto') + 0.05, kp = K.easeOut(K.prog(t, tph, 0.5));
+    $('gPh').style.opacity = t >= tph ? 1 : 0;
+    $('gPh').style.transform = `translate(-50%,-50%) translate(${180 - 60 * kp}px, ${-200 + 60 * kp}px) rotate(${-14}deg)`;
+    const tfl = W('t1', 'orang') - 0.05; $('gFl').style.opacity = t >= tfl ? Math.max(0, 1 - (t - tfl) / 0.35) : 0;
+    $('gFl').style.transform = 'translate(-50%,-50%)';
+    K.pop($('gTx'), t, W('t2', 'pinjam') - 0.12, Infinity, -2); pulse($('gTx'), t, W('t2', 'sebentar') - 0.05, 0.07); }
+
+  // ---------- zH: p1-p2 ----------
+  { K.pop($('hHd'), t, W('p1', 'cara') - 0.12, Infinity, -1);
+    const tb = W('p1', 'buka') - 0.1, tu = W('p1', 'idebku') - 0.1;
+    K.pop($('hPh'), t, tb, Infinity, -2);
+    const url = 'idebku.ojk.go.id', nch = Math.round(url.length * K.clamp((t - tu) / 0.9));
+    setTxt($('hUrl'), url.slice(0, nch) + (t >= tu && nch < url.length ? '|' : ''));
+    K.pop($('hUrlC'), t, tu, Infinity, 2);
+    K.pop($('hIl'), t, tb + 0.2, Infinity, 0);
+    slam($('hGr'), t, W('p1', 'gratis') - 0.08, -6, 1.8);
+    const tK = W('p2', 'foto') - 0.12, tS = W('p2', 'selfie') - 0.12, tE = W('p2', 'email') - 0.12;
+    K.pop($('hK'), t, tK, Infinity, -4); K.pop($('hKL'), t, tK + 0.05, Infinity, 0);
+    K.pop($('hSf'), t, tS, Infinity, 3); K.pop($('hSfL'), t, tS + 0.05, Infinity, 0);
+    [['hS0', tK], ['hS1', tS], ['hS2', tE]].forEach(([id, ti]) => { $(id).style.background = t >= ti ? '#DFF2E3' : '#F3EFE6'; $(id).style.borderColor = t >= ti ? GRN : '#C9D3DC'; });
+    { const k = K.easeInOut(K.prog(t, tE, 0.5)); $('hEm').style.opacity = t >= tE - 0.3 && k < 1 ? 1 : 0;
+      $('hEm').style.transform = `translate(-50%,-50%) translate(${-360 * (1 - k)}px, ${-120 * Math.sin(Math.PI * k)}px) scale(${0.6 + 0.4 * k})`; }
+    K.pop($('hEmT'), t, tE + 0.4, Infinity, -2); pulse($('hEmT'), t, W('p2', '1') - 0.05, 0.08); }
+
+  // ---------- zI: p3-p4 ----------
+  { K.pop($('iLs'), t, W('p3', 'pinjaman') - 0.12, Infinity, 0);
+    const rows = [W('p3', 'kelihatan') - 0.1, W('p3', 'resmi') - 0.1, W('p4', 'ilegal') - 0.1];
+    rows.forEach((ti, i) => { const el = $('iL' + i); el.style.opacity = t >= ti ? 1 : 0; el.style.transform = `translateX(${t >= ti ? -30 * (1 - K.spring(t - ti)) : 0}px)`; });
+    K.pop($('iCh'), t, W('p3', 'wajib') - 0.12, Infinity, -1); pulse($('iCh'), t, W('p3', '2025') - 0.05, 0.07);
+    slam($('iX'), t, W('p4', 'tercatat') - 0.08, -6, 1.8);
+    K.pop($('iPh'), t, W('p4', 'lapor') - 0.12, Infinity, -4);
+    if (t >= W('p4', 'lapor')) $('iPh').style.transform += ` rotate(${8 * Math.sin((t - W('p4', 'lapor')) * 24) * Math.exp(-(t - W('p4', 'lapor')) * 2)}deg)`;
+    K.pop($('iOjk'), t, W('p4', 'ojk') - 0.12, Infinity, 2); pulse($('iOjk'), t, W('p4', '157') - 0.05, 0.08); }
+
+  // ---------- zJ: p5 ----------
+  { K.pop($('jFd'), t, W('p5', 'simpan') - 0.12, Infinity, -4); K.pop($('jFdL'), t, W('p5', 'bukti') - 0.1, Infinity, -2);
+    K.pop($('jPo'), t, W('p5', 'kalau') - 0.12, Infinity, 3); K.pop($('jPoL'), t, W('p5', 'polisi') - 0.12, Infinity, 2); }
+
+  // ---------- zQ: CTA ----------
+  { const qOut = END - 0.3;
+    K.pop($('qT'), t, at('cta', -0.12), qOut, -1); pulse($('qT'), t, W('cta', 'percaya') - 0.05, 0.05);
+    const tk = W('cta', 'pinjam') - 0.15, k = K.easeOut(K.prog(t, tk, 0.5));
+    $('qK').style.opacity = t >= tk ? 1 - K.clamp((t - qOut) / 0.25) : 0;
+    $('qK').style.transform = `translate(-50%,-50%) translateX(${420 * (1 - k)}px) rotate(${-4 * (1 - k)}deg)`;
+    K.pop($('qQb'), t, W('cta', 'jawab') - 0.12, qOut, -1); pulse($('qQb'), t, W('cta', 'apa') - 0.05, 0.06);
+    K.pop($('qCm'), t, W('cta', 'komen') - 0.15, qOut, -4);
+    slam($('qKm'), t, W('cta', 'komen') - 0.08, -4, 1.7, qOut); }
+
+  // ---------- overlays ----------
+  const en = K.prog(t, END, 0.3);
+  $('endcard').style.opacity = en;
+  $('endcard').querySelector('.logo').style.transform = `rotate(-3deg) scale(${0.6 + 0.4 * K.spring(t - END)})`;
+  K.subtitles($('subs'), t);
+  subPages($('subs'), t);
+  $('subs').style.visibility = en > 0.5 ? 'hidden' : 'visible';
+  $('progress').style.width = (100 * t / window.DURATION) + '%';
+  return true;
+}
+window.seek = seek; seek(0);
+</script>
+</body>
+</html>
