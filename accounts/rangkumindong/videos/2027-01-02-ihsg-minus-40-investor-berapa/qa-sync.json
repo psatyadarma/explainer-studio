@@ -1,0 +1,663 @@
+{
+ "verdict": "PASS",
+ "lead": 0.0,
+ "matched_words": 126,
+ "of_words": 133,
+ "median_offset_s": 0.0,
+ "share_in_window": 0.937,
+ "share_late_over_150ms": 0.0,
+ "worst_lines": [
+  {
+   "line": "b2",
+   "median_offset_s": -0.151
+  },
+  {
+   "line": "b3",
+   "median_offset_s": -0.145
+  },
+  {
+   "line": "b1",
+   "median_offset_s": -0.089
+  },
+  {
+   "line": "h2",
+   "median_offset_s": -0.072
+  },
+  {
+   "line": "h1",
+   "median_offset_s": -0.045
+  }
+ ],
+ "pairs": [
+  {
+   "line": "h1",
+   "word": "IHSG",
+   "offset": 0.01
+  },
+  {
+   "line": "h1",
+   "word": "turun",
+   "offset": -0.105
+  },
+  {
+   "line": "h1",
+   "word": "40%",
+   "offset": -0.098
+  },
+  {
+   "line": "h1",
+   "word": "setahun.",
+   "offset": -0.105
+  },
+  {
+   "line": "h1",
+   "word": "Investor",
+   "offset": -0.136
+  },
+  {
+   "line": "h1",
+   "word": "pasar",
+   "offset": -0.025
+  },
+  {
+   "line": "h1",
+   "word": "modal",
+   "offset": -0.012
+  },
+  {
+   "line": "h1",
+   "word": "naik",
+   "offset": -0.045
+  },
+  {
+   "line": "h1",
+   "word": "atau",
+   "offset": -0.033
+  },
+  {
+   "line": "h1",
+   "word": "turun?",
+   "offset": -0.045
+  },
+  {
+   "line": "h2",
+   "word": "Berapa",
+   "offset": 0.02
+  },
+  {
+   "line": "h2",
+   "word": "persen?",
+   "offset": -0.041
+  },
+  {
+   "line": "h2",
+   "word": "Jawabannya",
+   "offset": -0.196
+  },
+  {
+   "line": "h2",
+   "word": "di",
+   "offset": -0.178
+  },
+  {
+   "line": "h2",
+   "word": "akhir.",
+   "offset": -0.072
+  },
+  {
+   "line": "rd",
+   "word": "Rangkumin",
+   "offset": -0.005
+  },
+  {
+   "line": "rd",
+   "word": "dong!",
+   "offset": -0.026
+  },
+  {
+   "line": "b1",
+   "word": "Rabu,",
+   "offset": 0.101
+  },
+  {
+   "line": "b1",
+   "word": "30",
+   "offset": -0.039
+  },
+  {
+   "line": "b1",
+   "word": "Desember,",
+   "offset": -0.009
+  },
+  {
+   "line": "b1",
+   "word": "bursa",
+   "offset": -0.129
+  },
+  {
+   "line": "b1",
+   "word": "tutup",
+   "offset": -0.089
+  },
+  {
+   "line": "b1",
+   "word": "tahun.",
+   "offset": -0.049
+  },
+  {
+   "line": "b1",
+   "word": "IHSG",
+   "offset": -0.177
+  },
+  {
+   "line": "b1",
+   "word": "di",
+   "offset": -0.159
+  },
+  {
+   "line": "b1",
+   "word": "5.151,49.",
+   "offset": -0.279
+  },
+  {
+   "line": "b2",
+   "word": "Awal",
+   "offset": -0.145
+  },
+  {
+   "line": "b2",
+   "word": "tahun,",
+   "offset": -0.069
+  },
+  {
+   "line": "b2",
+   "word": "8.646,94.",
+   "offset": -0.249
+  },
+  {
+   "line": "b2",
+   "word": "Setahun:",
+   "offset": -0.157
+  },
+  {
+   "line": "b2",
+   "word": "minus",
+   "offset": -0.082
+  },
+  {
+   "line": "b2",
+   "word": "40,42",
+   "offset": -0.296
+  },
+  {
+   "line": "b3",
+   "word": "Per",
+   "offset": -0.014
+  },
+  {
+   "line": "b3",
+   "word": "23",
+   "offset": -0.219
+  },
+  {
+   "line": "b3",
+   "word": "Desember:",
+   "offset": -0.099
+  },
+  {
+   "line": "b3",
+   "word": "teknologi",
+   "offset": -0.179
+  },
+  {
+   "line": "b3",
+   "word": "minus",
+   "offset": -0.152
+  },
+  {
+   "line": "b3",
+   "word": "60,91",
+   "offset": -0.311
+  },
+  {
+   "line": "b3",
+   "word": "Energi",
+   "offset": -0.137
+  },
+  {
+   "line": "b3",
+   "word": "minus",
+   "offset": -0.209
+  },
+  {
+   "line": "b3",
+   "word": "48,67.",
+   "offset": -0.346
+  },
+  {
+   "line": "b3",
+   "word": "Paling",
+   "offset": -0.107
+  },
+  {
+   "line": "b3",
+   "word": "tahan,",
+   "offset": -0.059
+  },
+  {
+   "line": "b3",
+   "word": "keuangan:",
+   "offset": -0.012
+  },
+  {
+   "line": "b3",
+   "word": "minus",
+   "offset": -0.172
+  },
+  {
+   "line": "b3",
+   "word": "20,71.",
+   "offset": -0.119
+  },
+  {
+   "line": "b5",
+   "word": "Setahun,",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "investor",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "asing",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "jual",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "bersih",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "lebih",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "dari",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "triliun.",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "Angkanya",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "beda",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "per",
+   "offset": 0.0
+  },
+  {
+   "line": "b5",
+   "word": "sumber.",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "Kata",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "OJK,",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "32",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "kasus",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "manipulasi",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "pasar",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "selesai",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "diperiksa",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "sepanjang",
+   "offset": 0.0
+  },
+  {
+   "line": "b6",
+   "word": "2026.",
+   "offset": 0.0
+  },
+  {
+   "line": "t1",
+   "word": "Dengan",
+   "offset": 0.0
+  },
+  {
+   "line": "t1",
+   "word": "semua",
+   "offset": 0.0
+  },
+  {
+   "line": "t1",
+   "word": "itu,",
+   "offset": 0.0
+  },
+  {
+   "line": "t1",
+   "word": "jumlah",
+   "offset": 0.0
+  },
+  {
+   "line": "t1",
+   "word": "investor",
+   "offset": 0.0
+  },
+  {
+   "line": "t1",
+   "word": "pasar",
+   "offset": 0.0
+  },
+  {
+   "line": "t1",
+   "word": "modal?",
+   "offset": 0.0
+  },
+  {
+   "line": "p1",
+   "word": "Naik.",
+   "offset": 0.0
+  },
+  {
+   "line": "p1",
+   "word": "77",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "Data",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "KSEI,",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "30",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "Desember:",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "35,93",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "juta",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "investor",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "pasar",
+   "offset": 0.0
+  },
+  {
+   "line": "p2",
+   "word": "modal.",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "Tapi",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "yang",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "punya",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "saham",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "dan",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "efek",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "lainnya,",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "cuma",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "10,58",
+   "offset": 0.0
+  },
+  {
+   "line": "t2",
+   "word": "juta.",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "Pintu",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "masuk",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "terbesarnya",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "per",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "21",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "Desember,",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "34,48",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "juta,",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "naik",
+   "offset": 0.0
+  },
+  {
+   "line": "t3",
+   "word": "80",
+   "offset": 0.0
+  },
+  {
+   "line": "n1",
+   "word": "Bursa",
+   "offset": 0.0
+  },
+  {
+   "line": "n1",
+   "word": "buka",
+   "offset": 0.0
+  },
+  {
+   "line": "n1",
+   "word": "lagi",
+   "offset": 0.0
+  },
+  {
+   "line": "n1",
+   "word": "Senin,",
+   "offset": 0.0
+  },
+  {
+   "line": "n1",
+   "word": "4",
+   "offset": 0.0
+  },
+  {
+   "line": "n1",
+   "word": "Januari.",
+   "offset": 0.0
+  },
+  {
+   "line": "disc",
+   "word": "Bukan",
+   "offset": 0.0
+  },
+  {
+   "line": "disc",
+   "word": "ajakan",
+   "offset": 0.0
+  },
+  {
+   "line": "disc",
+   "word": "jual",
+   "offset": 0.0
+  },
+  {
+   "line": "disc",
+   "word": "beli",
+   "offset": 0.0
+  },
+  {
+   "line": "disc",
+   "word": "saham.",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "Menurutmu,",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "kenapa",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "orang",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "malah",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "masuk",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "pas",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "pasar",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "turun?",
+   "offset": 0.0
+  },
+  {
+   "line": "cta",
+   "word": "Komen.",
+   "offset": 0.0
+  }
+ ]
+}

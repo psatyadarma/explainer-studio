@@ -1,0 +1,117 @@
+{
+ "direction": "[clear, friendly, brisk, neutral, no advice]",
+ "voice": "male:Pratama",
+ "format": "chapter_cut",
+ "hook_style": "question_reveal",
+ "subs": "block",
+ "source_chapter": "weekly/2027-01-02 ch01 (BAB 1, 'Rapor saham 2026: minus 40%') + intro question i1 + Minggu Depan payoff g7-g9. Kept: m1, m2, m3 (infra dropped for length) + m4 merged into b3, m5, m6, m8 reopen date, g7-g9. Dropped: m7 (95 pemeriksaan, Rp2,63 T fine total (needs the 'all fines' caveat, too long for a cut)). Added: reksa dana 34,48 juta +80% (weekly factcheck row 48, Bisnis). Wording per daily factcheck 2 Jan: 'investor pasar modal' (not 'investor saham'), C-BEST = 'saham dan efek lainnya'; KSEI figures updated to the 30 Des release per video factcheck 2 Jan (35,93 juta +77%, C-BEST 10,58 juta).",
+ "storyline": "msci-reclassification",
+ "part": null,
+ "events": [
+  "E2198",
+  "E2061",
+  "E2098"
+ ],
+ "title_card": "SAHAM -40% / INVESTORNYA?",
+ "title_card_chip": "IHSG 2026 · investor pasar modal (KSEI, 30 Des)",
+ "reveal": "+77% (35,93 juta SID, KSEI 30 Des) held back to p1 (~62% of runtime); '77%' stamp only from p1; counter 20,35 -> 35,93 juta. Then the turn t2/t3: saham dan efek lainnya only 10,58 juta (30 Des); reksa dana 34,48 juta per 21 Des (+80%). Bars: 35,93 / 34,48 (per 21 Des) / 10,58 juta (overlapping groups, label 'satu orang bisa di lebih dari satu'). Chip 'KSEI, 30 Des (reksa dana per 21 Des)'.",
+ "disclaimer": "Bukan ajakan jual/beli saham",
+ "sensitivity_note": "LOW. Market topic: disclaimer on screen from b1 to end card, spoken in disc. Say 'investor pasar modal' for 35,93 juta; never 'investor saham'. Foreign net sell stated as '>Rp100 T, beda per sumber'. OJK numbers attributed ('Kata OJK'). CTA asks why, not whether to buy.",
+ "tail": 1.2,
+ "hook_b": "",
+ "lines": [
+  {
+   "id": "h1",
+   "tag": "[curious, hooking]",
+   "text": "IHSG turun 40% setahun. Investor pasar modal naik atau turun?",
+   "say": "I Ha Es Ge turun empat puluh persen setahun. Investor pasar modal naik atau turun?"
+  },
+  {
+   "id": "h2",
+   "tag": "[teasing]",
+   "text": "Berapa persen? Jawabannya di akhir."
+  },
+  {
+   "id": "rd",
+   "text": "Rangkumin dong!",
+   "tagline": true
+  },
+  {
+   "id": "b1",
+   "tag": "[clear]",
+   "text": "Rabu, 30 Desember, bursa tutup tahun. IHSG di 5.151,49.",
+   "say": "Rabu, tiga puluh Desember, bursa tutup tahun. I Ha Es Ge di lima ribu seratus lima puluh satu koma empat sembilan."
+  },
+  {
+   "id": "b2",
+   "tag": "[building]",
+   "text": "Awal tahun, 8.646,94. Setahun: minus 40,42 persen.",
+   "say": "Awal tahun, delapan ribu enam ratus empat puluh enam koma sembilan empat. Setahun: minus empat puluh koma empat dua persen."
+  },
+  {
+   "id": "b3",
+   "tag": "[explaining]",
+   "text": "Per 23 Desember: teknologi minus 60,91 persen. Energi minus 48,67. Paling tahan, keuangan: minus 20,71.",
+   "say": "Per dua puluh tiga Desember: teknologi minus enam puluh koma sembilan satu persen. Energi minus empat puluh delapan koma enam tujuh. Paling tahan, keuangan: minus dua puluh koma tujuh satu."
+  },
+  {
+   "id": "b5",
+   "tag": "[matter-of-fact]",
+   "text": "Setahun, investor asing jual bersih lebih dari Rp100 triliun. Angkanya beda per sumber.",
+   "say": "Setahun, investor asing jual bersih lebih dari seratus triliun rupiah. Angkanya beda per sumber."
+  },
+  {
+   "id": "b6",
+   "tag": "[serious]",
+   "text": "Kata OJK, 32 kasus manipulasi pasar selesai diperiksa sepanjang 2026.",
+   "say": "Kata, O Je Ka, tiga puluh dua kasus manipulasi pasar selesai diperiksa sepanjang dua ribu dua puluh enam."
+  },
+  {
+   "id": "t1",
+   "tag": "[building]",
+   "text": "Dengan semua itu, jumlah investor pasar modal?"
+  },
+  {
+   "id": "p1",
+   "tag": "[building, payoff]",
+   "text": "Naik. 77 persen.",
+   "say": "Naik. Tujuh puluh tujuh persen."
+  },
+  {
+   "id": "p2",
+   "tag": "[explaining]",
+   "text": "Data KSEI, 30 Desember: 35,93 juta investor pasar modal.",
+   "say": "Data, Ka Es E I, tiga puluh Desember: tiga puluh lima koma sembilan tiga juta investor pasar modal."
+  },
+  {
+   "id": "t2",
+   "tag": "[turning point]",
+   "text": "Tapi yang punya saham dan efek lainnya, cuma 10,58 juta.",
+   "say": "Tapi yang punya saham dan efek lainnya, cuma sepuluh koma lima delapan juta."
+  },
+  {
+   "id": "t3",
+   "tag": "[explaining]",
+   "text": "Pintu masuk terbesarnya reksa dana: per 21 Desember, 34,48 juta, naik 80 persen.",
+   "say": "Pintu masuk terbesarnya reksa dana: per dua puluh satu Desember, tiga puluh empat koma empat delapan juta, naik delapan puluh persen."
+  },
+  {
+   "id": "n1",
+   "tag": "[clear]",
+   "text": "Bursa buka lagi Senin, 4 Januari.",
+   "say": "Bursa buka lagi Senin, empat Januari."
+  },
+  {
+   "id": "disc",
+   "tag": "[calm]",
+   "text": "Bukan ajakan jual beli saham."
+  },
+  {
+   "id": "cta",
+   "tag": "[warm, asking the viewer]",
+   "text": "Menurutmu, kenapa orang malah masuk pas pasar turun? Komen."
+  }
+ ],
+ "hook_note": "Hook-critic PICK A = h1 'IHSG turun 40% setahun. Investor pasar modal naik atau turun?' + h2. No PICK B (hook_b empty).",
+ "factcheck": "factcheck.md 2 Jan: VERDICT FIX, 3 FIX applied (b6 'sepanjang 2026'; KSEI 30 Des 35,93 juta +77%, C-BEST 10,58 juta, reksa dana dated 21 Des; counter base 20,35 juta)"
+}
