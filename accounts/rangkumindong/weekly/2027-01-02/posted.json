@@ -6,5 +6,11 @@
  "job_id": "14e09638bd4b4e54938c60ae09c98cea",
  "status": "live",
  "youtube": "https://www.youtube.com/watch?v=HL4kak_9WHA",
- "live_at": "2027-01-02 ~16:15 WITA (08:00 slot failed on Upload-Post YT quota, resent with --retry 1)"
+ "live_at": "2027-01-02 ~16:15 WITA (08:00 slot failed on Upload-Post YT quota, resent with --retry 1)",
+ "retry": {
+  "request_id": "Rangkumindong-2027-01-02-r1",
+  "live_at": "2027-01-02T16:11:51+08:00",
+  "youtube": "https://www.youtube.com/watch?v=HL4kak_9WHA",
+  "note": "08:00 failed on Upload-Post YouTube project quota; auto-retried"
+ }
 }
