@@ -56,6 +56,8 @@ def main():
     post = json.loads((vdir / "post.json").read_text())
     video = vdir / "out" / "video.mp4"
     req_id = f"{brand.get('upload_post_user', 'acct')}-{vdir.name}"
+    if "--retry" in args:  # a failed job keeps its request_id (idempotent replay), so a resend needs a new one
+        req_id += "-r" + args[args.index("--retry") + 1]
     fields = [("user", brand["upload_post_user"]), ("title", post["caption"][:2200]),
               ("request_id", req_id), ("async_upload", "true")]
     for p in (["instagram"] if trial else post.get("platforms", ["tiktok", "instagram", "youtube"])):

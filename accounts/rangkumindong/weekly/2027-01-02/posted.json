@@ -1,7 +1,10 @@
 {
  "success": true,
- "job_id": "679bf18b5fc84888aa26fc05f2ac277f",
- "scheduled_date": "2027-01-02T08:00:00+08:00",
- "request_id": "Rangkumindong-2027-01-02",
- "status": "failed: Upload-Post project YouTube daily quota (resets 08:00 UTC = 16:00 WITA); needs resend, no auto-retry"
+ "message": "Upload queued successfully in the durable worker.",
+ "request_id": "Rangkumindong-2027-01-02-r1",
+ "total_platforms": 1,
+ "job_id": "14e09638bd4b4e54938c60ae09c98cea",
+ "status": "live",
+ "youtube": "https://www.youtube.com/watch?v=HL4kak_9WHA",
+ "live_at": "2027-01-02 ~16:15 WITA (08:00 slot failed on Upload-Post YT quota, resent with --retry 1)"
 }
